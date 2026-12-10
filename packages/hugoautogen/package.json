@@ -93,7 +93,7 @@
     "shx": "^0.4.0",
     "simple-datatables": "^10.3.0",
     "stylelint-config-twbs-bootstrap": "^16.1.0",
-    "terser": "^5.43.1",
+    "terser": "^5.51.3",
     "unist-util-visit": "^5.0.0",
     "vnu-jar": "24.10.17",
     "zod": "^4.0.17"
