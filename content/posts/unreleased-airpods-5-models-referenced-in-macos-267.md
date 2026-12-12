@@ -71,7 +71,7 @@ Competitors such as Samsung and Google have been pushing their own wireless earb
 
 The same macOS update that references the AirPods 5 also includes patches for Bluetooth‑related vulnerabilities. This mirrors Apple’s practice of bundling hardware‑related updates with security fixes, as seen in past releases. For developers and security researchers, the leak underscores the importance of monitoring Apple’s system‑level updates for early indicators of upcoming hardware.
 
-For a deeper look at how Apple’s ecosystem handles security updates, see the analysis of the **Zoom Zero‑Day Exploit: Remote Takeover of iPhone & Mac** ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) which discusses the interplay between OS patches and hardware exposure.
+For a deeper look at how Apple’s ecosystem handles security updates, see the analysis of the **Zoom Zero‑Day Exploit: Remote Takeover of iPhone & Mac** ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) which discusses the interplay between OS patches and hardware exposure.
 
 ## Industry Impact and Competitive Landscape
 
@@ -87,7 +87,7 @@ The mention of Beats Solo Buds suggests Apple may be consolidating its Beats roa
 
 Apple’s strategy of delivering new audio features via software (e.g., Spatial Audio, Adaptive EQ) means that even without a hardware refresh, existing AirPods can receive performance boosts. The macOS Tahoe 26.7 update may already contain **beta‑level audio‑processing algorithms** that will later be rolled out to AirPods 5 owners, giving Apple a head start on feature differentiation.
 
-A recent article on **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) illustrates how rapid software patches can mitigate vulnerabilities that would otherwise affect hardware devices. Apple’s approach with the AirPods 5 appears to follow a similar philosophy: ship the hardware, then
+A recent article on **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) illustrates how rapid software patches can mitigate vulnerabilities that would otherwise affect hardware devices. Apple’s approach with the AirPods 5 appears to follow a similar philosophy: ship the hardware, then
 
 enable incremental improvements that extend the product’s lifespan.
 

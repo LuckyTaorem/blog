@@ -87,9 +87,9 @@ Sydney Sykes highlighted that **VCs are increasingly scrutinizing AI spend**. Fu
 
 ### Security Angle
 
-Open models are not immune to security threats. Recent research on **AI‑prompt injection**—illustrated by the *Zoom Annotation Flaw* where malicious prompts manipulated UI elements—shows that even well‑trained models can be coerced into unintended behavior. Startups must implement **prompt sanitization, model‑level access controls, and continuous monitoring**. For a deeper dive into AI‑driven exploits, see the analysis of the Zoom annotation issue: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)  
+Open models are not immune to security threats. Recent research on **AI‑prompt injection**—illustrated by the *Zoom Annotation Flaw* where malicious prompts manipulated UI elements—shows that even well‑trained models can be coerced into unintended behavior. Startups must implement **prompt sanitization, model‑level access controls, and continuous monitoring**. For a deeper dive into AI‑driven exploits, see the analysis of the Zoom annotation issue: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)  
 
-Similarly, the *Zoom Zero‑Day Exploit* demonstrated how compromised AI pipelines can become a vector for remote code execution on iOS and macOS devices: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)  
+Similarly, the *Zoom Zero‑Day Exploit* demonstrated how compromised AI pipelines can become a vector for remote code execution on iOS and macOS devices: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)  
 
 These incidents underscore the importance of **defense‑in‑depth** when deploying either open or closed models, especially in regulated sectors.
 

@@ -37,7 +37,7 @@ In the context of counter‑drone operations, laser power directly correlates wi
 
 precise, instantaneous energy to the target, eliminating the need for explosive warheads and minimizing the risk to nearby civilians or infrastructure.
 
-### Operational Impact and Lessons Learned  
+### Operational Impact and Lessons Learned
 
 The successful engagement demonstrated several key capabilities:
 
@@ -47,7 +47,7 @@ The successful engagement demonstrated several key capabilities:
 
 Post‑mission debriefs highlighted the importance of integrating the laser’s sensor suite with existing border‑monitoring radars. By fusing data streams, operators achieved a “track‑while‑scan” capability that kept the laser locked on fast‑moving UAVs even in cluttered environments.
 
-### Future Deployments and Program Outlook  
+### Future Deployments and Program Outlook
 
 The AMP‑HEL program is slated to expand beyond the Southern Border:
 
@@ -57,7 +57,7 @@ The AMP‑HEL program is slated to expand beyond the Southern Border:
 
 Funding for the next phase of AMP‑HEL has been earmarked in the FY 2027 defense budget, with an emphasis on improving beam‑control algorithms and reducing the system’s overall power consumption.
 
-### Challenges and Considerations  
+### Challenges and Considerations
 
 While the operation was a clear success, several hurdles remain:
 
@@ -65,11 +65,11 @@ While the operation was a clear success, several hurdles remain:
 - **Power Generation** – Sustained high‑energy output demands robust generators. Future iterations may incorporate hybrid diesel‑electric or fuel‑cell power packs to extend on‑station endurance.  
 - **Rules of Engagement (ROE)** – Deploying directed‑energy weapons in civilian‑adjacent areas requires clear ROE to avoid unintended escalation. The Army is working with legal advisors to codify protocols for laser use in domestic security missions.
 
-### Conclusion  
+### Conclusion
 
 The deployment of AeroVironment’s 20‑kW Locust Laser Weapon System marks a pivotal moment in the U.S. military’s transition toward directed‑energy solutions for low‑altitude threats. By neutralizing three hostile drones with pinpoint accuracy and minimal collateral risk, the Army has validated the operational viability of high‑energy lasers in a real‑world border‑security context. As the AMP‑HEL program matures, we can expect larger‑scale fielding, integration across multiple services, and continued refinement of the technology that could redefine how the United States counters emerging aerial threats.
 
-## Frequently Asked Questions  
+## Frequently Asked Questions
 
 **Q: How does a laser actually “shoot down” a drone?**  
 A: The laser delivers concentrated photon energy to a small spot on the UAV’s airframe or propulsion system. This rapid heating vaporizes material, creating a hole or disabling critical components, causing the drone to lose lift and fall.

@@ -41,7 +41,7 @@ The West Bank’s security architecture blends traditional engineering with cutt
 ### 2. Electronic Surveillance
 
 - **Closed‑Circuit Television (CCTV)** – High‑resolution PTZ cameras cover every checkpoint approach. Video feeds are streamed to central command centers for real‑time analysis.
-- **Facial recognition** – AI‑driven algorithms compare live images against databases of known individuals. Recent upgrades have integrated deep‑learning models similar to those described in the OpenAI’s Dots Agent article, highlighting how commercial AI advances are repurposed for security contexts. (See: [https://ltdeveloperblogs.github.io/posts/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free](https://ltdeveloperblogs.github.io/posts/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free))
+- **Facial recognition** – AI‑driven algorithms compare live images against databases of known individuals. Recent upgrades have integrated deep‑learning models similar to those described in the OpenAI’s Dots Agent article, highlighting how commercial AI advances are repurposed for security contexts. (See: [Openais New Agent Is A Shot At Meta But Can It Compete With Free](https://ltdeveloperblogs.github.io/posts/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free))
 - **License‑plate readers (LPR)** – Automatic number‑plate recognition (ANPR) systems log every vehicle, flagging plates associated with prior incidents.
 
 ### 3. Data Management and Decision Engines
@@ -53,7 +53,7 @@ The West Bank’s security architecture blends traditional engineering with cutt
 ### 4. Communication and Control
 
 - **Secure radio links** – Encrypted channels connect checkpoint officers to regional command centers.
-- **Remote actuation** – Some barriers can be raised or lowered remotely based on threat level, a capability reminiscent of the remote‑control features discussed in the Zoom Annotation Flaw article ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)).
+- **Remote actuation** – Some barriers can be raised or lowered remotely based on threat level, a capability reminiscent of the remote‑control features discussed in the Zoom Annotation Flaw article ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)).
 
 #### Bullet‑point Summary of Core Technologies
 
@@ -81,7 +81,7 @@ The integration of facial‑recognition and license‑plate reading has accelera
 
 ### Data‑Centric Platforms
 
-Large‑scale data aggregation from checkpoints requires robust storage, compliance with privacy regulations, and real‑time analytics. Cloud providers and specialized security‑cloud platforms have built dedicated pipelines to handle the volume and sensitivity of this data, often citing the need for “high‑assurance” environments similar to those described in the Xteink X4 Pro e‑reader review, where hardware constraints drive software optimization ([https://ltdeveloperblogs.github.io/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited](https://ltdeveloperblogs.github.io/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited)).
+Large‑scale data aggregation from checkpoints requires robust storage, compliance with privacy regulations, and real‑time analytics. Cloud providers and specialized security‑cloud platforms have built dedicated pipelines to handle the volume and sensitivity of this data, often citing the need for “high‑assurance” environments similar to those described in the Xteink X4 Pro e‑reader review, where hardware constraints drive software optimization ([Xteink X4 Pro Pocket E Reader Review 2026 Fun But Limited](https://ltdeveloperblogs.github.io/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited)).
 
 ### Ethical and Legal Services
 

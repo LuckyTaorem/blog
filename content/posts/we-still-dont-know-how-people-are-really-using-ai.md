@@ -90,7 +90,7 @@ The higher prevalence of harassment, hate, and sexual content in Claude conversa
 
 The data also reveals **model‑specific niches**: Gemini excels in role‑play, Grok in political fact‑checking, Claude in code assistance. Competitors can leverage these insights to differentiate their offerings or to acquire complementary datasets that fill gaps in their own usage profiles.
 
-For a broader perspective on how AI usage shapes infrastructure, see our earlier analysis of AI’s impact on data centers and robotaxis: [https://ltdeveloperblogs.github.io/posts/the-download-how-people-really-use-ai-and-flocks-design-choices](https://ltdeveloperblogs.github.io/posts/the-download-how-people-really-use-ai-and-flocks-design-choices)
+For a broader perspective on how AI usage shapes infrastructure, see our earlier analysis of AI’s impact on data centers and robotaxis: [The Download How People Really Use Ai And Flocks Design Choices](https://ltdeveloperblogs.github.io/posts/the-download-how-people-really-use-ai-and-flocks-design-choices)
 
 ## Technical Challenges and Future Directions
 
@@ -110,7 +110,7 @@ The current dataset spans 2023‑2025. Extending the timeline will enable **tren
 
 The Observatory plans to release its **analysis scripts** under an open‑source license, inviting the community to replicate findings or apply the pipeline to new datasets. This collaborative model mirrors the success of the **Data Provenance Initiative** and could become a standard for AI transparency.
 
-For readers interested in how AI is being embedded into consumer hardware, check out Apple’s visual‑intelligence rollout: [https://ltdeveloperblogs.github.io/posts/apples-camera-equipped-airpods-confirmed-see-them-in-action](https://ltdeveloperblogs.github.io/posts/apples-camera-equipped-airpods-confirmed-see-them-in-action)
+For readers interested in how AI is being embedded into consumer hardware, check out Apple’s visual‑intelligence rollout: [Apples Camera Equipped Airpods Confirmed See Them In Action](https://ltdeveloperblogs.github.io/posts/apples-camera-equipped-airpods-confirmed-see-them-in-action)
 
 ## Frequently Asked Questions
 

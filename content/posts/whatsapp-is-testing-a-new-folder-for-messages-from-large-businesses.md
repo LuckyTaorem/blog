@@ -23,21 +23,21 @@ The rollout is still in a **beta phase with select partners** on the WhatsApp Bu
 
 ## Technical Mechanics Behind Automatic Segregation
 
-### 1. Business Classification Engine  
+### 1. Business Classification Engine
 
 WhatsApp distinguishes “large businesses” through a combination of **account verification status**, **message volume thresholds**, and **industry tags** supplied during Business API onboarding. The classification algorithm runs on Meta’s cloud infrastructure and updates in near real‑time as a business’s messaging patterns evolve.
 
-### 2. Time‑Based Relocation Logic  
+### 2. Time‑Based Relocation Logic
 
 When a large‑business message arrives, the client app tags it with a **relocation timestamp**. If the user does not interact with the thread within the configured window (default 24 hours), the message is programmatically moved to the “Offers & Updates” folder. The move is performed locally on the device, preserving end‑to‑end encryption and ensuring no server‑side copy is created.
 
-### 3. User Controls  
+### 3. User Controls
 
 - **Global toggle**: Users can turn the folder off in Settings → Business Messages → “Offers & Updates”.  
 - **Folder visibility**: The folder appears as a separate tab in the chat list, similar to the existing “Archived Chats” view.  
 - **No per‑conversation timing**: The system does not expose granular timers to avoid UI complexity and potential abuse.
 
-### 4. Interaction with Existing Anti‑Spam Measures  
+### 4. Interaction with Existing Anti‑Spam Measures
 
 The folder builds on earlier anti‑spam steps:
 
@@ -53,15 +53,15 @@ By moving large‑business chats out of the primary view, WhatsApp reduces the p
 
 ## Why It Matters for Everyday Users
 
-### Reducing Cognitive Load  
+### Reducing Cognitive Load
 
 With **over 3 billion users**, WhatsApp’s primary value proposition is instant, personal communication. However, the platform’s **Business API** has turned many accounts into quasi‑marketing channels, inflating unread counts. As TechCrunch author **Ivan Mehta** observed, *“Even at the time of writing, more than half of my unread messages were business communications.”* The new folder promises a cleaner timeline, allowing users to focus on conversations that matter most.
 
-### Preserving End‑to‑End Encryption  
+### Preserving End‑to‑End Encryption
 
 Because the relocation happens on the client side, the **encryption envelope remains unchanged**. Users retain the same privacy guarantees, and no additional metadata is stored on Meta’s servers.
 
-### Optionality and Trust  
+### Optionality and Trust
 
 Giving users a **single on/off switch** respects personal preferences while avoiding the “opt‑out fatigue” that can arise from granular settings. The trade‑off—lack of per‑conversation timing—has been justified by Meta as a measure to prevent users from inadvertently disabling a useful automation.
 
@@ -69,7 +69,7 @@ Giving users a **single on/off switch** respects personal preferences while avoi
 
 ## Business Implications and the Role of AI Agents
 
-### AI Business Agents Scaling Globally  
+### AI Business Agents Scaling Globally
 
 In June 2026, WhatsApp launched **AI Business Agents** worldwide. More than **1 million businesses** have adopted the agents for sales, marketing, and support. A notable case study is **Movida**, a Brazilian car‑rental firm that reported higher conversion rates and faster support resolution after integrating an AI agent.
 
@@ -78,11 +78,11 @@ The “Offers & Updates” folder dovetails with AI agents by:
 - **Segregating transactional updates** (e.g., reservation confirmations) from conversational threads, making AI‑generated messages feel less intrusive.  
 - **Providing a clean inbox** that encourages users to engage with AI‑driven offers, potentially boosting click‑through rates.
 
-### Monetization Angle  
+### Monetization Angle
 
 Meta’s **Q2 2026 earnings** highlighted that “Other revenue” in the **Family of Apps** segment—driven by paid messaging and subscriptions—**crossed $1 billion**. The folder could indirectly increase paid‑for business interactions by improving user receptivity to business‑originated content.
 
-### Potential Risks  
+### Potential Risks
 
 - **Perceived Spam**: If large businesses flood the folder with low‑value promotions, users might view the folder as a “spam dump”.  
 - **AI‑Generated Spam**: The rise of AI agents raises the specter of automated spam. Meta will need robust detection to keep the folder useful.
@@ -91,17 +91,17 @@ Meta’s **Q2 2026 earnings** highlighted that “Other revenue” in the **Fa
 
 ## Industry Impact and Competitive Landscape
 
-### Messaging Platforms Reacting to Clutter  
+### Messaging Platforms Reacting to Clutter
 
 WhatsApp is not alone in experimenting with UI segregation. **Reddit’s “Video Reddit”** test, for example, introduced a dedicated video feed to keep video content separate from text posts, aiming to improve user experience. While the mediums differ, the underlying principle—**content-type isolation**—is shared.
 
 Similarly, **e‑commerce platforms** are leveraging AI‑driven recommendation engines, as seen in the **Smallest.ai** funding round for real‑time human‑voice AI. Those advances feed directly into WhatsApp’s AI agents, creating a feedback loop between conversational commerce and voice‑enabled AI.
 
-### E‑Commerce Promotions  
+### E‑Commerce Promotions
 
 The **Woot Prime Day Event** article illustrates how limited‑time offers drive massive traffic. By moving discount codes and flash‑sale alerts to a separate folder, WhatsApp could become a more attractive channel for retailers during high‑volume events, reducing the risk of overwhelming users’ primary chats.
 
-### Potential for Cross‑Platform Standards  
+### Potential for Cross‑Platform Standards
 
 If WhatsApp’s folder proves successful, we may see **industry‑wide standards** for “business‑only” inboxes, similar to the **Inbox Placement** guidelines used by email providers. This could influence future updates to **Apple’s iMessage** and **Google’s Messages**, prompting a broader shift toward hybrid personal‑business messaging experiences.
 

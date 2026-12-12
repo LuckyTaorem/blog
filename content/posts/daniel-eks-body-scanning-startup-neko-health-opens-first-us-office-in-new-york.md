@@ -94,9 +94,9 @@ If Neko can secure regulatory approval and demonstrate cost‑effectiveness, it 
 
 ## Related Reads
 
-- Explore how wearable vision tech is reshaping consumer health in the Apple’s Camera AirPods article: [https://ltdeveloperblogs.github.io/posts/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera](https://ltdeveloperblogs.github.io/posts/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera)  
-- Understand the broader AI safety landscape with OpenAI’s safer ChatGPT for teens: [https://ltdeveloperblogs.github.io/posts/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it](https://ltdeveloperblogs.github.io/posts/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it)  
-- Dive into the fitness culture that fuels demand for body‑scanning tech: [https://ltdeveloperblogs.github.io/posts/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever](https://ltdeveloperblogs.github.io/posts/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever)  
+- Explore how wearable vision tech is reshaping consumer health in the Apple’s Camera AirPods article: [Apples New Macos Update Reportedly Contains A Video Of Airpods With A Camera](https://ltdeveloperblogs.github.io/posts/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera)  
+- Understand the broader AI safety landscape with OpenAI’s safer ChatGPT for teens: [Openai Launches A Safer Chatgpt For Teens Years After Teens Started Using It](https://ltdeveloperblogs.github.io/posts/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it)  
+- Dive into the fitness culture that fuels demand for body‑scanning tech: [Zyzz Was The Original Looksmaxxer His Rise And Untimely Death Feel More Relevant Than Ever](https://ltdeveloperblogs.github.io/posts/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever)  
 
 Neko Health’s NYC launch is more than a new office; it’s a strategic pivot that could accelerate the adoption of body‑scanning technology across the U.S. As the company scales, its impact on preventive medicine, consumer wellness, and health data analytics will be closely watched by investors, clinicians, and tech enthusiasts alike.
 

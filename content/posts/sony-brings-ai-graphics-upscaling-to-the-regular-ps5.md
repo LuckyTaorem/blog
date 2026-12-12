@@ -72,7 +72,7 @@ AMD’s involvement in Project Amethyst signals a strategic push to showcase R
 
 ### Cross‑Industry AI Awareness
 
-The announcement also highlights the broader trend of AI permeating consumer electronics beyond smartphones and PCs. For readers interested in how AI is reshaping hardware, see our deep dive on USB‑C capabilities: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do). While not directly about gaming, it illustrates the hardware‑software synergy that makes AI upscaling feasible on existing silicon.
+The announcement also highlights the broader trend of AI permeating consumer electronics beyond smartphones and PCs. For readers interested in how AI is reshaping hardware, see our deep dive on USB‑C capabilities: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do). While not directly about gaming, it illustrates the hardware‑software synergy that makes AI upscaling feasible on existing silicon.
 
 ## Future Outlook: What Comes After QSSR?
 

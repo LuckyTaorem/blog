@@ -65,19 +65,19 @@ Even a hardware‑centric CEO must recognize the symbiosis between devices and s
 
 Apple’s leadership change will be dissected by rivals:
 
-- **Microsoft** continues to double down on AI‑driven productivity tools. The company’s recent commitment to AI safety principles for schools (see [https://ltdeveloperblogs.github.io/posts/microsoft-has-new-ai-privacy-rules-for-schools](https://ltdeveloperblogs.github.io/posts/microsoft-has-new-ai-privacy-rules-for-schools)) underscores its focus on responsible AI—a domain Apple is also expanding into with on‑device machine learning.
+- **Microsoft** continues to double down on AI‑driven productivity tools. The company’s recent commitment to AI safety principles for schools (see [Microsoft Has New Ai Privacy Rules For Schools](https://ltdeveloperblogs.github.io/posts/microsoft-has-new-ai-privacy-rules-for-schools)) underscores its focus on responsible AI—a domain Apple is also expanding into with on‑device machine learning.
 - **Google** and **Meta** are racing to integrate custom silicon into their devices. Apple’s potential acceleration of unified silicon could pressure these firms to consolidate their own hardware efforts.
 
 ### Security Considerations
 
-Apple’s reputation for security is a market differentiator. Recent high‑profile exploits, such as the Zoom zero‑day that allowed remote takeover of iPhone and Mac devices ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)), remind the industry that even premium platforms are vulnerable. Ternus’s engineering focus may lead to:
+Apple’s reputation for security is a market differentiator. Recent high‑profile exploits, such as the Zoom zero‑day that allowed remote takeover of iPhone and Mac devices ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)), remind the industry that even premium platforms are vulnerable. Ternus’s engineering focus may lead to:
 
 - Faster patch cycles for hardware‑level vulnerabilities.
 - More transparent security roadmaps, possibly mirroring Apple’s “Security Updates” page but with deeper technical disclosures.
 
 ### Content Moderation and AI
 
-Apple’s foray into AI‑generated content (e.g., on‑device photo enhancements) will intersect with broader industry concerns about AI‑generated media. YouTube’s recent crackdown on AI‑slop content ([https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)) illustrates the regulatory pressure on platforms. Apple may pre‑emptively adopt stricter policies for AI‑enhanced media in its ecosystem, positioning itself as a responsible steward of generative technology.
+Apple’s foray into AI‑generated content (e.g., on‑device photo enhancements) will intersect with broader industry concerns about AI‑generated media. YouTube’s recent crackdown on AI‑slop content ([Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)) illustrates the regulatory pressure on platforms. Apple may pre‑emptively adopt stricter policies for AI‑enhanced media in its ecosystem, positioning itself as a responsible steward of generative technology.
 
 ## Future Outlook for Apple Under Ternus
 

@@ -59,7 +59,7 @@ The Apple TV home screen now features a **“Classic Movies”** row, highlighte
 
 Apple’s ecosystem advantage shines through **Universal Playback**: a user can start a classic film on an Apple TV, pause, and resume on an iPhone, iPad, or Mac without losing position. This is powered by **iCloud Sync** and the **Apple Media Services** backend.
 
-For a deeper look at Apple’s hardware‑software synergy, see our earlier piece on USB‑C capabilities: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
+For a deeper look at Apple’s hardware‑software synergy, see our earlier piece on USB‑C capabilities: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
 
 ## Future Outlook: What Comes After the Classics?
 
@@ -81,7 +81,7 @@ Apple may test **micro‑transactions** for premium classic titles (e.g., restor
 
 ### Security Considerations
 
-Expanding the library increases the surface area for potential security issues, such as malicious subtitle files or compromised streaming URLs. Apple’s track record with security—illustrated in our analysis of the Zoom Zero‑Day exploit—suggests they will reinforce **sandboxing** and **file validation** mechanisms: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)
+Expanding the library increases the surface area for potential security issues, such as malicious subtitle files or compromised streaming URLs. Apple’s track record with security—illustrated in our analysis of the Zoom Zero‑Day exploit—suggests they will reinforce **sandboxing** and **file validation** mechanisms: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)
 
 ## Content Curation Strategy: Balancing Nostalgia and Quality
 

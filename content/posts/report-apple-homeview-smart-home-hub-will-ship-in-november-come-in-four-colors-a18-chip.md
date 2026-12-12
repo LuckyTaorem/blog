@@ -21,7 +21,7 @@ Key takeaways from the announcement:
 
 The timing is strategic. Apple’s “Welcome Home” event follows a series of product refreshes across its lineup, and the Home View launch signals a renewed focus on the smart‑home market—a segment where Apple has traditionally lagged behind competitors like Amazon and Google.
 
-For a deeper look at the event’s broader hardware announcements, see our coverage of the **Apple Unveils Home View & New TV 4K at Welcome Home** article: [https://ltdeveloperblogs.github.io/posts/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report](https://ltdeveloperblogs.github.io/posts/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report).
+For a deeper look at the event’s broader hardware announcements, see our coverage of the **Apple Unveils Home View & New TV 4K at Welcome Home** article: [Apple Testing Two New Features For Upgraded Apple Tv 4K Per Report](https://ltdeveloperblogs.github.io/posts/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report).
 
 ## Technical Architecture and Potential Capabilities
 
@@ -63,7 +63,7 @@ Home View is not a replacement for the HomePod line but an expansion. The Home
 
 Apple’s broader strategy appears to be building a **tiered ecosystem**: entry‑level devices (HomePod mini), premium audio (HomePod), and a dedicated hub (Home View). This mirrors the approach taken by competitors—Amazon’s Echo line includes Echo Dot, Echo, and Echo Show—but Apple retains its design‑first philosophy.
 
-For context on how Apple integrates hardware across its ecosystem, see the **Apple iPad mini 2026** analysis: [https://ltdeveloperblogs.github.io/posts/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model](https://ltdeveloperblogs.github.io/posts/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model).
+For context on how Apple integrates hardware across its ecosystem, see the **Apple iPad mini 2026** analysis: [Bloomberg New Ipad Mini With Oled Display Will Be Significantly More Expensive Than Current Model](https://ltdeveloperblogs.github.io/posts/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model).
 
 ## Market Impact and Competitive Landscape
 
@@ -86,7 +86,7 @@ Home View will deepen the **Apple ecosystem lock‑in**. Users already investe
 
 Apple’s retail footprint—both physical stores and online—provides a direct channel for Home View, unlike competitors that rely heavily on third‑party retailers. This could accelerate adoption among existing Apple customers.
 
-A look at Apple’s retail strategy can be found in the **Apple Store Power: Battery Bank & AirPods Pro 2 Review** article: [https://ltdeveloperblogs.github.io/posts/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report](https://ltdeveloperblogs.github.io/posts/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report).
+A look at Apple’s retail strategy can be found in the **Apple Store Power: Battery Bank & AirPods Pro 2 Review** article: [Apple Planning Huge Iphone Duo Demo Experiences At Select Retail Stores Report](https://ltdeveloperblogs.github.io/posts/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report).
 
 ## Future Outlook and Developer Opportunities
 

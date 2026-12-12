@@ -55,7 +55,7 @@ Nintendo claims the bundle is **$38 cheaper** than buying each component separat
 
 While Nintendo has been tight‑lipped about the exact hardware specifications, industry analysts have drawn parallels to contemporary mobile SoCs. The Switch 2 is expected to feature a custom ARM‑based processor, likely built on a 4 nm process, delivering a notable performance uplift over the original Switch’s Tegra X1.
 
-For readers interested in hardware trends, Nintendo’s move mirrors the performance‑first narrative seen in Apple’s recent silicon releases. Compare the Switch 2’s anticipated efficiency to Apple’s **M5 Ultra vs. M3 Ultra** analysis, which highlights how generational leaps in process technology translate to real‑world gaming gains. (See the detailed comparison here: [https://ltdeveloperblogs.github.io/posts/apple-m5-ultra-vs-m3-ultra-whats-changed](https://ltdeveloperblogs.github.io/posts/apple-m5-ultra-vs-m3-ultra-whats-changed))
+For readers interested in hardware trends, Nintendo’s move mirrors the performance‑first narrative seen in Apple’s recent silicon releases. Compare the Switch 2’s anticipated efficiency to Apple’s **M5 Ultra vs. M3 Ultra** analysis, which highlights how generational leaps in process technology translate to real‑world gaming gains. (See the detailed comparison here: [Apple M5 Ultra Vs M3 Ultra Whats Changed](https://ltdeveloperblogs.github.io/posts/apple-m5-ultra-vs-m3-ultra-whats-changed))
 
 Key technical considerations:
 
@@ -83,7 +83,7 @@ Assuming a modest 10% conversion of existing Switch owners to the Switch 2 wit
 
 ### Cross‑Industry Insights
 
-The hardware upgrade narrative resonates with Apple’s recent announcements of the **M6 & M5 Ultra** in new Mac mini and Studio models, where performance gains are leveraged to justify higher price tiers. Nintendo’s approach mirrors this by bundling premium software to offset the cost increase. (Read more about Apple’s silicon rollout here: [https://ltdeveloperblogs.github.io/posts/apples-new-desktop-computers-are-designed-specifically](https://ltdeveloperblogs.github.io/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development)
+The hardware upgrade narrative resonates with Apple’s recent announcements of the **M6 & M5 Ultra** in new Mac mini and Studio models, where performance gains are leveraged to justify higher price tiers. Nintendo’s approach mirrors this by bundling premium software to offset the cost increase. (Read more about Apple’s silicon rollout here: [Apples New Desktop Computers Are Designed Specifically For Local Ai Development](https://ltdeveloperblogs.github.io/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development)
 
 specifically). Nintendo's bundling approach not only mirrors broader industry tactics but also reinforces its unique ecosystem strategy—tying hardware, flagship titles, and subscription services together to create a self‑reinforcing revenue loop.
 

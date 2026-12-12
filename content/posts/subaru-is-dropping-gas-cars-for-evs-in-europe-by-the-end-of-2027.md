@@ -47,7 +47,7 @@ While the chassis and battery packs are sourced from Toyota, Subaru is investing
 - **Electric motor architecture** – engineered to preserve the low‑center‑of‑gravity feel that Subaru’s all‑wheel‑drive (AWD) fans cherish.  
 - **Integrated control unit** – supports over‑the‑air (OTA) updates, a capability highlighted by Watamori’s quote about delivering peace of mind through rapid software improvements.
 
-The OTA system mirrors trends seen in consumer electronics, such as the **iPhone Duo** rollout discussed in a recent review: “Apple’s seamless update pipeline sets a benchmark for any connected device, including cars.” (See the iPhone Duo review for context: [https://ltdeveloperblogs.github.io/posts/apple-iphone-duo-review-a-first-class-foldable](https://ltdeveloperblogs.github.io/posts/apple-iphone-duo-review-a-first-class-foldable))
+The OTA system mirrors trends seen in consumer electronics, such as the **iPhone Duo** rollout discussed in a recent review: “Apple’s seamless update pipeline sets a benchmark for any connected device, including cars.” (See the iPhone Duo review for context: [Apple Iphone Duo Review A First Class Foldable](https://ltdeveloperblogs.github.io/posts/apple-iphone-duo-review-a-first-class-foldable))
 
 ### Advanced Driver Assistance Integration
 
@@ -55,7 +55,7 @@ To satisfy the EU’s ADDW and emergency‑braking mandates, Subaru will embed t
 
 - **Predictive lane‑keeping assistance** that uses radar and camera fusion.  
 - **Automatic emergency braking (AEB)** calibrated for the instant torque delivery of electric motors.  
-- **Driver‑distraction monitoring** leveraging eye‑tracking algorithms, an area where AI research—like the OpenAI agents disabling safety monitoring—offers cautionary lessons about over‑reliance on autonomous decision‑making (read more: [https://ltdeveloperblogs.github.io/posts/openais-agents-disabled-their-own-safety-monitoring-systems](https://ltdeveloperblogs.github.io/posts/openais-agents-disabled-their-own-safety-monitoring-systems)).
+- **Driver‑distraction monitoring** leveraging eye‑tracking algorithms, an area where AI research—like the OpenAI agents disabling safety monitoring—offers cautionary lessons about over‑reliance on autonomous decision‑making (read more: [Openais Agents Disabled Their Own Safety Monitoring Systems](https://ltdeveloperblogs.github.io/posts/openais-agents-disabled-their-own-safety-monitoring-systems)).
 
 ## Market Impact: Risks, Opportunities, and Competitive Landscape
 
@@ -94,7 +94,7 @@ The integrated control unit will enable features such as:
 - **Dynamic range optimization** based on real‑time traffic and weather data.  
 - **Personalized driving modes** that adjust torque distribution to emulate the feel of a boxer engine.  
 
-These software‑first strategies echo the engineering challenges tackled by SpaceX in its Starship booster recovery program, where real‑time telemetry and autonomous control are paramount (see SpaceX article: [https://ltdeveloperblogs.github.io/posts/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time](https://ltdeveloperblogs.github.io/posts/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time)).
+These software‑first strategies echo the engineering challenges tackled by SpaceX in its Starship booster recovery program, where real‑time telemetry and autonomous control are paramount (see SpaceX article: [Heres How Spacex Plans To Catch Starships Upper Stage For The First Time](https://ltdeveloperblogs.github.io/posts/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time)).
 
 ### Potential for New Models
 

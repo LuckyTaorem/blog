@@ -56,7 +56,7 @@ Mosyle positions itself as the **only professional‑grade solution that integra
 
 * **Automated enrollment** – Through Apple Business Manager integration, devices are automatically assigned to the correct MDM profile the moment they connect to the internet.
 * **Zero‑touch configuration** – Wi‑Fi, VPN, SSO, and security policies are pushed without user interaction, mirroring the ChromeOS experience.
-* **Unified security suite** – Real‑time threat detection, compliance reporting, and remote wipe capabilities are bundled, reducing the need for separate antivirus solutions. (For a deeper look at endpoint security, see the recent coverage of **Mac Antivirus Intego One**: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help))
+* **Unified security suite** – Real‑time threat detection, compliance reporting, and remote wipe capabilities are bundled, reducing the need for separate antivirus solutions. (For a deeper look at endpoint security, see the recent coverage of **Mac Antivirus Intego One**: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help))
 
 ### Scale and Trust
 

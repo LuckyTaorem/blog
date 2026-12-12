@@ -2,7 +2,7 @@
 title: "Supreme Court Imposes Fine"
 date: 2026-06-21T04:39:30.785039+00:00
 draft: false
-images: []
+images: 
 thumbnail: ""
 description: "Supreme Court dismisses Chhattisgarh's plea, imposes cost for challenging landowners' compensation"
 categories: ["Legal/Compliance"]

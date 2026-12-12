@@ -98,7 +98,7 @@ The Pro Series OLED blurs the line between “platform” and “hardware.” Ro
 
 ### Smart‑Home Ecosystem Implications
 
-While Roku’s voice assistant remains limited, the inclusion of Wi‑Fi 5 and Ethernet ensures reliable streaming. The remote‑finder feature, though simple, hints at a broader trend toward device‑level convenience tools. As smart‑home devices proliferate, future Roku TVs may integrate deeper with ecosystems like **Eero Pro** routers (see the discussion on Wi‑Fi compatibility in the Chinese auto article: [https://ltdeveloperblogs.github.io/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet](https://ltdeveloperblogs.github.io/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet)) to provide seamless network handoff and low‑latency gaming.
+While Roku’s voice assistant remains limited, the inclusion of Wi‑Fi 5 and Ethernet ensures reliable streaming. The remote‑finder feature, though simple, hints at a broader trend toward device‑level convenience tools. As smart‑home devices proliferate, future Roku TVs may integrate deeper with ecosystems like **Eero Pro** routers (see the discussion on Wi‑Fi compatibility in the Chinese auto article: [Yet Another Major Chinese Car Brand Is Preparing To Support Car Keys In Apple Wallet](https://ltdeveloperblogs.github.io/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet)) to provide seamless network handoff and low‑latency gaming.
 
 ### Security Considerations
 

@@ -37,7 +37,7 @@ The AI inference boom, highlighted by Fal’s recent $16 billion valuation sur
 
 ### Platform Governance
 
-Major platforms—Apple, Google, and emerging AR marketplaces—have begun tightening policies around political AR experiences. The goal is to prevent manipulation of location data and to ensure transparency about who funds the experience. This mirrors the response to the Zoom annotation flaw, where a single AI‑prompt exploit forced a rapid patch and a broader discussion about AI safety in real‑time collaboration tools. (Read more about that incident here: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
+Major platforms—Apple, Google, and emerging AR marketplaces—have begun tightening policies around political AR experiences. The goal is to prevent manipulation of location data and to ensure transparency about who funds the experience. This mirrors the response to the Zoom annotation flaw, where a single AI‑prompt exploit forced a rapid patch and a broader discussion about AI safety in real‑time collaboration tools. (Read more about that incident here: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
 
 ### Advertising Ecosystem
 
@@ -107,9 +107,9 @@ A: Yes. Leveraging free tiers of cloud AI services, open‑source AR frameworks,
 
 The “Pokémon Go to the polls” meme is more than a punchline; it is a case study in how cultural symbols, AI automation, and political ambition intersect to reshape the tech landscape. From the rise of AI‑first app generators to the tightening of platform policies, the past ten years have demonstrated that a single meme can catalyze systemic change. As we look ahead, the challenge will be to harness this power responsibly—balancing rapid innovation with ethical stewardship, and ensuring that the next generation of civic tech serves democracy rather than undermines it.
 
-[Read about the AI inference boom that fuels these rapid developments: [https://ltdeveloperblogs.github.io/posts/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges]](https://ltdeveloperblogs.github.io/posts/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges])  
-[Explore how platform security responded to AI‑driven exploits in video conferencing: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts]](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts])  
-[Understand the advertising shifts that monetize meme traffic: [https://ltdeveloperblogs.github.io/posts/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount]](https://ltdeveloperblogs.github.io/posts/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount])
+[Read about the AI inference boom that fuels these rapid developments: [https://ltdeveloperblogs.github.io/posts/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges]](https://ltdeveloperblogs.github.io/posts/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges)  
+[Explore how platform security responded to AI‑driven exploits in video conferencing: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts]](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)  
+[Understand the advertising shifts that monetize meme traffic: [https://ltdeveloperblogs.github.io/posts/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount]](https://ltdeveloperblogs.github.io/posts/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount)
 
 ---
 **Source:** [*Original Article*](https://techcrunch.com/2026/11/03/ten-years-later-pokemon-go-to-the-polls-still-haunts-the-internet/)

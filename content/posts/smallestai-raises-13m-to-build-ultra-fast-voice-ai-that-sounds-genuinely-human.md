@@ -79,7 +79,7 @@ The funding round may accelerate a **segmental split** in the voice AI market:
 - **Large LLM providers** continue to dominate content generation and multimodal tasks.
 - **Specialized, low‑latency players** like Smallest.ai capture the enterprise conversational niche.
 
-This mirrors trends observed in other AI domains, such as the **YouTube AI slop policy changes** that forced platforms to differentiate between content‑generation models and moderation tools. (See the related discussion: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos))
+This mirrors trends observed in other AI domains, such as the **YouTube AI slop policy changes** that forced platforms to differentiate between content‑generation models and moderation tools. (See the related discussion: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos))
 
 ## Future Outlook: From Turing Test to Industry Standard
 

@@ -66,9 +66,9 @@ These developments could position ChatGPT Ads as a full‑fledged **conversation
 
 OpenAI’s broader ecosystem provides context for the ads expansion:
 
-- The integration of OpenAI’s frontier models into Google Cloud’s Model Garden demonstrates the company’s commitment to **open, scalable AI infrastructure**. Learn more in our coverage of that partnership: [https://ltdeveloperblogs.github.io/posts/openai-models-are-coming-to-google-cloud](https://ltdeveloperblogs.github.io/posts/openai-models-are-coming-to-google-cloud).
-- AT&T’s collaboration with OpenAI to transform in‑house legal work showcases how enterprises are leveraging the same underlying models for productivity gains, hinting at the versatility of the platform: [https://ltdeveloperblogs.github.io/posts/how-att-is-rethinking-in-house-legal-work-with-openai](https://ltdeveloperblogs.github.io/posts/how-att-is-rethinking-in-house-legal-work-with-openai).
-- Insights from the NVIDIA GTC Berlin 2026 event highlight industry‑wide momentum around AI‑driven interfaces, reinforcing the strategic timing of ChatGPT Ads: [https://ltdeveloperblogs.github.io/posts/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote](https://ltdeveloperblogs.github.io/posts/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote).
+- The integration of OpenAI’s frontier models into Google Cloud’s Model Garden demonstrates the company’s commitment to **open, scalable AI infrastructure**. Learn more in our coverage of that partnership: [Openai Models Are Coming To Google Cloud](https://ltdeveloperblogs.github.io/posts/openai-models-are-coming-to-google-cloud).
+- AT&T’s collaboration with OpenAI to transform in‑house legal work showcases how enterprises are leveraging the same underlying models for productivity gains, hinting at the versatility of the platform: [How Att Is Rethinking In House Legal Work With Openai](https://ltdeveloperblogs.github.io/posts/how-att-is-rethinking-in-house-legal-work-with-openai).
+- Insights from the NVIDIA GTC Berlin 2026 event highlight industry‑wide momentum around AI‑driven interfaces, reinforcing the strategic timing of ChatGPT Ads: [Gtc Berlin 2026 Live Updates From Nvidia Ceo Jensen Huangs Keynote](https://ltdeveloperblogs.github.io/posts/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote).
 
 These examples illustrate that OpenAI’s push into advertising is part of a larger strategy to embed its models across diverse business functions.
 

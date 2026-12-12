@@ -74,9 +74,9 @@ A: The event highlighted GM’s intent to collaborate with technology firms, but
 **Q: How does this shift position GM against Chinese automakers?**  
 A: By accelerating AI development and adopting a software‑defined approach, GM aims to compete more effectively with Chinese firms that have rapidly expanded their EV and autonomous portfolios.
 
-For a deeper dive into gaming tech updates, see the Cyberpunk 2077 2.5 Update article: [https://ltdeveloperblogs.github.io/posts/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox](https://ltdeveloperblogs.github.io/posts/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox).  
-If you’re interested in how gaming consoles are evolving, the Xbox office return policy article offers context: [https://ltdeveloperblogs.github.io/posts/xbox-mandates-a-four-day-return-to-office](https://ltdeveloperblogs.github.io/posts/xbox-mandates-a-four-day-return-to-office).  
-For insights into software security, the Mac Antivirus Intego One post provides a useful perspective: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help).
+For a deeper dive into gaming tech updates, see the Cyberpunk 2077 2.5 Update article: [Cyberpunk 2077S Update For Edgerunners 2 Brings Mods To Ps5 Switch 2 And Xbox](https://ltdeveloperblogs.github.io/posts/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox).  
+If you’re interested in how gaming consoles are evolving, the Xbox office return policy article offers context: [Xbox Mandates A Four Day Return To Office](https://ltdeveloperblogs.github.io/posts/xbox-mandates-a-four-day-return-to-office).  
+For insights into software security, the Mac Antivirus Intego One post provides a useful perspective: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help).
 
 [END
 

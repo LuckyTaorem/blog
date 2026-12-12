@@ -45,7 +45,7 @@ The price gap is striking. A $600 wired kit includes a high‑quality camera, a 
 ### Monitor Placement
 
 - **Dedicated Dash Mount** – Provides a fixed, glare‑free view; powered via the vehicle’s 12 V socket or USB.  
-- **Smartphone/Tablet** – Leverages existing devices; requires a reliable Wi‑Fi or Bluetooth link. For Android users, the “Live Activities on iPhone & CarPlay” guide ([https://ltdeveloperblogs.github.io/posts/how-to-enable-live-activities-on-iphone-and-carplay](https://ltdeveloperblogs.github.io/posts/how-to-enable-live-activities-on-iphone-and-carplay)) offers useful tips on integrating external video streams into the car’s infotainment ecosystem.  
+- **Smartphone/Tablet** – Leverages existing devices; requires a reliable Wi‑Fi or Bluetooth link. For Android users, the “Live Activities on iPhone & CarPlay” guide ([How To Enable Live Activities On Iphone And Carplay](https://ltdeveloperblogs.github.io/posts/how-to-enable-live-activities-on-iphone-and-carplay)) offers useful tips on integrating external video streams into the car’s infotainment ecosystem.  
 
 ### Common Pitfalls
 
@@ -73,7 +73,7 @@ Current aftermarket units rarely include on‑board AI due to processing constra
 
 ### Cloud‑Assisted Video Storage
 
-Some premium wireless systems already offer optional cloud recording, useful for fleet management or insurance claims. The same infrastructure that powers services like Starlink (see [https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)) can be repurposed for low‑latency video upload, enabling remote monitoring of a vehicle’s rear view while parked.
+Some premium wireless systems already offer optional cloud recording, useful for fleet management or insurance claims. The same infrastructure that powers services like Starlink (see [You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)) can be repurposed for low‑latency video upload, enabling remote monitoring of a vehicle’s rear view while parked.
 
 ### Regulatory Landscape
 

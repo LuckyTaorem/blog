@@ -81,11 +81,11 @@ Rainwater harvesting is especially beneficial for low‑income neighborhoods whe
 
 ### Aligning with Sustainable Design
 
-The push for eco‑friendly products in consumer tech mirrors the RWH narrative. For instance, the **Auk Mini 2 indoor garden** demonstrates how smart devices can optimize water use, delivering plants with minimal waste—an approach that can be translated to household water management. See the review here: [https://ltdeveloperblogs.github.io/posts/auk-mini-2-indoor-smart-garden-review-better-where-it-counts/](https://ltdeveloperblogs.github.io/posts/auk-mini-2-indoor-smart-garden-review-better-where-it-counts).
+The push for eco‑friendly products in consumer tech mirrors the RWH narrative. For instance, the **Auk Mini 2 indoor garden** demonstrates how smart devices can optimize water use, delivering plants with minimal waste—an approach that can be translated to household water management. See the review here: [Auk Mini 2 Indoor Smart Garden Review Better Where It Counts](https://ltdeveloperblogs.github.io/posts/auk-mini-2-indoor-smart-garden-review-better-where-it-counts).
 
-Similarly, the **Apple Watch accessories** market is increasingly highlighting sustainable materials and low‑impact manufacturing, underscoring a broader consumer shift toward environmentally responsible tech: [https://ltdeveloperblogs.github.io/posts/6-best-apple-watch-accessories-to-upgrade-your-watch-2026](https://ltdeveloperblogs.github.io/posts/6-best-apple-watch-accessories-to-upgrade-your-watch-2026).
+Similarly, the **Apple Watch accessories** market is increasingly highlighting sustainable materials and low‑impact manufacturing, underscoring a broader consumer shift toward environmentally responsible tech: [6 Best Apple Watch Accessories To Upgrade Your Watch 2026](https://ltdeveloperblogs.github.io/posts/6-best-apple-watch-accessories-to-upgrade-your-watch-2026).
 
-Even premium **Apple Watch bands** now feature recycled components, reflecting a cultural trend that could support public acceptance of rainwater systems as a “smart accessory” for the home: [https://ltdeveloperblogs.github.io/posts/5-best-apple-watch-bands-nike-nomad-and-hermes-2026](https://ltdeveloperblogs.github.io/posts/5-best-apple-watch-bands-nike-nomad-and-hermes-2026).
+Even premium **Apple Watch bands** now feature recycled components, reflecting a cultural trend that could support public acceptance of rainwater systems as a “smart accessory” for the home: [5 Best Apple Watch Bands Nike Nomad And Hermes 2026](https://ltdeveloperblogs.github.io/posts/5-best-apple-watch-bands-nike-nomad-and-hermes-2026).
 
 ## Policy Landscape: Gaps and Opportunities
 

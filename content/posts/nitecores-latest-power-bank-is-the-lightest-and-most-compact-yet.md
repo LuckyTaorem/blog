@@ -9,7 +9,7 @@ categories: ["Hardware"]
 tags: ["Power Bank","Nitecore","Ultralight Gear"]
 ---
 
-## Why Ultralight Power Matters for Endurance Athletes and Backpackers  
+## Why Ultralight Power Matters for Endurance Athletes and Backpackers
 
 When a trail runner or a thru‑hiker calculates daily pack weight, every gram counts. A typical 10,000 mAh power bank can weigh 250 g or more, which translates into extra fatigue over long distances. The Nitecore NB10000 Gen 4, at **146 grams**, shaves off more than a third of that load.  
 

@@ -46,13 +46,13 @@ Conversely, **Timnit Gebru** has criticized the “eugenicist cult” mentalit
 ### Real‑World Exploits That Reinforce Safety Concerns
 
 - The **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** demonstrated how seemingly benign AI‑assisted features can be weaponized with fewer than 20 crafted prompts. The incident underscores the urgency of **robust prompt‑filtering** and **model‑level guardrails**, topics that both factions agree are technically necessary, even if they disagree on strategic emphasis.  
-  *(Read more: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)*](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)*)
+  *(Read more: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)*)
 
 - **Edge‑device hardware** such as USB‑C ports on smartphones increasingly powers on‑device inference. While this democratizes AI, it also expands the attack surface for malicious actors, a point highlighted by **Rumman Chowdhury**: “The scarier and more fantastic these CEOs make these companies seem, the more investors want in on it.”  
-  *(Explore hardware implications: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)*](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)*)
+  *(Explore hardware implications: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)*)
 
 - Satellite internet services like **Starlink Mini** enable remote data‑center access, accelerating the deployment of AI workloads in previously underserved regions. This infrastructural expansion fuels the very data‑center growth that the **Data Center Moratorium Bill** seeks to pause.  
-  *(Details on connectivity: [https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)*](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)*)
+  *(Details on connectivity: [You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)*)
 
 These technical examples illustrate that the line between “present harms” and “future catastrophes” is porous; a vulnerability today can cascade into a systemic risk tomorrow.
 

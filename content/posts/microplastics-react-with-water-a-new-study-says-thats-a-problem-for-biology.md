@@ -64,14 +64,14 @@ Microplastics are ubiquitous: they have been detected in seawater, drinking wate
 
 ### Parallels with Technological Vulnerabilities
 
-Just as software bugs can be silently exploited without obvious external triggers, water‑activated microplastics represent a hidden chemical vulnerability that manifests under normal physiological conditions. This analogy is reminiscent of the way security researchers uncovered latent flaws in widely used platforms, such as the **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) and the **Zoom Zero‑Day Exploit: Remote Takeover of iPhone & Mac** ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)). In both cases, seemingly benign environments harbored dangerous agents that required deep investigation to reveal.
+Just as software bugs can be silently exploited without obvious external triggers, water‑activated microplastics represent a hidden chemical vulnerability that manifests under normal physiological conditions. This analogy is reminiscent of the way security researchers uncovered latent flaws in widely used platforms, such as the **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) and the **Zoom Zero‑Day Exploit: Remote Takeover of iPhone & Mac** ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)). In both cases, seemingly benign environments harbored dangerous agents that required deep investigation to reveal.
 
 ### Implications for Public Health Policy
 
 Regulatory frameworks have traditionally focused on the physical presence of microplastics (e.g., size limits, concentration thresholds). The discovery that water alone can trigger harmful chemistry calls for a reassessment of safety standards, possibly incorporating:
 
 - **Surface chemistry metrics** (e.g., radical generation rate) alongside particle count.
-- **Guidelines for acceptable exposure in medical devices** that may come into contact with blood, echoing concerns raised in the **HTC Vive Eagle Smart Glasses Put Privacy First** article ([https://ltdeveloperblogs.github.io/posts/htc-made-smart-glasses-that-are-way-more-private](https://ltdeveloperblogs.github.io/posts/htc-made-smart-glasses-that-are-way-more-private)) about unintended side effects of emerging tech.
+- **Guidelines for acceptable exposure in medical devices** that may come into contact with blood, echoing concerns raised in the **HTC Vive Eagle Smart Glasses Put Privacy First** article ([Htc Made Smart Glasses That Are Way More Private](https://ltdeveloperblogs.github.io/posts/htc-made-smart-glasses-that-are-way-more-private)) about unintended side effects of emerging tech.
 
 ## Future Research Directions and Policy Implications
 

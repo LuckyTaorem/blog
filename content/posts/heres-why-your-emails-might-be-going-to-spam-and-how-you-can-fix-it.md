@@ -165,18 +165,18 @@ Investing in these fundamentals now positions you to adapt smoothly to emerging 
 ## Quick Reference Checklist (Copy‑Paste Ready)
 
 ```
-- [ ] Publish SPF record with -all (hard fail) or ~all (soft fail) as appropriate.
-- [ ] Enable DKIM signing on all outbound mail streams.
-- [ ] Deploy DMARC with p=reject (or p=quarantine) and set rua/ruf addresses.
-- [ ] Verify DNS records with Postmark or Power DMARC.
-- [ ] Keep attachments ≤5 MB; use cloud links for larger files.
-- [ ] Avoid executable files and zip archives unless absolutely necessary.
-- [ ] Write concise copy; steer clear of classic spam trigger words.
-- [ ] Validate HTML with W3C validator.
-- [ ] Monitor reputation via MXToolbox, Talos, Google Postmaster Tools.
-- [ ] Review DMARC aggregate reports weekly (first month) → monthly thereafter.
-- [ ] Set up feedback loops with major ISPs.
-- [ ] Test new campaigns with an inbox‑placement tool before full send.
+-  Publish SPF record with -all (hard fail) or ~all (soft fail) as appropriate.
+-  Enable DKIM signing on all outbound mail streams.
+-  Deploy DMARC with p=reject (or p=quarantine) and set rua/ruf addresses.
+-  Verify DNS records with Postmark or Power DMARC.
+-  Keep attachments ≤5 MB; use cloud links for larger files.
+-  Avoid executable files and zip archives unless absolutely necessary.
+-  Write concise copy; steer clear of classic spam trigger words.
+-  Validate HTML with W3C validator.
+-  Monitor reputation via MXToolbox, Talos, Google Postmaster Tools.
+-  Review DMARC aggregate reports weekly (first month) → monthly thereafter.
+-  Set up feedback loops with major ISPs.
+-  Test new campaigns with an inbox‑placement tool before full send.
 ```
 
 Copy the list into your onboarding docs or runbook, tick each item off, and you’ll dramatically reduce the odds of your legitimate messages being relegated to spam.

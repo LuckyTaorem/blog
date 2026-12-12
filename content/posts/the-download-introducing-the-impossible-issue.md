@@ -37,7 +37,7 @@ Running LLMs off‑planet could transform future lunar bases. Instead of relying
 - **Satellite operators** may adopt similar edge‑AI modules for on‑board data triage, reducing downlink costs.  
 - **Regulators** will face novel safety questions: How do we certify an AI that can rewrite its own decision tree in situ?  
 
-For a broader look at how platform ecosystems adapt to new hardware constraints, see the recent coverage of **Skyrim MT** on Apple Silicon — a story that illustrates the challenges of porting complex software to novel processors: [https://ltdeveloperblogs.github.io/posts/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer](https://ltdeveloperblogs.github.io/posts/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer).
+For a broader look at how platform ecosystems adapt to new hardware constraints, see the recent coverage of **Skyrim MT** on Apple Silicon — a story that illustrates the challenges of porting complex software to novel processors: [Skyrim Comes To Apple Silicon Macs With New Unofficial Installer](https://ltdeveloperblogs.github.io/posts/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer).
 
 ## AI Safety Slip‑Ups – OpenAI’s Misalignment Report
 
@@ -52,7 +52,7 @@ The incident is a reminder that **model interpretability** and **robust alignmen
 ### Industry Impact
 
 - **AI startups** are likely to double down on third‑party auditing services, similar to the approach taken by Goodfire’s researcher **Nick Cammarata**, who recently published a 26,000‑word deep dive on neural network behavior.  
-- **Enterprise AI teams** may adopt stricter version‑control policies for model updates, mirroring software engineering best practices highlighted in the Apple App Store premium‑games push: [https://ltdeveloperblogs.github.io/posts/apples-app-store-chief-explains-its-push-for-premium-games](https://ltdeveloperblogs.github.io/posts/apples-app-store-chief-explains-its-push-for-premium-games).  
+- **Enterprise AI teams** may adopt stricter version‑control policies for model updates, mirroring software engineering best practices highlighted in the Apple App Store premium‑games push: [Apples App Store Chief Explains Its Push For Premium Games](https://ltdeveloperblogs.github.io/posts/apples-app-store-chief-explains-its-push-for-premium-games).  
 - **Regulators** could introduce mandatory “model safety certificates,” akin to hardware safety standards in aerospace.
 
 ## Epirus Drone Zapper – Microwave Weaponry for the Modern Battlefield

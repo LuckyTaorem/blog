@@ -74,9 +74,9 @@ These shifts echo the iPhone’s effect on industries that previously relied on 
 
 ### Related Reading
 
-- For a look at how platforms are already grappling with AI‑generated content, see our analysis of YouTube’s new monetization rules: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)  
-- Security remains a critical concern as AI integrates deeper into devices. Our coverage of the Zoom zero‑day exploit illustrates the stakes: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)  
-- Apple’s ecosystem lessons are evident in the recent move by a Chinese auto giant to support Apple Wallet car keys, highlighting the power of seamless integration: [https://ltdeveloperblogs.github.io/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet](https://ltdeveloperblogs.github.io/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet)  
+- For a look at how platforms are already grappling with AI‑generated content, see our analysis of YouTube’s new monetization rules: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)  
+- Security remains a critical concern as AI integrates deeper into devices. Our coverage of the Zoom zero‑day exploit illustrates the stakes: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)  
+- Apple’s ecosystem lessons are evident in the recent move by a Chinese auto giant to support Apple Wallet car keys, highlighting the power of seamless integration: [Yet Another Major Chinese Car Brand Is Preparing To Support Car Keys In Apple Wallet](https://ltdeveloperblogs.github.io/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet)  
 
 ## Future Outlook: Pathways to the Moment
 

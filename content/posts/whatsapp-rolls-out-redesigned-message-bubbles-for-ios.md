@@ -77,15 +77,15 @@ WhatsApp’s redesign arrives at a time when **messaging platforms are racing to
 
 ### Cross‑Platform Design Strategies
 
-The move underscores a broader industry trend: **platform‑specific UI tailoring**. While many apps strive for a “write‑once‑run‑anywhere” look, the most successful experiences now blend universal functionality with native visual cues. This approach mirrors the recent **X Algorithm Update that prioritizes replies** on the platform, where subtle UI tweaks directly influence user engagement metrics. (Read more about that update here: [https://ltdeveloperblogs.github.io/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow](https://ltdeveloperblogs.github.io/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow))
+The move underscores a broader industry trend: **platform‑specific UI tailoring**. While many apps strive for a “write‑once‑run‑anywhere” look, the most successful experiences now blend universal functionality with native visual cues. This approach mirrors the recent **X Algorithm Update that prioritizes replies** on the platform, where subtle UI tweaks directly influence user engagement metrics. (Read more about that update here: [Xs Algorithm Will Finally Prioritize Replies From People You Already Follow](https://ltdeveloperblogs.github.io/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow))
 
 ### Influence on Content Moderation and AI‑Driven Features
 
-A cleaner UI also creates a better canvas for AI‑powered overlays, such as real‑time translation or content warnings. As platforms like YouTube grapple with **AI‑generated content moderation** (see [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)), a streamlined visual hierarchy can make automated alerts less intrusive and more contextually relevant.
+A cleaner UI also creates a better canvas for AI‑powered overlays, such as real‑time translation or content warnings. As platforms like YouTube grapple with **AI‑generated content moderation** (see [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)), a streamlined visual hierarchy can make automated alerts less intrusive and more contextually relevant.
 
 ### Voice Integration Opportunities
 
-The redesign coincides with broader communication trends, including richer voice experiences. WhatsApp could soon leverage the **Claude Voice Mode Upgrade** ([https://ltdeveloperblogs.github.io/posts/claude-voice-mode-gains-opus-and-sonnet-model-support](https://ltdeveloperblogs.github.io/posts/claude-voice-mode-gains-opus-and-sonnet-model-support)) to embed high‑quality voice notes directly within the new bubble framework, further blurring the line between text and audio.
+The redesign coincides with broader communication trends, including richer voice experiences. WhatsApp could soon leverage the **Claude Voice Mode Upgrade** ([Claude Voice Mode Gains Opus And Sonnet Model Support](https://ltdeveloperblogs.github.io/posts/claude-voice-mode-gains-opus-and-sonnet-model-support)) to embed high‑quality voice notes directly within the new bubble framework, further blurring the line between text and audio.
 
 ## Future Outlook: Where Might WhatsApp Go Next?
 

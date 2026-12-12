@@ -86,11 +86,11 @@ These practices collectively raise the stakes for any platform that hosts large 
 
 ### Security Implications
 
-The **Zoom Annotation Flaw** article ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) demonstrated how AI‑generated prompts can be weaponized to exploit software. While Twitch’s opt‑out does not directly affect security, the broader conversation about **AI‑driven attack surfaces** underscores why creators demand control over how their data is repurposed.
+The **Zoom Annotation Flaw** article ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) demonstrated how AI‑generated prompts can be weaponized to exploit software. While Twitch’s opt‑out does not directly affect security, the broader conversation about **AI‑driven attack surfaces** underscores why creators demand control over how their data is repurposed.
 
 ### Monetization Strategies
 
-X’s Original Content Rewards guide ([https://ltdeveloperblogs.github.io/posts/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program](https://ltdeveloperblogs.github.io/posts/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program)) outlines how platforms can incentivize creators with direct revenue streams for AI‑related usage. Twitch’s current model lacks such incentives, positioning it at a disadvantage compared to competitors that might
+X’s Original Content Rewards guide ([X Is Replacing Revenue Sharing With A New Original Content Rewards Program](https://ltdeveloperblogs.github.io/posts/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program)) outlines how platforms can incentivize creators with direct revenue streams for AI‑related usage. Twitch’s current model lacks such incentives, positioning it at a disadvantage compared to competitors that might
 
 offer revenue-sharing or exclusive partnerships for AI training data.
 

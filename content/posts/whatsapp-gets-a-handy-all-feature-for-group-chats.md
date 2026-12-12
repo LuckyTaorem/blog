@@ -88,11 +88,11 @@ While WhatsApp remains the dominant global chat app, competitors such as Telegra
 
 ### Mobile Device Considerations
 
-The new notification behavior will have measurable effects on battery consumption and data usage, especially in regions where groups frequently exceed 32 members. Device manufacturers may need to optimize background processing for high‑priority alerts, a topic explored in recent coverage of Android power‑management policies. For readers interested in how platform changes affect hardware, see our analysis of Xiaomi’s market positioning: [https://ltdeveloperblogs.github.io/posts/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us](https://ltdeveloperblogs.github.io/posts/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us).
+The new notification behavior will have measurable effects on battery consumption and data usage, especially in regions where groups frequently exceed 32 members. Device manufacturers may need to optimize background processing for high‑priority alerts, a topic explored in recent coverage of Android power‑management policies. For readers interested in how platform changes affect hardware, see our analysis of Xiaomi’s market positioning: [Why Xiaomi Phones Arent Banned But Are Rarely Sold In The Us](https://ltdeveloperblogs.github.io/posts/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us).
 
 ### Policy and Moderation Implications
 
-Force‑notify capabilities raise moderation questions: could malicious actors use @all to amplify spam or coordinated misinformation? WhatsApp’s admin‑only restriction for large groups and the user‑controlled off switch are early mitigations. Ongoing monitoring will be essential, much like the recent policy adjustments on YouTube’s AI‑generated content guidelines: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
+Force‑notify capabilities raise moderation questions: could malicious actors use @all to amplify spam or coordinated misinformation? WhatsApp’s admin‑only restriction for large groups and the user‑controlled off switch are early mitigations. Ongoing monitoring will be essential, much like the recent policy adjustments on YouTube’s AI‑generated content guidelines: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
 
 ### Future Feature Trajectory
 

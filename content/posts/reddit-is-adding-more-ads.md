@@ -13,7 +13,7 @@ tags: ["Reddit", "Search Advertising", "Monetization"]
 
 Reddit’s core value proposition has always been community‑driven discussion. Until now, the platform’s advertising inventory was limited to sponsored posts, video and image placements, AMAs, and thread‑level ads. By testing ads directly in its search feature, Reddit is tapping a new, high‑intent surface that aligns advertisers with users who are actively looking for information.
 
-The company says the ads are shown “based on a range of factors, including contextual relevance to a search query.” In practice, this means a user typing **“espresso station”** could see ads for espresso machines, coffee beans, or mugs, while a query for **“home office setup”** might surface monitors, desks, and ergonomic chairs. The approach mirrors the contextual ad models pioneered by Google and, more recently, by AI‑driven search tools such as ChatGPT Search, which has demonstrated how search‑centric ad placements can capture a sizable share of daily queries【[https://ltdeveloperblogs.github.io/posts/openai-says-chatgpt-is-catching-up-to-google-in-search】](https://ltdeveloperblogs.github.io/posts/openai-says-chatgpt-is-catching-up-to-google-in-search).
+The company says the ads are shown “based on a range of factors, including contextual relevance to a search query.” In practice, this means a user typing **“espresso station”** could see ads for espresso machines, coffee beans, or mugs, while a query for **“home office setup”** might surface monitors, desks, and ergonomic chairs. The approach mirrors the contextual ad models pioneered by Google and, more recently, by AI‑driven search tools such as ChatGPT Search, which has demonstrated how search‑centric ad placements can capture a sizable share of daily queries【[Openai Says Chatgpt Is Catching Up To Google In Search](https://ltdeveloperblogs.github.io/posts/openai-says-chatgpt-is-catching-up-to-google-in-search).
 
 ## Technical Breakdown of Contextual Search Ads
 
@@ -73,7 +73,7 @@ The move reflects a broader industry trend away from third‑party cookies towar
 
 ### Lessons from Platform Changes
 
-Reddit’s recent platform updates—though not detailed in the source—likely include UI tweaks and API enhancements that facilitate ad insertion. Similar platform‑wide overhauls have been observed in other ecosystems, such as Apple’s watchOS 27.3 beta, which introduced new audio intelligence features that required deep integration across the OS【[https://ltdeveloperblogs.github.io/posts/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features】](https://ltdeveloperblogs.github.io/posts/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features). The parallel underscores how major product changes often open doors for new monetization pathways.
+Reddit’s recent platform updates—though not detailed in the source—likely include UI tweaks and API enhancements that facilitate ad insertion. Similar platform‑wide overhauls have been observed in other ecosystems, such as Apple’s watchOS 27.3 beta, which introduced new audio intelligence features that required deep integration across the OS【[Apples Latest Watchos Beta Includes Its New Always On Audio Intelligence Features](https://ltdeveloperblogs.github.io/posts/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features). The parallel underscores how major product changes often open doors for new monetization pathways.
 
 ## Future Outlook and Potential Challenges
 

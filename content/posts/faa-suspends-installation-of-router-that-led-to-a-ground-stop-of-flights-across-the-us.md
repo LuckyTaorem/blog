@@ -98,9 +98,7 @@ If approved, the funding would accelerate the rollout of **ADS‑B (Automatic De
 
 ### Analogous Challenges in Remote Systems
 
-The ATC network’s reliance on continuous data flow mirrors challenges faced by deep‑space missions, such as **Voyager 1**, which must transmit scientific data across billions of miles with limited bandwidth. Both domains illustrate the criticality of **reliable, fault‑tolerant communication**. (Explore Voyager 1’s journey [here](https://ltdeveloperblogs
-
-(Explore Voyager 1’s journey [here](https://ltdeveloperblogs.github.io/posts/voyager-1-journey)).
+The ATC network’s reliance on continuous data flow mirrors challenges faced by deep‑space missions, such as **Voyager 1**, which must transmit scientific data across billions of miles with limited bandwidth. Both domains illustrate the criticality of **reliable, fault‑tolerant communication**. (Explore Voyager 1’s journey here).
 
 Both domains illustrate the criticality of **reliable, fault‑tolerant communication** under extreme conditions, reinforcing why rigorous testing and built‑in resilience are non‑negotiable for any system that carries a public safety mandate.
 

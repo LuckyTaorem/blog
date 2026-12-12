@@ -34,15 +34,15 @@ Below is a concise technical snapshot of the four most innovative models that st
 
 ### AI‑Enabled Vision Systems
 
-The Petkit and Granary 2 Vision models both embed edge‑AI chips that run pet‑identification algorithms locally. This eliminates latency and protects privacy—no video is streamed to the cloud unless the owner initiates a live view. The Granary’s multi‑pet recognition, however, is locked behind a subscription, reflecting a broader industry trend where advanced analytics become a recurring revenue stream. For a deeper look at AI‑driven security concerns, see the recent analysis of the Zoom Annotation flaw: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
+The Petkit and Granary 2 Vision models both embed edge‑AI chips that run pet‑identification algorithms locally. This eliminates latency and protects privacy—no video is streamed to the cloud unless the owner initiates a live view. The Granary’s multi‑pet recognition, however, is locked behind a subscription, reflecting a broader industry trend where advanced analytics become a recurring revenue stream. For a deeper look at AI‑driven security concerns, see the recent analysis of the Zoom Annotation flaw: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
 
 ### Refrigeration & Food Safety
 
-Wet‑food feeders historically struggled with bacterial growth. The Polar’s thermoelectric cooling system maintains a sub‑50°F environment, effectively extending the freshness window of wet meals. This is a hardware solution that sidesteps the need for disposable ice packs, reducing waste and maintenance. The engineering parallels smart‑home climate control discussed in Apple’s Home View ecosystem: [https://ltdeveloperblogs.github.io/posts/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers](https://ltdeveloperblogs.github.io/posts/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers).
+Wet‑food feeders historically struggled with bacterial growth. The Polar’s thermoelectric cooling system maintains a sub‑50°F environment, effectively extending the freshness window of wet meals. This is a hardware solution that sidesteps the need for disposable ice packs, reducing waste and maintenance. The engineering parallels smart‑home climate control discussed in Apple’s Home View ecosystem: [Apples Homeview Is Just The Latest Threat To Online Recipe Writers](https://ltdeveloperblogs.github.io/posts/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers).
 
 ### Scale Accuracy & Portion Control
 
-Granary 2 Vision’s built‑in gram‑level scale is a game‑changer for owners who count calories. The scale calibrates automatically after each dispense, ensuring that the measured portion matches the programmed amount within a one‑gram tolerance. This precision mirrors the documentation standards highlighted in the “Dream for Technical Documentation” guide: [https://ltdeveloperblogs.github.io/posts/its-a-dream-week-for-tech-docs](https://ltdeveloperblogs.github.io/posts/its-a-dream-week-for-tech-docs).
+Granary 2 Vision’s built‑in gram‑level scale is a game‑changer for owners who count calories. The scale calibrates automatically after each dispense, ensuring that the measured portion matches the programmed amount within a one‑gram tolerance. This precision mirrors the documentation standards highlighted in the “Dream for Technical Documentation” guide: [Its A Dream Week For Tech Docs](https://ltdeveloperblogs.github.io/posts/its-a-dream-week-for-tech-docs).
 
 ## Why It Matters to Pet Owners
 

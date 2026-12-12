@@ -9,15 +9,15 @@ categories: ["Software"]
 tags: ["Divine", "Vine", "nostr"]
 ---
 
-## Overview of Divine’s Public Launch  
+## Overview of Divine’s Public Launch
 
 After three months of invitation‑only testing, Divine has thrown open its doors to anyone with a smartphone. The platform resurrects the 6‑second looping video format that made Vine a cultural touchstone in the early 2010s, but it does so with a modern twist: every clip must be recorded inside the app, and the entire service runs on the open‑source **nostr protocol**. Funding comes from Jack Dorsey, the co‑founder of Twitter, yet Dorsey holds no equity, underscoring the project’s community‑first ethos.
 
 Divine also ships a “Classic” feed that aggregates **over 2 million restored Vine videos**, giving new users instant access to the original archive. By mandating in‑app recording and banning cross‑platform reposts, Divine promises a content ecosystem that is both fresh and historically grounded.
 
-## Why It Matters: The Cultural and Technical Rationale  
+## Why It Matters: The Cultural and Technical Rationale
 
-### A Reaction to Content Saturation  
+### A Reaction to Content Saturation
 
 Social media today is dominated by algorithm‑driven feeds that recycle the same viral clips across TikTok, Instagram, and YouTube Shorts. Henshaw‑Plath’s quote captures the frustration:  
 
@@ -25,17 +25,17 @@ Social media today is dominated by algorithm‑driven feeds that recycle the sam
 
 Divine’s insistence on **original, platform‑native videos** is a direct counter‑measure to this “clip‑and‑paste” culture. By eliminating the ability to repost external content, the app forces creators to generate material that is unique to Divine, reviving the sense of discovery that defined Vine’s early days.
 
-### Guarding Against AI‑Generated “Slop”  
+### Guarding Against AI‑Generated “Slop”
 
 The rise of generative AI has introduced a flood of synthetic media, often indistinguishable from genuine user‑generated content. Divine’s built‑in AI detection tools aim to keep the feed free of “AI slop.” This mirrors concerns raised in other security‑focused stories, such as the **Copilot Enterprise flaw** that demonstrated how AI can be weaponized when guardrails are missing. By proactively filtering AI‑generated videos, Divine positions itself as a safe haven for authentic human expression.
 
-### Decentralization as a Safeguard  
+### Decentralization as a Safeguard
 
 Henshaw‑Plath warns against “enshittification,” the gradual degradation of platforms when power concentrates in a few hands. Divine’s backend runs on **nostr**, a decentralized protocol that stores data across a network of relays rather than a single corporate server. This architecture reduces the risk of unilateral policy changes, data censorship, or sudden shutdowns—issues that have plagued legacy platforms. The move echoes broader industry trends, such as the push for decentralized identity and the **Apple Wallet car‑key** integration explored by Chinese auto manufacturers, which also leverages distributed trust models.
 
-## Technical Architecture: How Divine Works Under the Hood  
+## Technical Architecture: How Divine Works Under the Hood
 
-### nostr Protocol Fundamentals  
+### nostr Protocol Fundamentals
 
 nostr (short for “notes and stuff”) is a simple, cryptographically signed protocol that enables users to publish and retrieve content without a central authority. Each user controls a private key that signs every post, guaranteeing authenticity. Relays—public servers operated by anyone—store and forward these signed notes. Divine leverages this model to:
 

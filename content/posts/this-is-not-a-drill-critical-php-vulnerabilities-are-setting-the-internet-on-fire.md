@@ -56,12 +56,12 @@ The FBI’s cyber assistant director, Brett Leatherman, urged immediate containm
 ### Private Sector Alerts
 
 - **EU‑CERT**, **Australia’s cybersecurity agency**, and the **UK’s NCSC** issued coordinated alerts, urging immediate patching of PHP 8.2+ and recommending inventory checks for older, unsupported versions.  
-- **Wiz**, **OpenAI**, and **Calif** released detailed advisory blogs, each emphasizing the role of AI in both discovering and defending against the flaws. The AI angle is explored further in the article “Recursive’s Flint Model Proves AI Self‑Improvement” ([https://ltdeveloperblogs.github.io/posts/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good](https://ltdeveloperblogs.github.io/posts/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good)), which discusses how generative models can accelerate vulnerability research.
+- **Wiz**, **OpenAI**, and **Calif** released detailed advisory blogs, each emphasizing the role of AI in both discovering and defending against the flaws. The AI angle is explored further in the article “Recursive’s Flint Model Proves AI Self‑Improvement” ([This Startup Is All In On Recursive Self Improvement Its Latest Model Is Scary Good](https://ltdeveloperblogs.github.io/posts/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good)), which discusses how generative models can accelerate vulnerability research.
 
 ### Security‑Tool Vendors
 
 - **Cloudflare** updated its WAF rulesets to block the specific multipart patterns used in the php2shell exploit.  
-- **Sansec** rolled out a rapid‑response rule set for its customers, mirroring the approach taken for the Zoom annotation flaw detailed here: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
+- **Sansec** rolled out a rapid‑response rule set for its customers, mirroring the approach taken for the Zoom annotation flaw detailed here: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
 
 ## Immediate Mitigation Steps
 
@@ -114,7 +114,7 @@ A: Temporary mitigations include disabling file uploads, applying custom WAF rul
 A: Look for unexpected `.php` files in upload directories, anomalous outbound connections from the web server, and any signs of credential theft in logs. Conduct a memory dump analysis if you suspect CVE‑2026‑109619 exploitation.
 
 **Q4: Will similar vulnerabilities appear in other scripting languages?**  
-A: The underlying issue—insufficient input validation and memory‑safety checks—is common across many languages. Ongoing research, such as the AI‑driven exploits discussed in the Zoom Zero‑Day analysis ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)), suggests that attackers will continue to target similar weaknesses.
+A: The underlying issue—insufficient input validation and memory‑safety checks—is common across many languages. Ongoing research, such as the AI‑driven exploits discussed in the Zoom Zero‑Day analysis ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)), suggests that attackers will continue to target similar weaknesses.
 
 **Q5: What role did AI play in discovering these PHP bugs?**  
 A: Researchers at Wiz used large‑language models to generate test cases that exercised rarely used code paths, while OpenAI and Calif independently identified the same flaws through automated code‑review pipelines. This collaborative AI effort accelerated discovery and disclosure timelines.

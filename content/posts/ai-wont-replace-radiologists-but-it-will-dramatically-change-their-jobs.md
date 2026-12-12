@@ -122,23 +122,23 @@ By keeping the radiologist as the final arbiter, the system maintains clinical a
 
 ## Implementation Best Practices
 
-### 1. Start Small, Scale Gradually  
+### 1. Start Small, Scale Gradually
 Pilot AI tools on a single modality (e.g., chest X‑ray triage) before expanding to multi‑modal pipelines. Measure key performance indicators (KPIs) such as **time‑to‑report**, **sensitivity/specificity**, and **radiologist satisfaction**.
 
-### 2. Establish Clear Governance  
+### 2. Establish Clear Governance
 Create an AI oversight committee that includes radiologists, data scientists, IT security staff, and ethicists. Responsibilities should cover:
 
 - **Model validation** on local patient populations.  
 - **Periodic re‑training** schedules to mitigate drift.  
 - **Incident response** for false‑positive or false‑negative alerts.
 
-### 3. Integrate Seamlessly with Existing PACS/RIS  
+### 3. Integrate Seamlessly with Existing PACS/RIS
 Choose vendors that support DICOM‑compatible AI plugins or use open‑source frameworks like **MONAI** and **NVIDIA Clara**. This reduces friction and avoids duplicate data entry.
 
-### 4. Prioritize Cybersecurity  
+### 4. Prioritize Cybersecurity
 Implement multi‑factor authentication, encrypted data transmission, and regular penetration testing. Leverage endpoint protection solutions (e.g., the macOS‑focused tools discussed in the “Mac Antivirus Intego One” article) to safeguard workstations that display AI outputs.
 
-### 5. Educate and Upskill Staff  
+### 5. Educate and Upskill Staff
 Offer continuing‑medical‑education (CME) modules on AI fundamentals, bias detection, and interpretability techniques (e.g., saliency maps, Grad‑CAM). Encourage radiologists to attend interdisciplinary workshops with data engineers.
 
 ---

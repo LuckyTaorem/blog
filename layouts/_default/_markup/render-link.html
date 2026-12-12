@@ -1,0 +1,39 @@
+{{- $dest := .Destination | strings.TrimSpace -}}
+{{- $text := .Text | safeHTML -}}
+{{- $title := .Title -}}
+
+{{- $isAnchor := strings.HasPrefix $dest "#" -}}
+{{- $isMail := strings.HasPrefix $dest "mailto:" -}}
+{{- $isOwnDomain := or (strings.HasPrefix $dest "https://ltdeveloperblogs.github.io") (strings.HasPrefix $dest
+"http://ltdeveloperblogs.github.io") -}}
+{{- $isExternal := and (or (strings.HasPrefix $dest "http://") (strings.HasPrefix $dest "https://")) (not $isOwnDomain)
+-}}
+
+{{- if or $isAnchor $isMail -}}
+<a href="{{ $dest | safeURL }}" {{ with $title }} title="{{ . }}" {{ end }}>{{ $text }}</a>
+{{- else if $isExternal -}}
+<a href="{{ $dest | safeURL }}" {{ with $title }} title="{{ . }}" {{ end }} target="_blank" rel="noopener noreferrer">{{
+    $text }}</a>
+{{- else -}}
+{{- /* Internal link: normalize domain & strip stray brackets/punctuation */ -}}
+{{- $path := $dest | replaceRE `^https?://ltdeveloperblogs\.github\.io` "" -}}
+{{- $path = $path | replaceRE `[\]\)\.,;:]+$` "" -}}
+{{- $cleanPath := (index (split $path "#") 0) | replaceRE `\?.*$` "" | strings.TrimSuffix "/" -}}
+
+{{- if or (strings.HasPrefix $cleanPath "/posts/") (strings.HasPrefix $cleanPath "posts/") -}}
+{{- $target := site.GetPage $cleanPath -}}
+{{- if $target -}}
+<a href="{{ $target.RelPermalink }}" {{ with $title }} title="{{ . }}" {{ end }}>{{ $text }}</a>
+{{- else -}}
+{{- /* Dead or hallucinated post link: render as plain text instead of crashing Hugo */ -}}
+{{ $text }}
+{{- end -}}
+{{- else -}}
+{{- $target := site.GetPage $cleanPath -}}
+{{- if $target -}}
+<a href="{{ $target.RelPermalink }}" {{ with $title }} title="{{ . }}" {{ end }}>{{ $text }}</a>
+{{- else -}}
+<a href="{{ $path | relURL }}" {{ with $title }} title="{{ . }}" {{ end }}>{{ $text }}</a>
+{{- end -}}
+{{- end -}}
+{{- end -}}

@@ -72,9 +72,9 @@ The Gemini engine is already powering features in Google Workspace, Pixel device
 
 ### Related Reading
 
-- For a deeper look at Apple’s hardware evolution, see our analysis of USB‑C capabilities: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
-- Understanding Apple’s ecosystem policies can provide context on why CarPlay integration matters: [https://ltdeveloperblogs.github.io/posts/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins](https://ltdeveloperblogs.github.io/posts/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins)  
-- The design language behind Apple’s recent branding shifts offers insight into how UI/UX decisions affect driver perception: [https://ltdeveloperblogs.github.io/posts/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound](https://ltdeveloperblogs.github.io/posts/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound)  
+- For a deeper look at Apple’s hardware evolution, see our analysis of USB‑C capabilities: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
+- Understanding Apple’s ecosystem policies can provide context on why CarPlay integration matters: [Heres Where Apple Says Iphone Duo Will And Wont Be Available For Walk Ins](https://ltdeveloperblogs.github.io/posts/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins)  
+- The design language behind Apple’s recent branding shifts offers insight into how UI/UX decisions affect driver perception: [Apple Music Unveils New Design Rebrand With Logo Made By Sound](https://ltdeveloperblogs.github.io/posts/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound)  
 
 ## Future Outlook and Possible Enhancements
 

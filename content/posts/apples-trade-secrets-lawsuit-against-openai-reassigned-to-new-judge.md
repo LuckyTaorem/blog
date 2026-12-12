@@ -85,7 +85,7 @@ The dispute also feeds into broader policy debates about data ownership, model t
 - **Defining “reasonable steps”** that companies must take to protect trade secrets in an AI‑centric environment.
 - **Balancing antitrust concerns** with the right to protect genuine innovation.
 
-For a deeper look at how platform policies are reshaping tech marketing, see our analysis of recent changes: [https://ltdeveloperblogs.github.io/posts/psa-check-your-banking-app-for-a-potentially-important-setting](https://ltdeveloperblogs.github.io/posts/psa-check-your-banking-app-for-a-potentially-important-setting).
+For a deeper look at how platform policies are reshaping tech marketing, see our analysis of recent changes: [Psa Check Your Banking App For A Potentially Important Setting](https://ltdeveloperblogs.github.io/posts/psa-check-your-banking-app-for-a-potentially-important-setting).
 
 ## Future Outlook for AI‑Related Litigation
 
@@ -115,7 +115,7 @@ Companies with deep pockets for litigation (Apple, Microsoft, Google) may use le
 
 The tech community is beginning to explore collaborative standards for data provenance. Initiatives such as “Model Cards” and “Data Sheets” aim to provide transparent documentation that could mitigate future disputes.
 
-For a perspective on how AI content moderation is being regulated on platforms, read our piece on YouTube’s new AI slop policies: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
+For a perspective on how AI content moderation is being regulated on platforms, read our piece on YouTube’s new AI slop policies: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
 
 ## Frequently Asked Questions
 

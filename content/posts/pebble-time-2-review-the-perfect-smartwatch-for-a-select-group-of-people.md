@@ -9,13 +9,13 @@ categories: ["Hardware"]
 tags: ["Pebble", "Smartwatch", "E-paper"]
 ---
 
-## The Comeback Story: From Kickstarter Legend to 2026 Revival  
+## The Comeback Story: From Kickstarter Legend to 2026 Revival
 
 When Eric Migicovsky launched Pebble on Kickstarter in 2012, the campaign shattered expectations, raising over $10 million and delivering a watch that proved e‑paper could be a viable smartwatch interface. A second Kickstarter for Pebble Time added color e‑paper and pushed funding to $20 million. After a brief stint under Fitbit and a trademark hand‑off to Google, the community‑driven **Rebble** project kept the OS alive, but official hardware support vanished.
 
 Now, in 2026, Pebble re‑enters the market with the **Pebble Time 2**. Priced at $225, the device is marketed not as a fitness tracker or a full‑blown wrist computer, but as a **“second screen”** for smartphones. As reviewer Daniel Cooper of Engadget put it, “Because this isn’t a fitness watch, or a general‑purpose computing platform on the wrist, it's a second screen for your phone.” The positioning is deliberate: appeal to users who value restraint, long battery life, and a tactile, distraction‑free companion.
 
-## Design and Build Quality: Craftsmanship Meets Repairability  
+## Design and Build Quality: Craftsmanship Meets Repairability
 
 Pebble has always emphasized a minimalist aesthetic, and the Time 2 is no exception.
 
@@ -27,15 +27,15 @@ Pebble has always emphasized a minimalist aesthetic, and the Time 2 is no exce
 
 The design choices echo the durability focus seen in other hardware discussions, such as the durability trade‑offs highlighted in the [Thunderbolt 4 vs 5: Speed, Power & Real‑World Impact](https://ltdeveloperblogs.github.io/posts/whats-the-difference-between-thunderbolt-4-and-5) article, where robust construction often wins over raw performance for niche power users.
 
-## Technical Breakdown: Display, Chipset, and Battery Longevity  
+## Technical Breakdown: Display, Chipset, and Battery Longevity
 
-### Always‑On E‑Paper Touchscreen  
+### Always‑On E‑Paper Touchscreen
 
 - **Size & Resolution** – 1.5‑inch panel at 220 × 228 px, delivering crisp text and icons.  
 - **Color Depth** – 64‑color palette, enough for vibrant watch faces while staying power‑efficient.  
 - **Backlight** – Activated by a hard wrist flick, the front‑light is subtle and only used when needed, preserving the hallmark low‑power advantage of e‑paper.
 
-### Core Hardware  
+### Core Hardware
 
 | Component | Specification |
 |-----------|----------------|

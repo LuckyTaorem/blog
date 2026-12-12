@@ -29,7 +29,7 @@ At the heart of app skills is a new **Siri AI Runtime** that lives inside the sy
 
 2. **Stateful Dialogue Management** – For multi‑step actions, Siri can maintain a temporary dialogue state. This state tracks which slots have been filled, which confirmations are pending, and any error conditions that arise. The state is stored in an encrypted sandbox per‑app, ensuring privacy while allowing complex workflows.
 
-3. **Secure Execution Bridge** – Once the intent is fully resolved, Siri hands off execution to the host app via a new **Siri Execution Extension (SEE)**. SEE runs in a sandboxed process, receives the resolved parameters, and returns a structured response (text, UI cards, or media). The bridge enforces strict entitlement checks, preventing malicious apps from hijacking the voice channel.
+3. **Secure Execution Bridge** – Once the intent is fully resolved, Siri hands off execution to the host app via a new **Siri Execution Extension **. SEE runs in a sandboxed process, receives the resolved parameters, and returns a structured response (text, UI cards, or media). The bridge enforces strict entitlement checks, preventing malicious apps from hijacking the voice channel.
 
 ### Multi‑Step Coordination in Practice
 

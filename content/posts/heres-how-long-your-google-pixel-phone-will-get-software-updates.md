@@ -80,8 +80,8 @@ Custom ROMs such as **GrapheneOS** and **LineageOS** have long offered extended 
 
 For readers interested in broader security contexts, see Google’s approach compared to other platforms:
 
-- **Mac Antivirus Intego One** – a look at how Apple handles security updates for macOS: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)  
-- **Zoom Zero‑Day Exploit** – an example of how delayed patches can expose users to high‑risk attacks: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)  
+- **Mac Antivirus Intego One** – a look at how Apple handles security updates for macOS: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)  
+- **Zoom Zero‑Day Exploit** – an example of how delayed patches can expose users to high‑risk attacks: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)  
 
 These articles illustrate why timely patches are critical across all operating systems.
 
@@ -97,7 +97,7 @@ The “a” series (Pixel 8a, 9a, 10a) now enjoys the same seven‑year promis
 
 ### USB‑C Capabilities and Hardware Longevity
 
-Longer software support also maximizes the utility of hardware features such as USB‑C. The USB‑C port on Pixel phones supports fast charging, high‑speed data, and video output. With software staying current, new USB‑C standards (e.g., USB 4.1) can be leveraged via driver updates, extending the functional lifespan of the hardware. For a deeper dive into USB‑C possibilities, read: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
+Longer software support also maximizes the utility of hardware features such as USB‑C. The USB‑C port on Pixel phones supports fast charging, high‑speed data, and video output. With software staying current, new USB‑C standards (e.g., USB 4.1) can be leveraged via driver updates, extending the functional lifespan of the hardware. For a deeper dive into USB‑C possibilities, read: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
 
 ### Risks After End‑of‑Support
 

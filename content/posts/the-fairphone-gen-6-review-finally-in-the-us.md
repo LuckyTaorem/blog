@@ -35,7 +35,7 @@ The device also highlights the Fair Cobalt Alliance, a nonprofit co‑founded by
 
 The Gen 6+ is available on several major carriers: T‑Mobile, AT&T, Google Fi, Boost Mobile, and Cricket. It is **not** supported on Verizon or Verizon‑based MVNOs, and it lacks millimeter‑wave 5G. While the device does not include wireless charging or a USB‑C cable in the box, its wired charging performance remains robust thanks to the 5‑A USB‑C port.
 
-> The phone’s 5G capabilities, while lacking millimeter‑wave, still provide robust coverage similar to the connectivity improvements highlighted in the Starlink Mini Home Use article ([https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)).
+> The phone’s 5G capabilities, while lacking millimeter‑wave, still provide robust coverage similar to the connectivity improvements highlighted in the Starlink Mini Home Use article ([You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)).
 
 The absence of a headphone jack and the omission of wireless charging may be trade‑offs for the phone’s repairability and cost. However, users can still use the included USB‑C cable for wired charging or connect to a power bank for on‑the‑go convenience.
 
@@ -43,7 +43,7 @@ The absence of a headphone jack and the omission of wireless charging may be tra
 
 Fairphone’s 10/10 iFixit score is a testament to its design for repair. The device features 12 replaceable components, including the battery, speakers, display, and USB‑C port. The backplate’s screw‑in design allows users to swap accessories without specialized tools. The company also offers a five‑year warranty and a seven‑year software support window, a significant departure from the typical 2–3 year update cycles.
 
-> The emphasis on repairability aligns with the transparency seen in the free egg freezing startup article ([https://ltdeveloperblogs.github.io/posts/a-new-startup-lets-you-freeze-your-eggs-for-free-but-itll-know-what-actually-happens](https://ltdeveloperblogs.github.io/posts/a-new-startup-lets-you-freeze-your-eggs-for-free-but-is-anything-ever-free)).
+> The emphasis on repairability aligns with the transparency seen in the free egg freezing startup article ([A New Startup Lets You Freeze Your Eggs For Free But Is Anything Ever Free](https://ltdeveloperblogs.github.io/posts/a-new-startup-lets-you-freeze-your-eggs-for-free-but-is-anything-ever-free)).
 
 Repairability not only extends the device’s lifespan but also reduces electronic waste, a major environmental benefit. The transparent parts pricing (e.g., $90 for a display) and the guarantee that parts will be available through 2033 provide peace of mind for environmentally conscious consumers.
 
@@ -51,9 +51,9 @@ Repairability not only extends the device’s lifespan but also reduces electron
 
 Fairphone’s entry into the US market signals a shift in the smartphone landscape. By offering a competitive price, robust hardware, and a strong ethical stance, the Gen 6+ challenges the dominance of Apple and Samsung. The device’s long‑term software support and repairability may inspire other manufacturers to adopt similar strategies, potentially reshaping industry standards.
 
-> As tech adoption accelerates, the Fairphone’s entry into the US mirrors the shift seen in autonomous ride services like Lyft and Waymo ([https://ltdeveloperblogs.github.io/posts/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos](https://ltdeveloperblogs.github.io/posts/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos)).
+> As tech adoption accelerates, the Fairphone’s entry into the US mirrors the shift seen in autonomous ride services like Lyft and Waymo ([Lyft Sees A Future For Its Drivers In A Driverless World Servicing Waymos](https://ltdeveloperblogs.github.io/posts/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos)).
 
-The phone’s hardware openness also invites community-driven modifications, echoing the community hacking culture highlighted in the GTA V surveillance camera article ([https://ltdeveloperblogs.github.io/posts/you-can-now-destroy-flock-cameras-for-cash-in-gta-v](https://ltdeveloperblogs.github.io/posts/you-can-now-destroy-flock-cameras-for-cash-in-gta-v)). This openness could foster a new ecosystem of third‑party accessories and repair services.
+The phone’s hardware openness also invites community-driven modifications, echoing the community hacking culture highlighted in the GTA V surveillance camera article ([You Can Now Destroy Flock Cameras For Cash In Gta V](https://ltdeveloperblogs.github.io/posts/you-can-now-destroy-flock-cameras-for-cash-in-gta-v)). This openness could foster a new ecosystem of third‑party accessories and repair services.
 
 The sustainability narrative may resonate with a growing segment of consumers who prioritize ethical sourcing and longevity. If other manufacturers follow Fairphone’s lead,
 

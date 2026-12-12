@@ -43,7 +43,7 @@ The system reportedly integrates with a “visitor‑profile” database that in
 
 NYC law, effective since 2021, requires businesses to **notify** patrons when biometric data is collected and to **delete** the data after a reasonable period unless a specific retention policy is justified. MSG’s public statements claim compliance, yet the *Wired* article alleges that the venue retains raw video for up to 90 days and keeps facial embeddings indefinitely for “security analytics.”
 
-The lack of transparent retention schedules mirrors issues seen in other high‑profile breaches, such as the **Zoom Annotation Flaw** where hidden data persisted beyond user expectations. For readers interested in the technical parallels, see the detailed analysis of that flaw here: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
+The lack of transparent retention schedules mirrors issues seen in other high‑profile breaches, such as the **Zoom Annotation Flaw** where hidden data persisted beyond user expectations. For readers interested in the technical parallels, see the detailed analysis of that flaw here: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
 
 ## Legal and Legislative Landscape in NYC
 

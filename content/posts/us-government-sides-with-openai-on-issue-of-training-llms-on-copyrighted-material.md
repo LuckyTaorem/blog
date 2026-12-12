@@ -39,7 +39,7 @@ Conversely, a ruling that affirms fair use would cement a legal shield for the c
 
 - **Content Platforms**: News outlets, academic publishers, and media libraries may revisit their licensing models, potentially offering “AI‑training passes” as a new revenue stream.
 - **Open‑Source Ecosystem**: Projects like Hugging Face’s *Microduck* robot (priced at $399) illustrate how open‑source hardware can integrate LLMs. A restrictive legal environment could limit the availability of pretrained models for such devices.
-- **Security Landscape**: The *Zoom Zero‑Day Exploit* article highlighted how vulnerabilities can be weaponized. Similarly, a legal clampdown could push malicious actors to develop unsanctioned, “black‑market” models, raising security concerns across the AI supply chain. (Read more: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac))
+- **Security Landscape**: The *Zoom Zero‑Day Exploit* article highlighted how vulnerabilities can be weaponized. Similarly, a legal clampdown could push malicious actors to develop unsanctioned, “black‑market” models, raising security concerns across the AI supply chain. (Read more: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac))
 
 ### Competitive Dynamics
 
@@ -67,9 +67,9 @@ The government’s brief emphasizes the first factor, claiming that the “trans
 
 ### Hardware and Connectivity Considerations
 
-Training LLMs requires massive compute clusters, often powered by specialized GPUs and high‑throughput networking. The *USB‑C on Your Phone* article illustrates how modern hardware interfaces are becoming capable of handling AI workloads at the edge, blurring the line between cloud‑based training and on‑device inference. (See details: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do))
+Training LLMs requires massive compute clusters, often powered by specialized GPUs and high‑throughput networking. The *USB‑C on Your Phone* article illustrates how modern hardware interfaces are becoming capable of handling AI workloads at the edge, blurring the line between cloud‑based training and on‑device inference. (See details: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do))
 
-Additionally, reliable broadband—exemplified by satellite services like *Starlink Mini*—is essential for distributing model updates and serving inference requests worldwide. (Read more: [https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you))
+Additionally, reliable broadband—exemplified by satellite services like *Starlink Mini*—is essential for distributing model updates and serving inference requests worldwide. (Read more: [You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you))
 
 ## Future Outlook: Legal, Technical, and Policy Paths
 

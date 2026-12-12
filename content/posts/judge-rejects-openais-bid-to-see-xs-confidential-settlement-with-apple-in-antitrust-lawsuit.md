@@ -63,7 +63,7 @@ Develop a skeleton that mirrors the reader’s mental model:
 ### 5. SEO Optimization Without Sacrificing Quality
 
 - **Keyword mapping** – Identify primary and secondary terms (e.g., “Zoom annotation vulnerability,” “WhatsApp iOS search”).  
-- **Internal linking** – Seamlessly embed relevant past posts to boost dwell time and authority. For instance, when discussing annotation security, link to the Zoom Annotation Flaw article: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).  
+- **Internal linking** – Seamlessly embed relevant past posts to boost dwell time and authority. For instance, when discussing annotation security, link to the Zoom Annotation Flaw article: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).  
 - **Meta elements** – Craft concise meta titles and descriptions that reflect the expanded narrative.
 
 ### 6. Review & Fact‑Checking
@@ -94,7 +94,7 @@ The prudent path forward is a hybrid workflow: AI handles repetitive tasks (e.g.
 A: Stick to a strict “known‑only” rule. If a fact cannot be corroborated by at least two independent, reputable sources, flag it as “unconfirmed” or omit it entirely.
 
 **Q2: Should I always include internal links, even if they feel tangential?**  
-A: Only link when the referenced article adds genuine value. For a security‑focused piece, linking to the Zoom Zero‑Day Exploit article ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) provides readers with a deeper technical background.
+A: Only link when the referenced article adds genuine value. For a security‑focused piece, linking to the Zoom Zero‑Day Exploit article ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) provides readers with a deeper technical background.
 
 **Q3: What metrics indicate that a deep‑dive article performed well?**  
 A: Look at average time on page, scroll depth, and inbound backlinks. A high dwell time combined with multiple external sites citing your piece signals authority.

@@ -11,7 +11,7 @@ tags: ["watchOS", "Siri", "AI"]
 
 ## watchOS 273 Beta Overview
 
-Apple’s latest wearable operating system, watchOS 273, entered public beta this month, bringing two headline‑grabbing capabilities: **Siri Recap** and **Live Rewind**. Both features are positioned as extensions of Apple’s broader AI strategy that has been unfolding across iOS 27.3, where Siri received a major expansion of app‑level skills [https://ltdeveloperblogs.github.io/posts/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps](https://ltdeveloperblogs.github.io/posts/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps).
+Apple’s latest wearable operating system, watchOS 273, entered public beta this month, bringing two headline‑grabbing capabilities: **Siri Recap** and **Live Rewind**. Both features are positioned as extensions of Apple’s broader AI strategy that has been unfolding across iOS 27.3, where Siri received a major expansion of app‑level skills [Ios 273 Expands Siri Ai With Many New Capabilities Across Apple Apps](https://ltdeveloperblogs.github.io/posts/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps).
 
 The beta also retains the incremental performance improvements and battery‑optimizations that Apple typically ships with each watchOS iteration. Early adopters report smoother animation pipelines, reduced latency when launching third‑party complications, and a more responsive haptic engine. While the core UI remains familiar, the new AI‑centric interactions signal a shift from the watch as a passive notification hub to an active conversational assistant.
 
@@ -21,9 +21,9 @@ Siri Recap is designed to surface contextual summaries of a user’s recent acti
 
 ### Core Use Cases
 
-- **Health Summaries** – After a run, Siri can say, “You completed a 5 km run in 28 minutes, burning 350 kcal.” This aligns with the health‑app redesign introduced in iOS 27.3 Beta 1 [https://ltdeveloperblogs.github.io/posts/everything-new-in-ios-273-beta-1-so-far](https://ltdeveloperblogs.github.io/posts/everything-new-in-ios-273-beta-1-so-far).
+- **Health Summaries** – After a run, Siri can say, “You completed a 5 km run in 28 minutes, burning 350 kcal.” This aligns with the health‑app redesign introduced in iOS 27.3 Beta 1 [Everything New In Ios 273 Beta 1 So Far](https://ltdeveloperblogs.github.io/posts/everything-new-in-ios-273-beta-1-so-far).
 - **Calendar Highlights** – At the start of a day, Siri may recap upcoming meetings, travel time, and any prep material stored in Notes.
-- **App Skill Prompts** – For developers who have enabled Siri app skills, the Recap can surface actionable suggestions, a capability opened up by Apple’s new developer framework [https://ltdeveloperblogs.github.io/posts/developers-can-now-create-advanced-app-skills-for-siri-ai](https://ltdeveloperblogs.github.io/posts/developers-can-now-create-advanced-app-skills-for-siri-ai).
+- **App Skill Prompts** – For developers who have enabled Siri app skills, the Recap can surface actionable suggestions, a capability opened up by Apple’s new developer framework [Developers Can Now Create Advanced App Skills For Siri Ai](https://ltdeveloperblogs.github.io/posts/developers-can-now-create-advanced-app-skills-for-siri-ai).
 
 ### Interaction Model
 

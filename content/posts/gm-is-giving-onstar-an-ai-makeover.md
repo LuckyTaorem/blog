@@ -54,7 +54,7 @@ GM’s response to FTC scrutiny is built around **user‑centric consent**:
 * **Zero‑knowledge storage** – Metadata (e.g., timestamps, event type) is stored separately from the media payload, preventing correlation without explicit user permission.
 * **Third‑party sharing** – Any data handed to external services (e.g., map providers) is **feature‑specific and consent‑based**, as GM’s spokesperson emphasized.
 
-These safeguards are reflected in the new **OnStar Mobile App (2027)**, which replaces the fragmented brand‑specific apps and the older Guardian app launched in 2020. The unified app provides a single privacy dashboard, mirroring the approach taken by consumer‑focused platforms like Apple’s Home ecosystem. For readers interested in how other tech firms handle unified app experiences, see the recent coverage of Apple’s Home View Hub: [https://ltdeveloperblogs.github.io/posts/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo](https://ltdeveloperblogs.github.io/posts/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo).
+These safeguards are reflected in the new **OnStar Mobile App (2027)**, which replaces the fragmented brand‑specific apps and the older Guardian app launched in 2020. The unified app provides a single privacy dashboard, mirroring the approach taken by consumer‑focused platforms like Apple’s Home ecosystem. For readers interested in how other tech firms handle unified app experiences, see the recent coverage of Apple’s Home View Hub: [Top Stories Apple Homeview New Apple Tv And Homepod Mini And Sold Out Iphone Duo](https://ltdeveloperblogs.github.io/posts/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo).
 
 ## Industry Impact and Competitive Landscape
 
@@ -93,7 +93,7 @@ Sterling Anderson’s quote underscores GM’s vision: “OnStar is now transiti
 * **Dynamic pricing** – Subscription tiers that adapt based on usage patterns, leveraging AI to suggest optimal plans.
 * **Regulatory alignment** – Built‑in compliance modules that automatically adjust data‑handling practices to meet emerging global privacy laws.
 
-For a perspective on how telecom operators are beginning to charge for advanced handoff features, see Verizon’s recent fee announcement: [https://ltdeveloperblogs.github.io/posts/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature](https://ltdeveloperblogs.github.io/posts/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature).
+For a perspective on how telecom operators are beginning to charge for advanced handoff features, see Verizon’s recent fee announcement: [Verizon Confirms 10 Monthly Fee For New Iphone Handoff Feature](https://ltdeveloperblogs.github.io/posts/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature).
 
 ## Frequently Asked Questions
 

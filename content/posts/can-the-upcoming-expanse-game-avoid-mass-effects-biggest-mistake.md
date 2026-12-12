@@ -9,15 +9,15 @@ categories: ["Gaming"]
 tags: ["The Expanse", "Osiris Reborn", "Zero-Gravity Combat"]
 ---
 
-## Overview: A New Direction for Owlcat Games  
+## Overview: A New Direction for Owlcat Games
 
 Owlcat Games, the Cyprus‑based studio behind *Pathfinder: Kingmaker* and *Warhammer 40,000: Rogue Trader*, is stepping out of its top‑down RPG comfort zone with *The Expanse: Osiris Reborn*. Slated for a spring 2027 launch, the title blends third‑person shooter mechanics with a deep, choice‑driven role‑playing framework. Players assume the role of a spaceship captain navigating a fractured solar system, leading a “found‑family” crew of misfits while contending with zero‑gravity combat, branching dialogue, and a reputation system that can reshape the political landscape of Earth, Mars, and the Belt.
 
 The game directly adapts the first two novels of James S.~A.~Corey’s nine‑book *The Expanse* series, aligning its timeline with the events of the books and the acclaimed TV adaptation. The marketing slogan—borrowed from the character Naomi Nagata’s line, “never tells us if we did right or wrong”—highlights the title’s emphasis on moral ambiguity and player agency.
 
-## Technical Breakdown: Zero‑Gravity Combat and the “Etudes” Engine  
+## Technical Breakdown: Zero‑Gravity Combat and the “Etudes” Engine
 
-### Zero‑Gravity Mechanics  
+### Zero‑Gravity Mechanics
 
 Combat in *Osiris Reborn* takes place in fully simulated micro‑gravity environments. Unlike traditional shooters that rely on grounded movement, the game uses a physics‑driven thruster system that lets players push off walls, rotate in three axes, and manage momentum while firing weapons. Early beta feedback praised the tactile feel of these encounters, noting that the inertia model rewards careful positioning and timing.
 
@@ -27,7 +27,7 @@ Key technical components include:
 - **Dynamic hit‑scan and projectile handling**: Weapons switch between instant‑hit lasers and slower, ballistic rounds that arc in low‑gravity.
 - **Environmental interaction**: Debris, floating cargo, and modular ship interiors become tactical cover or hazards.
 
-### The “Etudes” Narrative System  
+### The “Etudes” Narrative System
 
 Owlcat introduced an internal development tool called **Etudes** to track narrative flags, triggers, and ripple effects. Etudes functions as a lightweight state machine that records player decisions at both macro (faction alignment) and micro (individual crew morale) levels. The system feeds directly into cut‑scene decision trees, ensuring that dialogue outcomes can cascade into world‑state changes long after the initial choice.
 
@@ -37,17 +37,17 @@ Benefits of Etudes:
 - **Real‑time debugging** – Designers can visualize active flags during playtests, accelerating iteration.
 - **Cross‑module integration** – Links combat outcomes, crew mentorship, and faction reputation into a unified decision graph.
 
-## Narrative & Choice Systems: From Dialogue Trees to World‑Changing Consequences  
+## Narrative & Choice Systems: From Dialogue Trees to World‑Changing Consequences
 
-### Dialogue and Decision Trees  
+### Dialogue and Decision Trees
 
 The game’s dialogue engine expands on Owlcat’s proven RPG roots. Players select from a range of responses that affect immediate scene outcomes and long‑term story arcs. Unlike static branching, *Osiris Reborn* employs **choice ripple** mechanics: a seemingly minor remark can alter diplomatic negotiations months later, unlock hidden missions, or even trigger character death.
 
-### Crew Interaction and Mentorship  
+### Crew Interaction and Mentorship
 
 A standout feature is the **crew mentorship** system. Captains can assign crew members to mentor each other, unlocking skill synergies across combat, engineering, and diplomacy. There are no traditional skill classes; instead, a character’s development is a function of the decisions they experience and the mentors they receive.
 
-### Faction Reputation and “One‑Chance” Relations  
+### Faction Reputation and “One‑Chance” Relations
 
 Players navigate three competing factions—Earth, Mars, and the Belters. The relationship mechanic is deliberately unforgiving: “Keeping good relations with everyone won’t be easy—you’ll only get one chance to stay on everyone’s good side
 

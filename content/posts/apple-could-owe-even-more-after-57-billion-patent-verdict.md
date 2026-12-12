@@ -26,7 +26,7 @@ The Taptic Engine is Apple’s proprietary actuator that converts electrical sig
 
 Apple’s engineering teams have iterated on the Taptic Engine across multiple hardware generations, but the underlying principle—using a resonant mass driven by an electromagnetic coil—remains consistent. This continuity is the crux of Taction’s argument: if the core method of generating haptic feedback is unchanged, later products continue to infringe.
 
-From a hardware perspective, the Taptic Engine sits alongside other components such as the USB‑C port, which has become a focal point for Apple’s broader hardware strategy. For readers interested in how Apple leverages ports for more than just charging, see our deep dive on USB‑C: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do).
+From a hardware perspective, the Taptic Engine sits alongside other components such as the USB‑C port, which has become a focal point for Apple’s broader hardware strategy. For readers interested in how Apple leverages ports for more than just charging, see our deep dive on USB‑C: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do).
 
 ## Financial Stakes and Calculations
 
@@ -74,7 +74,7 @@ A larger financial hit could:
 * **Influence component sourcing** – Suppliers of haptic actuators could see heightened scrutiny, prompting Apple to diversify its supply chain.
 * **Impact investor confidence** – Ongoing legal exposure can affect Apple’s valuation, especially in a market that closely watches “big‑tech” risk factors.
 
-For a broader view of how Apple’s ecosystem decisions affect its business model, see our analysis of the App Store’s push for premium games: [https://ltdeveloperblogs.github.io/posts/apples-app-store-chief-explains-its-push-for-premium-games](https://ltdeveloperblogs.github.io/posts/apples-app-store-chief-explains-its-push-for-premium-games).
+For a broader view of how Apple’s ecosystem decisions affect its business model, see our analysis of the App Store’s push for premium games: [Apples App Store Chief Explains Its Push For Premium Games](https://ltdeveloperblogs.github.io/posts/apples-app-store-chief-explains-its-push-for-premium-games).
 
 ## Industry Impact and Future Outlook
 
@@ -87,7 +87,7 @@ Haptic feedback is becoming a differentiator in smartphones, wearables, and emer
 
 ### Potential Ripple Effects on Security
 
-While the case is fundamentally about patents, any hardware modification can have security ramifications. The Taptic Engine interacts with the device’s low‑level firmware, and changes to its control loop could affect side‑channel attack surfaces. Security researchers have previously highlighted how firmware updates to haptic components can be leveraged for privilege escalation, as discussed in our Zoom zero‑day analysis: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
+While the case is fundamentally about patents, any hardware modification can have security ramifications. The Taptic Engine interacts with the device’s low‑level firmware, and changes to its control loop could affect side‑channel attack surfaces. Security researchers have previously highlighted how firmware updates to haptic components can be leveraged for privilege escalation, as discussed in our Zoom zero‑day analysis: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
 
 ### Timeline to Resolution
 

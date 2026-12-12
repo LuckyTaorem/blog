@@ -46,7 +46,7 @@ Below is a deeper look at a few nominees that exemplify cutting‑edge technical
 
 - **Spatial Workspace**: Leverages Vision Pro’s depth‑sensing cameras to create a 3D editing timeline that can be manipulated with hand gestures.
 - **Performance**: Optimized Metal rendering pipeline ensures real‑time playback even with 8K footage.
-- **Industry Relevance**: Signals that professional‑grade creative suites are transitioning to spatial computing, a move echoed in the recent **Apple Creator Studio Fall Update Adds AI Tools** article ([https://ltdeveloperblogs.github.io/posts/apples-fall-creator-studio-updates-now-live](https://ltdeveloperblogs.github.io/posts/apples-fall-creator-studio-updates-now-live)).
+- **Industry Relevance**: Signals that professional‑grade creative suites are transitioning to spatial computing, a move echoed in the recent **Apple Creator Studio Fall Update Adds AI Tools** article ([Apples Fall Creator Studio Updates Now Live](https://ltdeveloperblogs.github.io/posts/apples-fall-creator-studio-updates-now-live)).
 
 ### BALL x PIT (iPhone Game of the Year)
 
@@ -90,7 +90,7 @@ Given the strong lineup, Apple is likely to release additional SDK components—
 
 ### Influence on Upcoming Hardware
 
-The presence of high‑performance apps on the **Apple Watch** (e.g., *Bevel*) suggests that future watch hardware may prioritize more powerful sensors and longer‑range health analytics. Similarly, the *Apple TV* finalists could inform the next generation of remote‑control firmware, a topic explored in the **Apple Rolls Out New Siri Remote Firmware Update** article ([https://ltdeveloperblogs.github.io/posts/apple-releases-siri-remote-firmware-update](https://ltdeveloperblogs.github.io/posts/apple-releases-siri-remote-firmware-update)).
+The presence of high‑performance apps on the **Apple Watch** (e.g., *Bevel*) suggests that future watch hardware may prioritize more powerful sensors and longer‑range health analytics. Similarly, the *Apple TV* finalists could inform the next generation of remote‑control firmware, a topic explored in the **Apple Rolls Out New Siri Remote Firmware Update** article ([Apple Releases Siri Remote Firmware Update](https://ltdeveloperblogs.github.io/posts/apple-releases-siri-remote-firmware-update)).
 
 ### Market Dynamics for Indie Studios
 

@@ -46,7 +46,7 @@ The partnership is notable as the **first joint AI lab between a Korean universi
 * **Talent retention** – Korean researchers gain direct exposure to cutting‑edge NVIDIA hardware, reducing brain drain to Silicon Valley.
 * **Ecosystem ripple effect** – Startups in Seoul can now prototype on DGX‑A100 clusters without prohibitive capital expenditure.
 
-For a broader view of how open‑model ecosystems are reshaping AI, see the recent coverage of Claude’s Voice Mode upgrade: [https://ltdeveloperblogs.github.io/posts/claude-voice-mode-gains-opus-and-sonnet-model-support](https://ltdeveloperblogs.github.io/posts/claude-voice-mode-gains-opus-and-sonnet-model-support).
+For a broader view of how open‑model ecosystems are reshaping AI, see the recent coverage of Claude’s Voice Mode upgrade: [Claude Voice Mode Gains Opus And Sonnet Model Support](https://ltdeveloperblogs.github.io/posts/claude-voice-mode-gains-opus-and-sonnet-model-support).
 
 ## Expanded SK Collaboration and Memory Co‑Development
 
@@ -70,7 +70,7 @@ The synergy between SK’s telecom backbone, SK hynix’s memory, and NVIDIA’s
 
 ### Competitive Landscape
 
-China’s aggressive chip race, highlighted in the organ‑transplant‑chip article, underscores the strategic importance of memory technology: [https://ltdeveloperblogs.github.io/posts/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips](https://ltdeveloperblogs.github.io/posts/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips). Korea’s joint effort with NVIDIA positions it to compete on both performance and energy efficiency fronts.
+China’s aggressive chip race, highlighted in the organ‑transplant‑chip article, underscores the strategic importance of memory technology: [The Download An Organ Transplant Breakthrough And Homegrown Chinese Chips](https://ltdeveloperblogs.github.io/posts/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips). Korea’s joint effort with NVIDIA positions it to compete on both performance and energy efficiency fronts.
 
 ## Technical Implications for Agentic AI and Infrastructure
 

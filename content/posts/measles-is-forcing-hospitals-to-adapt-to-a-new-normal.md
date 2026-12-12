@@ -95,7 +95,7 @@ Virtual visits have become the first line of assessment for mild respiratory com
 - Counsel families on isolation at home.
 - Arrange remote monitoring for unvaccinated siblings, reducing unnecessary clinic traffic.
 
-These telehealth practices echo security concerns highlighted in recent technology incidents. For example, the **Zoom Annotation Flaw** and **Zoom Zero‑Day Exploit** demonstrated how remote communication tools can become vectors for data leakage if not properly secured (see [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts) and [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)). Hospitals are therefore tightening encryption and authentication for their telemedicine platforms.
+These telehealth practices echo security concerns highlighted in recent technology incidents. For example, the **Zoom Annotation Flaw** and **Zoom Zero‑Day Exploit** demonstrated how remote communication tools can become vectors for data leakage if not properly secured (see [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts) and [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)). Hospitals are therefore tightening encryption and authentication for their telemedicine platforms.
 
 ## Financial and Operational Impact on Health Systems
 
@@ -125,7 +125,7 @@ State health departments, such as Pennsylvania’s, are expanding **home‑sampl
 ### Emerging Technologies
 
 - **Airborne Pathogen Sensors**: Pilot projects at Geisinger are testing real‑time aerosol detection devices that trigger automatic isolation alerts.
-- **AI‑Driven Triage Bots**: Leveraging natural language processing, these bots can triage symptom reports 24/7, reducing call‑center load. The development draws on lessons from AI‑related content moderation challenges discussed in the YouTube AI slop article ([https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)).
+- **AI‑Driven Triage Bots**: Leveraging natural language processing, these bots can triage symptom reports 24/7, reducing call‑center load. The development draws on lessons from AI‑related content moderation challenges discussed in the YouTube AI slop article ([Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)).
 
 ### Long‑Term Resilience
 

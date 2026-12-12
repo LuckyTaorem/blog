@@ -54,7 +54,7 @@ Apple’s emphasis on AI is evident in the marketing copy: “The upgraded macOS
 2. **Training assistance** – While the Macs are not meant to replace dedicated GPU clusters, the M5 Ultra’s Neural Engine can accelerate transfer learning and fine‑tuning of models directly on the workstation.  
 3. **Energy efficiency** – Apple’s custom silicon continues to outperform comparable x86 GPUs on a per‑watt basis, a critical factor for studios that run renders overnight.
 
-For context, OpenAI’s recent **Jalapeño** chip announcement highlighted the race for AI‑centric silicon. Apple’s approach differs by integrating AI directly into the consumer desktop stack, rather than offering a separate accelerator. (Read more about the Jalapeño chip here: [https://ltdeveloperblogs.github.io/posts/openai-says-its-jalapeño-chip-can-power-faster-ai-responses-than-the-competition](https://ltdeveloperblogs.github.io/posts/openai-says-its-jalapeno-chip-can-power-faster-ai-responses-than-the-competition))
+For context, OpenAI’s recent **Jalapeño** chip announcement highlighted the race for AI‑centric silicon. Apple’s approach differs by integrating AI directly into the consumer desktop stack, rather than offering a separate accelerator. (Read more about the Jalapeño chip here: [Openai Says Its Jalapeno Chip Can Power Faster Ai Responses Than The Competition](https://ltdeveloperblogs.github.io/posts/openai-says-its-jalapeno-chip-can-power-faster-ai-responses-than-the-competition))
 
 ## Connectivity: Wi‑Fi 7, Bluetooth 6, and 2.5 Gb Ethernet
 
@@ -72,7 +72,7 @@ Apple’s pricing strategy keeps the entry‑level Mac Mini only $300 above the 
 
 Comparatively, AMD’s Ryzen Threadripper and Intel’s Xeon W‑series still dominate the high‑end workstation market, but they rely on discrete GPUs for AI acceleration. Apple’s integrated approach offers a cleaner, quieter footprint—an advantage for creative studios with limited space.
 
-Security‑focused users will also note Apple’s continued emphasis on macOS hardening. Recent coverage of the **Zoom zero‑day exploit** underscored the importance of a tightly integrated hardware‑software stack. (Details: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) The new Macs inherit the latest macOS security updates, and the tighter SoC design reduces attack surface for firmware exploits.
+Security‑focused users will also note Apple’s continued emphasis on macOS hardening. Recent coverage of the **Zoom zero‑day exploit** underscored the importance of a tightly integrated hardware‑software stack. (Details: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) The new Macs inherit the latest macOS security updates, and the tighter SoC design reduces attack surface for firmware exploits.
 
 ## Future Outlook: What This Means for Apple’s Desktop Roadmap
 

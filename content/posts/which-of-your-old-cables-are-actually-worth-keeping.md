@@ -82,9 +82,9 @@ Many countries now require electronic manufacturers to fund take‑back schemes.
 
 ### Linking to Related Content
 
-- For a glimpse of how modern hardware like the **Wyze Smart Scale** relies on USB‑C for fast data sync, see our coverage: [https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80](https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80).
-- Mac users often wonder whether to keep legacy **Apple 30‑pin** cables; our guide on Mac security touches on device compatibility: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help).
-- Video streaming platforms still depend on HDMI and component video for high‑quality output—read about YouTube’s stance on video quality in the AI‑slop article: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
+- For a glimpse of how modern hardware like the **Wyze Smart Scale** relies on USB‑C for fast data sync, see our coverage: [Wyzes New Smart Scale Can Break Down Your Body Composition For Less Than 80](https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80).
+- Mac users often wonder whether to keep legacy **Apple 30‑pin** cables; our guide on Mac security touches on device compatibility: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help).
+- Video streaming platforms still depend on HDMI and component video for high‑quality output—read about YouTube’s stance on video quality in the AI‑slop article: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
 
 ## Future Outlook: What’s Next for Cable Standards?
 

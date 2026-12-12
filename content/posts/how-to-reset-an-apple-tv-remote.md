@@ -73,7 +73,7 @@ Apple introduced a diagnostic view in tvOS 18.0 that displays real‑time RSSI
 
 ### Security Considerations
 
-Bluetooth pairing is authenticated, but a weak RSSI can expose the link to “relay attacks.” For readers interested in broader security implications, the recent **[153M Driver Licenses Leak Exposes ID Verification Gaps]**([https://ltdeveloperblogs.github.io/posts/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web](https://ltdeveloperblogs.github.io/posts/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web)) article illustrates how data leakage can arise from insufficient encryption—an analogous risk for any BLE peripheral.
+Bluetooth pairing is authenticated, but a weak RSSI can expose the link to “relay attacks.” For readers interested in broader security implications, the recent **[153M Driver Licenses Leak Exposes ID Verification Gaps]**([Digital Scans Of More Than 153 Million Drivers Licenses Leaked To The Dark Web](https://ltdeveloperblogs.github.io/posts/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web)) article illustrates how data leakage can arise from insufficient encryption—an analogous risk for any BLE peripheral.
 
 ## System‑Level Troubleshooting & Alternative Controls
 

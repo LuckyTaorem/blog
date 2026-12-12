@@ -41,7 +41,7 @@ Auction houses have reported a surge in demand for “founder artifacts” over 
 
 Apple’s decision to showcase the project is a strategic branding exercise. By highlighting Jobs’ early tinkering, the company reinforces the mythos that great products stem from curiosity, experimentation, and a willingness to “think different.” This narrative resonates with developers, designers, and consumers who view Apple as more than a hardware vendor—a cultural institution.
 
-For a deeper look at how Apple leverages brand narratives in regulatory contexts, see the analysis of Apple’s response to EU ATT rules: [https://ltdeveloperblogs.github.io/posts/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe](https://ltdeveloperblogs.github.io/posts/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe).
+For a deeper look at how Apple leverages brand narratives in regulatory contexts, see the analysis of Apple’s response to EU ATT rules: [The Eight Changes Apple Is Making To App Tracking Transparency In Europe](https://ltdeveloperblogs.github.io/posts/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe).
 
 ## Impact on Apple’s Brand Narrative
 
@@ -63,7 +63,7 @@ Traditional auction pricing relies on comparable sales, but tech artifacts often
 
 Given the growing interest in NFTs and digital provenance, there is a possibility that Apple or third‑party platforms will create a certified digital twin of the project. Such a token could grant owners virtual access to the schematics, high‑resolution scans, and even interactive simulations of the circuits. This would open a new revenue stream while preserving the physical artifact from handling.
 
-For context on how digital exploits are reshaping consumer software security, refer to: [https://ltdeveloperblogs.github.io/posts/peacock-is-the-latest-streaming-service-to-increase-prices-details-here](https://ltdeveloperblogs.github.io/posts/peacock-is-the-latest-streaming-service-to-increase-prices-details-here).
+For context on how digital exploits are reshaping consumer software security, refer to: [Peacock Is The Latest Streaming Service To Increase Prices Details Here](https://ltdeveloperblogs.github.io/posts/peacock-is-the-latest-streaming-service-to-increase-prices-details-here).
 
 ## FAQ
 

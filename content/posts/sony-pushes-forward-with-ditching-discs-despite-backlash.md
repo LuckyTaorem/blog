@@ -60,7 +60,7 @@ Collectors view physical media as cultural artifacts. The loss of new disc relea
 ### Competitor Reactions
 
 - **Microsoft**: Already emphasizes Xbox Game Pass and cloud streaming. Sony’s move could accelerate Microsoft’s push for subscription models, potentially reshaping console competition.
-- **Nintendo**: While Nintendo still ships cartridges for Switch, its recent focus on digital sales suggests a possible parallel path. The Woot Prime Day Event article highlights Nintendo’s promotional strategies, indicating that even hardware‑centric companies are aware of digital trends. ([https://ltdeveloperblogs.github.io/posts/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2](https://ltdeveloperblogs.github.io/posts/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2))
+- **Nintendo**: While Nintendo still ships cartridges for Switch, its recent focus on digital sales suggests a possible parallel path. The Woot Prime Day Event article highlights Nintendo’s promotional strategies, indicating that even hardware‑centric companies are aware of digital trends. ([Woot Launches Prime Day Event With Up To 50 Off Nintendo Switch 2](https://ltdeveloperblogs.github.io/posts/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2))
 
 ### Retail Landscape
 
@@ -105,7 +105,7 @@ A: Sony has not announced any alternative physical medium. The focus is on digit
 A: Sony has not detailed a regional rollout plan. Consumers in those markets may face delayed access or need to seek alternative distribution channels.
 
 **Q5: How does this decision compare to other media industries?**  
-A: Similar to the music and film sectors, which have largely transitioned to streaming, the gaming industry is following a comparable digital‑first trajectory. The D&D Crosses Into Warcraft & Star Wars Rebellion article illustrates how cross‑media franchises adapt to digital ecosystems. ([https://ltdeveloperblogs.github.io/posts/dd-is-getting-world-of-warcraft-and-star-wars-crossovers](https://ltdeveloperblogs.github.io/posts/dd-is-getting-world-of-warcraft-and-star-wars-crossovers))
+A: Similar to the music and film sectors, which have largely transitioned to streaming, the gaming industry is following a comparable digital‑first trajectory. The D&D Crosses Into Warcraft & Star Wars Rebellion article illustrates how cross‑media franchises adapt to digital ecosystems. ([Dd Is Getting World Of Warcraft And Star Wars Crossovers](https://ltdeveloperblogs.github.io/posts/dd-is-getting-world-of-warcraft-and-star-wars-crossovers))
 
 ## Conclusion
 

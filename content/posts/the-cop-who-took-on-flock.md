@@ -31,7 +31,7 @@ Flock’s hardware combines a high‑resolution camera with edge‑processing ch
 
 ### Advanced Visual Fingerprinting
 
-Beyond plates, Flock advertises “advanced recognition” that can flag vehicles by bumper stickers, roof racks, and other distinguishing features. This capability relies on convolutional neural networks trained on millions of vehicle images. While technically impressive, it raises the specter of **mass vehicle profiling**, a concern echoed in privacy‑focused AI debates such as those covered in the YouTube AI policy article: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
+Beyond plates, Flock advertises “advanced recognition” that can flag vehicles by bumper stickers, roof racks, and other distinguishing features. This capability relies on convolutional neural networks trained on millions of vehicle images. While technically impressive, it raises the specter of **mass vehicle profiling**, a concern echoed in privacy‑focused AI debates such as those covered in the YouTube AI policy article: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
 
 ### Movement Reconstruction Across Jurisdictions
 
@@ -39,11 +39,11 @@ One of the platform’s headline features is the ability to reconstruct a vehicl
 
 ### Inter‑Agency Data Sharing
 
-Flock markets its network as “the nation’s largest fixed license‑plate‑reader network.” By default, records are shared with partner law‑enforcement agencies, meaning a query entered in Boston could surface data captured in Pawtucket. This openness, while useful for multi‑jurisdictional investigations, also creates a single point of failure for data security—a risk highlighted by recent high‑profile exploits like the Zoom zero‑day vulnerability: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
+Flock markets its network as “the nation’s largest fixed license‑plate‑reader network.” By default, records are shared with partner law‑enforcement agencies, meaning a query entered in Boston could surface data captured in Pawtucket. This openness, while useful for multi‑jurisdictional investigations, also creates a single point of failure for data security—a risk highlighted by recent high‑profile exploits like the Zoom zero‑day vulnerability: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
 
 ### Security Posture
 
-The cameras are solar‑powered and physically hardened, but the backend relies on cloud‑based APIs and a web portal for data access. Penetration testing reports from independent firms have identified potential API authentication flaws, reminiscent of the Zoom annotation flaw that allowed unauthorized data extraction: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts). If exploited, an attacker could retrieve raw plate‑sightings, effectively turning a public safety tool into a surveillance trove.
+The cameras are solar‑powered and physically hardened, but the backend relies on cloud‑based APIs and a web portal for data access. Penetration testing reports from independent firms have identified potential API authentication flaws, reminiscent of the Zoom annotation flaw that allowed unauthorized data extraction: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts). If exploited, an attacker could retrieve raw plate‑sightings, effectively turning a public safety tool into a surveillance trove.
 
 ## Legal, Ethical, and Privacy Implications
 

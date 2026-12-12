@@ -35,13 +35,13 @@ The architecture mirrors patterns seen in other real‑time platforms. For insta
 
 Bumble didn’t stop at the messaging rule. Several complementary features aim to improve conversation quality:
 
-### One‑Word Message Detection & Nudge  
+### One‑Word Message Detection & Nudge
 When the system detects a single‑word opener (e.g., “Hey”), it automatically surfaces a subtle prompt: “Try adding a question or detail to spark a richer reply.” This leverages lightweight natural‑language processing to encourage more thoughtful outreach.
 
-### Opening Moves (2024)  
+### Opening Moves (2024)
 Women can now set a prompt—such as “My favorite travel spot is …”—that men must answer to send the first message. This hybrid approach preserves the spirit of Bumble’s original empowerment model while granting men a clear path to initiate contact.
 
-### Bee – The AI Assistant (March 2024)  
+### Bee – The AI Assistant (March 2024)
 Bee uses a transformer‑based language model fine‑tuned on Bumble’s conversation data. It can suggest ice‑breakers, rewrite a user’s draft, or even recommend profile tweaks. The assistant runs on the edge, ensuring low latency and compliance with privacy regulations.
 
 ---

@@ -41,7 +41,7 @@ Pop‑up ads interrupt workflow, consume screen real estate, and can be mistaken
 
 ### Consent and Transparency
 
-The incident spotlights a broader industry challenge: balancing OEM partnerships with transparent user consent. As seen in the debate around *Meta’s* verified badge rollout—where user consent and clear communication were central concerns—software ecosystems must prioritize informed choice. (Read more in the coverage of Meta’s badge launch: [https://ltdeveloperblogs.github.io/posts/meta-launches-new-facebook-verified-badge-for-actual-real-humans](https://ltdeveloperblogs.github.io/posts/meta-launches-new-facebook-verified-badge-for-actual-real-humans))
+The incident spotlights a broader industry challenge: balancing OEM partnerships with transparent user consent. As seen in the debate around *Meta’s* verified badge rollout—where user consent and clear communication were central concerns—software ecosystems must prioritize informed choice. (Read more in the coverage of Meta’s badge launch: [Meta Launches New Facebook Verified Badge For Actual Real Humans](https://ltdeveloperblogs.github.io/posts/meta-launches-new-facebook-verified-badge-for-actual-real-humans))
 
 ### Potential for Malware Propagation
 
@@ -51,7 +51,7 @@ While the McAfee ads themselves are benign, the underlying mechanism—periodic 
 
 ### Microsoft’s Role as Gatekeeper
 
-Microsoft’s swift response, articulated by Pavan Davuluri—*“We've connected with the team at LG and as an immediate next step, they have agreed to disable the McAfee pop‑up from their app…”*—reinforces the company’s responsibility to police the software that passes through its update channel. This mirrors Microsoft’s recent actions on other platforms, such as YouTube’s policy changes to curb AI‑generated content that violates monetization rules (see [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)).
+Microsoft’s swift response, articulated by Pavan Davuluri—*“We've connected with the team at LG and as an immediate next step, they have agreed to disable the McAfee pop‑up from their app…”*—reinforces the company’s responsibility to police the software that passes through its update channel. This mirrors Microsoft’s recent actions on other platforms, such as YouTube’s policy changes to curb AI‑generated content that violates monetization rules (see [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)).
 
 ### OEM Accountability
 
@@ -63,7 +63,7 @@ The negative press contributed to a noticeable price adjustment for at least one
 
 ### Broader Data‑Center and Security Context
 
-The incident also aligns with a growing industry focus on data‑center security and cost transparency, as highlighted by the coalition of over 200 companies that signed a pledge to protect consumers from data‑center price hikes ([https://ltdeveloperblogs.github.io/posts/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises](https://ltdeveloperblogs.github.io/posts/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises)). Both cases illustrate how collective pressure—whether from regulators, partners, or end users—can drive rapid remediation.
+The incident also aligns with a growing industry focus on data‑center security and cost transparency, as highlighted by the coalition of over 200 companies that signed a pledge to protect consumers from data‑center price hikes ([More Than 200 Companies Sign Trumps Pledge To Protect Consumers From Data Center Price Rises](https://ltdeveloperblogs.github.io/posts/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises)). Both cases illustrate how collective pressure—whether from regulators, partners, or end users—can drive rapid remediation.
 
 ## What Affected Users Should Do Right Now
 

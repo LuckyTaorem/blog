@@ -28,7 +28,7 @@ Key architectural highlights:
 Apple’s own benchmark suite shows the S11 handling complex health‑analytics workloads—such as ECG classification—in under 200 ms, a notable improvement for real‑time alerts. For developers, the new chip opens the door to richer on‑device processing, reducing reliance on the iPhone or cloud services.
 
 > For a deeper look at how the S11 powers other Apple wearables, see our coverage of the Apple Watch Ultra 4: S11 Chip Powers New Performance.  
-> [https://ltdeveloperblogs.github.io/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri](https://ltdeveloperblogs.github.io/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri)
+> [The Apple Watch Ultra 4 Is Ready For The New Siri](https://ltdeveloperblogs.github.io/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri)
 
 ## AI‑Driven Siri Features: Live Rewind, Ambient Listening, and Siri Recap
 
@@ -43,7 +43,7 @@ Siri on the Series 12 is no longer a simple voice‑activated assistant; it is
 All processing happens locally thanks to the S11’s Neural Engine, aligning with Apple’s privacy‑first stance. The on‑device model reduces latency to under 150 ms for sound classification, a speed comparable to high‑end smartphones.
 
 > Apple’s broader AI push is also evident in iOS 27, which introduces a revamped Siri architecture across the ecosystem.  
-> [https://ltdeveloperblogs.github.io/posts/ios-27-arrives-sep-14-with-siri-ai-upgrade-ui-tweaks](https://ltdeveloperblogs.github.io/posts/ios-27-launches-on-september-14th-with-siri-ai)
+> [Ios 27 Launches On September 14Th With Siri Ai](https://ltdeveloperblogs.github.io/posts/ios-27-launches-on-september-14th-with-siri-ai)
 
 ## Design Choices, Color Palette, and Pricing Strategy
 
@@ -56,7 +56,7 @@ Pricing starts at $399 for the 41 mm aluminum model with a sport band, positio
 Apple’s decision to keep the proprietary magnetic charging puck, rather than moving to USB‑C, aligns with its broader hardware strategy. The company has announced a USB‑C transition for iPhones and iPads, but the watch ecosystem remains on its own charging standard for now.
 
 > For context on Apple’s USB‑C rollout across devices, read our analysis of USB‑C on phones and its implications for the broader product line.  
-> [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
+> [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
 
 ## Industry Impact and Future Outlook
 

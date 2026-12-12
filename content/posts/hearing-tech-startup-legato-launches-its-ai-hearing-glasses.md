@@ -21,7 +21,7 @@ The launch also signals a shift in how **vision‑insurance** can be leveraged f
 
 At the heart of Legato Frames lies a **patented hearing‑assistance chipset** that lives in the frame arms. The chipset runs a **fully on‑device AI engine** capable of real‑time acoustic scene analysis. The AI distinguishes speech from background noise, amplifies the former, and attenuates the latter. Because processing never leaves the device, there are no cameras, microphones, or data streams that could be intercepted—a point Legato emphasizes in its privacy‑first messaging.
 
-The AI model draws on techniques similar to those described in the AI‑agent funding story from Photon, where on‑device inference reduces latency and eliminates cloud dependency. For a deeper look at the broader AI‑on‑edge trend, see the article on Photon’s $4.5 M raise: <[https://ltdeveloperblogs.github.io/posts/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents](https://ltdeveloperblogs.github.io/posts/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents)>.
+The AI model draws on techniques similar to those described in the AI‑agent funding story from Photon, where on‑device inference reduces latency and eliminates cloud dependency. For a deeper look at the broader AI‑on‑edge trend, see the article on Photon’s $4.5 M raise: <[Photon Held A Funeral For Mobile Apps Now It Has 45M To Help Replace Them With Agents](https://ltdeveloperblogs.github.io/posts/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents)>.
 
 Key technical specs include:
 

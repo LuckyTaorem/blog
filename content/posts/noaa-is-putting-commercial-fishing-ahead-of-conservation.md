@@ -49,9 +49,9 @@ Accurate spatial data are essential for balancing exploitation and protection. T
 
 > “Accurate maps are the foundation of any sustainable resource strategy.” – UN Cartography Working Group  
 
-For a deeper look at the importance of high‑resolution mapping, see the UN article on map accuracy: [https://ltdeveloperblogs.github.io/posts/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution](https://ltdeveloperblogs.github.io/posts/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution)  
+For a deeper look at the importance of high‑resolution mapping, see the UN article on map accuracy: [Popular Navigation Apps Unlikely To Ditch Mercator Maps Despite Un Resolution](https://ltdeveloperblogs.github.io/posts/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution)  
 
-Similarly, the **Google Alpha Genome Atlas** project illustrates how comprehensive, species‑level data can transform conservation planning, a principle that could be applied to marine biodiversity: [https://ltdeveloperblogs.github.io/posts/googles-ai-genome-system-evaluates-every-possible-one-base-change](https://ltdeveloperblogs.github.io/posts/googles-ai-genome-system-evaluates-every-possible-one-base-change)  
+Similarly, the **Google Alpha Genome Atlas** project illustrates how comprehensive, species‑level data can transform conservation planning, a principle that could be applied to marine biodiversity: [Googles Ai Genome System Evaluates Every Possible One Base Change](https://ltdeveloperblogs.github.io/posts/googles-ai-genome-system-evaluates-every-possible-one-base-change)  
 
 ## Economic and Industry Implications
 
@@ -61,7 +61,7 @@ Proponents argue that loosening regulations will boost U.S. seafood exports, cre
 - **Long‑Term Risks** – Overfishing can collapse target stocks, leading to a “boom‑bust” cycle that historically has cost coastal communities billions in lost livelihoods.  
 - **Insurance and Liability** – Increased vessel traffic raises the probability of accidents, which could inflate maritime insurance premiums.  
 
-A recent analysis of satellite‑based vessel monitoring (enabled by constellations like **Starlink**) shows that real‑time tracking can mitigate some risks, but only if data are made publicly available—a step NOAA is moving away from. For more on satellite connectivity and its marine applications, read: [https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)  
+A recent analysis of satellite‑based vessel monitoring (enabled by constellations like **Starlink**) shows that real‑time tracking can mitigate some risks, but only if data are made publicly available—a step NOAA is moving away from. For more on satellite connectivity and its marine applications, read: [You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)  
 
 ## Technical Mechanisms Behind the Reforms
 

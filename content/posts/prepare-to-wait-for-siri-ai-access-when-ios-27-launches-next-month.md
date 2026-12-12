@@ -53,11 +53,11 @@ The waitlist gating occurs at the system‑level service `SiriAIService`. When a
 
 ### Interaction with Apple Silicon
 
-The AI workload benefits from the performance improvements introduced in Apple Silicon, especially the M2‑Pro and M2‑Max chips. For developers running macOS 27 on these chips, the AI features can be benchmarked using tools like the **Parallels Desktop 27** suite, which now includes OpenGL 4.3 and AI acceleration support for Apple Silicon. See the detailed analysis here: [https://ltdeveloperblogs.github.io/posts/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon](https://ltdeveloperblogs.github.io/posts/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon)
+The AI workload benefits from the performance improvements introduced in Apple Silicon, especially the M2‑Pro and M2‑Max chips. For developers running macOS 27 on these chips, the AI features can be benchmarked using tools like the **Parallels Desktop 27** suite, which now includes OpenGL 4.3 and AI acceleration support for Apple Silicon. See the detailed analysis here: [Apple Work Parallels Desktop 27 Brings Opengl 43 And Ai Acceleration To Apple Silicon](https://ltdeveloperblogs.github.io/posts/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon)
 
 ### Privacy safeguards
 
-Apple emphasizes that the on‑device component processes only anonymized embeddings, while the cloud side discards raw audio after transcription. This approach aligns with findings from the DuckDuckGo survey on user data sharing with AI, highlighting growing consumer concern: [https://ltdeveloperblogs.github.io/posts/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai](https://ltdeveloperblogs.github.io/posts/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai)
+Apple emphasizes that the on‑device component processes only anonymized embeddings, while the cloud side discards raw audio after transcription. This approach aligns with findings from the DuckDuckGo survey on user data sharing with AI, highlighting growing consumer concern: [Duckduckgo Survey Highlights How Much Personal Information Users Share With Ai](https://ltdeveloperblogs.github.io/posts/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai)
 
 ## Industry Impact and Competitive Landscape
 

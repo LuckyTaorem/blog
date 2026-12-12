@@ -86,7 +86,7 @@ Elon Musk’s acquisition of **APR Energy** earlier in 2026 adds another layer o
 
 The Colossus site illustrates a growing trend: AI‑focused firms are **building dedicated power assets** to avoid reliance on grid capacity that can be volatile during peak training cycles. This mirrors the **memory‑shortage warnings** seen in the semiconductor sector, where companies like Samsung project supply constraints through 2027. For AI workloads, power is the new bottleneck, and owning generation assets—whether temporary or permanent—offers a competitive edge.
 
-*Read more about the memory‑shortage dynamics here: [https://ltdeveloperblogs.github.io/posts/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028*](https://ltdeveloperblogs.github.io/posts/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028)
+*Read more about the memory‑shortage dynamics here: [Samsung Expects Memory Shortage To Worsen Through 2027 And Last Until 2028](https://ltdeveloperblogs.github.io/posts/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028)
 
 ### Regulatory Precedent
 
@@ -100,13 +100,13 @@ Power‑price volatility directly influences the **cost per training run** for l
 
 SpaceX’s approach may prompt rivals—Microsoft, Google, Amazon—to reassess their own data‑center power strategies. The **YouTube AI‑slop monetization rules** article highlights how platforms are tightening content‑generation policies, which in turn drives demand for more compute. As AI content proliferates, the need for reliable, high‑capacity power will only intensify.
 
-*See the policy shift at: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos*](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
+*See the policy shift at: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
 
 ### Algorithmic Prioritization and Infrastructure
 
 The **X Algorithm Update** that prioritizes replies underscores how platform algorithms can reshape user engagement, indirectly influencing the compute load on backend systems. More interactive AI features mean higher sustained throughput, reinforcing the business case for robust, on‑site power generation.
 
-*Details on the algorithm update: [https://ltdeveloperblogs.github.io/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow*](https://ltdeveloperblogs.github.io/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow)
+*Details on the algorithm update: [Xs Algorithm Will Finally Prioritize Replies From People You Already Follow](https://ltdeveloperblogs.github.io/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow)
 
 ## Frequently Asked Questions
 

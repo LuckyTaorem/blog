@@ -57,7 +57,7 @@ Even benign adware can open attack surfaces:
 - **Data leakage**: Advertising SDKs may collect telemetry about user behavior.
 - **Supply‑chain risk**: If a third‑party component is compromised, the entire driver package becomes a delivery vector.
 
-For a deeper look at how bundled antivirus software can affect system security, see the recent coverage of **Mac Antivirus Intego One**: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)
+For a deeper look at how bundled antivirus software can affect system security, see the recent coverage of **Mac Antivirus Intego One**: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)
 
 ## Industry Impact and Precedent
 
@@ -75,7 +75,7 @@ Consumer‑protection agencies worldwide have been tightening rules around “fo
 - **Software distributors** could face increased demand for transparent licensing terms.
 - **Security vendors** like McAfee may reassess partnership models that rely on forced installations.
 
-A recent analysis of a large‑scale cyber incident on critical infrastructure highlighted how supply‑chain weaknesses can be exploited: [https://ltdeveloperblogs.github.io/posts/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out](https://ltdeveloperblogs.github.io/posts/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out)
+A recent analysis of a large‑scale cyber incident on critical infrastructure highlighted how supply‑chain weaknesses can be exploited: [What Happens If China Hacks The Us Water Supply I Went To A Secret War Game To Find Out](https://ltdeveloperblogs.github.io/posts/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out)
 
 ## Future Outlook and Recommendations
 
@@ -102,7 +102,7 @@ A recent analysis of a large‑scale cyber incident on critical infrastructure h
 - **Re‑evaluate Distribution Channels** – Partner directly with OS vendors rather than relying on OEM bundles.
 - **Offer Transparent Trials** – Provide clear, user‑initiated pathways to trial software, avoiding forced installations.
 
-A related look at how IoT devices handle bundled software can be found in the coverage of the **Wyze Smart Scale**: [https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80](https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80)
+A related look at how IoT devices handle bundled software can be found in the coverage of the **Wyze Smart Scale**: [Wyzes New Smart Scale Can Break Down Your Body Composition For Less Than 80](https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80)
 
 ## Frequently Asked Questions
 

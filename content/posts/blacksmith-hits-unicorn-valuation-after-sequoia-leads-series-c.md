@@ -47,7 +47,7 @@ Trust is not just a philosophical issue; it is a technical one. Blacksmith’s p
 - **Static analysis tuned for AI patterns** – Detects hallucinations or overly generic snippets that LLMs sometimes produce.
 - **Runtime monitoring of generated code** – Flags anomalous behavior during integration tests, such as unexpected network calls or resource consumption spikes.
 
-The approach mirrors security best practices seen in other domains. For example, the recent **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** article ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) illustrates how AI can be weaponized, reinforcing the need for rigorous validation pipelines like Blacksmith’s.
+The approach mirrors security best practices seen in other domains. For example, the recent **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** article ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) illustrates how AI can be weaponized, reinforcing the need for rigorous validation pipelines like Blacksmith’s.
 
 ## Technical Breakdown of Blacksmith’s Architecture
 
@@ -84,7 +84,7 @@ Given the security implications of running AI‑generated code, Blacksmith isola
 - **Filesystem read‑only mounts** – Prevents accidental data leakage.
 - **Resource caps** – CPU and memory limits are enforced per job, mitigating denial‑of‑service risks.
 
-The security posture aligns with findings from the **Zoom Zero‑Day Exploit** coverage ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)), where a single compromised component could jeopardize an entire ecosystem.
+The security posture aligns with findings from the **Zoom Zero‑Day Exploit** coverage ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)), where a single compromised component could jeopardize an entire ecosystem.
 
 ## Funding Timeline and What the Money Fuels
 

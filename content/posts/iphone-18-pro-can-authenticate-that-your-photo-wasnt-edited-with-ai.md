@@ -26,7 +26,7 @@ While Apple has not disclosed the exact cryptographic primitives, the feature li
 3. **On‑Device Verification** – When a user opens the photo, the Photos app recomputes the hash of the current image data and compares it against the stored reference. A mismatch triggers the “digital negative” view, showing the original alongside the edited version.
 4. **Cross‑Platform Validation** – Apple plans to expose an API that third‑party apps can call to verify authenticity. This opens the door for social networks, messaging services, and newsrooms to automatically flag manipulated media.
 
-The underlying hardware that makes this feasible is the same silicon that powers the iPhone 18 Pro’s advanced computational photography pipeline. For a deeper look at Apple’s silicon strategy, see the article on the **A20 Pro Chip**: [https://ltdeveloperblogs.github.io/posts/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains](https://ltdeveloperblogs.github.io/posts/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains).
+The underlying hardware that makes this feasible is the same silicon that powers the iPhone 18 Pro’s advanced computational photography pipeline. For a deeper look at Apple’s silicon strategy, see the article on the **A20 Pro Chip**: [Apple Announces A20 Pro Chip With 2Nm Design And Major Performance Gains](https://ltdeveloperblogs.github.io/posts/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains).
 
 ## Why Authenticity Matters in the Age of AI‑Generated Media
 
@@ -48,7 +48,7 @@ Embedding a tamper‑proof reference image is not trivial. Apple must balance se
 * **Backward Compatibility** – Existing iOS devices lack the Secure Enclave capabilities required for this feature. Apple will need to ensure that photos taken on older models can still be displayed, albeit without the authenticity tag.
 * **Privacy Considerations** – Storing device identifiers alongside image data raises privacy questions. Apple will likely keep the signature strictly local unless the user opts to share it, aligning with its on‑device privacy philosophy.
 
-For readers interested in how Apple’s broader hardware ecosystem supports such innovations, the article on **Apple’s Hardware Ecosystem** provides valuable context: [https://ltdeveloperblogs.github.io/posts/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more](https://ltdeveloperblogs.github.io/posts/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more).
+For readers interested in how Apple’s broader hardware ecosystem supports such innovations, the article on **Apple’s Hardware Ecosystem** provides valuable context: [Apple Unveils Airpods 5 With Upgraded Noise Cancellation More](https://ltdeveloperblogs.github.io/posts/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more).
 
 ## Impact on the Mobile Photography and Security Landscape
 
@@ -64,7 +64,7 @@ The Reference Image feature could reshape several adjacent markets:
 While the current rollout focuses on still photography, the underlying technology can be extended:
 
 * **Video Authentication** – By hashing each frame or generating a rolling hash, Apple could provide a verifiable provenance for video content, a natural next step given the rise of AI‑generated deep‑fake videos.
-* **AR/VR Integration** – In the context of **visionOS 27**, authenticated visual assets could enhance mixed‑reality experiences, ensuring that 3D models and textures have not been altered maliciously. More on visionOS here: [https://ltdeveloperblogs.github.io/posts/visionos-27-release-date-heres-when-the-new-update-launches](https://ltdeveloperblogs.github.io/posts/visionos-27-release-date-heres-when-the-new-update-launches).
+* **AR/VR Integration** – In the context of **visionOS 27**, authenticated visual assets could enhance mixed‑reality experiences, ensuring that 3D models and textures have not been altered maliciously. More on visionOS here: [Visionos 27 Release Date Heres When The New Update Launches](https://ltdeveloperblogs.github.io/posts/visionos-27-release-date-heres-when-the-new-update-launches).
 * **Hardware‑Level Encryption** – Future iPhone generations might store the reference image in a dedicated secure enclave memory region, making extraction impossible without the device’s biometric authentication.
 
 Apple’s commitment to on‑device AI processing suggests that the company will continue to leverage its silicon to solve emerging security problems. As AI generation tools evolve, so too will the need for robust provenance mechanisms.

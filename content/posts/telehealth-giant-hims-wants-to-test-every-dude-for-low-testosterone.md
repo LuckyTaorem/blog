@@ -53,11 +53,11 @@ The 2022 study that uncovered rampant over‑prescription underscores a market n
 
 ### Security and Compliance Considerations
 
-Handling sensitive hormonal data and prescription information demands robust cybersecurity. Hims’ infrastructure benefits from lessons learned in other sectors; for instance, the **Zoom Annotation Flaw** (see [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) highlighted the importance of securing video streams used in telemedicine. Hims has reportedly integrated end‑to‑end encryption for all video visits and adheres to HIPAA‑compliant storage practices.
+Handling sensitive hormonal data and prescription information demands robust cybersecurity. Hims’ infrastructure benefits from lessons learned in other sectors; for instance, the **Zoom Annotation Flaw** (see [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) highlighted the importance of securing video streams used in telemedicine. Hims has reportedly integrated end‑to‑end encryption for all video visits and adheres to HIPAA‑compliant storage practices.
 
 ### AI‑Assisted Diagnostics
 
-While Hims does not currently market an AI diagnostic engine, the broader telehealth ecosystem is experimenting with machine‑learning models to flag abnormal hormone patterns. The **AI Guardrails Bypassed** article ([https://ltdeveloperblogs.github.io/posts/ai-guardrails-arent-stopping-criminal-hackers](https://ltdeveloperblogs.github.io/posts/ai-guardrails-arent-stopping-criminal-hackers)) serves as a cautionary reminder that any future AI integration must respect ethical guardrails to avoid misdiagnosis or bias.
+While Hims does not currently market an AI diagnostic engine, the broader telehealth ecosystem is experimenting with machine‑learning models to flag abnormal hormone patterns. The **AI Guardrails Bypassed** article ([Ai Guardrails Arent Stopping Criminal Hackers](https://ltdeveloperblogs.github.io/posts/ai-guardrails-arent-stopping-criminal-hackers)) serves as a cautionary reminder that any future AI integration must respect ethical guardrails to avoid misdiagnosis or bias.
 
 ## Future Outlook for Digital Hormone Therapy
 

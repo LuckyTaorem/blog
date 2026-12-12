@@ -50,9 +50,9 @@ The M6 chip’s performance uplift also narrows the gap between Mac laptops and 
 
 ### Ecosystem Synergy
 
-Apple’s broader ecosystem benefits from these hardware upgrades. For example, the Touchscreen MacBook’s “TouchSense” layer will integrate seamlessly with **Apple Wallet**, allowing users to authenticate purchases or sign documents with a simple tap—mirroring the convenience seen in the iPhone’s Face ID flow. (Read more about Apple Wallet’s expansion here: [https://ltdeveloperblogs.github.io/posts/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report](https://ltdeveloperblogs.github.io/posts/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report))
+Apple’s broader ecosystem benefits from these hardware upgrades. For example, the Touchscreen MacBook’s “TouchSense” layer will integrate seamlessly with **Apple Wallet**, allowing users to authenticate purchases or sign documents with a simple tap—mirroring the convenience seen in the iPhone’s Face ID flow. (Read more about Apple Wallet’s expansion here: [Apple Wallet Drivers Licenses Coming To Two More States Soon Report](https://ltdeveloperblogs.github.io/posts/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report))
 
-Similarly, the refreshed Mac lineup dovetails with the **Apple TV August lineup**, which introduced new HDR content and tighter integration with macOS for media creation. Creators can now edit 4K HDR video on an M6‑powered Mac Studio and instantly stream to Apple TV without transcoding delays. (Details on the Apple TV updates: [https://ltdeveloperblogs.github.io/posts/heres-everything-new-apple-tv-has-coming-in-august](https://ltdeveloperblogs.github.io/posts/heres-everything-new-apple-tv-has-coming-in-august))
+Similarly, the refreshed Mac lineup dovetails with the **Apple TV August lineup**, which introduced new HDR content and tighter integration with macOS for media creation. Creators can now edit 4K HDR video on an M6‑powered Mac Studio and instantly stream to Apple TV without transcoding delays. (Details on the Apple TV updates: [Heres Everything New Apple Tv Has Coming In August](https://ltdeveloperblogs.github.io/posts/heres-everything-new-apple-tv-has-coming-in-august))
 
 ## Industry Impact
 

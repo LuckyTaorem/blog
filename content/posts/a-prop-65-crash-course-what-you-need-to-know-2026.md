@@ -36,7 +36,7 @@ Recognizing this, OEHHA announced a **short‑form** requirement effective **Jan
 - **Drive Reformulation:** Companies are incentivized to eliminate or reduce the highlighted substance.
 - **Standardize Messaging:** Retailers like Amazon and Target will enforce compliance across all marketplace vendors, reducing the patchwork of generic warnings.
 
-The short‑form change mirrors trends in other compliance arenas, such as software security disclosures. For instance, the **Zoom Zero‑Day Exploit** article ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) illustrates how precise vulnerability naming forces faster patches—an analogous principle to naming chemicals on consumer goods.
+The short‑form change mirrors trends in other compliance arenas, such as software security disclosures. For instance, the **Zoom Zero‑Day Exploit** article ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) illustrates how precise vulnerability naming forces faster patches—an analogous principle to naming chemicals on consumer goods.
 
 ## Industry Response: Over‑Warning, Supply‑Chain Shifts, and Retail Pressure
 

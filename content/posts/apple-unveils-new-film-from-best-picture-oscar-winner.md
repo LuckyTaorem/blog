@@ -52,7 +52,7 @@ Apple’s **Dolby Atmos** implementation on Apple TV enables immersive soundsc
 
 Apple’s streaming stack uses **HTTP Live Streaming (HLS)** with adaptive bitrate selection. While the company has not announced new algorithms, the need to deliver a 4K‑HDR stream without buffering pushes Apple to refine its bandwidth management, especially on congested networks.
 
-For a deeper look at Apple’s ecosystem innovations, see the recent coverage of Apple Wallet’s new insights feature, which illustrates Apple’s broader push toward integrated services: https://ltdeveloperblogs.github.io/posts/wallet-app-gets-new-insights-feature-in-ios-27-beta-2
+For a deeper look at Apple’s ecosystem innovations, see the recent coverage of Apple Wallet’s new insights feature, which illustrates Apple’s broader push toward integrated services: [Wallet App Gets New Insights Feature In Ios 27 Beta 2](https://ltdeveloperblogs.github.io/posts/wallet-app-gets-new-insights-feature-in-ios-27-beta-2)
 
 ## Industry Impact and Competitive Landscape
 
@@ -66,7 +66,7 @@ Historically, studios produced Oscar‑contending films for theatrical release f
 - **Amazon Prime Video**: With “Manchester by the Sea” and “The Big Sick,” Amazon already demonstrates that streaming can win Oscars. Apple’s entry intensifies the battle for limited talent pools.
 - **Disney+**: While Disney focuses on franchise content, Apple’s prestige‑film strategy offers a contrasting niche.
 
-The dynamics are similar to the ongoing debate around YouTube’s AI‑generated content policies, where platforms grapple with quality versus quantity: https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos
+The dynamics are similar to the ongoing debate around YouTube’s AI‑generated content policies, where platforms grapple with quality versus quantity: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
 
 ### Implications for Independent Filmmakers
 

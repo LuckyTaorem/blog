@@ -46,7 +46,7 @@ Apple’s supply‑chain and R&D operations are tightly interwoven across multip
 - **Data Centers**: While Forge 1 is not a data hub, adjacent utilities could be impacted, prompting redundancy checks.
 - **Employee Safety Protocols**: The event may trigger a review of evacuation drills and emergency communication channels.
 
-These considerations echo themes explored in our earlier coverage of Apple’s legal battles over hardware vulnerabilities, where risk assessment and corporate governance were central topics. See the analysis of the **Boot ROM Vulnerability** case for parallels in how Apple manages high‑stakes technical risk: [https://ltdeveloperblogs.github.io/posts/unpatchable-iphone-11-exploit-sparks-legal-battle](https://ltdeveloperblogs.github.io/posts/unpatchable-iphone-11-exploit-sparks-legal-battle).
+These considerations echo themes explored in our earlier coverage of Apple’s legal battles over hardware vulnerabilities, where risk assessment and corporate governance were central topics. See the analysis of the **Boot ROM Vulnerability** case for parallels in how Apple manages high‑stakes technical risk: [Unpatchable Iphone 11 Exploit Sparks Legal Battle](https://ltdeveloperblogs.github.io/posts/unpatchable-iphone-11-exploit-sparks-legal-battle).
 
 ## Industry Impact and Security Considerations
 
@@ -62,7 +62,7 @@ Manufacturers and tech firms watch Apple’s operational incidents closely becau
 
 California’s stringent building and fire codes mean that any deviation can attract regulatory attention. Apple’s response will likely be examined by local authorities to ensure compliance, setting a precedent for how tech giants handle similar events.
 
-Our recent piece on **Apple’s Siri‑AI delay settlement** highlighted how regulatory pressure can shape corporate behavior. The fire incident may similarly drive Apple to adopt more transparent safety reporting: [https://ltdeveloperblogs.github.io/posts/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models](https://ltdeveloperblogs.github.io/posts/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models).
+Our recent piece on **Apple’s Siri‑AI delay settlement** highlighted how regulatory pressure can shape corporate behavior. The fire incident may similarly drive Apple to adopt more transparent safety reporting: [Siri Settlement Approved Apple To Pay Owners Of Some Iphone Models](https://ltdeveloperblogs.github.io/posts/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models).
 
 ## Future Outlook and Operational Lessons
 

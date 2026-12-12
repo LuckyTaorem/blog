@@ -27,7 +27,7 @@ Tech news sites operate on a “first‑to‑publish” model. When a rumor surf
 
 ### 3. Limited Access to Prototype Units
 
-Manufacturers rarely allow media to handle working prototypes. When Samsung warned Apple about “build quality” concerns in a recent interview, the details were vague because the devices were not physically examined. The article on Samsung’s advice can be read here: [https://ltdeveloperblogs.github.io/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo](https://ltdeveloperblogs.github.io/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo)  
+Manufacturers rarely allow media to handle working prototypes. When Samsung warned Apple about “build quality” concerns in a recent interview, the details were vague because the devices were not physically examined. The article on Samsung’s advice can be read here: [Samsung Advice To Apple Suggests It Fears The Build Quality Of The Iphone Duo](https://ltdeveloperblogs.github.io/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo)  
 
 ### 4. SEO‑Driven Content Strategies
 
@@ -47,7 +47,7 @@ Websites chase keyword rankings for terms like “iPhone Duo price” or “fold
 
 #### Software Adaptation
 
-Operating systems must detect the fold state instantly and re‑layout UI elements without flicker. Apple’s upcoming AI‑driven recap feature for the Watch Series 12 illustrates how sensor data can be processed on‑device, a capability that will be essential for seamless fold transitions. See the recap article for context: [https://ltdeveloperblogs.github.io/posts/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day](https://ltdeveloperblogs.github.io/posts/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day)  
+Operating systems must detect the fold state instantly and re‑layout UI elements without flicker. Apple’s upcoming AI‑driven recap feature for the Watch Series 12 illustrates how sensor data can be processed on‑device, a capability that will be essential for seamless fold transitions. See the recap article for context: [The New Apple Watch Will Use Microphone And Other Sensors To Generate Ai Recaps Of Your Day](https://ltdeveloperblogs.github.io/posts/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day)  
 
 #### Battery and Thermal Management
 
@@ -84,7 +84,7 @@ Developers need clear APIs for foldable UI states. Without detailed technical di
    - Talk to materials scientists about UTG versus polymer substrates.  
 
 4. **Add Contextual Links**  
-   - Readers benefit from related coverage, such as the price‑hike analysis of the iPhone 18 Pro: [https://ltdeveloperblogs.github.io/posts/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared](https://ltdeveloperblogs.github.io/posts/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared)  
+   - Readers benefit from related coverage, such as the price‑hike analysis of the iPhone 18 Pro: [New Iphone 18 Pro Price Rises Perhaps Not As Bad As Some Feared](https://ltdeveloperblogs.github.io/posts/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared)  
 
 5. **Create Visual Aids**  
    - Diagrams of hinge geometry and heat‑map overlays of display stress improve comprehension.  

@@ -23,7 +23,7 @@ The MIT Technology Review roundtable, chaired by senior AI editor **Will Douglas
 
 Brent Hecht, Microsoft’s director of Applied Science, called the unchecked extraction of human labor by AI “the largest theft of labor in human history.” His comment underscores the economic dimension of existential risk: a system that automates decision‑making at scale could also displace the very workforce needed to monitor it.
 
-The roundtable also highlighted the growing tension between AI developers and content creators. Microsoft and OpenAI engineers expressed alarm that large‑scale web scraping for training data is eroding the business models of news sites and independent publishers. The concern mirrors the **Zoom Annotation Flaw** incident, where AI‑driven prompt exploits exposed systemic weaknesses in data handling pipelines. (Read more: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
+The roundtable also highlighted the growing tension between AI developers and content creators. Microsoft and OpenAI engineers expressed alarm that large‑scale web scraping for training data is eroding the business models of news sites and independent publishers. The concern mirrors the **Zoom Annotation Flaw** incident, where AI‑driven prompt exploits exposed systemic weaknesses in data handling pipelines. (Read more: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
 
 ## AI‑Enabled Bioweapon Risks: From Molecule Generators to Synthetic Pathogens
 

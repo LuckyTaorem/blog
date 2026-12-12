@@ -69,7 +69,7 @@ Satellite operators, especially those building megaconstellations, will monitor 
 
 The chopstick arms demonstrate precision robotics in a high‑dynamic environment. Similar mechanisms could be adapted for **in‑orbit servicing** or **space‑based manufacturing**, where robotic arms must grapple large structures safely.
 
-> For readers interested in how streaming technology can bring such events to living rooms, see our coverage of the Xbox app’s ability to stream live content on TVs: [https://ltdeveloperblogs.github.io/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console](https://ltdeveloperblogs.github.io/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console)
+> For readers interested in how streaming technology can bring such events to living rooms, see our coverage of the Xbox app’s ability to stream live content on TVs: [You Can Now Play Xbox Games On Hisense Tvs Without A Console](https://ltdeveloperblogs.github.io/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console)
 
 ## Future Outlook: What Comes After Flight 15?
 

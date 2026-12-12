@@ -86,7 +86,7 @@ The open‑ended nature of the platform invites startups to build niche solution
 
 Any system that processes visual data raises privacy concerns. Google’s approach of on‑device inference where possible mirrors strategies discussed in the **Zoom Annotation Flaw** article, where AI‑driven features were patched to prevent data leakage. By keeping frames local, Google reduces attack surface, but the fallback to cloud processing still requires robust encryption and strict consent flows.
 
-For a deeper look at AI‑related security challenges, see our coverage of the Zoom annotation vulnerability: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
+For a deeper look at AI‑related security challenges, see our coverage of the Zoom annotation vulnerability: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
 
 ## Future Outlook: Where Guided Vision Could Go
 
@@ -104,7 +104,7 @@ While today the feature is Android‑only, the underlying Gemini models are alre
 
 ### Synergy with Other Google AI Products
 
-Guided Vision could be combined with **Google Lens** for richer interaction: Lens identifies a product, while Guided Vision narrates its features. This synergy would echo the AI‑centric approach highlighted in the **Satlyt Raises $8M** story, where AI is being pushed to new hardware frontiers: [https://ltdeveloperblogs.github.io/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run](https://ltdeveloperblogs.github.io/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites)
+Guided Vision could be combined with **Google Lens** for richer interaction: Lens identifies a product, while Guided Vision narrates its features. This synergy would echo the AI‑centric approach highlighted in the **Satlyt Raises $8M** story, where AI is being pushed to new hardware frontiers: [Satlyt Founded By A Former Google And Spacex Product Manager Raises 8M To Run Ai On Satellites](https://ltdeveloperblogs.github.io/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites)
 
 ### Potential Challenges and Limitations
 

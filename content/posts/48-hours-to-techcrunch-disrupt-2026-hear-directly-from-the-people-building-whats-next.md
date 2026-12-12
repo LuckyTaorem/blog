@@ -33,7 +33,7 @@ The 200+ sessions act as a knowledge‑diffusion engine. Topics such as “build
 
 ### AI at Scale
 
-AI dominates the agenda, with multiple stages devoted to deep‑learning infrastructure, model interpretability, and responsible AI. Cat de Jong from Anthropic will discuss safety‑first prompting techniques, while Les Karpas of NVIDIA is expected to reveal new GPU‑accelerated pipelines for training trillion‑parameter models. For readers interested in how AI translates to ROI, see our deep dive on NVIDIA’s AI Factories: [https://ltdeveloperblogs.github.io/posts/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment](https://ltdeveloperblogs.github.io/posts/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment).
+AI dominates the agenda, with multiple stages devoted to deep‑learning infrastructure, model interpretability, and responsible AI. Cat de Jong from Anthropic will discuss safety‑first prompting techniques, while Les Karpas of NVIDIA is expected to reveal new GPU‑accelerated pipelines for training trillion‑parameter models. For readers interested in how AI translates to ROI, see our deep dive on NVIDIA’s AI Factories: [Productive Durable Fungible How Nvidia Ai Factories Maximize Return On Investment](https://ltdeveloperblogs.github.io/posts/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment).
 
 ### Robotics and Edge Computing
 
@@ -58,7 +58,7 @@ The speaker roster reads like a snapshot of today’s most influential tech lead
 - **Cat de Jong (Anthropic)** – Focuses on AI safety, alignment, and the ethical considerations of large language models.
 - **Les Karpas (NVIDIA)** – Presents the latest in GPU architecture, AI‑accelerated graphics, and the company’s roadmap for next‑gen compute.
 
-These speakers not only bring credibility but also provide actionable takeaways. For instance, the AI safety session by Anthropic complements the themes explored in our article on the “Eternal Complement” of AI and institutional power: [https://ltdeveloperblogs.github.io/posts/the-eternal-complement](https://ltdeveloperblogs.github.io/posts/the-eternal-complement).
+These speakers not only bring credibility but also provide actionable takeaways. For instance, the AI safety session by Anthropic complements the themes explored in our article on the “Eternal Complement” of AI and institutional power: [The Eternal Complement](https://ltdeveloperblogs.github.io/posts/the-eternal-complement).
 
 ## Pricing, Registration Strategies, and Accessibility Programs
 

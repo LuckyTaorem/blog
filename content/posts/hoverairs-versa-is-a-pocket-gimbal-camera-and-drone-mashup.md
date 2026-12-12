@@ -27,7 +27,7 @@ While the company has kept key specifications such as sensor size, video resolut
 ### Stabilization and Imaging
 
 - **Three‑axis optical gimbal**: Provides up to ±45° tilt, pan, and roll, ensuring smooth footage even when the drone transitions from a static hover to rapid movement.
-- **AI framing**: Leveraging on‑device machine learning, the system can automatically keep subjects centered, anticipate motion, and adjust the gimbal’s angle in real time. This mirrors the AI‑assisted framing discussed in the recent YouTube policy update, where platforms are encouraging smarter video capture tools. (Reference: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos))
+- **AI framing**: Leveraging on‑device machine learning, the system can automatically keep subjects centered, anticipate motion, and adjust the gimbal’s angle in real time. This mirrors the AI‑assisted framing discussed in the recent YouTube policy update, where platforms are encouraging smarter video capture tools. (Reference: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos))
 - **Image processor**: Promoted as a “new” chip that expands dynamic range and improves low‑light capture. While exact sensor dimensions are unknown, the claim suggests a larger-than‑typical 1/2.3” sensor for a pocket device.
 
 ### Flight Intelligence
@@ -68,11 +68,11 @@ Hover Air’s entry into the hybrid segment could spur other manufacturers to ex
 
 ### Regulatory Considerations
 
-The EU’s Right‑to‑Repair Directive, which came into force on July 31, emphasizes the need for manufacturers to design products that are easier to service. While Hover Air has not detailed its repair policy, the modular back‑plate design could be interpreted as a step toward compliance, allowing users to replace the gimbal or drone carrier independently. (Reference: [https://ltdeveloperblogs.github.io/posts/the-eus-right-to-repair-directive-kicks-in-today](https://ltdeveloperblogs.github.io/posts/the-eus-right-to-repair-directive-kicks-in-today))
+The EU’s Right‑to‑Repair Directive, which came into force on July 31, emphasizes the need for manufacturers to design products that are easier to service. While Hover Air has not detailed its repair policy, the modular back‑plate design could be interpreted as a step toward compliance, allowing users to replace the gimbal or drone carrier independently. (Reference: [The Eus Right To Repair Directive Kicks In Today](https://ltdeveloperblogs.github.io/posts/the-eus-right-to-repair-directive-kicks-in-today))
 
 ### Business Dynamics
 
-The drone market’s concentration around DJI has attracted attention from larger tech conglomerates. The recent $55 billion acquisition of Electronic Arts illustrates how high‑value tech assets can shift ownership rapidly, reshaping competitive dynamics. Although Hover Air is a smaller player, its innovative approach could make it an attractive acquisition target for firms looking to diversify into creator‑focused hardware. (Reference: [https://ltdeveloperblogs.github.io/posts/electronic-arts-says-itll-be-a-private-company-next-week](https://ltdeveloperblogs.github.io/posts/electronic-arts-says-itll-be-a-private-company-next-week))
+The drone market’s concentration around DJI has attracted attention from larger tech conglomerates. The recent $55 billion acquisition of Electronic Arts illustrates how high‑value tech assets can shift ownership rapidly, reshaping competitive dynamics. Although Hover Air is a smaller player, its innovative approach could make it an attractive acquisition target for firms looking to diversify into creator‑focused hardware. (Reference: [Electronic Arts Says Itll Be A Private Company Next Week](https://ltdeveloperblogs.github.io/posts/electronic-arts-says-itll-be-a-private-company-next-week))
 
 ## Future Outlook
 

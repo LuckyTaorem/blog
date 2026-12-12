@@ -30,7 +30,7 @@ Apple’s AI stack leverages on‑device neural engines for privacy‑first proc
 2. **Metadata generation** – A lightweight description (e.g., “Person at front door, 3 pm”) is created and stored as searchable text in iCloud.  
 3. **Cross‑camera correlation** – If the same individual appears on multiple cameras within a short window, the system clusters those clips, allowing a single “summary” view.  
 
-Apple’s press release cites “Apple Intelligence” as the umbrella term for the suite of on‑device models, but the underlying architecture mirrors the approach used in Siri and the recent **Apple Home View** hub, described in detail here: [https://ltdeveloperblogs.github.io/posts/apples-smart-home-hub-will-reportedly-be-called-homeview](https://ltdeveloperblogs.github.io/posts/apples-smart-home-hub-will-reportedly-be-called-homeview). That article explains how Apple consolidates local processing with selective cloud sync, a pattern now extended to HomeKit video.
+Apple’s press release cites “Apple Intelligence” as the umbrella term for the suite of on‑device models, but the underlying architecture mirrors the approach used in Siri and the recent **Apple Home View** hub, described in detail here: [Apples Smart Home Hub Will Reportedly Be Called Homeview](https://ltdeveloperblogs.github.io/posts/apples-smart-home-hub-will-reportedly-be-called-homeview). That article explains how Apple consolidates local processing with selective cloud sync, a pattern now extended to HomeKit video.
 
 The face‑recognition component reuses the same model that powers the Photos app’s “People” album, but it is sandboxed to the Home app. Users must explicitly enable the feature and label faces, which Apple stores as encrypted identifiers linked to the iCloud keychain.
 
@@ -56,7 +56,7 @@ For many homeowners, sifting through hours of footage is a chore. AI summaries t
 
 ### Privacy‑Centric Design
 
-Apple’s insistence on on‑device processing mitigates the privacy concerns that have plagued other smart‑camera ecosystems. No raw video leaves the home unless the user explicitly shares it. This approach is reminiscent of the privacy‑first design choices discussed in the **Zoom Annotation Flaw** analysis, where Apple’s on‑device AI reduces exposure to cloud‑based attacks: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
+Apple’s insistence on on‑device processing mitigates the privacy concerns that have plagued other smart‑camera ecosystems. No raw video leaves the home unless the user explicitly shares it. This approach is reminiscent of the privacy‑first design choices discussed in the **Zoom Annotation Flaw** analysis, where Apple’s on‑device AI reduces exposure to cloud‑based attacks: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
 
 ### Potential for Ecosystem Lock‑In
 

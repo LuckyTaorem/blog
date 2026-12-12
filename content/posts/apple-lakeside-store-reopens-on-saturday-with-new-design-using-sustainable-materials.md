@@ -84,15 +84,15 @@ Demand for reclaimed timber and recycled aluminium is expected to rise as other 
 
 ### Apple’s Broader Ecosystem
 
-Apple’s commitment to accessibility aligns with its software ecosystem, where features like VoiceOver, Switch Control, and Live Caption have matured. The physical store upgrades complement these digital tools, delivering a seamless inclusive experience. For readers interested in Apple’s broader product strategy, the recent announcement of the foldable iPhone—covered in detail here: [https://ltdeveloperblogs.github.io/posts/no-iphone-ultra-today-three-possible-explanations—illustrates](https://ltdeveloperblogs.github.io/posts/no-iphone-ultra-today-three-possible-explanations) how hardware innovation and accessibility are intertwined across the company’s portfolio.
+Apple’s commitment to accessibility aligns with its software ecosystem, where features like VoiceOver, Switch Control, and Live Caption have matured. The physical store upgrades complement these digital tools, delivering a seamless inclusive experience. For readers interested in Apple’s broader product strategy, the recent announcement of the foldable iPhone—covered in detail here: [No Iphone Ultra Today Three Possible Explanations](https://ltdeveloperblogs.github.io/posts/no-iphone-ultra-today-three-possible-explanations) how hardware innovation and accessibility are intertwined across the company’s portfolio.
 
 ### Security and Privacy Considerations
 
-The new beacon‑based navigation system raises questions about data handling. Apple assures that location data is processed on‑device and never transmitted to external servers, a stance consistent with its privacy‑first philosophy. For a deeper dive into Apple’s security posture, see the analysis of macOS threats in 2026: [https://ltdeveloperblogs.github.io/posts/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2](https://ltdeveloperblogs.github.io/posts/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2).
+The new beacon‑based navigation system raises questions about data handling. Apple assures that location data is processed on‑device and never transmitted to external servers, a stance consistent with its privacy‑first philosophy. For a deeper dive into Apple’s security posture, see the analysis of macOS threats in 2026: [Security Bite Podcast Whats Hitting Macs So Far In 2026 Plus Obts V9 Preview Part 2](https://ltdeveloperblogs.github.io/posts/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2).
 
 ### Importance of Accurate Reporting
 
-Given the high public interest in Apple’s sustainability moves, journalists must verify details before publishing. The article “Why Source Accuracy Is Critical for Tech Reporting” ([https://ltdeveloperblogs.github.io/posts/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more](https://ltdeveloperblogs.github.io/posts/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more)) underscores the responsibility of tech media to avoid speculation, especially when reporting on corporate environmental claims.
+Given the high public interest in Apple’s sustainability moves, journalists must verify details before publishing. The article “Why Source Accuracy Is Critical for Tech Reporting” ([Last Minute Iphone Event Rumors Pre Order Time Airpods 5 Features More](https://ltdeveloperblogs.github.io/posts/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more)) underscores the responsibility of tech media to avoid speculation, especially when reporting on corporate environmental claims.
 
 ## Frequently Asked Questions
 

@@ -55,7 +55,7 @@ While Apple has kept the Duo’s price under wraps, the device likely incorporat
 - A hinge mechanism comparable to Samsung’s “Hideaway Hinge” used in the Galaxy Z Fold 5.
 - Reinforced polymer‑glass composite to address durability concerns highlighted in Samsung’s own foldable roadmap.
 
-For a deeper look at Samsung’s perspective on foldable build quality, see our analysis of the Samsung‑Apple rivalry: [https://ltdeveloperblogs.github.io/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo](https://ltdeveloperblogs.github.io/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo)
+For a deeper look at Samsung’s perspective on foldable build quality, see our analysis of the Samsung‑Apple rivalry: [Samsung Advice To Apple Suggests It Fears The Build Quality Of The Iphone Duo](https://ltdeveloperblogs.github.io/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo)
 
 ## Industry Impact and Competitive Landscape
 
@@ -72,7 +72,7 @@ Historically, Apple’s pricing moves influence Android OEMs. A $1,199 entry poi
 
 ### USB‑C Adoption and Accessory Ecosystem
 
-Apple’s shift to USB‑C across its device lineup, mandated by regulatory bodies, reshapes the accessory market. The iPhone 18 Pro series will ship with a USB‑C to Lightning adapter for legacy accessories, but the core port will be USB‑C. This change aligns with broader industry trends and opens opportunities for higher‑speed data transfer and faster charging. For a technical deep‑dive on USB‑C capabilities, refer to our article: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
+Apple’s shift to USB‑C across its device lineup, mandated by regulatory bodies, reshapes the accessory market. The iPhone 18 Pro series will ship with a USB‑C to Lightning adapter for legacy accessories, but the core port will be USB‑C. This change aligns with broader industry trends and opens opportunities for higher‑speed data transfer and faster charging. For a technical deep‑dive on USB‑C capabilities, refer to our article: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
 
 ### Potential Impact on Carrier Subsidies
 

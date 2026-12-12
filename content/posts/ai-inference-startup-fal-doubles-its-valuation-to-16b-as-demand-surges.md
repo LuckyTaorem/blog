@@ -63,9 +63,9 @@ All three rivals are experiencing rapid user growth, but their gross margins rem
 
 ### Related Coverage
 
-For a broader view of how AI content moderation is shaping platform policies, see the recent article on YouTube’s new rules: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).  
-The security implications of AI‑driven prompts were highlighted in Zoom’s annotation flaw fix: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).  
-A deeper dive into AI‑related zero‑day exploits can be found here: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
+For a broader view of how AI content moderation is shaping platform policies, see the recent article on YouTube’s new rules: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).  
+The security implications of AI‑driven prompts were highlighted in Zoom’s annotation flaw fix: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).  
+A deeper dive into AI‑related zero‑day exploits can be found here: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
 
 ## Future Outlook: What to Expect from Fal and the Inference Market
 

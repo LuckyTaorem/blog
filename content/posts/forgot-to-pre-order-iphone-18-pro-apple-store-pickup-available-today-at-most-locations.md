@@ -52,9 +52,9 @@ Both the iPhone 18 Pro and Pro Max retain the OLED Super Retina XDR panel, now f
 
 ### 48‑Megapixel Pro Fusion Camera System
 
-The camera architecture is identical across the two models: a 48‑megapixel primary sensor paired with a 12‑megapixel ultra‑wide and a 12‑megapixel telephoto lens. Apple’s “Pro Fusion” algorithm merges multiple exposures to deliver superior low‑light performance and a new variable‑aperture capability on the primary lens. For a deeper technical analysis, see the dedicated guide on the variable aperture lens: [https://ltdeveloperblogs.github.io/posts/iphone-18-pro-using-the-new-variable-aperture-lens](https://ltdeveloperblogs.github.io/posts/iphone-18-pro-using-the-new-variable-aperture-lens).
+The camera architecture is identical across the two models: a 48‑megapixel primary sensor paired with a 12‑megapixel ultra‑wide and a 12‑megapixel telephoto lens. Apple’s “Pro Fusion” algorithm merges multiple exposures to deliver superior low‑light performance and a new variable‑aperture capability on the primary lens. For a deeper technical analysis, see the dedicated guide on the variable aperture lens: [Iphone 18 Pro Using The New Variable Aperture Lens](https://ltdeveloperblogs.github.io/posts/iphone-18-pro-using-the-new-variable-aperture-lens).
 
-The camera stack also supports 8K video capture at 30 fps, ProRes RAW, and a revamped Action Button that toggles the new “Cinematic Mode” on demand. Developers interested in leveraging the updated camera APIs can reference the iPhone 18 Pro feature overview: [https://ltdeveloperblogs.github.io/posts/iphone-18-pro-the-new-features-you-should-try-first](https://ltdeveloperblogs.github.io/posts/iphone-18-pro-the-new-features-you-should-try-first).
+The camera stack also supports 8K video capture at 30 fps, ProRes RAW, and a revamped Action Button that toggles the new “Cinematic Mode” on demand. Developers interested in leveraging the updated camera APIs can reference the iPhone 18 Pro feature overview: [Iphone 18 Pro The New Features You Should Try First](https://ltdeveloperblogs.github.io/posts/iphone-18-pro-the-new-features-you-should-try-first).
 
 ## Supply Chain, Wait Times, and Same‑Day Pickup Mechanics
 
@@ -88,7 +88,7 @@ Looking ahead, the iPhone 18 Pro line sets a technical baseline that Apple will 
 * **Enhanced AR capabilities** – The A20 Pro’s Neural Engine and larger RAM pool (6 GB) will enable more complex on‑device spatial mapping.  
 * **Potential price normalization** – As 2 TB SSDs become cheaper, future models may see a reduction in the storage premium, making high‑capacity devices more accessible.
 
-Developers eager to explore the new camera capabilities can also check out an Easter‑egg that showcases the iPhone 18 Pro’s zoom functionality: [https://ltdeveloperblogs.github.io/posts/apple-stores-have-a-new-hello-easter-egg-heres-why](https://ltdeveloperblogs.github.io/posts/apple-stores-have-a-new-hello-easter-egg-heres-why).
+Developers eager to explore the new camera capabilities can also check out an Easter‑egg that showcases the iPhone 18 Pro’s zoom functionality: [Apple Stores Have A New Hello Easter Egg Heres Why](https://ltdeveloperblogs.github.io/posts/apple-stores-have-a-new-hello-easter-egg-heres-why).
 
 ## Frequently Asked Questions
 

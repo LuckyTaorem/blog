@@ -31,19 +31,19 @@ The vulnerability, disclosed in early 2025, allowed an unauthenticated attacker 
 2. **AI‑assisted payload generation** – An LLM was used to produce shellcode that evaded known heuristics by randomizing opcode sequences.
 3. **Privilege escalation** – The payload leveraged a misconfigured entitlement in macOS, granting root access without user interaction.
 
-The technical write‑up can be read in detail at the original coverage: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
+The technical write‑up can be read in detail at the original coverage: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac).
 
 ### Zoom Annotation Flaw Patched After AI‑Prompt Exploit
 
-A separate issue surfaced when researchers discovered that the annotation feature could be abused through a series of AI‑generated prompts. By feeding the annotation engine a cascade of carefully worded commands, the model produced a script that escaped the sandbox and wrote files to the host system. The patch, released a month later, introduced stricter input validation and sandbox hardening. Full analysis: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
+A separate issue surfaced when researchers discovered that the annotation feature could be abused through a series of AI‑generated prompts. By feeding the annotation engine a cascade of carefully worded commands, the model produced a script that escaped the sandbox and wrote files to the host system. The patch, released a month later, introduced stricter input validation and sandbox hardening. Full analysis: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
 
 ### YouTube’s AI Slop Monetization Rules
 
-While not a classic exploit, YouTube’s policy shift highlights how AI can be weaponized at the content level. Creators using AI‑generated video clips to bypass copyright detection prompted the platform to tighten its monetization guidelines. The move underscores a broader trend: AI can be used to generate “spam‑like” content that evades moderation, indirectly affecting the security posture of the ecosystem. See the policy details here: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
+While not a classic exploit, YouTube’s policy shift highlights how AI can be weaponized at the content level. Creators using AI‑generated video clips to bypass copyright detection prompted the platform to tighten its monetization guidelines. The move underscores a broader trend: AI can be used to generate “spam‑like” content that evades moderation, indirectly affecting the security posture of the ecosystem. See the policy details here: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos).
 
 ### Mac Antivirus Intego One’s Response
 
-Intego One, a macOS‑focused security suite, updated its detection engine to incorporate AI‑driven anomaly detection after the Zoom incidents. By analyzing process behavior in real time, the product can flag suspicious activity even when the binary signature is unknown. The update demonstrates how endpoint protection vendors are adapting to AI‑enhanced threats. More on Intego One: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help).
+Intego One, a macOS‑focused security suite, updated its detection engine to incorporate AI‑driven anomaly detection after the Zoom incidents. By analyzing process behavior in real time, the product can flag suspicious activity even when the binary signature is unknown. The update demonstrates how endpoint protection vendors are adapting to AI‑enhanced threats. More on Intego One: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help).
 
 ## Industry Impact and Response
 

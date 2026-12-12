@@ -38,7 +38,7 @@ These additions enable quick toggling of Wi‑Fi, Bluetooth, Do Not Disturb, and
 
 ### Integration with Live Activities
 
-The Control Center shortcut dovetails nicely with Apple’s Live Activities feature, which provides real‑time updates on the iPhone’s lock screen. For users who rely on Live Activities for sports scores or ride‑share statuses, the ability to manage these settings from the Mac can streamline the overall experience. For more on Live Activities, see the guide on enabling them on iPhone and CarPlay: [https://ltdeveloperblogs.github.io/posts/enable-live-activities-on-iphone-and-carplay](https://ltdeveloperblogs.github.io/posts/how-to-enable-live-activities-on-iphone-and-carplay).
+The Control Center shortcut dovetails nicely with Apple’s Live Activities feature, which provides real‑time updates on the iPhone’s lock screen. For users who rely on Live Activities for sports scores or ride‑share statuses, the ability to manage these settings from the Mac can streamline the overall experience. For more on Live Activities, see the guide on enabling them on iPhone and CarPlay: [How To Enable Live Activities On Iphone And Carplay](https://ltdeveloperblogs.github.io/posts/how-to-enable-live-activities-on-iphone-and-carplay).
 
 ## DRM Support: Unlocking Protected Content
 

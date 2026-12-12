@@ -70,11 +70,11 @@ A more capable handheld encourages developers to think about “portable perform
 
 ### Security Considerations
 
-Handhelds are increasingly targeted for firmware exploits. The driver leak itself underscores the importance of secure update pipelines. Valve will need to integrate robust signed‑firmware mechanisms, perhaps borrowing from practices highlighted in the **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** article ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)). Lessons from that incident—especially around zero‑day mitigation—could inform Valve’s OTA update strategy for the Deck 2.
+Handhelds are increasingly targeted for firmware exploits. The driver leak itself underscores the importance of secure update pipelines. Valve will need to integrate robust signed‑firmware mechanisms, perhaps borrowing from practices highlighted in the **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** article ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)). Lessons from that incident—especially around zero‑day mitigation—could inform Valve’s OTA update strategy for the Deck 2.
 
 ### Cross‑Domain Innovation
 
-The **Satlyt Raises $8M to Power AI on Satellite Orbit** story ([https://ltdeveloperblogs.github.io/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites](https://ltdeveloperblogs.github.io/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites)) illustrates how AI workloads are being pushed onto constrained hardware. Gainsborough’s efficiency could enable on‑device AI features such as real‑time upscaling (AMD FidelityFX Super Resolution) without cloud reliance, aligning with broader industry trends.
+The **Satlyt Raises $8M to Power AI on Satellite Orbit** story ([Satlyt Founded By A Former Google And Spacex Product Manager Raises 8M To Run Ai On Satellites](https://ltdeveloperblogs.github.io/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites)) illustrates how AI workloads are being pushed onto constrained hardware. Gainsborough’s efficiency could enable on‑device AI features such as real‑time upscaling (AMD FidelityFX Super Resolution) without cloud reliance, aligning with broader industry trends.
 
 ## Future Outlook: What to Expect from Valve
 

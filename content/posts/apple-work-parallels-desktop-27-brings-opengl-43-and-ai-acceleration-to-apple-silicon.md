@@ -65,7 +65,7 @@ Apple Silicon’s Neural Engine (NE) is designed for on‑device machine‑learn
 - **Energy Efficiency**: The NE consumes far less power than the integrated GPU, extending battery life on laptops.
 - **Enterprise Relevance**: Companies deploying AI‑enhanced Windows applications (e.g., OCR tools, predictive analytics dashboards) can now run them on thin Mac clients without a dedicated GPU.
 
-The AI angle aligns with broader industry conversations about on‑device AI. For context, see OpenAI’s Altman discussing the “iPhone moment” for AI in this article: [https://ltdeveloperblogs.github.io/posts/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson](https://ltdeveloperblogs.github.io/posts/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson).
+The AI angle aligns with broader industry conversations about on‑device AI. For context, see OpenAI’s Altman discussing the “iPhone moment” for AI in this article: [Ai Awaiting Its Iphone Moment Says Altman Needs To Learn Key Apple Lesson](https://ltdeveloperblogs.github.io/posts/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson).
 
 ## Enterprise Features: From Deployment to Ongoing Management
 

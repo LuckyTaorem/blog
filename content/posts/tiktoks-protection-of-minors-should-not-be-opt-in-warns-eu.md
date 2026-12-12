@@ -52,7 +52,7 @@ Non‑compliance with the DSA can trigger **substantial fines**—up to 6 % of
 
 ### Competitive Landscape
 
-Other platforms have already adjusted their policies. YouTube, for example, introduced stricter age‑gating and algorithmic controls after a series of regulator‑driven investigations. The Verge’s coverage of that shift can be read in detail here: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos). TikTok’s lag in adopting comparable safeguards may erode its market share among younger demographics, especially as parents become more vigilant.
+Other platforms have already adjusted their policies. YouTube, for example, introduced stricter age‑gating and algorithmic controls after a series of regulator‑driven investigations. The Verge’s coverage of that shift can be read in detail here: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos). TikTok’s lag in adopting comparable safeguards may erode its market share among younger demographics, especially as parents become more vigilant.
 
 ## Industry Impact and Regulatory Landscape
 

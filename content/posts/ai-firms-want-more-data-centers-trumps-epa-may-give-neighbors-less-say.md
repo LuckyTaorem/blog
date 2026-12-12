@@ -9,13 +9,13 @@ categories: ["Legal/Compliance"]
 tags: ["EPA", "Data Centers", "Air Pollution", "Permitting", "Public Participation"]
 ---
 
-## Background: Federal vs State Permitting Authority  
+## Background: Federal vs State Permitting Authority
 
 Since the Clean Air Act of 1970, the Environmental Protection Agency (EPA) has held the primary responsibility for overseeing the permitting process for new or modified sources of air pollution. Under the current framework, the EPA’s New Source Review (NSR) program requires a **public notice** and a **comment period** before a facility can begin construction. This mechanism gives nearby residents, NGOs, and local officials a chance to raise concerns about health impacts, cumulative emissions, and cumulative environmental justice considerations.
 
 The Trump administration’s proposed rule change would **reallocate that authority to the states**. In practice, a state environmental agency could approve a permit without the mandatory federal notice, or could set its own, often shorter, public‑participation timelines. The shift is framed as a “decentralization” effort, but critics argue it creates a patchwork of standards that could allow polluters to **sidestep rigorous federal scrutiny**.
 
-## Technical Mechanics of the Proposed Rule Change  
+## Technical Mechanics of the Proposed Rule Change
 
 The rule amendment targets **Section 110(l) of the Clean Air Act**, which permits the EPA to “prescribe” state implementation plans (SIPs) when a state fails to meet federal requirements. The new language would:
 
@@ -25,23 +25,23 @@ The rule amendment targets **Section 110(l) of the Clean Air Act**, which permit
 
 From a procedural standpoint, the rule would be codified through the **Federal Register** after a 30‑day comment period on the proposal itself. However, the **public hearing held on Wednesday**—where Vanessa Lynch of Moms Clean Air Force testified—served as the first real‑world test of how the agency might interpret “public participation” under the new regime.
 
-## Why It Matters: Environmental Justice and Community Rights  
+## Why It Matters: Environmental Justice and Community Rights
 
-### Community Notification  
+### Community Notification
 
 For decades, neighborhoods adjacent to power plants, diesel generators, and large‑scale data‑center cooling systems have relied on EPA‑mandated notices to organize, protest, or demand mitigation measures. The proposed rule would **strip away that early‑warning system**, leaving residents to discover a new polluting facility only after construction has begun.
 
-### Health Implications  
+### Health Implications
 
 Air pollutants such as **nitrogen oxides (NOₓ), sulfur dioxide (SO₂), and fine particulate matter (PM₂.5)** are linked to asthma, cardiovascular disease, and premature death. Data‑center generators—often diesel‑powered for reliability—emit a cocktail of these pollutants. Without a robust public comment process, **cumulative exposure assessments** may be overlooked, disproportionately affecting low‑income and minority communities.
 
-### Legal Precedent  
+### Legal Precedent
 
 The Clean Air Act explicitly grants the EPA “the authority to enforce” national standards. By delegating that authority, the administration risks **undermining the statutory intent** of the Act, opening the door to lawsuits from environmental groups and state attorneys general. The **Moms Clean Air Force** organization, represented by Lynch, has already signaled intent to pursue litigation if the rule is finalized.
 
-## Industry Impact: Data Centers, Gas Plants, and Diesel Generators  
+## Industry Impact: Data Centers, Gas Plants, and Diesel Generators
 
-### Data Centers  
+### Data Centers
 
 Modern data centers consume **up to 100 megawatts** of power, often backed by on‑site diesel generators for uninterrupted service. The rule would make it **easier for developers to site new facilities** near existing industrial zones, bypass
 

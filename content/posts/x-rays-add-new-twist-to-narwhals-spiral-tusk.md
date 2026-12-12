@@ -9,7 +9,7 @@ categories: ["Other"]
 tags: ["Narwhal", "Marine Biology", "CT Scan"]
 ---
 
-## The Breakthrough: Two Spirals Inside One Tusk  
+## The Breakthrough: Two Spirals Inside One Tusk
 
 A research team published in *Nature Communications* this month that narwhal tusks are not the single‑helix structures long‑assumed by scientists. Using high‑resolution computed tomography (CT), the authors identified a second, counter‑clockwise spiral that runs parallel to the classic left‑handed coil. The discovery overturns a century‑old anatomical model and forces a re‑evaluation of every textbook illustration of the iconic “unicorn of the sea.”
 
@@ -21,9 +21,9 @@ Key points from the study:
 
 The image credit for the CT scan belongs to Adrian Rodriguez Palomo (CC BY‑NC). The scan itself is a technical marvel, capturing millimetre‑scale density variations that would be invisible to the naked eye.
 
-## Anatomical and Physiological Implications  
+## Anatomical and Physiological Implications
 
-### How the Tusk Grows  
+### How the Tusk Grows
 
 Narwhal tusks are modified canine teeth that erupt through the upper lip of males at roughly 2–3 years of age. Growth proceeds at a rate of about 2 cm per year, driven by odontoblast activity at the root. The presence of two spirals raises several questions:
 
@@ -31,11 +31,11 @@ Narwhal tusks are modified canine teeth that erupt through the upper lip of male
 - **Sensory innervation** – the tusk houses millions of nerve endings that detect temperature, pressure, and possibly electromagnetic fields. A second spiral could double the surface area for sensory receptors, enhancing the animal’s ability to gauge its environment.
 - **Structural reinforcement** – the interlocking geometry may distribute mechanical stresses more evenly, reducing the risk of fracture during intraspecific combat.
 
-### Comparative Anatomy  
+### Comparative Anatomy
 
 Only a handful of mammals exhibit spiral dental structures (e.g., the spiral molars of some rodents). The narwhal’s dual‑spiral system is unique among cetaceans and may represent a convergent solution to similar selective pressures.
 
-## Evolutionary Context: Sexual Selection Revisited  
+## Evolutionary Context: Sexual Selection Revisited
 
 The prevailing hypothesis posits that the tusk evolved primarily through sexual selection, acting as a visual badge of status. Males flaunt their elongated spirals during dominance displays, while females either lack a tusk or develop a diminutive, less‑spiraled version. The discovery of a second spiral adds nuance:
 

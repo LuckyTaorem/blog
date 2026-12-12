@@ -9,7 +9,7 @@ categories: ["Hardware"]
 tags: ["Xteink", "Cross Point Reader", "DRM"]
 ---
 
-## Why DRM Access Matters for Pocket e‑Readers  
+## Why DRM Access Matters for Pocket e‑Readers
 
 Xteink’s line of pocket‑friendly e‑readers—namely the X3, X4 and X4 Pro—has always appealed to readers who value a lightweight form factor and a low‑cost hardware platform. The trade‑off, however, has been a limited ecosystem: the devices ship with a basic file manager that can only open DRM‑free EPUB or PDF files that users have manually sideloaded.  
 
@@ -17,11 +17,11 @@ For the majority of casual readers, that limitation is a deal‑breaker. Public 
 
 By introducing third‑party plug‑in support, Cross Point Reader directly addresses this gap. The new plug‑in architecture opens a pathway for the community to integrate the same authentication flow that Libby uses on Android and iOS, effectively turning a budget e‑reader into a fully functional library device.
 
-## Technical Breakdown of the Plug‑In Architecture  
+## Technical Breakdown of the Plug‑In Architecture
 
 Cross Point Reader’s firmware has always been open‑source‑friendly, allowing enthusiasts to flash a custom OS onto Xteink hardware. The latest update adds a **plug‑in manager** that mirrors the model used by larger platforms such as Android’s APK system, but it is deliberately lightweight to respect the limited CPU and RAM of the X3/X4 family.
 
-### Core Components  
+### Core Components
 
 | Component | Role | Implementation Details |
 |-----------|------|------------------------|
@@ -32,7 +32,7 @@ Cross Point Reader’s firmware has always been open‑source‑friendly, allowi
 
 The plug‑in binary format is a stripped ELF file compiled for the device’s ARM Cortex‑A53 processor. Because the firmware runs on a Linux‑based kernel, developers can leverage existing open‑source libraries (e.g., OpenSSL for cryptography) without pulling in heavyweight dependencies.
 
-### Security Considerations  
+### Security Considerations
 
 - **Signature Verification** – Every plug‑in must be signed with a developer key that is whitelisted in the firmware’s trust store. This prevents arbitrary code injection.  
 - **Permission Model** – Plug‑ins request explicit permissions (network, storage, DRM) which the user must approve in the UI.  
@@ -40,11 +40,11 @@ The plug‑in binary format is a stripped ELF file compiled for the device’s A
 
 These safeguards are essential because DRM handling inevitably involves cryptographic keys and user credentials. By enforcing a strict sandbox, Cross Point Reader mitigates the risk of key leakage or privilege escalation.
 
-## Community Plug‑In for OverDrive’s Libby  
+## Community Plug‑In for OverDrive’s Libby
 
 The first plug‑in released by the community targets **OverDrive’s Libby** library app. While Libby itself is not open‑source, the plug‑in implements the same OAuth2 authentication flow that the official mobile apps use, and then leverages the open‑source **Adobe Content Server (ACS) client libraries** to decrypt borrowed titles.
 
-### Workflow Overview  
+### Workflow Overview
 
 1. **User Authentication** – The plug‑in launches a minimal WebView where the user logs into their library account (same as the Libby app).  
 2. **Token Exchange** – An access token is retrieved and stored securely in the device’s encrypted keystore.  
@@ -54,7 +54,7 @@ The first plug‑in released by the community targets **OverDrive’s Libby** li
 
 Because the plug‑in uses only public APIs and open‑source decryption libraries, it remains compliant with OverDrive’s terms of service, provided that users only access content they are legally entitled to.
 
-### Installation Steps (User‑Facing)  
+### Installation Steps (User‑Facing)
 
 1. Open **Settings → Plug‑Ins** in Cross Point Reader.  
 2. Select **“Add Plug‑In”** and browse the community repository.  
@@ -63,11 +63,11 @@ Because the plug‑in uses only public APIs and open‑source decryption librari
 
 The entire process takes under five minutes on an X4 Pro, even with a modest 2 GHz CPU.
 
-## Industry Impact and Competitive Landscape  
+## Industry Impact and Competitive Landscape
 
 The e‑reader market has long been dominated by two camps: premium devices with closed ecosystems (e.g., Amazon Kindle, Kobo) and hobbyist‑oriented open hardware (e.g., PocketBook, Onyx Boox). Xteink sits in the latter niche, offering a low‑price, highly portable device but lacking the software polish of its competitors.
 
-### Immediate Benefits  
+### Immediate Benefits
 
 - **Library Accessibility** – By supporting Libby, Xteink devices become viable alternatives for library patrons, expanding the potential user base.  
 - **Open‑Source Momentum

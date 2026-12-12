@@ -77,7 +77,7 @@ Nintendo has been cautious with VR, but the enthusiasm surrounding this mod coul
 
 The mod’s reliance on a PC port underscores the growing convergence between console emulation and PC gaming ecosystems. As more titles become playable on PC with high‑fidelity peripherals, developers of VR hardware and software can target a broader library, increasing the value proposition for consumers.
 
-For a broader look at how console‑free gaming is reshaping the market, see our coverage of the Xbox App on Hisense & VIDAA TVs: [https://ltdeveloperblogs.github.io/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console](https://ltdeveloperblogs.github.io/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console)
+For a broader look at how console‑free gaming is reshaping the market, see our coverage of the Xbox App on Hisense & VIDAA TVs: [You Can Now Play Xbox Games On Hisense Tvs Without A Console](https://ltdeveloperblogs.github.io/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console)
 
 ## Future Outlook: Where VR Modding Could Go Next
 
@@ -97,7 +97,7 @@ The current mod is single‑player, but the underlying engine supports network p
 
 As VR headsets become lighter and more affordable, the barrier to entry drops. The mod works well with the Meta Quest 2, but future devices with higher resolution and wider FOV (e.g., the upcoming Quest 3) will further reduce the “screen‑door” effect, making the pixelated textures of a 1997 game feel less jarring.
 
-For readers interested in the hardware side of VR headsets, especially USB‑C connectivity, check out our guide: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
+For readers interested in the hardware side of VR headsets, especially USB‑C connectivity, check out our guide: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)
 
 ## FAQ
 

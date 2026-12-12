@@ -62,19 +62,19 @@ The $650 million Series C round that valued Recursive at $4.65 billion—b
 - Expanding partnerships with chip manufacturers to co‑design next‑generation AI accelerators.
 - Building a marketplace for fine‑tuned Flint variants targeting specific programming languages or frameworks.
 
-For readers interested in how AI policy shapes such rapid development, see the recent coverage of YouTube’s AI‑slop monetization rules: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
+For readers interested in how AI policy shapes such rapid development, see the recent coverage of YouTube’s AI‑slop monetization rules: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
 
 ## Risks, Ethics, and the Legislative Debate
 
 The excitement around Flint is tempered by longstanding concerns about RSI:
 
 1. **Loss of Human Oversight** – A former Anthropic researcher warned that fully recursive systems could “escape human control,” potentially leading to unintended behaviors.
-2. **Security Exploits** – Automated code generation can inadvertently produce vulnerable snippets. Recent AI‑prompt exploits in Zoom’s annotation system illustrate how quickly such weaknesses can be weaponized: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
+2. **Security Exploits** – Automated code generation can inadvertently produce vulnerable snippets. Recent AI‑prompt exploits in Zoom’s annotation system illustrate how quickly such weaknesses can be weaponized: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
 3. **Regulatory Pressure** – Lawmakers in several jurisdictions have floated bans on “self‑improving AI,” arguing that the technology could outpace safety standards.
 
 Recursive counters these narratives by emphasizing **human‑in‑the‑loop safeguards**: every model checkpoint is reviewed, and the Eureka Machine’s code‑generation modules are sandboxed. Moreover, published research from Microsoft, Carnegie Mellon University, and the University of Virginia demonstrates that while fully recursive AI is technically feasible, practical deployment still requires rigorous verification pipelines.
 
-The broader AI community remains split. Some view Flint as a catalyst for responsible RSI, while others see it as a stepping stone toward more autonomous systems that could be harder to regulate. The ongoing debate mirrors the security concerns raised by the Zoom zero‑day exploit, which highlighted how AI‑driven tools can be repurposed for malicious ends: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)
+The broader AI community remains split. Some view Flint as a catalyst for responsible RSI, while others see it as a stepping stone toward more autonomous systems that could be harder to regulate. The ongoing debate mirrors the security concerns raised by the Zoom zero‑day exploit, which highlighted how AI‑driven tools can be repurposed for malicious ends: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)
 
 ## Future Outlook and What to Watch
 

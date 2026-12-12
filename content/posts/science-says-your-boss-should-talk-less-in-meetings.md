@@ -69,11 +69,11 @@ The ripple effect extends beyond the boardroom. When leaders model concise, purp
 
 ## Practical checklist for the next meeting
 
-- [ ] Draft a clear agenda with time allocations per speaker.  
-- [ ] Assign a neutral facilitator (or rotate the role).  
-- [ ] Set a visible timer for each segment.  
-- [ ] Begin with a silent idea‑capture phase (5 min).  
-- [ ] End with a rapid “action‑item recap” where each participant states one next step.  
+-  Draft a clear agenda with time allocations per speaker.  
+-  Assign a neutral facilitator (or rotate the role).  
+-  Set a visible timer for each segment.  
+-  Begin with a silent idea‑capture phase (5 min).  
+-  End with a rapid “action‑item recap” where each participant states one next step.  
 
 By ticking these boxes, leaders can transform meetings from **status‑driven monologues** into **collaborative problem‑solving sessions**.
 

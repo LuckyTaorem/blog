@@ -37,11 +37,11 @@ Parents can link a teen’s ChatGPT account to a guardian dashboard. The dashboa
 - **Break Reminders** – periodic nudges encouraging the teen to step away, reinforcing healthy screen‑time habits.  
 - **Product Cues** – persistent identifiers such as “I’m an AI assistant” to prevent anthropomorphization.
 
-These controls echo the safety philosophy behind consumer‑grade devices like Apple’s AirTag, which also embeds location‑sharing limits for minors. For a deeper look at how tech companies balance safety and usability, see the recent coverage of Apple AirTag’s kid‑friendly features: [https://ltdeveloperblogs.github.io/posts/airtag-2-drops-to-low-price-of-89-for-4-pack](https://ltdeveloperblogs.github.io/posts/airtag-2-drops-to-low-price-of-89-for-4-pack).
+These controls echo the safety philosophy behind consumer‑grade devices like Apple’s AirTag, which also embeds location‑sharing limits for minors. For a deeper look at how tech companies balance safety and usability, see the recent coverage of Apple AirTag’s kid‑friendly features: [Airtag 2 Drops To Low Price Of 89 For 4 Pack](https://ltdeveloperblogs.github.io/posts/airtag-2-drops-to-low-price-of-89-for-4-pack).
 
 ### Transparency & Ongoing Evaluation
 
-OpenAI has committed to continuous measurement. Quarterly audits compare model outputs against a teen‑specific rubric, and the results are published in the system cards. This openness mirrors the industry response to AI‑driven vulnerabilities, such as Zoom’s annotation flaw that was patched after an AI‑prompt exploit (details at [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)). By publicly documenting mitigation steps, OpenAI builds trust with educators, parents, and regulators.
+OpenAI has committed to continuous measurement. Quarterly audits compare model outputs against a teen‑specific rubric, and the results are published in the system cards. This openness mirrors the industry response to AI‑driven vulnerabilities, such as Zoom’s annotation flaw that was patched after an AI‑prompt exploit (details at [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)). By publicly documenting mitigation steps, OpenAI builds trust with educators, parents, and regulators.
 
 ## Learning‑Centric Design: Study Mode and Pedagogical Foundations
 
@@ -70,7 +70,7 @@ This approach aligns with the broader educational goal of AI as a complement, no
 
 OpenAI’s partnership with Code.org is a strategic move to embed AI literacy into existing curricula. Code.org, a nonprofit that has already reached tens of millions of students, will co‑author lesson plans that demystify how large language models work, how to prompt responsibly, and how to evaluate AI‑generated information. Teachers become co‑designers, ensuring that AI tools are aligned with state standards and assessment frameworks.
 
-The collaboration also opens pathways for professional development. Educators can earn micro‑credentials on AI integration, which may influence school district procurement decisions—a dynamic reminiscent of how Apple’s App Store policies affect third‑party developers. For an analysis of platform policy shifts, see Apple’s potential commission loss article: [https://ltdeveloperblogs.github.io/posts/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores](https://ltdeveloperblogs.github.io/posts/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores).
+The collaboration also opens pathways for professional development. Educators can earn micro‑credentials on AI integration, which may influence school district procurement decisions—a dynamic reminiscent of how Apple’s App Store policies affect third‑party developers. For an analysis of platform policy shifts, see Apple’s potential commission loss article: [Apple Admits It May Not Make Any Commission From Alternative App Stores](https://ltdeveloperblogs.github.io/posts/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores).
 
 ### Showcasing Teen Innovation
 

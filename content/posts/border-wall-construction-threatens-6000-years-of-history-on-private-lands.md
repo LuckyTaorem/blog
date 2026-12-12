@@ -61,7 +61,7 @@ Riverside vehicle barriers alter natural water flow, potentially diverting runof
 
 The 200‑plus miles of new access roads will fragment habitats and increase human traffic, raising the risk of looting. Road corridors also create “edge effects” that change vegetation patterns, indirectly affecting site preservation.
 
-These technical concerns echo broader security‑technology debates. For instance, the challenges of balancing robust physical security with unintended collateral damage are discussed in the context of digital security solutions such as Mac Antivirus Intego One ([https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)). Just as aggressive malware defenses can inadvertently disrupt legitimate processes, an over‑engineered border barrier can disrupt cultural ecosystems.
+These technical concerns echo broader security‑technology debates. For instance, the challenges of balancing robust physical security with unintended collateral damage are discussed in the context of digital security solutions such as Mac Antivirus Intego One ([Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)). Just as aggressive malware defenses can inadvertently disrupt legitimate processes, an over‑engineered border barrier can disrupt cultural ecosystems.
 
 ## Policy, Legal Challenges, and the Role of Advocacy
 

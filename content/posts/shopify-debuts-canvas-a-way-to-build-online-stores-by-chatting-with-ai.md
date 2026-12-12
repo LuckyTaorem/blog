@@ -85,8 +85,8 @@ Canvas signals a broader industry trend: **AI as the primary interface for web c
 
 Shopify’s move mirrors developments in other domains:
 
-- **AWS Strands Decider 2B** – An open‑source decision engine that automates complex workflow choices, illustrating how AI can replace manual configuration steps. (Read more: [https://ltdeveloperblogs.github.io/posts/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web](https://ltdeveloperblogs.github.io/posts/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web))
-- **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** – Highlights the security considerations of AI‑driven interfaces, a reminder that Canvas must guard against malicious prompt injection. (Details: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
+- **AWS Strands Decider 2B** – An open‑source decision engine that automates complex workflow choices, illustrating how AI can replace manual configuration steps. (Read more: [Amazon Releases Its Own Jev Clone As Decision Models Flood The Web](https://ltdeveloperblogs.github.io/posts/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web))
+- **Zoom Annotation Flaw Patched After AI‑Prompt Exploit** – Highlights the security considerations of AI‑driven interfaces, a reminder that Canvas must guard against malicious prompt injection. (Details: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
 
 These examples underscore that AI is reshaping not only design tools but also decision‑making and security practices across the cloud and SaaS landscape.
 

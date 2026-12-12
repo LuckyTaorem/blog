@@ -53,7 +53,7 @@ Competitors such as Google Gemini and Anthropic’s Claude have introduced paren
 * **Content Filtering** – An expanded moderation stack blocks disallowed topics such as self‑harm, extremist propaganda, and explicit sexual content. The stack leverages both rule‑based filters and a fine‑tuned classifier trained on teen‑appropriate data.  
 * **Age‑Verification Heuristics** – OpenAI uses a combination of device metadata, usage patterns, and optional age prompts to infer a user’s age. The heuristics are deliberately conservative: if there is any doubt, the teen‑mode is applied.
 
-These technical choices echo the safety‑first mindset seen in other AI‑related incidents, such as the **Zoom Annotation Flaw** where prompt‑based exploits forced unintended behavior. OpenAI’s layered moderation mirrors the defense‑in‑depth approach that mitigated that flaw. (Read more: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
+These technical choices echo the safety‑first mindset seen in other AI‑related incidents, such as the **Zoom Annotation Flaw** where prompt‑based exploits forced unintended behavior. OpenAI’s layered moderation mirrors the defense‑in‑depth approach that mitigated that flaw. (Read more: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts))
 
 ## Industry Impact: Ripple Effects Across AI, EdTech, and Compliance
 
@@ -71,7 +71,7 @@ OpenAI’s proactive stance may influence policy drafts in the U.S. Federal Trad
 
 ### Cross‑Domain Lessons
 
-The emphasis on *relational boundaries* resonates with recent policy changes on other platforms. For instance, **YouTube’s new AI‑slop monetization rules** aim to curb deceptive content by tightening algorithmic recommendations (see [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)). Both cases illustrate a broader industry pivot toward transparency and user protection.
+The emphasis on *relational boundaries* resonates with recent policy changes on other platforms. For instance, **YouTube’s new AI‑slop monetization rules** aim to curb deceptive content by tightening algorithmic recommendations (see [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)). Both cases illustrate a broader industry pivot toward transparency and user protection.
 
 ## Future Outlook: What Comes Next for ChatGPT and Youth AI?
 

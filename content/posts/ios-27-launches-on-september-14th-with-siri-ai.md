@@ -43,7 +43,7 @@ Developers gain access to the new **SiriKit** extensions that expose AI‑enhanc
 - **Contextual hand‑off** – When Siri AI detects a user intent that maps to a third‑party app, it can seamlessly transfer the conversation, preserving context.
 - **Custom language models** – Enterprises can upload domain‑specific data to improve Siri’s accuracy for specialized workflows (e.g., medical or legal apps).
 
-For a deeper look at how Apple’s AI stack integrates with hardware, see our coverage of the **Apple Watch Ultra 4** and its S11 chip: [https://ltdeveloperblogs.github.io/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri](https://ltdeveloperblogs.github.io/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri)
+For a deeper look at how Apple’s AI stack integrates with hardware, see our coverage of the **Apple Watch Ultra 4** and its S11 chip: [The Apple Watch Ultra 4 Is Ready For The New Siri](https://ltdeveloperblogs.github.io/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri)
 
 ## UI Enhancements: Liquid Glass Slider, Icon Refresh, and Extra‑Large Widgets
 

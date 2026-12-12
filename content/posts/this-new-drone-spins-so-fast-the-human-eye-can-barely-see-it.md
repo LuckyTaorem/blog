@@ -84,9 +84,9 @@ A: As of now, the Phantom Twist remains a research prototype; no commercial rele
 
 ## Related Reads
 
-- For insights into how stealth technologies intersect with military launch systems, see the recent coverage of the **Rocket Lab & SpaceX $266M military launch deal**: [https://ltdeveloperblogs.github.io/posts/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon](https://ltdeveloperblogs.github.io/posts/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon)  
-- To understand the broader AI landscape and its regulatory challenges, read about **YouTube’s new AI slop policies**: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)  
-- For a look at how hardware design can influence consumer electronics, explore the **Wyze Smart Scale unveiling**: [https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80](https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80)
+- For insights into how stealth technologies intersect with military launch systems, see the recent coverage of the **Rocket Lab & SpaceX $266M military launch deal**: [Rocket Report New Launch Rule May Limit Environmental Regulations Falcon 9 To Hit Moon](https://ltdeveloperblogs.github.io/posts/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon)  
+- To understand the broader AI landscape and its regulatory challenges, read about **YouTube’s new AI slop policies**: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)  
+- For a look at how hardware design can influence consumer electronics, explore the **Wyze Smart Scale unveiling**: [Wyzes New Smart Scale Can Break Down Your Body Composition For Less Than 80](https://ltdeveloperblogs.github.io/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80)
 
 ---
 **Source:** [*Original Article*](https://www.engadget.com/2222974/phantom-twist-drone-spins-so-fast-human-eye-barely-see/)

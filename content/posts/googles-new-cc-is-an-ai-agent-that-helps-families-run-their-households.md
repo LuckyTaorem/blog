@@ -110,9 +110,9 @@ A: Google Assistant is primarily voice‑first and operates on a per‑user basi
 
 ## Connecting the Dots: Related Reads
 
-- For insight into how AI governance shapes large‑scale agents, see Paul Christiano’s recent board appointment at the OpenAI Foundation: [https://ltdeveloperblogs.github.io/posts/paul-christiano-joins-openai-foundation-board](https://ltdeveloperblogs.github.io/posts/paul-christiano-joins-openai-foundation-board)  
-- The broader AI ethics conversation, sparked by OpenAI’s Navier‑Stokes breakthrough, provides context for the responsibilities Google faces with CC: [https://ltdeveloperblogs.github.io/posts/what-openais-latest-controversy-tells-us-about-the-future-of-math](https://ltdeveloperblogs.github.io/posts/what-openais-latest-controversy-tells-us-about-the-future-of-math)  
-- Families interested in home‑tech integration may also find the Starlink Mini home‑use article relevant when considering connectivity for AI agents: [https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)  
+- For insight into how AI governance shapes large‑scale agents, see Paul Christiano’s recent board appointment at the OpenAI Foundation: [Paul Christiano Joins Openai Foundation Board](https://ltdeveloperblogs.github.io/posts/paul-christiano-joins-openai-foundation-board)  
+- The broader AI ethics conversation, sparked by OpenAI’s Navier‑Stokes breakthrough, provides context for the responsibilities Google faces with CC: [What Openais Latest Controversy Tells Us About The Future Of Math](https://ltdeveloperblogs.github.io/posts/what-openais-latest-controversy-tells-us-about-the-future-of-math)  
+- Families interested in home‑tech integration may also find the Starlink Mini home‑use article relevant when considering connectivity for AI agents: [You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you)  
 
 ---
 

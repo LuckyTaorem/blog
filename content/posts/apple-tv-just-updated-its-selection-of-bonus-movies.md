@@ -76,7 +76,7 @@ Netflix remains the dominant streaming platform, but its **“Free with Ads” t
 
 While Netflix leverages its massive original library to retain users, Apple’s strategy focuses on **bundling value**—originals plus a curated, ad‑free movie rotation. This hybrid model may appeal to households that already own Apple hardware and are accustomed to the ecosystem’s seamless integration.
 
-For a deeper look at how streaming platforms handle security, see Apple’s approach compared to other video services in the recent analysis of the **Zoom Zero‑Day Exploit**: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)
+For a deeper look at how streaming platforms handle security, see Apple’s approach compared to other video services in the recent analysis of the **Zoom Zero‑Day Exploit**: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)
 
 ## Future Outlook for Apple TV Bonus Content
 
@@ -92,9 +92,9 @@ Apple’s broader services ecosystem—**Apple Arcade**, **Apple Fitness+**, and
 
 The current bonus movies are delivered in **HDR10** where source material permits. As more titles become available in **Dolby Vision** and **HDR10+**, Apple may upgrade the bonus catalog to showcase these premium visual standards, further differentiating its offering from competitors that still rely on SDR or basic HDR.
 
-For readers interested in Apple’s hardware innovations that complement streaming—such as the new smart‑home camera that emphasizes AI over video—see the detailed coverage here: [https://ltdeveloperblogs.github.io/posts/apples-smart-home-camera-will-apparently-have-no-video-recording](https://ltdeveloperblogs.github.io/posts/apples-smart-home-camera-will-apparently-have-no-video-recording)
+For readers interested in Apple’s hardware innovations that complement streaming—such as the new smart‑home camera that emphasizes AI over video—see the detailed coverage here: [Apples Smart Home Camera Will Apparently Have No Video Recording](https://ltdeveloperblogs.github.io/posts/apples-smart-home-camera-will-apparently-have-no-video-recording)
 
-Similarly, the **Apple iPhone Duo** article explores hardware that could enhance the Apple TV viewing experience through improved audio and display integration: [https://ltdeveloperblogs.github.io/posts/apple-says-iphone](https://ltdeveloperblogs.github.io/posts/apple-tv-is-down)
+Similarly, the **Apple iPhone Duo** article explores hardware that could enhance the Apple TV viewing experience through improved audio and display integration: [Apple Tv Is Down](https://ltdeveloperblogs.github.io/posts/apple-tv-is-down)
 
 the iPhone’s spatial audio capabilities could make the Apple TV experience feel more immersive, especially when paired with the new HomePod mini 2.
 

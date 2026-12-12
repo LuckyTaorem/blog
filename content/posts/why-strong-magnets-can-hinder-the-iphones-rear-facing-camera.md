@@ -93,7 +93,7 @@ The situation also underscores a broader lesson for the mobile industry: as sens
 
 ### Security Parallel
 
-While the magnet issue is a hardware reliability problem, it shares a conceptual link with software exploits that manipulate hardware behavior. For example, the **Zoom Zero‑Day Exploit** demonstrated how malicious code could commandeer iPhone cameras remotely (see https://ltdeveloperblogs.github.io/posts/zoom-flaw
+While the magnet issue is a hardware reliability problem, it shares a conceptual link with software exploits that manipulate hardware behavior. For example, the **Zoom Zero‑Day Exploit** demonstrated how malicious code could commandeer iPhone cameras remotely (see 
 
 ) which detailed how a crafted payload could toggle the camera’s sensor registers, effectively overriding the hardware’s safety checks. Although that vulnerability is unrelated to magnetic interference, it illustrates how tightly coupled the iPhone’s imaging stack is to both software and physical inputs. A malicious actor could, in theory, exploit the same sensor pathways that magnets disrupt, turning a benign hardware quirk into a vector for privacy breaches.
 

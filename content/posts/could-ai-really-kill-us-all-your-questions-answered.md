@@ -87,7 +87,7 @@ Higher autonomy yields greater problem‑solving capability but also expands the
 - **U.S. Congressional support** for AI safety bills exists, yet the **executive branch** has signaled resistance to heavy‑handed regulation, creating a policy vacuum.
 - Internationally, no unified framework yet addresses AI‑driven bio‑engineering, leaving a gap that could be exploited by rogue states or non‑state actors.
 
-For a deeper look at how AI exploits can bypass traditional security measures, see our coverage of the **Zoom Annotation Flaw**: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
+For a deeper look at how AI exploits can bypass traditional security measures, see our coverage of the **Zoom Annotation Flaw**: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
 
 ## Future Outlook: Industry Impact and Mitigation Pathways
 
@@ -106,7 +106,7 @@ For a deeper look at how AI exploits can bypass traditional security measures, s
 - The development of **provably safe AI architectures**—systems that can mathematically guarantee adherence to a set of invariants—could become a cornerstone of AI policy.
 - If alignment breakthroughs stall, the industry may face a **“race to the bottom”** where entities prioritize capability over safety, echoing the dynamics seen in early nuclear proliferation.
 
-Our earlier piece on **AI Extinction, Bioweapon Threats & Space’s New Frontier** provides a broader context for how AI intersects with other existential technologies: [https://ltdeveloperblogs.github.io/posts/the-download-ais-extinction-risk-and-bioweapons-threat](https://ltdeveloperblogs.github.io/posts/the-download-ais-extinction-risk-and-bioweapons-threat)
+Our earlier piece on **AI Extinction, Bioweapon Threats & Space’s New Frontier** provides a broader context for how AI intersects with other existential technologies: [The Download Ais Extinction Risk And Bioweapons Threat](https://ltdeveloperblogs.github.io/posts/the-download-ais-extinction-risk-and-bioweapons-threat)
 
 ## Frequently Asked Questions
 

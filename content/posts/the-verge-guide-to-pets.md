@@ -37,7 +37,7 @@ The AI model runs on an embedded **ARM Cortex‑A53** processor, allowing infere
 
 ### Industry Impact
 
-Whisker’s approach pushes the broader **smart‑home hardware** sector toward edge AI. Competitors are now exploring similar architectures for pet doors, feeders, and even smart beds. The success of an on‑device model demonstrates that pet‑centric AI does not always need massive cloud infrastructure—a lesson echoed in other AI‑driven consumer products like the **Firefox Smart Window** (see [https://ltdeveloperblogs.github.io/posts/firefoxs-smart-window-promises-a-better-ai-browser](https://ltdeveloperblogs.github.io/posts/firefoxs-smart-window-promises-a-better-ai-browser)), where local processing improves responsiveness.
+Whisker’s approach pushes the broader **smart‑home hardware** sector toward edge AI. Competitors are now exploring similar architectures for pet doors, feeders, and even smart beds. The success of an on‑device model demonstrates that pet‑centric AI does not always need massive cloud infrastructure—a lesson echoed in other AI‑driven consumer products like the **Firefox Smart Window** (see [Firefoxs Smart Window Promises A Better Ai Browser](https://ltdeveloperblogs.github.io/posts/firefoxs-smart-window-promises-a-better-ai-browser)), where local processing improves responsiveness.
 
 ## Smart Scales and Monitoring
 
@@ -68,7 +68,7 @@ The story “How I turned my fish tank high tech” illustrates a DIY approach u
 
 ### Industry Outlook
 
-Commercial manufacturers are now offering plug‑and‑play kits that bundle sensors, a dedicated app, and a subscription for cloud analytics. This mirrors the consumer‑electronics model seen in **Polaroid’s Pokémon Collection** ([https://ltdeveloperblogs.github.io/posts/polaroids-new-pokemon-collection-captures-memories-not-pikachus](https://ltdeveloperblogs.github.io/posts/polaroids-new-pokemon-collection-captures-memories-not-pikachus)), where nostalgia meets data‑driven personalization. The key difference is that fish health is a matter of life, not just novelty, raising the stakes for reliability.
+Commercial manufacturers are now offering plug‑and‑play kits that bundle sensors, a dedicated app, and a subscription for cloud analytics. This mirrors the consumer‑electronics model seen in **Polaroid’s Pokémon Collection** ([Polaroids New Pokemon Collection Captures Memories Not Pikachus](https://ltdeveloperblogs.github.io/posts/polaroids-new-pokemon-collection-captures-memories-not-pikachus)), where nostalgia meets data‑driven personalization. The key difference is that fish health is a matter of life, not just novelty, raising the stakes for reliability.
 
 ## Google’s Pet Memory – Vision Meets Vet
 

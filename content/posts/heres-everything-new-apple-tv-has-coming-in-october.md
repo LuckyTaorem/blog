@@ -112,7 +112,7 @@ Apple continues to refine its recommendation engine and user interface. Recent u
 
 ### How can I stay updated on Apple TV’s releases?
 
-Follow Apple’s official announcements, subscribe to newsletters, and check the Apple TV app’s “New Releases” section. For deeper insights, read our article on Apple TV’s free classic movies: [https://ltdeveloperblogs.github.io/posts/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new](https://ltdeveloperblogs.github.io/posts/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new).
+Follow Apple’s official announcements, subscribe to newsletters, and check the Apple TV app’s “New Releases” section. For deeper insights, read our article on Apple TV’s free classic movies: [Apple Tv Just Added A Bunch Of Free Classic Movies Heres Everything New](https://ltdeveloperblogs.github.io/posts/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new).
 
 ---
 

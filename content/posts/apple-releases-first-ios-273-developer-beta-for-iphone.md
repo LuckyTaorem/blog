@@ -34,7 +34,7 @@ The **Health Age** feature attempts to quantify a user’s overall physiological
 ```swift
 let healthStore = HKHealthStore()
 let healthAgeType = HKObjectType.characteristicType(forIdentifier: .healthAge)!
-healthStore.requestAuthorization(toShare: [], read: [healthAgeType]) { success, error in
+healthStore.requestAuthorization(toShare: , read: [healthAgeType]) { success, error in
     // Handle authorization result
 }
 ```

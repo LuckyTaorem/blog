@@ -73,7 +73,7 @@ The military sector has shown interest in snake robots for breaching operations 
 
 The same principles of compliant, modular design that underpin snake robots are echoed in space robotics. For instance, Northrop Grumman’s MRV & MEPs robotic servicing satellites share a focus on minimally invasive manipulation of delicate structures in hostile environments. The cross‑fertilization of ideas between terrestrial SAR robots and orbital servicing systems underscores the versatility of compliant robotic platforms.
 
-> For a deeper look at how robotic servicing is revolutionizing space operations, check out the article on Northrop Grumman’s MRV & MEPs: [https://ltdeveloperblogs.github.io/posts/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about](https://ltdeveloperblogs.github.io/posts/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about)
+> For a deeper look at how robotic servicing is revolutionizing space operations, check out the article on Northrop Grumman’s MRV & MEPs: [This Is The Worlds Most Advanced Robotic Servicing Satellitethat We Know About](https://ltdeveloperblogs.github.io/posts/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about)
 
 ### 5. Commercial and Consumer Applications
 
@@ -85,7 +85,7 @@ The consumer market is beginning to see snake‑style robots in home cleaning de
 
 Integrating advanced machine learning models will enable snake robots to make real‑time decisions about navigation and obstacle avoidance, reducing reliance on human operators. This shift could mirror the AI advancements discussed in the recent YouTube AI policy updates, where platforms are tightening AI governance to ensure safety and reliability.
 
-> Learn more about AI policy changes affecting tech companies here: [https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
+> Learn more about AI policy changes affecting tech companies here: [Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)
 
 ### 2. Swarm Coordination
 

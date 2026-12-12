@@ -34,11 +34,11 @@ Data movement is the dominant energy consumer in modern inference pipelines. Jal
 
 ### Compute‑Memory‑Network Fusion
 
-Jalapeño integrates a high‑bandwidth memory interface with a custom interconnect that can route data between compute clusters and the on‑chip cache without traversing the traditional memory controller. This design mirrors concepts seen in edge‑computing platforms like **Starlink Mini**, where proximity of compute to data is critical for latency‑sensitive workloads. (See the Starlink Mini analysis for a broader view of edge hardware trends: [https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you))
+Jalapeño integrates a high‑bandwidth memory interface with a custom interconnect that can route data between compute clusters and the on‑chip cache without traversing the traditional memory controller. This design mirrors concepts seen in edge‑computing platforms like **Starlink Mini**, where proximity of compute to data is critical for latency‑sensitive workloads. (See the Starlink Mini analysis for a broader view of edge hardware trends: [You Can Use Your Starlink Mini At Home But Itll Cost You](https://ltdeveloperblogs.github.io/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you))
 
 ### Security‑First Silicon
 
-While performance is the headline, hardware security cannot be ignored. The chip includes a dedicated enclave for cryptographic key handling and integrity verification of model weights. This mirrors industry concerns highlighted by recent hardware‑related exploits such as the **Zoom Zero‑Day** vulnerability, underscoring the need for built‑in protections. (Read more about that incident here: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac))
+While performance is the headline, hardware security cannot be ignored. The chip includes a dedicated enclave for cryptographic key handling and integrity verification of model weights. This mirrors industry concerns highlighted by recent hardware‑related exploits such as the **Zoom Zero‑Day** vulnerability, underscoring the need for built‑in protections. (Read more about that incident here: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac))
 
 ## Benchmark Results and What They Mean
 
@@ -66,7 +66,7 @@ Nvidia has dominated AI acceleration for years with its GPU ecosystem, but the e
 
 ### Implications for AI‑Powered Design Tools
 
-The AI‑design space, exemplified by startups like **Lica** (acquired by Gamma), relies heavily on fast inference to provide real‑time design suggestions. Jalapeño’s latency improvements could accelerate the feedback loop in such tools, making them more responsive and reducing the need for cloud round‑trips. (Read the acquisition story here: [https://ltdeveloperblogs.github.io/posts/gamma-acquires-accel-backed-design-startup-lica](https://ltdeveloperblogs.github.io/posts/gamma-acquires-accel-backed-design-startup-lica))
+The AI‑design space, exemplified by startups like **Lica** (acquired by Gamma), relies heavily on fast inference to provide real‑time design suggestions. Jalapeño’s latency improvements could accelerate the feedback loop in such tools, making them more responsive and reducing the need for cloud round‑trips. (Read the acquisition story here: [Gamma Acquires Accel Backed Design Startup Lica](https://ltdeveloperblogs.github.io/posts/gamma-acquires-accel-backed-design-startup-lica))
 
 ### Potential Ripple Effects on Cloud Providers
 

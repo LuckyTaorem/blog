@@ -33,7 +33,7 @@ Modern filters combine text, image, and audio streams into a single representati
 
 ### Edge Inference and Privacy
 
-To respect user privacy and reduce latency, many platforms run inference on the device. Apple’s recent iOS 26.6 release introduced on‑device neural engines capable of **real‑time content analysis** without sending raw data to the cloud. The move mirrors the privacy‑first approach highlighted in the iOS update article: [https://ltdeveloperblogs.github.io/posts/ios-266-is-coming-next-week-for-iphone-heres-whats-new](https://ltdeveloperblogs.github.io/posts/ios-266-is-coming-next-week-for-iphone-heres-whats-new).
+To respect user privacy and reduce latency, many platforms run inference on the device. Apple’s recent iOS 26.6 release introduced on‑device neural engines capable of **real‑time content analysis** without sending raw data to the cloud. The move mirrors the privacy‑first approach highlighted in the iOS update article: [Ios 266 Is Coming Next Week For Iphone Heres Whats New](https://ltdeveloperblogs.github.io/posts/ios-266-is-coming-next-week-for-iphone-heres-whats-new).
 
 ### Continuous Learning Loops
 
@@ -47,7 +47,7 @@ Content policies evolve, and so must the models. Platforms employ:
 
 ### Regulatory Landscape
 
-The **Siri settlement** ([https://ltdeveloperblogs.github.io/posts/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid](https://ltdeveloperblogs.github.io/posts/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid)) underscored how AI missteps can trigger massive legal exposure. In 2026, similar liabilities arise when moderation algorithms inadvertently suppress protected speech or fail to remove illegal content promptly.
+The **Siri settlement** ([Apples 250 Million Siri Settlement Just Got Approved Heres Who Gets Paid](https://ltdeveloperblogs.github.io/posts/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid)) underscored how AI missteps can trigger massive legal exposure. In 2026, similar liabilities arise when moderation algorithms inadvertently suppress protected speech or fail to remove illegal content promptly.
 
 - **EU Digital Services Act (DSA)** imposes strict timelines for takedown.
 - **U.S. Section 230 reforms** are redefining platform immunity.
@@ -76,7 +76,7 @@ Creators rely on predictable policy enforcement to monetize their work. Sudden a
 - **Policy‑compliance kits** with AI‑generated suggestions for thumbnail and title optimization.
 - **Real‑time alerts** when a piece of content is at risk of removal.
 
-The YouTube policy overhaul article ([https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)) illustrates how clearer guidelines can restore creator confidence.
+The YouTube policy overhaul article ([Youtube Clarifies Policies Around Ai Slop And Upsetting Videos](https://ltdeveloperblogs.github.io/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos)) illustrates how clearer guidelines can restore creator confidence.
 
 ### Advertising Revenue
 

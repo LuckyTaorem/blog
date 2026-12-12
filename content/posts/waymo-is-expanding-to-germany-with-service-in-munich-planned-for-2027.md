@@ -71,11 +71,11 @@ European rivals such as **Cruise**, **Baidu Apollo**, and **Mercedes‑Benz’s 
 
 ### AI and Hardware Synergy
 
-The autonomous stack relies heavily on AI inference at the edge. Waymo’s custom‑designed Tensor Processing Units (TPUs) echo the high‑performance silicon discussed in the recent Apple M6 launch, highlighting a broader industry trend toward specialized AI chips for real‑time perception. For readers interested in the hardware side of AI, see the coverage of Apple’s new chips here: [https://ltdeveloperblogs.github.io/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development](https://ltdeveloperblogs.github.io/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development)
+The autonomous stack relies heavily on AI inference at the edge. Waymo’s custom‑designed Tensor Processing Units (TPUs) echo the high‑performance silicon discussed in the recent Apple M6 launch, highlighting a broader industry trend toward specialized AI chips for real‑time perception. For readers interested in the hardware side of AI, see the coverage of Apple’s new chips here: [Apples New Desktop Computers Are Designed Specifically For Local Ai Development](https://ltdeveloperblogs.github.io/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development)
 
 ### Security Considerations
 
-Vehicle‑to‑cloud communication opens a surface for cyber‑attacks. Waymo’s security architecture incorporates end‑to‑end encryption, secure boot, and over‑the‑air (OTA) update verification—principles also emphasized in the Mac‑focused security article: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)
+Vehicle‑to‑cloud communication opens a surface for cyber‑attacks. Waymo’s security architecture incorporates end‑to‑end encryption, secure boot, and over‑the‑air (OTA) update verification—principles also emphasized in the Mac‑focused security article: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)
 
 ## Future Outlook and Competitive Landscape
 

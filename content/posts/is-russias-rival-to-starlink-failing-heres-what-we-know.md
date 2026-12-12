@@ -74,9 +74,9 @@ Starlink currently operates **over 4,000 satellites** and serves millions of use
 
 ### Lessons from Other Constellations
 
-The **Zoom Zero‑Day Exploit** article ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) reminds us that any network—ground or space—must be hardened against cyber threats. Satellite constellations are especially vulnerable because a single compromised ground station can potentially control many spacecraft. Rassvet will need to integrate robust encryption and intrusion‑detection systems from the outset.
+The **Zoom Zero‑Day Exploit** article ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) reminds us that any network—ground or space—must be hardened against cyber threats. Satellite constellations are especially vulnerable because a single compromised ground station can potentially control many spacecraft. Rassvet will need to integrate robust encryption and intrusion‑detection systems from the outset.
 
-Similarly, the **USB‑C on Your Phone** piece ([https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)) illustrates how a seemingly simple interface can become a vector for data transfer and power delivery. In the satellite context, the interface between the user terminal and the satellite link must be secure, low‑latency, and power‑efficient—attributes that are critical for both civilian broadband and tactical communications.
+Similarly, the **USB‑C on Your Phone** piece ([Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)) illustrates how a seemingly simple interface can become a vector for data transfer and power delivery. In the satellite context, the interface between the user terminal and the satellite link must be secure, low‑latency, and power‑efficient—attributes that are critical for both civilian broadband and tactical communications.
 
 ## Future Outlook and Timeline
 
@@ -93,16 +93,16 @@ Similarly, the **USB‑C on Your Phone** piece ([https://ltdeveloperblogs.github
 
 ## Challenges Ahead
 
-### 1. Propulsion Maturity  
+### 1. Propulsion Maturity
 The plasma‑thruster program, while promising on paper, has yet to demonstrate a reliable **Δv** budget sufficient to lift a satellite from the 350 km parking orbit to the 800 km operational shell. Laboratory tests at the Russian Academy of Sciences have shown a thrust‑to‑power ratio that falls short of the 0.2 N/kW threshold required for a 30‑minute raise‑orbit burn. Until a redesign—either by increasing the magnetic field strength or by switching to a krypton‑based Hall thruster—produces consistent thrust, the constellation’s deployment schedule will remain vulnerable.
 
-### 2. Power‑Generation Constraints  
+### 2. Power‑Generation Constraints
 Solar‑array deployment anomalies have been reported in three of the first‑batch satellites. The arrays are designed to unfurl to a 2 m² surface area, but telemetry indicates a 15 % shortfall in power generation during the first 48 hours. This shortfall directly impacts the thrusters, which need a steady 5 kW to sustain a full‑power burn. Engineers are now testing a new hinge‑mechanism that promises a more reliable deployment sequence.
 
-### 3. Software Integration & Autonomy  
+### 3. Software Integration & Autonomy
 Rassvet’s autonomous orbit‑raising software relies on a combination of GPS, star‑tracker, and inertial measurement unit (IMU) data. A recent software‑validation run revealed a timing mismatch between the GPS solution and the thruster‑pulse‑width modulation, causing the satellite to fire while oriented off‑axis. The bug has been isolated to a legacy library originally written for a different class of Russian navigation satellites. A full code‑audit is underway, but the patch cycle could add several months to the next launch window.
 
-### 4. Ground‑Segment Bandwidth  
+### 4. Ground‑Segment Bandwidth
 Even if the satellites reach their intended altitude, the ground‑segment must be able to ingest the expected **10 Gbps** aggregate downlink per satellite. Existing Russian gateway stations, many of which were built for the older Gonets system, lack the fiber‑optic backhaul capacity required for a high‑throughput LEO network. Upgrading these sites will demand an additional **$1.2 bn** investment, a figure that has not yet been allocated in the 2027 budget.
 
 ## Potential Mitigations

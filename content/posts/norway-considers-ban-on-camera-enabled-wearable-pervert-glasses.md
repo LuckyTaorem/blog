@@ -53,7 +53,7 @@ The convergence of these layers means a single device can capture visual data, r
 * **Mass Surveillance** – Retailers or municipalities could deploy fleets of wearables to map crowds, linking faces to purchase histories or movement patterns.  
 * **Data Leakage** – If the device’s firmware is compromised, attackers could hijack the camera feed and exfiltrate data without the wearer’s knowledge.
 
-These scenarios echo concerns raised in other high‑profile security incidents, such as the **Zoom Annotation Flaw** where AI‑driven prompts were exploited to gain unauthorized access — see the detailed analysis here: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts). The common thread is the misuse of AI to amplify a seemingly benign sensor.
+These scenarios echo concerns raised in other high‑profile security incidents, such as the **Zoom Annotation Flaw** where AI‑driven prompts were exploited to gain unauthorized access — see the detailed analysis here: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts). The common thread is the misuse of AI to amplify a seemingly benign sensor.
 
 ### Facial Recognition as a Legal Flashpoint
 
@@ -62,7 +62,7 @@ Facial recognition technology (FRT) is already restricted in several EU jurisdic
 * **Close a loophole** where devices bypass traditional camera regulations because they are classified as “personal electronics.”  
 * **Set a precedent** for other Nordic countries that have historically adopted strict privacy standards.  
 
-The move also aligns with broader AI‑ethics discussions highlighted by companies like **Hidden Layer**, which recently secured $100 M to help enterprises harden AI pipelines against misuse — read more: [https://ltdeveloperblogs.github.io/posts/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments](https://ltdeveloperblogs.github.io/posts/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments).
+The move also aligns with broader AI‑ethics discussions highlighted by companies like **Hidden Layer**, which recently secured $100 M to help enterprises harden AI pipelines against misuse — read more: [Hiddenlayer Nabs 100M As Enterprises Rush To Secure Their Ai Deployments](https://ltdeveloperblogs.github.io/posts/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments).
 
 ## Industry Impact and Market Response
 

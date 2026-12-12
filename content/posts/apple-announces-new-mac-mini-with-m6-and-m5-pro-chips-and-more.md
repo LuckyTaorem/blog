@@ -71,8 +71,8 @@ From a software perspective, developers will likely see expanded **Core ML** API
 
 ### Related Reading
 
-* Apple’s silicon evolution continues with the **M5 Ultra**, a quad‑die powerhouse for the Mac Studio – see the deep dive here: [https://ltdeveloperblogs.github.io/posts/apple-debuts-m5-ultra-as-most-powerful-chip-ever](https://ltdeveloperblogs.github.io/posts/apple-debuts-m5-ultra-as-most-powerful-chip-ever)  
-* Security considerations for always‑on Macs are covered in our guide to **Intego One**: [https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)  
+* Apple’s silicon evolution continues with the **M5 Ultra**, a quad‑die powerhouse for the Mac Studio – see the deep dive here: [Apple Debuts M5 Ultra As Most Powerful Chip Ever](https://ltdeveloperblogs.github.io/posts/apple-debuts-m5-ultra-as-most-powerful-chip-ever)  
+* Security considerations for always‑on Macs are covered in our guide to **Intego One**: [Your Mac Isnt Immune To Viruses Surveillance Tools Intego One Is Here To Help](https://ltdeveloperblogs.github.io/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help)  
 * The recent **Zoom zero‑day exploit** underscores the
 
 underscores the importance of robust security measures for always‑on devices. The vulnerability, which allowed remote code execution through malicious meeting links, prompted many enterprises to reassess their endpoint protection strategies. While Apple’s macOS includes built‑in defenses such as Gatekeeper, XProtect, and the notarization process, the incident serves as a reminder that software‑level safeguards must be complemented by vigilant user practices and third‑party security suites—especially on machines that remain powered on 24/7.

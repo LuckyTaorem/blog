@@ -19,13 +19,13 @@ In practice, an investigator can ask the system, “Show me all instances where 
 
 ## Technical Breakdown of the Core Components
 
-### 1. License‑Plate Reader Integration  
+### 1. License‑Plate Reader Integration
 
 * **High‑resolution optics** capture plates at speeds up to 120 km/h.  
 * **Optical character recognition (OCR)** software normalizes variations in font, lighting, and plate designs across jurisdictions.  
 * **Edge‑cloud architecture** pushes raw images to a local processing node, reducing latency and bandwidth usage.
 
-### 2. Passive RF Device Detection  
+### 2. Passive RF Device Detection
 
 * **Broadband antenna arrays** monitor the 2.4 GHz and 5 GHz ISM bands, picking up Bluetooth Low Energy (BLE)
 

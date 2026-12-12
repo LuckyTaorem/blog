@@ -76,7 +76,7 @@ Below is a practical, ordered checklist that uses the ASUS web UI as a reference
 ### 8. Activate Instant Guard VPN
 
 - **Path:** `VPN` → `Instant Guard`.
-- Install the Instant Guard app on Android or iOS devices (see the Android Desktop Mode guide for integration tips: [https://ltdeveloperblogs.github.io/posts/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc](https://ltdeveloperblogs.github.io/posts/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc)).
+- Install the Instant Guard app on Android or iOS devices (see the Android Desktop Mode guide for integration tips: [How To Use Androids Desktop Mode To Turn Your Phone Into A Tiny Pc](https://ltdeveloperblogs.github.io/posts/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc)).
 - This creates an encrypted tunnel for mobile traffic, protecting you on public Wi‑Fi and adding a second layer of privacy at home.
 
 ### 9. Schedule Firmware Updates and Restarts

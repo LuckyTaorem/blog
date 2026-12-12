@@ -86,9 +86,9 @@ The same AI capabilities could, in theory, be turned against unpatched servers, 
 
 ### Related Coverage
 
-- The AI‑enabled exploit mirrors the **Zoom Annotation Flaw** that was patched after an AI‑prompt attack, detailed in our earlier post: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
-- The situation also echoes the challenges of maintaining legacy software, as discussed in our guide on macOS Rosetta removal: [https://ltdeveloperblogs.github.io/posts/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27](https://ltdeveloperblogs.github.io/posts/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27)
-- For a broader view of AI’s growing role in security, see the analysis of GM’s AI assistant rollout: [https://ltdeveloperblogs.github.io/posts/gm-is-giving-onstar-an-ai-makeover](https://ltdeveloperblogs.github.io/posts/gm-is-giving-onstar-an-ai-makeover)
+- The AI‑enabled exploit mirrors the **Zoom Annotation Flaw** that was patched after an AI‑prompt attack, detailed in our earlier post: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)
+- The situation also echoes the challenges of maintaining legacy software, as discussed in our guide on macOS Rosetta removal: [Apple Work How Im Preparing My Fleet For Rosettas Removal In Macos 27](https://ltdeveloperblogs.github.io/posts/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27)
+- For a broader view of AI’s growing role in security, see the analysis of GM’s AI assistant rollout: [Gm Is Giving Onstar An Ai Makeover](https://ltdeveloperblogs.github.io/posts/gm-is-giving-onstar-an-ai-makeover)
 
 ## Future Outlook and AI’s Dual Role
 

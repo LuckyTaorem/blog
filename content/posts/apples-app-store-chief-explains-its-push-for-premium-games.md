@@ -64,8 +64,8 @@ Apple’s new **Creative Assets** slot on product pages lets developers showcase
 
 #### Related Reading on iOS Development
 
-- The evolution of iOS capabilities is also evident in other Apple‑centric apps. For example, the **WhatsApp iPhone** optional in‑app browser feature demonstrates how developers can embed web experiences without leaving the native environment. See the full analysis here: [https://ltdeveloperblogs.github.io/posts/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone](https://ltdeveloperblogs.github.io/posts/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone)  
-- Hardware considerations, such as the expanding role of **USB‑C** on iPhones, directly affect peripheral support for gaming controllers and external displays. More details are available at [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
+- The evolution of iOS capabilities is also evident in other Apple‑centric apps. For example, the **WhatsApp iPhone** optional in‑app browser feature demonstrates how developers can embed web experiences without leaving the native environment. See the full analysis here: [Whatsapp Developing In App Browser For All Chat Links On Iphone](https://ltdeveloperblogs.github.io/posts/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone)  
+- Hardware considerations, such as the expanding role of **USB‑C** on iPhones, directly affect peripheral support for gaming controllers and external displays. More details are available at [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
 
 ## Business Model Flexibility: Premium vs. Subscription
 

@@ -35,7 +35,7 @@ The technical implications are significant:
 - **Data Fragmentation**: Users may end up with duplicate passes—one in Apple Wallet, one in Amazon’s app—leading to confusion at point‑of‑sale.
 - **Developer Overhead**: Pass developers would need to maintain two parallel implementations, increasing maintenance costs and reducing the incentive to innovate on Apple’s platform.
 
-For a deeper dive into Apple Wallet’s architecture, see our earlier coverage in the “Apple Wallet Insights” article: https://ltdeveloperblogs.github.io/posts/wallet-app-gets-new-insights-feature-in-ios-27-beta-2.
+For a deeper dive into Apple Wallet’s architecture, see our earlier coverage in the “Apple Wallet Insights” article: [Wallet App Gets New Insights Feature In Ios 27 Beta 2](https://ltdeveloperblogs.github.io/posts/wallet-app-gets-new-insights-feature-in-ios-27-beta-2).
 
 ## Why It Matters to Users and Developers
 
@@ -71,7 +71,7 @@ Amazon’s aggressive push into the mobile‑wallet space is not an isolated inc
 
 The incident could accelerate conversations around **interoperability standards** for digital wallets. Industry bodies might push for a common protocol that ensures passes work uniformly across competing platforms, reducing the risk of lock‑in and fostering consumer choice.
 
-For context on how Apple’s ecosystem interacts with other services, see the coverage of the “Apple Sports App Boosts Soccer Coverage for Fans”: https://ltdeveloperblogs.github.io/posts/apples-sports-app-expands-soccer-features-heres-whats-new, and “Apple Streams Oscar‑Winning Film on Apple TV Platform”: https://ltdeveloperblogs.github.io/posts/apple-unveils-new-film-from-best-picture-oscar-winner.
+For context on how Apple’s ecosystem interacts with other services, see the coverage of the “Apple Sports App Boosts Soccer Coverage for Fans”: [Apples Sports App Expands Soccer Features Heres Whats New](https://ltdeveloperblogs.github.io/posts/apples-sports-app-expands-soccer-features-heres-whats-new), and “Apple Streams Oscar‑Winning Film on Apple TV Platform”: [Apple Unveils New Film From Best Picture Oscar Winner](https://ltdeveloperblogs.github.io/posts/apple-unveils-new-film-from-best-picture-oscar-winner).
 
 ## Future Outlook: Possible Responses and Evolution
 

@@ -9,7 +9,7 @@ categories: ["Hardware"]
 tags: ["Boox", "Xteink", "e-reader"]
 ---
 
-## Overview: A New Battle for the Pocket‑Size Niche  
+## Overview: A New Battle for the Pocket‑Size Niche
 
 The e‑reader market has long been dominated by 6‑inch and larger devices that prioritize long‑form reading comfort. In the past two years, however, a sub‑segment of ultra‑compact readers has emerged, targeting commuters, travelers, and iPhone power users who want a dedicated reading screen without the bulk of a full‑size tablet.  
 
@@ -19,7 +19,7 @@ Xteink, a Chinese startup that gained notoriety with the $99 **X4 Pro**, alrea
 
 The clash between Boox’s “accessible price point” (as quoted to *The Verge*) and Xteink’s aggressive $99 pricing sets the stage for a broader discussion about value, ecosystem integration, and the future of ultra‑compact e‑ink devices.
 
-## Technical Breakdown of the Boox Picco  
+## Technical Breakdown of the Boox Picco
 
 | Feature | Picco (Boox) | X4 Pro (Xteink) |
 |---------|--------------|-----------------|
@@ -32,31 +32,31 @@ The clash between Boox’s “accessible price point” (as quoted to *The Verge
 | Price | TBD (“accessible”) | $99 |
 | Release date | TBD | Already shipping |
 
-### Display and Reading Experience  
+### Display and Reading Experience
 
 The Picco’s 3.97‑inch screen is marginally larger than the X4 Pro’s 3.5‑inch panel, giving it a slight edge in line‑length and overall readability. Both devices use front‑lit e‑ink, which means they can be read comfortably in low‑light environments without the glare of LCDs. While Boox has not released the exact resolution, its other recent readers (e.g., the Boox Nova Air) sport 300 ppi, suggesting the Picco will match that benchmark.  
 
 A larger screen also translates to a higher pixel count, which can improve the rendering of complex PDFs and technical documents—a niche where Boox traditionally excels.
 
-### Storage Flexibility  
+### Storage Flexibility
 
 One of the Picco’s standout features is a micro‑SD slot. Xteink’s X4 Pro is limited to its internal 8 GB, which is sufficient for a few thousand e‑books but restricts users who want to store large PDFs, comics, or a personal library offline. Expandable storage gives Boox a clear advantage for power users, though it may add a small cost component.
 
-### MagSafe Integration  
+### MagSafe Integration
 
 The MagSafe attachment is more than a gimmick. By snapping onto the back of an iPhone, the Picco can share power (if Boox implements a pass‑through charging protocol) and potentially leverage the phone’s Bluetooth stack for seamless file transfer. This integration also aligns with Apple’s broader accessory ecosystem, where MagSafe is used for wallets, chargers, and cases.  
 
 For developers, the MagSafe form factor opens the door to hybrid apps that treat the Picco as a secondary display, similar to how iPadOS handles external monitors. While Boox has not announced a software SDK, the hardware foundation is there.
 
-### Battery Life and Power Management  
+### Battery Life and Power Management
 
 Boox typically equips its readers with high‑capacity batteries that last weeks on a single charge. The Picco’s battery size is undisclosed, but given the device’s tiny footprint, it will likely be comparable to the X4 Pro’s 150 mAh. Front‑lit e‑ink is power‑efficient; the real determinant will be the intensity of the front‑light and any background processes (e.g., Bluetooth sync).  
 
 If Boox can implement aggressive power‑saving modes, the Picco could match or exceed the X4 Pro’s advertised weeks‑long endurance.
 
-## Head‑to‑Head: Picco vs. X4 Pro  
+## Head‑to‑Head: Picco vs. X4 Pro
 
-### Pricing Strategy  
+### Pricing Strategy
 
 Xteink’s $99 price point is a clear market disruptor. It forces competitors to justify higher price tags with tangible benefits. Bo
 

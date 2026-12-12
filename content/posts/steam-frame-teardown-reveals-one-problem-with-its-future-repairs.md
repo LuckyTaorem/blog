@@ -60,7 +60,7 @@ When placed side‑by‑side with other premium headsets, the Steam Frame’s re
 
 The Steam Frame outperforms the Quest 3 in modular optics and hygiene part design, but falls short on fan accessibility. HTC’s Vive Pro 2 offers a middle ground: the fan is internal but not as deeply buried as Valve’s. This comparative lens underscores how a single design decision can tip the balance of overall serviceability.
 
-For readers interested in broader hardware repair trends, see the recent analysis of the Xteink X4 Pro’s limitations, which also highlights how compact designs can compromise repair pathways: [https://ltdeveloperblogs.github.io/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited](https://ltdeveloperblogs.github.io/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited)
+For readers interested in broader hardware repair trends, see the recent analysis of the Xteink X4 Pro’s limitations, which also highlights how compact designs can compromise repair pathways: [Xteink X4 Pro Pocket E Reader Review 2026 Fun But Limited](https://ltdeveloperblogs.github.io/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited)
 
 ## Implications for Consumers, Modders, and the VR Industry
 
@@ -101,7 +101,7 @@ A: The Steam Frame excels in modular optics and replaceable hygiene parts, while
 A: The fan’s placement does not impact cooling efficiency; it is designed to manage heat effectively. The issue is solely related to serviceability, not day‑to‑day performance.
 
 **Q5: Are there any security concerns linked to the repair process?**  
-A: Opening the headset can expose firmware and sensor data. While no specific vulnerabilities have been disclosed, the broader conversation about repair and security is reflected in recent exploits like the Zoom Zero‑Day Exploit: [https://ltdeveloperblogs.github.io/posts/zoom-zero-day-exploit-remote-takeover-of-iphone-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac) and the Zoom Annotation Flaw: [https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
+A: Opening the headset can expose firmware and sensor data. While no specific vulnerabilities have been disclosed, the broader conversation about repair and security is reflected in recent exploits like the Zoom Zero‑Day Exploit: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac) and the Zoom Annotation Flaw: [Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts).
 
 ---
 

@@ -110,9 +110,7 @@ A: The integration of 6G could enable novel experiences such as real‑time holo
 
 **Q5: Where can I read more about Apple’s hardware innovations?**  
 A: The recent review of Apple’s first foldable phone provides insight into how the company approaches groundbreaking form factors.  
-[iPhone Duo Review: Apple’s First Foldable Phone](https://lt
-
-[https://ltdeveloperblogs.github.io/posts/iphone-duo-review](https://ltdeveloperblogs.github.io/posts/iphone-duo-review))  
+iPhone Duo Review: Apple’s First Foldable Phone)  
 
 ## Conclusion
 

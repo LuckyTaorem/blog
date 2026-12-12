@@ -69,7 +69,7 @@ The FCC’s mitigation plan leans heavily on technical controls:
 - **Segmentation of network infrastructure** so that foreign investors cannot directly access content‑distribution systems.
 - **Real‑time monitoring of content‑censorship algorithms**, ensuring that any external influence is flagged.
 
-These measures echo the kind of security hardening seen in other high‑profile incidents, such as the **Zoom Zero‑Day Exploit** that exposed remote‑takeover vulnerabilities on iPhone and Mac devices. Both cases illustrate how regulatory bodies are increasingly demanding robust technical safeguards alongside traditional legal reviews. (Read more about the Zoom exploit here: [https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac))
+These measures echo the kind of security hardening seen in other high‑profile incidents, such as the **Zoom Zero‑Day Exploit** that exposed remote‑takeover vulnerabilities on iPhone and Mac devices. Both cases illustrate how regulatory bodies are increasingly demanding robust technical safeguards alongside traditional legal reviews. (Read more about the Zoom exploit here: [Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac))
 
 ## Brendan Carr’s Tenure: A Pattern of Regulatory Pressure
 

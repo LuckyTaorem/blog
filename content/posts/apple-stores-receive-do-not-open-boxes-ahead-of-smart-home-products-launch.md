@@ -30,7 +30,7 @@ The centerpiece of the upcoming launch is widely believed to be an **Apple Smart
 - **Processor:** Likely an Apple‑designed silicon chip (A‑series or M‑series) to ensure low latency and on‑device processing for privacy‑first automation.
 - **Connectivity:** Wi‑Fi 6E, Thread, and possibly Matter support, aligning with the industry’s move toward a unified smart‑home standard.
 - **Audio:** Integrated speaker and microphone array for voice commands via Siri, similar to the HomePod line.
-- **Design:** A compact, rounded form factor, possibly offered in multiple colors—a detail explored in our earlier piece on the Command Center Hub’s design language: [https://ltdeveloperblogs.github.io/posts/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors](https://ltdeveloperblogs.github.io/posts/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors)
+- **Design:** A compact, rounded form factor, possibly offered in multiple colors—a detail explored in our earlier piece on the Command Center Hub’s design language: [Apples All New Home Hub Rumored To Launch In These Four Colors](https://ltdeveloperblogs.github.io/posts/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors)
 
 If the hub arrives as a standalone product, it could also serve as a central point for Apple TV 4K updates and the second‑generation HomePod mini, creating a cohesive ecosystem that encourages users to stay within Apple’s hardware suite.
 

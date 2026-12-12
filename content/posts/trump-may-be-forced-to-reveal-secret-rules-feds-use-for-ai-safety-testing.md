@@ -59,11 +59,11 @@ A secret framework would probably contain a similar matrix, but the lack of publ
 
 ### 2. Red‑Team Testing Protocols
 
-Red‑team exercises simulate adversarial attacks on the model to uncover vulnerabilities. The **Zoom Zero‑Day Exploit** article ([https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) illustrates how a single exploit can cascade into full system compromise. In an AI context, red‑team testing would probe for prompt injection, jailbreaks, or covert data exfiltration.
+Red‑team exercises simulate adversarial attacks on the model to uncover vulnerabilities. The **Zoom Zero‑Day Exploit** article ([Zoom Flaw Let An Attacker Take Over Your Device Including Iphone And Mac](https://ltdeveloperblogs.github.io/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac)) illustrates how a single exploit can cascade into full system compromise. In an AI context, red‑team testing would probe for prompt injection, jailbreaks, or covert data exfiltration.
 
 ### 3. External Audits by “Trusted Partners”
 
-The lawsuit mentions “trusted partners” who have access to the framework. In transparent regimes, external auditors are often academic institutions, NGOs, or independent labs. The **Zoom Annotation Flaw** case ([https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) shows how a limited set of prompts can expose a system’s hidden weaknesses. If the “trusted partners” are not disclosed, the public cannot assess whether they possess the requisite expertise or independence.
+The lawsuit mentions “trusted partners” who have access to the framework. In transparent regimes, external auditors are often academic institutions, NGOs, or independent labs. The **Zoom Annotation Flaw** case ([Zoomsday Hack Uncovered Using Fewer Than 20 Ai Prompts](https://ltdeveloperblogs.github.io/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts)) shows how a limited set of prompts can expose a system’s hidden weaknesses. If the “trusted partners” are not disclosed, the public cannot assess whether they possess the requisite expertise or independence.
 
 ### 4. Post‑Deployment Monitoring
 
@@ -89,7 +89,7 @@ AI models are often integrated into downstream products—cloud services, autono
 
 ### Legal Exposure
 
-If the secret framework is later ruled unlawful, companies that relied on it could face **retroactive liability**. This mirrors the fallout seen in other regulatory domains, such as the **Prop 65 Crash Course** ([https://ltdeveloperblogs.github.io/posts/a-prop-65-crash-course-what-you-need-to-know-2026](https://ltdeveloperblogs.github.io/posts/a-prop-65-crash-course-what-you-need-to-know-2026)), where businesses had to scramble to comply with newly enforced disclosure rules.
+If the secret framework is later ruled unlawful, companies that relied on it could face **retroactive liability**. This mirrors the fallout seen in other regulatory domains, such as the **Prop 65 Crash Course** ([A Prop 65 Crash Course What You Need To Know 2026](https://ltdeveloperblogs.github.io/posts/a-prop-65-crash-course-what-you-need-to-know-2026)), where businesses had to scramble to comply with newly enforced disclosure rules.
 
 ## Legal and Policy Implications
 

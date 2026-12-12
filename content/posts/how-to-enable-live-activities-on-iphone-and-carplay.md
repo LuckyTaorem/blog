@@ -103,7 +103,7 @@ The convergence of Dynamic Island, lock‑screen UI, and CarPlay creates a unifi
 
 ### Related Reading
 
-- For a deeper look at iPhone hardware capabilities that complement Live Activities, see our article on USB‑C: [https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-can-do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
+- For a deeper look at iPhone hardware capabilities that complement Live Activities, see our article on USB‑C: [Your Phones Usb C Port Does A Lot More Than Just Charge Heres What Else It Can Do](https://ltdeveloperblogs.github.io/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do)  
 - Security considerations for i
 
 - **Security considerations for iOS developers** – Because Live Activities can expose real‑time data (e.g., location, payment status, or health metrics), Apple enforces strict privacy rules. The activity payload is encrypted in transit via APNs, and the system only renders content that the app explicitly declares in its `ActivityAttributes`. Sensitive fields should be marked as `private` in the attribute definition so they never appear on the lock screen or CarPlay unless the user has unlocked the device. Additionally, any activity that includes personally identifiable information (PII) must respect the App Tracking Transparency (ATT) framework; otherwise, the activity will be suppressed.

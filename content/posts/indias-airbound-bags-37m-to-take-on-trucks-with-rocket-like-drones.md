@@ -65,21 +65,21 @@ Achieving the target of 10,000
 
 Achieving the target of 10,000 flights per day will hinge on three interlocking pillars: **manufacturing throughput**, **air‑space integration**, and **service‑network logistics**.
 
-### Manufacturing at Scale  
+### Manufacturing at Scale
 
 Airbound’s 43,000‑square‑foot Bengaluru facility is already operating at a **capacity of roughly 150 airframes per month**. To meet the Andhra Pradesh ambition, the company plans to **double its production lines by Q3 2027**, leveraging a modular assembly approach that reduces build time per unit from 48 hours to under 24 hours. The infusion of Series A capital will fund additional **robotic pick‑and‑place stations**, a **dedicated battery‑testing lab**, and a **materials‑science partnership with the Indian Institute of Science** to explore next‑generation carbon‑fiber composites that could shave another 5‑10 % off airframe weight.
 
-### Air‑Space Integration  
+### Air‑Space Integration
 
 India’s Directorate General of Civil Aviation (DGCA) released a **“U‑Space” framework** in early 2026, outlining requirements for low‑altitude unmanned traffic management (UTM). Airbound has been an early participant in the **DGCA‑U‑Space sandbox**, testing its autonomous navigation stack against real‑time traffic deconfliction algorithms. By **Q1 2028**, the company expects to have **certified “Level 4” autonomy** for its next‑gen model, meaning the drone can operate without human‑in‑the‑loop oversight in designated corridors, provided it remains within the 400‑ft altitude envelope mandated for urban deliveries.
 
-### Service‑Network Logistics  
+### Service‑Network Logistics
 
 A critical, often under‑appreciated component is the **ground‑side infrastructure**. Airbound is rolling out **“micro‑hubs”**—compact, solar‑powered stations that house charging pads, spare parts, and a small inventory of high‑turnover parcels. Each hub can service **up to 30 drones per hour**, and the company plans to deploy **200 hubs across Andhra Pradesh** by the end of 2027. The hubs are linked via a **cloud‑native logistics platform** that optimizes routing based on real‑time weather, battery health, and demand spikes, ensuring that the fleet operates at an **average load factor of 85 %**.
 
 ---
 
-## Potential Roadblocks  
+## Potential Roadblocks
 
 | Challenge | Mitigation Strategy |
 |-----------|---------------------|
@@ -90,7 +90,7 @@ A critical, often under‑appreciated component is the **ground‑side infrastru
 
 ---
 
-## Competitive Landscape  
+## Competitive Landscape
 
 While Airbound’s tail‑sitter architecture sets it apart, the Indian drone ecosystem is heating up:
 
@@ -102,7 +102,7 @@ Airbound’s advantage lies in its **payload‑to‑weight ratio** and **energy�
 
 ---
 
-## Outlook: 2027‑2030  
+## Outlook: 2027‑2030
 
 - **2027** – Full commercial rollout of the next‑gen 11‑lb payload drone in Andhra Pradesh; launch of the first 50 micro‑hubs.  
 - **2028** – Expansion into **Maharashtra** and **Karnataka**, targeting 5,000 daily flights across three states.  
@@ -113,7 +113,7 @@ If these milestones hold, Airbound could indeed “be a giant in a few decades,�
 
 ---
 
-## Frequently Asked Questions  
+## Frequently Asked Questions
 
 **Q: How does Airbound’s cost per kilogram compare to traditional trucking today?**  
 A: In pilot routes, the company reports a **₹14–₹16 per kg‑km** cost, which is within 5 % of the average road freight rate of ₹15 per kg‑km. As battery efficiency improves and fleet utilization rises, Airbound expects to undercut trucking by **10–15 %** on short‑haul (<50 km) routes.
@@ -132,7 +132,7 @@ A: Propeller design and motor tuning keep noise levels below **55 dB(A)** at a
 
 ---
 
-## Conclusion  
+## Conclusion
 
 Airbound’s blend of **innovative tail‑sitter engineering**, **strategic capital backing**, and **government partnerships** positions it at the forefront of a logistics revolution in India. By tackling the twin challenges of **cost parity** and **operational scalability**, the startup is not merely adding another drone to the sky but is laying the groundwork for a **new freight paradigm** where parcels glide over traffic snarls, medical samples reach labs in minutes, and the carbon footprint of last‑mile delivery shrinks dramatically.
 

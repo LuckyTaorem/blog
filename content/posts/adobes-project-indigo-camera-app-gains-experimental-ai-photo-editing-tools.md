@@ -96,7 +96,7 @@ The move signals a broader trend: **AI as a core camera feature**, not an aftert
 
 ### Ethical and Legal Considerations
 
-AI‑generated content raises questions about authenticity and copyright. Adobe’s approach of **transparent labeling** (a subtle “AI‑edited” badge appears on exported images) helps mitigate misuse, aligning with industry discussions highlighted in the recent **Anthropic’s Fable 5: The AI Safety Crisis** article ([https://ltdeveloperblogs.github.io/posts/who-decides-when-ai-is-too-dangerous](https://ltdeveloperblogs.github.io/posts/who-decides-when-ai-is-too-dangerous)).
+AI‑generated content raises questions about authenticity and copyright. Adobe’s approach of **transparent labeling** (a subtle “AI‑edited” badge appears on exported images) helps mitigate misuse, aligning with industry discussions highlighted in the recent **Anthropic’s Fable 5: The AI Safety Crisis** article ([Who Decides When Ai Is Too Dangerous](https://ltdeveloperblogs.github.io/posts/who-decides-when-ai-is-too-dangerous)).
 
 ## Future Outlook
 
@@ -115,7 +115,7 @@ While Adobe has not disclosed a timeline, the experimental label suggests upcomi
 
 ### Potential Partnerships
 
-Adobe could partner with smartphone OEMs to pre‑install Project Indigo, similar to how **Meta Glasses** are being positioned as a platform for AR content ([https://ltdeveloperblogs.github.io/posts/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage](https://ltdeveloperblogs.github.io/posts/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage)). Such collaborations would accelerate market penetration.
+Adobe could partner with smartphone OEMs to pre‑install Project Indigo, similar to how **Meta Glasses** are being positioned as a platform for AR content ([Meta Glasses Review A Bit Less Polish A Lot More Baggage](https://ltdeveloperblogs.github.io/posts/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage)). Such collaborations would accelerate market penetration.
 
 ## Frequently Asked Questions
 

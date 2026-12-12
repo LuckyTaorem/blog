@@ -39,7 +39,7 @@ Google offers a “content exclusion” toggle that lets publishers opt‑out sp
 
 The concept of repackaging existing web content for AI consumption is not unique to Google. Similar mechanisms appear in Microsoft’s Copilot and Amazon’s Bedrock services, where third‑party developers can query indexed data to generate answers. However, Google’s direct integration into the search UI gives it a scale and visibility that few competitors can match.
 
-For a deeper look at how AI can dominate a niche, see the recent coverage of AI beating a world champion in Stratego: [https://ltdeveloperblogs.github.io/posts/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now](https://ltdeveloperblogs.github.io/posts/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now).
+For a deeper look at how AI can dominate a niche, see the recent coverage of AI beating a world champion in Stratego: [With Most Information Hidden The Game Stratego Had Stumped Aiuntil Now](https://ltdeveloperblogs.github.io/posts/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now).
 
 ## Legal Arguments: From Expectation to Agreement
 
@@ -77,7 +77,7 @@ Publishers can consider:
 - **Subscription Models** – Shifting revenue away from ad‑based traffic to direct user subscriptions, reducing reliance on search‑driven clicks.
 - **Negotiated Licensing** – Engaging directly with AI platform providers to secure revenue‑sharing arrangements for content used in training or summarization.
 
-For a concrete example of how publishers are adapting to new content‑distribution models, see the Cross Point Reader’s approach to DRM‑protected eBooks: [https://ltdeveloperblogs.github.io/posts/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby](https://ltdeveloperblogs.github.io/posts/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby).
+For a concrete example of how publishers are adapting to new content‑distribution models, see the Cross Point Reader’s approach to DRM‑protected eBooks: [Xteinks Tiny E Readers Are Getting Access To Free Books Through Libby](https://ltdeveloperblogs.github.io/posts/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby).
 
 ## Industry Impact and Future Outlook
 
@@ -95,7 +95,7 @@ Competitors may double down on transparency. For instance, Microsoft’s Copilot
 
 ### Broader Tech Ecosystem
 
-The case also influences how other platforms approach AI‑driven content summarization. Gaming emulation projects like Sharp Emu, which repurpose existing software for new hardware contexts, face analogous questions about licensing and revenue sharing. While not a direct legal parallel, the underlying tension between reuse and creator compensation is shared: [https://ltdeveloperblogs.github.io/posts/ps5-emulation-is-suddenly-making-big-strides-on-pc](https://ltdeveloperblogs.github.io/posts/ps5-emulation-is-suddenly-making-big-strides-on-pc).
+The case also influences how other platforms approach AI‑driven content summarization. Gaming emulation projects like Sharp Emu, which repurpose existing software for new hardware contexts, face analogous questions about licensing and revenue sharing. While not a direct legal parallel, the underlying tension between reuse and creator compensation is shared: [Ps5 Emulation Is Suddenly Making Big Strides On Pc](https://ltdeveloperblogs.github.io/posts/ps5-emulation-is-suddenly-making-big-strides-on-pc).
 
 ## Frequently Asked Questions
 
