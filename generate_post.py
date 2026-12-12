@@ -338,6 +338,22 @@ def call_cloudflare_ai(messages, model="@cf/openai/gpt-oss-120b", temperature=0.
     print(f"     -> Provider error (Cloudflare {model}): {res.text[:200]}")
     return None
 
+def call_bazaarlink_ai(messages, model="deepseek/deepseek-flash-free", temperature=0.3, max_tokens=3500, timeout=120):
+    bl_key = os.environ.get("BAZAARLINK_API_KEY")
+    if not bl_key:
+        return None
+    res = requests.post(
+        "https://api.bazaarlink.ai/v1/chat/completions",
+        headers={"Authorization": f"Bearer {bl_key}", "Content-Type": "application/json"},
+        json={"model": model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens},
+        timeout=timeout,
+    )
+    if res.status_code == 200:
+        content = res.json().get("choices", [{}])[0].get("message", {}).get("content")
+        return content.strip() if content and content.strip() else None
+    print(f"     -> Provider error (BazaarLink {model}): {res.text[:200]}")
+    return None
+
 def extract_key_facts_with_ai(raw_text, title):
     """Uses AI to extract critical facts from raw scraped text before saving to queue."""
     if not raw_text or len(raw_text) < 300:
@@ -369,6 +385,7 @@ def extract_key_facts_with_ai(raw_text, title):
     model_settings = [
         {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b"},
         {"provider": "groq", "model": "openai/gpt-oss-20b"},
+        {"provider": "bazaarlink", "model": "deepseek/deepseek-flash-free"},
         {"provider": "github", "model": "gpt-4o-mini"},
         {"provider": "gemini", "model": "gemini-2.5-flash"},
         {"provider": "mistral", "model": "mistral-large-latest"},
@@ -401,6 +418,12 @@ def extract_key_facts_with_ai(raw_text, title):
                 content = response.choices[0].message.content or ""
                 if content.strip():
                     return content.strip()
+
+            # 1.5 BAZAARLINK
+            elif provider == "bazaarlink":
+                content = call_bazaarlink_ai([{"role": "user", "content": prompt}], model=model_name, temperature=0.1, max_tokens=2500, timeout=45)
+                if content:
+                    return content
 
             # 2. GITHUB MODELS API
             elif provider == "github":
@@ -1394,6 +1417,7 @@ YOUR TASK:
     continuation_models = [
             {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b"},
             {"provider": "groq", "model": "openai/gpt-oss-120b"},
+            {"provider": "bazaarlink", "model": "deepseek/deepseek-flash-free"},
             {"provider": "gemini", "model": "gemini-2.5-flash"},
             {"provider": "github", "model": "gpt-4o-mini"},
             {"provider": "openrouter", "model": "google/gemma-4-31b-it"},
@@ -1427,6 +1451,12 @@ YOUR TASK:
                 content = response.choices[0].message.content or ""
                 if content and len(content.strip()) > 50:
                     return partial_text + "\n\n" + content.strip()
+
+            # 1.5 BAZAARLINK
+            elif provider == "bazaarlink":
+                content = call_bazaarlink_ai([{"role": "user", "content": continuation_prompt}], model=model_name, temperature=0.3, max_tokens=2500, timeout=60)
+                if content and len(content) > 50:
+                    return partial_text + "\n\n" + content
 
             # 2. GEMINI
             elif provider == "gemini":
@@ -1539,6 +1569,7 @@ def ai_quick_fix(prompt, max_tokens=600):
         {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b"},
         {"provider": "groq", "model": "openai/gpt-oss-20b"},
         {"provider": "groq", "model": "openai/gpt-oss-120b"},
+        {"provider": "bazaarlink", "model": "deepseek/deepseek-flash-free"},
         {"provider": "gemini", "model": "gemini-2.5-flash"},
         {"provider": "github", "model": "gpt-4o-mini"}
     ]
@@ -1560,6 +1591,9 @@ def ai_quick_fix(prompt, max_tokens=600):
                 )
                 out = res.choices[0].message.content or ""
                 if out.strip(): return out.strip()
+            elif provider == "bazaarlink":
+                out = call_bazaarlink_ai([{"role": "user", "content": prompt}], model=model_name, temperature=0.1, max_tokens=max_tokens, timeout=30)
+                if out: return out
             elif provider == "gemini":
                 key = os.environ.get("GEMINI_API_KEY")
                 if not key: continue
@@ -1728,6 +1762,7 @@ When you have completely finished writing the conclusion of the article, you MUS
         model_settings = [
             {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b", "word_count": "800 and 1200"},
             {"provider": "groq", "model": "openai/gpt-oss-120b", "word_count": "800 and 1200"},
+            {"provider": "bazaarlink", "model": "deepseek/deepseek-flash-free", "word_count": "800 and 1200"},
             {"provider": "github", "model": "gpt-4o-mini", "word_count": "800 and 1200"},
             {"provider": "groq", "model": "openai/gpt-oss-20b", "word_count": "800 and 1200"},
             {"provider": "mistral", "model": "mistral-large-latest", "word_count": "800 and 1200"},
@@ -1784,6 +1819,19 @@ When you have completely finished writing the conclusion of the article, you MUS
                     raw_text = response.choices[0].message.content or ""
                     if raw_text.strip():
                         article_content = raw_text.strip()
+
+                # 1.5 BAZAARLINK
+                elif provider == "bazaarlink":
+                    article_content = call_bazaarlink_ai(
+                        [
+                            {"role": "system", "content": system_instruction},
+                            {"role": "user", "content": diet_prompt},
+                        ],
+                        model=model_name,
+                        temperature=0.3,
+                        max_tokens=3500,
+                        timeout=240,
+                    )
 
                 # 2. GITHUB MODELS API
                 elif provider == "github":

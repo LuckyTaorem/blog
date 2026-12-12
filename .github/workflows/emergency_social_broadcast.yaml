@@ -59,6 +59,7 @@ jobs:
           WP_COM_SITE_DOMAIN: ${{ secrets.WP_COM_SITE_DOMAIN }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          BAZAARLINK_API_KEY: ${{ secrets.BAZAARLINK_API_KEY }}
           BING_API_KEY: ${{ secrets.BING_API_KEY }}
           INDEXNOW_API_KEY: ${{ secrets.INDEXNOW_API_KEY }}
         # 🚨 Notice the command here is specifically --force-recent
