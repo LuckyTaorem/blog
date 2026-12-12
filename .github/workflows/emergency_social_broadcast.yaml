@@ -57,6 +57,8 @@ jobs:
           WP_COM_USERNAME: ${{ secrets.WP_COM_USERNAME }}
           WP_COM_PASSWORD: ${{ secrets.WP_COM_PASSWORD }}
           WP_COM_SITE_DOMAIN: ${{ secrets.WP_COM_SITE_DOMAIN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           BING_API_KEY: ${{ secrets.BING_API_KEY }}
           INDEXNOW_API_KEY: ${{ secrets.INDEXNOW_API_KEY }}
         # 🚨 Notice the command here is specifically --force-recent

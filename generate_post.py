@@ -321,6 +321,23 @@ def convert_markdown_tables_to_lists(text):
             
     return '\n'.join(output).strip()
 
+def call_cloudflare_ai(messages, model="@cf/openai/gpt-oss-120b", temperature=0.3, max_tokens=3500, timeout=120):
+    cf_account = os.environ.get("CF_ACCOUNT_ID")
+    cf_token = os.environ.get("CF_API_TOKEN")
+    if not cf_account or not cf_token:
+        return None
+    res = requests.post(
+        f"https://api.cloudflare.com/client/v4/accounts/{cf_account}/ai/v1/chat/completions",
+        headers={"Authorization": f"Bearer {cf_token}", "Content-Type": "application/json"},
+        json={"model": model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens},
+        timeout=timeout,
+    )
+    if res.status_code == 200:
+        content = res.json().get("choices", [{}])[0].get("message", {}).get("content")
+        return content.strip() if content and content.strip() else None
+    print(f"     -> Provider error (Cloudflare {model}): {res.text[:200]}")
+    return None
+
 def extract_key_facts_with_ai(raw_text, title):
     """Uses AI to extract critical facts from raw scraped text before saving to queue."""
     if not raw_text or len(raw_text) < 300:
@@ -350,6 +367,7 @@ def extract_key_facts_with_ai(raw_text, title):
     """
     
     model_settings = [
+        {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b"},
         {"provider": "groq", "model": "openai/gpt-oss-20b"},
         {"provider": "github", "model": "gpt-4o-mini"},
         {"provider": "gemini", "model": "gemini-2.5-flash"},
@@ -363,8 +381,14 @@ def extract_key_facts_with_ai(raw_text, title):
         model_name = setting["model"]
 
         try:
+            # 0. CLOUDFLARE WORKERS AI
+            if provider == "cloudflare":
+                content = call_cloudflare_ai([{"role": "user", "content": prompt}], model=model_name, temperature=0.1, max_tokens=2500, timeout=45)
+                if content:
+                    return content
+
             # 1. GROQ
-            if provider == "groq":
+            elif provider == "groq":
                 api_key = os.environ.get("GROQ_API_KEY")
                 if not api_key:
                     continue
@@ -1368,6 +1392,7 @@ YOUR TASK:
 
     # Lightweight/Fast fallback models ideal for completions
     continuation_models = [
+            {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b"},
             {"provider": "groq", "model": "openai/gpt-oss-120b"},
             {"provider": "gemini", "model": "gemini-2.5-flash"},
             {"provider": "github", "model": "gpt-4o-mini"},
@@ -1382,8 +1407,14 @@ YOUR TASK:
         model_name = setting['model']
         
         try:
+            # 0. CLOUDFLARE WORKERS AI
+            if provider == "cloudflare":
+                content = call_cloudflare_ai([{"role": "user", "content": continuation_prompt}], model=model_name, temperature=0.3, max_tokens=2500, timeout=60)
+                if content and len(content) > 50:
+                    return partial_text + "\n\n" + content
+
             # 1. GROQ
-            if provider == "groq":
+            elif provider == "groq":
                 key = os.environ.get("GROQ_API_KEY")
                 if not key: continue
                 temp_client = Groq(api_key=key)
@@ -1505,6 +1536,7 @@ YOUR TASK:
 def ai_quick_fix(prompt, max_tokens=600):
     """Uses active Groq models (and fallback APIs) to auto-repair broken frontmatter, headings, or links."""
     fix_models = [
+        {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b"},
         {"provider": "groq", "model": "openai/gpt-oss-20b"},
         {"provider": "groq", "model": "openai/gpt-oss-120b"},
         {"provider": "gemini", "model": "gemini-2.5-flash"},
@@ -1514,7 +1546,10 @@ def ai_quick_fix(prompt, max_tokens=600):
         provider = setting["provider"]
         model_name = setting["model"]
         try:
-            if provider == "groq":
+            if provider == "cloudflare":
+                out = call_cloudflare_ai([{"role": "user", "content": prompt}], model=model_name, temperature=0.1, max_tokens=max_tokens, timeout=30)
+                if out: return out
+            elif provider == "groq":
                 key = os.environ.get("GROQ_API_KEY")
                 if not key or key == "local_dummy_key": continue
                 res = client.chat.completions.create(
@@ -1691,6 +1726,7 @@ When you have completely finished writing the conclusion of the article, you MUS
         # --- ROBUST MULTI-PROVIDER WATERFALL CONFIGURATION ---
         # Ordered strategically by performance, output capacity, and free tier stability
         model_settings = [
+            {"provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b", "word_count": "800 and 1200"},
             {"provider": "groq", "model": "openai/gpt-oss-120b", "word_count": "800 and 1200"},
             {"provider": "github", "model": "gpt-4o-mini", "word_count": "800 and 1200"},
             {"provider": "groq", "model": "openai/gpt-oss-20b", "word_count": "800 and 1200"},
@@ -1719,8 +1755,21 @@ When you have completely finished writing the conclusion of the article, you MUS
             print(f"  -> Attempting generation with {provider.upper()} ({model_name})...")
 
             try:
+                # 0. CLOUDFLARE WORKERS AI
+                if provider == "cloudflare":
+                    article_content = call_cloudflare_ai(
+                        [
+                            {"role": "system", "content": system_instruction},
+                            {"role": "user", "content": diet_prompt},
+                        ],
+                        model=model_name,
+                        temperature=0.3,
+                        max_tokens=3500,
+                        timeout=240,
+                    )
+
                 # 1. GROQ
-                if provider == "groq":
+                elif provider == "groq":
                     response = client.chat.completions.create(
                         messages=[
                             {"role": "system", "content": system_instruction},
