@@ -2,8 +2,8 @@
 title: "Apple MacBook Pro Overhaul Coming"
 date: 2026-07-20T12:04:43.715424+05:30
 draft: false
-images: ["images/apples-macbook-pro-overhaul-is-coming-soon-with-a-big-twist.jpg"]
-thumbnail: "images/apples-macbook-pro-overhaul-is-coming-soon-with-a-big-twist.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-macbook-pro-overhaul-is-coming-soon-with-a-big-twist.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-macbook-pro-overhaul-is-coming-soon-with-a-big-twist.webp"
 description: "Apple's MacBook Pro overhaul is coming soon with a big twist, learn more about the upcoming changes"
 categories: ["Hardware"]
 tags: ["Apple", "MacBook Pro", "Tech News"]

@@ -2,8 +2,8 @@
 title: "Top 13 Travel Gifts 2024: Suitcase Set & Kindle Review"
 date: 2026-10-14T02:17:56.257359+05:30
 draft: false
-images: ["images/13-best-gifts-for-every-traveler-should-have-2026.jpg"]
-thumbnail: "images/13-best-gifts-for-every-traveler-should-have-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/13-best-gifts-for-every-traveler-should-have-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/13-best-gifts-for-every-traveler-should-have-2026.webp"
 description: "Explore the travel gift guide, spotlighting the Quince expandable luggage set and Kindle Paperwhite, with specs, user insights, and buying advice."
 categories: ["Hardware"]
 tags: ["travel gear", "luggage", "e-reader"]

@@ -2,8 +2,8 @@
 title: "Superintelligence Debate: Should AI Firms Be Halted?"
 date: 2026-09-10T13:53:36.011555+05:30
 draft: false
-images: ["images/superintelligence-is-coming-should-we-let-it.jpg"]
-thumbnail: "images/superintelligence-is-coming-should-we-let-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/superintelligence-is-coming-should-we-let-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/superintelligence-is-coming-should-we-let-it.webp"
 description: "TechCrunch’s Equity podcast ignites a debate on stopping superintelligent AI, as experts examine alignment gaps, industry risks, and the path forward."
 categories: ["Artificial Intelligence"]
 tags: ["superintelligence", "AI alignment", "TechCrunch Equity"]

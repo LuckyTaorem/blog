@@ -2,8 +2,8 @@
 title: "ChromeOS vs macOS Enterprise: Insights from 300 Devices"
 date: 2026-08-14T21:55:24.127209+05:30
 draft: false
-images: ["images/apple-work-podcast-300-devices-later-thoughts-on-chromeos-vs-macos.jpg"]
-thumbnail: "images/apple-work-podcast-300-devices-later-thoughts-on-chromeos-vs-macos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-300-devices-later-thoughts-on-chromeos-vs-macos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-300-devices-later-thoughts-on-chromeos-vs-macos.webp"
 description: "A dive into the Apple @ Work podcast where a host compares ChromeOS and macOS deployments across 300 devices, highlighting Mosyle’s unified platform."
 categories: ["Software"]
 tags: ["ChromeOS", "macOS", "Enterprise Deployment"]

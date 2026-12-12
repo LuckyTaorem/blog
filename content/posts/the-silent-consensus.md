@@ -2,8 +2,8 @@
 title: "Advanced AI's Societal Impact and Keeping Human Control"
 date: 2026-12-02T18:44:33.584599+05:30
 draft: false
-images: ["images/the-silent-consensus.jpg"]
-thumbnail: "images/the-silent-consensus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-silent-consensus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-silent-consensus.webp"
 description: "Dean Ball of OpenAI explores how increasingly capable AI will transform institutions, the risks involved, and strategies to ensure human oversight."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "Strategic Futures", "AI Governance"]

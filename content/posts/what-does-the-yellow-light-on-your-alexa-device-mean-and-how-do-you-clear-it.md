@@ -2,8 +2,8 @@
 title: "What the Yellow Alexa Light Means & How to Clear It"
 date: 2026-10-20T14:20:09.783196+05:30
 draft: false
-images: ["images/what-does-the-yellow-light-on-your-alexa-device-mean-and-how-do-you-clear-it.jpg"]
-thumbnail: "images/what-does-the-yellow-light-on-your-alexa-device-mean-and-how-do-you-clear-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-does-the-yellow-light-on-your-alexa-device-mean-and-how-do-you-clear-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-does-the-yellow-light-on-your-alexa-device-mean-and-how-do-you-clear-it.webp"
 description: "Learn why Alexa’s yellow ring signals a pending notification, how to manage and clear alerts, and what each Echo light color really means for you."
 categories: ["Hardware"]
 tags: ["Alexa", "Echo", "Notifications"]

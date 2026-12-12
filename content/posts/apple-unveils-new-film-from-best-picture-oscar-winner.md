@@ -2,8 +2,8 @@
 title: "Apple Streams Oscar‑Winning Film on Apple TV Platform"
 date: 2026-07-23T22:29:43.999207+05:30
 draft: false
-images: ["images/apple-unveils-new-film-from-best-picture-oscar-winner.jpg"]
-thumbnail: "images/apple-unveils-new-film-from-best-picture-oscar-winner.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-new-film-from-best-picture-oscar-winner.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-new-film-from-best-picture-oscar-winner.webp"
 description: "Apple debuts a Best Picture Oscar‑winning director’s new film on Apple TV, signaling a push into streaming and reshaping the media landscape."
 categories: ["Movie"]
 tags: ["Apple TV", "Oscar", "Streaming"]

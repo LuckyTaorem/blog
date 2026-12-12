@@ -2,8 +2,8 @@
 title: "Apple Touch‑Screen MacBook Pro Expected Oct‑Nov Launch"
 date: 2026-10-11T00:57:45.139325+05:30
 draft: false
-images: ["images/macbook-pro-with-oled-touch-screen-rumored-to-launch-in-october-or-november.jpg"]
-thumbnail: "images/macbook-pro-with-oled-touch-screen-rumored-to-launch-in-october-or-november.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-pro-with-oled-touch-screen-rumored-to-launch-in-october-or-november.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-pro-with-oled-touch-screen-rumored-to-launch-in-october-or-november.webp"
 description: "Bloomberg’s Mark Gurman says Apple will debut OLED touch‑screen 14‑ and 16‑inch MacBook Pros this fall, featuring M5 Pro/Max chips and Dynamic Island."
 categories: ["Hardware"]
 tags: ["MacBook Pro", "OLED", "Touchscreen"]

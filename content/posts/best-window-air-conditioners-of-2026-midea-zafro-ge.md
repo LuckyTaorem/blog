@@ -2,8 +2,8 @@
 title: "Best Air Conditioners of 2026: Cooling in a Warming World"
 date: 2026-07-27T12:20:07.659794+05:30
 draft: false
-images: ["images/best-window-air-conditioners-of-2026-midea-zafro-ge.jpg"]
-thumbnail: "images/best-window-air-conditioners-of-2026-midea-zafro-ge.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-window-air-conditioners-of-2026-midea-zafro-ge.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-window-air-conditioners-of-2026-midea-zafro-ge.webp"
 description: "2026’s top window and portable ACs prioritize energy efficiency, noise reduction, and smart design to combat extreme heat. See the best picks."
 categories: ["Hardware"]
 tags: ["air conditioners", "energy efficiency", "smart home", "climate tech", "product reviews"]

@@ -2,8 +2,8 @@
 title: "iPad mini (A20 Pro) Review: OLED, Speed, and Price"
 date: 2026-11-11T02:53:55.867909+05:30
 draft: false
-images: ["images/ipad-mini-a20-pro-review-apples-tiny-tablet-gets-a-big-update.jpg"]
-thumbnail: "images/ipad-mini-a20-pro-review-apples-tiny-tablet-gets-a-big-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-mini-a20-pro-review-apples-tiny-tablet-gets-a-big-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-mini-a20-pro-review-apples-tiny-tablet-gets-a-big-update.webp"
 description: "Apple's iPad mini gets a major overhaul with OLED display, A20 Pro chip, IP67 rating, and fast charging—starting at $699, a price for a powerhouse."
 categories: ["Hardware"]
 tags: ["iPad mini", "Apple", "OLED", "A20 Pro"]

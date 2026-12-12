@@ -2,8 +2,8 @@
 title: "Luddite Festival Challenges Tech"
 date: 2026-07-17T11:32:36.604650+05:30
 draft: false
-images: ["images/this-luddite-puppet-hopes-youre-not-reading-this-on-your-smartphone.jpg"]
-thumbnail: "images/this-luddite-puppet-hopes-youre-not-reading-this-on-your-smartphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-luddite-puppet-hopes-youre-not-reading-this-on-your-smartphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-luddite-puppet-hopes-youre-not-reading-this-on-your-smartphone.webp"
 description: "The Summer of Ludd festival promotes a movement against tech's negative impact on society"
 categories: ["Software"]
 tags: ["Luddite", "Tech", "Festival"]

@@ -2,8 +2,8 @@
 title: "iPadOS 27.3 Beta Brings Siri Camera Mode to iPad"
 date: 2026-11-14T03:02:20.532730+05:30
 draft: false
-images: ["images/ipados-273-expands-siri-mode-to-camera-app.jpg"]
-thumbnail: "images/ipados-273-expands-siri-mode-to-camera-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipados-273-expands-siri-mode-to-camera-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipados-273-expands-siri-mode-to-camera-app.webp"
 description: "Apple expands Siri’s Visual Intelligence to iPad via iPadOS 27.3 beta, letting users query objects from the Camera app with Apple Pencil support."
 categories: ["Software"]
 tags: ["iPadOS", "Siri", "Visual Intelligence"]

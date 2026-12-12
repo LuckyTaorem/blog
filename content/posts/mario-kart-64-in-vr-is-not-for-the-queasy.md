@@ -2,8 +2,8 @@
 title: "Mario Kart 64 Gets First‑Person VR Mod: Inside the Kart"
 date: 2026-08-10T21:54:52.887333+05:30
 draft: false
-images: ["images/mario-kart-64-in-vr-is-not-for-the-queasy.jpg"]
-thumbnail: "images/mario-kart-64-in-vr-is-not-for-the-queasy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mario-kart-64-in-vr-is-not-for-the-queasy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mario-kart-64-in-vr-is-not-for-the-queasy.webp"
 description: "A community‑built VR mod drops Mario Kart 64 into first‑person, head‑tracked view, leveraging the Spaghetti Kart PC port and free GitHub release."
 categories: ["Gaming"]
 tags: ["Mario Kart 64", "VR Mod", "First Person", "Spaghetti Kart", "Ra YRo D TV"]

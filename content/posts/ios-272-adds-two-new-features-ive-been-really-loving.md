@@ -2,8 +2,8 @@
 title: "iOS 27.2: Podcasts Queue Split & Photo Album Fixes"
 date: 2026-11-12T17:15:35.268845+05:30
 draft: false
-images: ["images/ios-272-adds-two-new-features-ive-been-really-loving.jpg"]
-thumbnail: "images/ios-272-adds-two-new-features-ive-been-really-loving.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-272-adds-two-new-features-ive-been-really-loving.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-272-adds-two-new-features-ive-been-really-loving.webp"
 description: "iOS 27.2 adds a split “Up Next” view in Podcasts and new Shared Album tools in Photos, improving queue management and photo collaboration today."
 categories: ["Software"]
 tags: ["iOS 27.2", "Apple Podcasts", "Apple Photos"]

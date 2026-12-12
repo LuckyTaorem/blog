@@ -2,8 +2,8 @@
 title: "When Content Extraction Fails: Lessons for Developers"
 date: 2026-08-11T10:21:26.490972+05:30
 draft: false
-images: ["images/heres-why-apple-is-skipping-its-m6-pro-and-m6-max-chips-to-accelerate-m7-launch.jpg"]
-thumbnail: "images/heres-why-apple-is-skipping-its-m6-pro-and-m6-max-chips-to-accelerate-m7-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-apple-is-skipping-its-m6-pro-and-m6-max-chips-to-accelerate-m7-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-apple-is-skipping-its-m6-pro-and-m6-max-chips-to-accelerate-m7-launch.webp"
 description: "Explore why content extraction pipelines miss data, the technical pitfalls, industry impact, and strategies to ensure reliable article generation."
 categories: ["Data Science"]
 tags: ["content extraction", "data pipelines", "AI summarization"]

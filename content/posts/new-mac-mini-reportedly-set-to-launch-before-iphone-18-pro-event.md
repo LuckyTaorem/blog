@@ -2,8 +2,8 @@
 title: "Apple New Mac mini Set to Launch Before iPhone 18 Pro"
 date: 2026-09-02T00:17:11.365074+05:30
 draft: false
-images: ["images/new-mac-mini-reportedly-set-to-launch-before-iphone-18-pro-event.jpg"]
-thumbnail: "images/new-mac-mini-reportedly-set-to-launch-before-iphone-18-pro-event.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-mac-mini-reportedly-set-to-launch-before-iphone-18-pro-event.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-mac-mini-reportedly-set-to-launch-before-iphone-18-pro-event.webp"
 description: "Apple is poised to unveil a refreshed Mac mini with M5 or M6 chips before the iPhone 18 Pro event, highlighting U.S. assembly and pricing shifts."
 categories: ["Hardware"]
 tags: ["Mac mini", "Apple", "M5 chip"]

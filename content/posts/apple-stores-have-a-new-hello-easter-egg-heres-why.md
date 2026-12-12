@@ -2,8 +2,8 @@
 title: "Apple's 'Hello' Easter Egg Showcases iPhone 18 Pro Zoom"
 date: 2026-09-28T00:42:18.948737+05:30
 draft: false
-images: ["images/apple-stores-have-a-new-hello-easter-egg-heres-why.jpg"]
-thumbnail: "images/apple-stores-have-a-new-hello-easter-egg-heres-why.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-have-a-new-hello-easter-egg-heres-why.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-have-a-new-hello-easter-egg-heres-why.webp"
 description: "Apple Stores unveiled a playful 'hello' Easter egg that lets shoppers test the 8× optical zoom of the newly launched iPhone 18 Pro. Here's why it matters."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone 18 Pro", "Camera Zoom"]

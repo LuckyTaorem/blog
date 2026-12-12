@@ -2,8 +2,8 @@
 title: "Apple’s Next‑Gen MacBook Ultra: OLED, Thinner, Faster"
 date: 2026-08-07T21:55:35.150639+05:30
 draft: false
-images: ["images/macbook-ultras-new-design-wont-stay-exclusive-for-long.jpg"]
-thumbnail: "images/macbook-ultras-new-design-wont-stay-exclusive-for-long.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-ultras-new-design-wont-stay-exclusive-for-long.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-ultras-new-design-wont-stay-exclusive-for-long.webp"
 description: "Apple’s rumored MacBook Ultra will ditch mini‑LED for OLED, slim down chassis, drop the notch, and introduce a Dynamic Island—what this means for"
 categories: ["Hardware"]
 tags: ["MacBook", "OLED", "Apple"]

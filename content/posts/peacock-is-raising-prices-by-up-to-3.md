@@ -2,8 +2,8 @@
 title: "Peacock Raises Subscription Prices Across All Plans"
 date: 2026-08-20T09:40:01.721658+05:30
 draft: false
-images: ["images/peacock-is-raising-prices-by-up-to-3.jpg"]
-thumbnail: "images/peacock-is-raising-prices-by-up-to-3.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/peacock-is-raising-prices-by-up-to-3.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/peacock-is-raising-prices-by-up-to-3.webp"
 description: "Peacock hikes its ad‑supported, ad‑tier, and ad‑free plans by $1‑$3 effective Aug 18, impacting new and existing users and reflecting broader streaming price pressures industry‑wide."
 categories: ["Business"]
 tags: ["Peacock", "Streaming Prices", "Subscription Hikes"]

@@ -2,8 +2,8 @@
 title: "We-Vibe Discounts Up"
 date: 2026-07-11T21:58:19.520294+05:30
 draft: false
-images: ["images/we-vibe-discount-codes-and-deals-up-to-60-off.jpg"]
-thumbnail: "images/we-vibe-discount-codes-and-deals-up-to-60-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/we-vibe-discount-codes-and-deals-up-to-60-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/we-vibe-discount-codes-and-deals-up-to-60-off.webp"
 description: "We-Vibe offers discounts up to 60% off sex toys and accessories, including a free toy with $199 purchase"
 categories: ["Hardware"]
 tags: ["We-Vibe", "Sex Toys", "Discounts"]

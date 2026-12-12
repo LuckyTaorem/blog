@@ -2,8 +2,8 @@
 title: "Apple Announces Foldable iPhone Duo & iPhone 18 Pro"
 date: 2026-09-19T00:06:49.251129+05:30
 draft: false
-images: ["images/apple-event-today-20-last-minute-iphone-duo-and-iphone-18-pro-rumors.jpg"]
-thumbnail: "images/apple-event-today-20-last-minute-iphone-duo-and-iphone-18-pro-rumors.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-today-20-last-minute-iphone-duo-and-iphone-18-pro-rumors.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-today-20-last-minute-iphone-duo-and-iphone-18-pro-rumors.webp"
 description: "Apple's 2026 event launches the foldable iPhone Duo, iPhone 18 Pro/Pro Max, Apple Watch Series 12, Ultra 4, and AirPods 5, reshaping mobile tech."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone Duo", "Foldable Phone", "iPhone 18 Pro", "Apple Watch"]

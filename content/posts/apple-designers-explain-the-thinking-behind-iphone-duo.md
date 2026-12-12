@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo: Design, Engineering, and Industry Impact"
 date: 2026-09-27T00:12:48.384611+05:30
 draft: false
-images: ["images/apple-designers-explain-the-thinking-behind-iphone-duo.jpg"]
-thumbnail: "images/apple-designers-explain-the-thinking-behind-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-designers-explain-the-thinking-behind-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-designers-explain-the-thinking-behind-iphone-duo.webp"
 description: "Apple’s design chiefs reveal the iPhone Duo’s notebook‑inspired proportions, custom hinge torque, unified UI and how it could reshape the foldable market for developers."
 categories: ["Hardware"]
 tags: ["iPhone Duo","Apple Design","Foldable Tech"]

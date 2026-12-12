@@ -2,8 +2,8 @@
 title: "OpenAI’s ChatGPT Voice Lands on Desktop: A Game Changer"
 date: 2026-07-25T21:57:48.900745+05:30
 draft: false
-images: ["images/openais-new-voice-mode-makes-it-to-the-chatgpt-desktop-app.jpg"]
-thumbnail: "images/openais-new-voice-mode-makes-it-to-the-chatgpt-desktop-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-new-voice-mode-makes-it-to-the-chatgpt-desktop-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-new-voice-mode-makes-it-to-the-chatgpt-desktop-app.webp"
 description: "OpenAI’s ChatGPT Voice now controls desktop tasks via voice, rivaling Anthropic’s Claude with real-time, multi-step AI agent coordination."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "ChatGPT", "AI Voice Assistants", "Anthropic", "AI Agents"]

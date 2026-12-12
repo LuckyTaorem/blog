@@ -2,8 +2,8 @@
 title: "MS NOW Turns Viewers Into a Fandom with Paid Membership"
 date: 2026-09-12T23:22:26.635047+05:30
 draft: false
-images: ["images/ms-now-wants-to-turn-its-viewers-into-a-fandom.jpg"]
-thumbnail: "images/ms-now-wants-to-turn-its-viewers-into-a-fandom.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ms-now-wants-to-turn-its-viewers-into-a-fandom.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ms-now-wants-to-turn-its-viewers-into-a-fandom.webp"
 description: "MS NOW launches a subscription membership that treats its audience as a fandom, offering live talent Q&A, exclusive content, and community tools."
 categories: ["Business"]
 tags: ["Media Subscription", "Influencer Model", "Digital Fandom"]

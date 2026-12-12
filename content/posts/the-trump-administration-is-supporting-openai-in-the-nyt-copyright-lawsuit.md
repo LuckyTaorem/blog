@@ -2,8 +2,8 @@
 title: "Trump Administration Backs OpenAI in NYT Copyright Fight"
 date: 2026-09-05T13:20:23.074410+05:30
 draft: false
-images: ["images/the-trump-administration-is-supporting-openai-in-the-nyt-copyright-lawsuit.jpg"]
-thumbnail: "images/the-trump-administration-is-supporting-openai-in-the-nyt-copyright-lawsuit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-trump-administration-is-supporting-openai-in-the-nyt-copyright-lawsuit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-trump-administration-is-supporting-openai-in-the-nyt-copyright-lawsuit.webp"
 description: "Washington steps into the NYT vs. OpenAI lawsuit, filing a statement that AI training on copyrighted articles is fair use, raising industry stakes."
 categories: ["Legal/Compliance"]
 tags: ["OpenAI", "NYT lawsuit", "fair use"]

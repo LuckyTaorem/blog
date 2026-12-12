@@ -2,8 +2,8 @@
 title: "Apple Unveils 45 Finalists for 2026 App Store Awards"
 date: 2026-11-30T03:47:44.241144+05:30
 draft: false
-images: ["images/apple-announces-2026-app-store-award-finalists.jpg"]
-thumbnail: "images/apple-announces-2026-app-store-award-finalists.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-2026-app-store-award-finalists.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-2026-app-store-award-finalists.webp"
 description: "Apple reveals 45 nominees across iPhone, iPad, Mac, Vision Pro, Watch, TV, Arcade and Cultural Impact, previewing the 2026 App Store official Awards."
 categories: ["Software"]
 tags: ["App Store Awards", "iOS Apps", "Apple Vision Pro"]

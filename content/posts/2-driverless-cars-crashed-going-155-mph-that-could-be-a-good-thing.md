@@ -2,8 +2,8 @@
 title: "Driverless Cars Crash at 155 mph in Imola – Impact"
 date: 2026-10-05T16:17:19.388852+05:30
 draft: false
-images: ["images/2-driverless-cars-crashed-going-155-mph-that-could-be-a-good-thing.jpg"]
-thumbnail: "images/2-driverless-cars-crashed-going-155-mph-that-could-be-a-good-thing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/2-driverless-cars-crashed-going-155-mph-that-could-be-a-good-thing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/2-driverless-cars-crashed-going-155-mph-that-could-be-a-good-thing.webp"
 description: "At Imola’s Rivazza curve, a driverless Poli Move car hit a slowing Unimore vehicle at 155 mph, exposing perception delays and shaping racing’s future."
 categories: ["Robotics"]
 tags: ["autonomous vehicles", "racing", "AI safety"]

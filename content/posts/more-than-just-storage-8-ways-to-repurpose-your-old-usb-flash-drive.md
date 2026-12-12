@@ -2,8 +2,8 @@
 title: "8 Creative Ways to Breathe New Life Into Old USB Drives"
 date: 2026-10-22T01:00:26.633989+05:30
 draft: false
-images: ["images/more-than-just-storage-8-ways-to-repurpose-your-old-usb-flash-drive.jpg"]
-thumbnail: "images/more-than-just-storage-8-ways-to-repurpose-your-old-usb-flash-drive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/more-than-just-storage-8-ways-to-repurpose-your-old-usb-flash-drive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/more-than-just-storage-8-ways-to-repurpose-your-old-usb-flash-drive.webp"
 description: "Turn forgotten flash drives and external disks into NAS, portable antivirus, secure login keys, and more with step‑by‑step guides."
 categories: ["Hardware"]
 tags: ["USB repurposing", "Portable apps", "DIY tech"]

@@ -2,8 +2,8 @@
 title: "Critical PHP Flaws Put Global Web at Risk in 2026"
 date: 2026-10-24T13:54:40.227329+05:30
 draft: false
-images: ["images/this-is-not-a-drill-critical-php-vulnerabilities-are-setting-the-internet-on-fire.jpg"]
-thumbnail: "images/this-is-not-a-drill-critical-php-vulnerabilities-are-setting-the-internet-on-fire.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-is-not-a-drill-critical-php-vulnerabilities-are-setting-the-internet-on-fire.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-is-not-a-drill-critical-php-vulnerabilities-are-setting-the-internet-on-fire.webp"
 description: "The PHP Foundation released emergency patches for two critical CVEs affecting all PHP versions back to 5, prompting alerts and urgent remediation."
 categories: ["Security"]
 tags: ["PHP", "CVE-2026-109618", "Web Security"]

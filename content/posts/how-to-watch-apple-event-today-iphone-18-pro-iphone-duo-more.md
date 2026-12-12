@@ -2,8 +2,8 @@
 title: "Live Stream Apple’s iPhone 18 Pro Event: Guide"
 date: 2026-09-15T14:26:08.524596+05:30
 draft: false
-images: ["images/how-to-watch-apple-event-today-iphone-18-pro-iphone-duo-more.jpg"]
-thumbnail: "images/how-to-watch-apple-event-today-iphone-18-pro-iphone-duo-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-apple-event-today-iphone-18-pro-iphone-duo-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-apple-event-today-iphone-18-pro-iphone-duo-more.webp"
 description: "Step‑by‑step guide to stream Apple’s iPhone 18 Pro event, including iPhone Duo, with tips for smooth viewing and industry context."
 categories: ["Hardware"]
 tags: ["Apple Event", "iPhone 18 Pro", "Live Streaming"]

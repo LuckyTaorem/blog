@@ -2,8 +2,8 @@
 title: "Reuse Old Security Cameras: Low‑Cost Crime Deterrent"
 date: 2026-12-11T00:18:13.910051+05:30
 draft: false
-images: ["images/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead.jpg"]
-thumbnail: "images/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead.webp"
 description: "Learn how repurposing old Nest, Ring or Eufy cameras can deter burglars, the criminology behind situational prevention, and why live systems still win."
 categories: ["Security"]
 tags: ["security cameras", "crime prevention", "home safety"]

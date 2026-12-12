@@ -2,8 +2,8 @@
 title: "Uber Board Sued Over Alleged Oversight Failures"
 date: 2026-06-25T03:23:35.937620+05:30
 draft: false
-images: ["images/ubers-board-sued-for-alleged-poor-oversight-that-led-to-sexual-abuse-of-its-passengers.jpg"]
-thumbnail: "images/ubers-board-sued-for-alleged-poor-oversight-that-led-to-sexual-abuse-of-its-passengers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ubers-board-sued-for-alleged-poor-oversight-that-led-to-sexual-abuse-of-its-passengers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ubers-board-sued-for-alleged-poor-oversight-that-led-to-sexual-abuse-of-its-passengers.webp"
 description: "Uber shareholders sue board for alleged poor oversight leading to passenger sexual abuse, compliance failures, and legal risks."
 categories: ["Business"]
 tags: ["Uber", "Corporate Governance", "Legal Compliance"]

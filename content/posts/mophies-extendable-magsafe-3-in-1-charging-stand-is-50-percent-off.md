@@ -2,8 +2,8 @@
 title: "Mophie Extendable MagSafe 3‑in‑1 Stand Hits 50% Off"
 date: 2026-09-23T00:33:33.017285+05:30
 draft: false
-images: ["images/mophies-extendable-magsafe-3-in-1-charging-stand-is-50-percent-off.jpg"]
-thumbnail: "images/mophies-extendable-magsafe-3-in-1-charging-stand-is-50-percent-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mophies-extendable-magsafe-3-in-1-charging-stand-is-50-percent-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mophies-extendable-magsafe-3-in-1-charging-stand-is-50-percent-off.webp"
 description: "The Mophie Extendable MagSafe 3‑in‑1 charging stand is now 50% off, offering adjustable height, 15W iPhone charging, and a solution for Apple users."
 categories: ["Hardware"]
 tags: ["Mophie", "MagSafe", "WirelessCharging"]

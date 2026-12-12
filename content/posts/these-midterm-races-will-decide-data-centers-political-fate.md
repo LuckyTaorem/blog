@@ -2,8 +2,8 @@
 title: "Midterm Elections Could Redraw the Data Center Landscape"
 date: 2026-10-14T02:20:01.776233+05:30
 draft: false
-images: ["images/these-midterm-races-will-decide-data-centers-political-fate.jpg"]
-thumbnail: "images/these-midterm-races-will-decide-data-centers-political-fate.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-midterm-races-will-decide-data-centers-political-fate.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-midterm-races-will-decide-data-centers-political-fate.webp"
 description: "How the U.S. midterm elections could reshape data‑center tax incentives, zoning rules, cloud‑infrastructure funding, affecting renewable‑energy credits."
 categories: ["Business"]
 tags: ["midterms", "data centers", "policy"]

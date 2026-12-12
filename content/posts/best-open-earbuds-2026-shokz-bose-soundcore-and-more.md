@@ -2,8 +2,8 @@
 title: "Open‑Earbuds 2026: Shokz, Bose, Soundcore & More"
 date: 2026-09-23T00:36:24.479845+05:30
 draft: false
-images: ["images/best-open-earbuds-2026-shokz-bose-soundcore-and-more.jpg"]
-thumbnail: "images/best-open-earbuds-2026-shokz-bose-soundcore-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-open-earbuds-2026-shokz-bose-soundcore-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-open-earbuds-2026-shokz-bose-soundcore-and-more.webp"
 description: "Explore the 2026 open‑earbud landscape: Shokz, Bose, Soundcore, and emerging players. Compare specs, battery life, and why clip‑on tech is booming today."
 categories: ["Hardware"]
 tags: ["open-earbuds", "audio", "tech"]

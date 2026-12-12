@@ -2,8 +2,8 @@
 title: "18 Pro Max Camera Upgrade: Exclusive Features Now?"
 date: 2026-08-23T09:40:19.402942+05:30
 draft: false
-images: ["images/two-camera-features-may-be-unique-to-the-iphone-18-pro-max-suggests-leaker.jpg"]
-thumbnail: "images/two-camera-features-may-be-unique-to-the-iphone-18-pro-max-suggests-leaker.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/two-camera-features-may-be-unique-to-the-iphone-18-pro-max-suggests-leaker.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/two-camera-features-may-be-unique-to-the-iphone-18-pro-max-suggests-leaker.webp"
 description: "Rumors suggest the iPhone 18 Pro Max may be the only model to receive two new camera features, potentially reshaping the flagship lineup. Read on."
 categories: ["Hardware"]
 tags: ["iPhone", "Camera", "Apple"]

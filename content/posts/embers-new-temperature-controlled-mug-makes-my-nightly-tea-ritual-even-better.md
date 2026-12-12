@@ -2,8 +2,8 @@
 title: "Ember Mug 3: The Smart Mug That Keeps Your Drink Hot"
 date: 2026-10-18T13:47:23.886865+05:30
 draft: false
-images: ["images/embers-new-temperature-controlled-mug-makes-my-nightly-tea-ritual-even-better.jpg"]
-thumbnail: "images/embers-new-temperature-controlled-mug-makes-my-nightly-tea-ritual-even-better.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/embers-new-temperature-controlled-mug-makes-my-nightly-tea-ritual-even-better.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/embers-new-temperature-controlled-mug-makes-my-nightly-tea-ritual-even-better.webp"
 description: "Explore Ember’s latest Mug 3, its temperature‑control tech, design upgrades, pricing, and how it reshapes the smart‑drinkware market."
 categories: ["Hardware"]
 tags: ["Ember", "Smart Mug", "Temperature Control"]

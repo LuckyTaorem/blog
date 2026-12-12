@@ -2,8 +2,8 @@
 title: "Hollywood’s Response to Existential AI Warnings"
 date: 2026-09-21T14:44:50.618294+05:30
 draft: false
-images: ["images/what-hollywood-thinks-about-existential-ai-warnings.jpg"]
-thumbnail: "images/what-hollywood-thinks-about-existential-ai-warnings.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-hollywood-thinks-about-existential-ai-warnings.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-hollywood-thinks-about-existential-ai-warnings.webp"
 description: "Major studios stay silent on AI existential threats while SAG‑AFTRA and WGAE urge focus on current AI impacts reshaping film and TV production."
 categories: ["Movie"]
 tags: ["AI", "Hollywood", "Labor Unions"]

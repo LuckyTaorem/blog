@@ -2,8 +2,8 @@
 title: "YouTube Adds Co‑View Counts for TV Watching on Smart TVs"
 date: 2026-11-27T05:31:12.244669+05:30
 draft: false
-images: ["images/youtube-will-start-boosting-public-view-counts-when-you-watch-on-a-tv.jpg"]
-thumbnail: "images/youtube-will-start-boosting-public-view-counts-when-you-watch-on-a-tv.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youtube-will-start-boosting-public-view-counts-when-you-watch-on-a-tv.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youtube-will-start-boosting-public-view-counts-when-you-watch-on-a-tv.webp"
 description: "YouTube will estimate co‑views on TV screens, boosting view counts for long‑form, Shorts and Live videos while ad revenue metrics stay unchanged."
 categories: ["Business"]
 tags: ["YouTube", "Co-views", "TV Metrics"]

@@ -2,8 +2,8 @@
 title: "Sonos iOS App Gains Live Activities on Lock Screen"
 date: 2026-08-23T21:21:59.753316+05:30
 draft: false
-images: ["images/sonos-iphone-app-finally-gains-live-activities-support.jpg"]
-thumbnail: "images/sonos-iphone-app-finally-gains-live-activities-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonos-iphone-app-finally-gains-live-activities-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonos-iphone-app-finally-gains-live-activities-support.webp"
 description: "Sonos adds Live Activities to its iPhone app, giving lock‑screen playback controls and limited Apple Watch/CarPlay support for multi‑room listening."
 categories: ["Software"]
 tags: ["Sonos", "Live Activities", "iOS"]

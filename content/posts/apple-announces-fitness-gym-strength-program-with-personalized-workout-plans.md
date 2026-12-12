@@ -2,8 +2,8 @@
 title: "Apple Fitness+ Debuts Gym Strength Beta with AI Plans"
 date: 2026-11-12T03:41:45.538606+05:30
 draft: false
-images: ["images/apple-announces-fitness-gym-strength-program-with-personalized-workout-plans.jpg"]
-thumbnail: "images/apple-announces-fitness-gym-strength-program-with-personalized-workout-plans.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-fitness-gym-strength-program-with-personalized-workout-plans.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-fitness-gym-strength-program-with-personalized-workout-plans.webp"
 description: "Apple adds a Gym Strength program to Fitness+, offering four‑week plans, AI‑driven Training Notes, and Apple Watch logging in beta for lifters."
 categories: ["Healthcare Tech"]
 tags: ["Apple Fitness+", "Gym Strength", "AI Training"]

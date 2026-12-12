@@ -2,8 +2,8 @@
 title: "Antizuck iOS App Tops Charts by Detecting Smart Glasses"
 date: 2026-08-05T22:36:20.008831+05:30
 draft: false
-images: ["images/antizuck-ios-app-that-claims-to-detect-nearby-smart-glasses-tops-app-store-chart.jpg"]
-thumbnail: "images/antizuck-ios-app-that-claims-to-detect-nearby-smart-glasses-tops-app-store-chart.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/antizuck-ios-app-that-claims-to-detect-nearby-smart-glasses-tops-app-store-chart.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/antizuck-ios-app-that-claims-to-detect-nearby-smart-glasses-tops-app-store-chart.webp"
 description: "An iOS app called Antizuck has surged to the top of the App Store, claiming to locate nearby AR/VR smart glasses and igniting privacy debates."
 categories: ["Security"]
 tags: ["iOS", "Smart Glasses", "Privacy"]

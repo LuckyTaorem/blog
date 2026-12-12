@@ -2,8 +2,8 @@
 title: "Anthropic's Claude Tag"
 date: 2026-07-04T12:05:34.569792+05:30
 draft: false
-images: ["images/anthropics-claude-tag-is-learning-your-company-one-slack-message-at-a-time.jpg"]
-thumbnail: "images/anthropics-claude-tag-is-learning-your-company-one-slack-message-at-a-time.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropics-claude-tag-is-learning-your-company-one-slack-message-at-a-time.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropics-claude-tag-is-learning-your-company-one-slack-message-at-a-time.webp"
 description: "Anthropic's Claude Tag learns your company one Slack message at a time with AI teammate"
 categories: ["Software"]
 tags: ["Anthropic", "Claude Tag", "AI Teammate", "Slack Integration"]

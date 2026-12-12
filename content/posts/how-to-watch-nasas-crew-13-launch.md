@@ -2,8 +2,8 @@
 title: "NASA SpaceX Crew‑13 Launch: Fastest ISS Docking Ever"
 date: 2026-10-09T02:17:36.795823+05:30
 draft: false
-images: ["images/how-to-watch-nasas-crew-13-launch.jpg"]
-thumbnail: "images/how-to-watch-nasas-crew-13-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-nasas-crew-13-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-nasas-crew-13-launch.webp"
 description: "SpaceX’s Crew‑13 lifts off Oct 1, delivering three NASA astronauts and two international crew members to the ISS in a 7‑hour 50‑minute journey, fastest ever."
 categories: ["Space"]
 tags: ["SpaceX", "Crew-13", "ISS"]

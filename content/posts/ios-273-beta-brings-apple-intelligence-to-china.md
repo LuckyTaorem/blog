@@ -2,8 +2,8 @@
 title: "Apple Intelligence Arrives in China with iOS 27.3"
 date: 2026-11-14T16:21:09.676003+05:30
 draft: false
-images: ["images/ios-273-beta-brings-apple-intelligence-to-china.jpg"]
-thumbnail: "images/ios-273-beta-brings-apple-intelligence-to-china.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-beta-brings-apple-intelligence-to-china.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-beta-brings-apple-intelligence-to-china.webp"
 description: "Apple Intelligence launches in China via iOS 27.3 beta, powered by Alibaba’s Qwen model. Explore new AI tools, live translation, and more."
 categories: ["Artificial Intelligence"]
 tags: ["Apple Intelligence", "Alibaba Qwen", "iOS 27.3"]

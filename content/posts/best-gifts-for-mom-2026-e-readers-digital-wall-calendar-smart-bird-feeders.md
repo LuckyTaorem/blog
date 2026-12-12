@@ -2,8 +2,8 @@
 title: "WIRED 2026 Mom Gift Guide: Tech, Wellness & Gaming"
 date: 2026-09-22T14:17:24.334423+05:30
 draft: false
-images: ["images/best-gifts-for-mom-2026-e-readers-digital-wall-calendar-smart-bird-feeders.jpg"]
-thumbnail: "images/best-gifts-for-mom-2026-e-readers-digital-wall-calendar-smart-bird-feeders.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gifts-for-mom-2026-e-readers-digital-wall-calendar-smart-bird-feeders.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gifts-for-mom-2026-e-readers-digital-wall-calendar-smart-bird-feeders.webp"
 description: "WIRED’s curated 2026 mom gift guide spotlights cutting‑edge wellness tech, stylish accessories, smart home tools and top gaming picks for every mother."
 categories: ["Hardware"]
 tags: ["gift guide", "mom tech", "2026"]

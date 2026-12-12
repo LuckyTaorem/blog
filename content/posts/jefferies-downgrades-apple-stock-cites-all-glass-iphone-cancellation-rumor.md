@@ -2,8 +2,8 @@
 title: "When News Feeds Go Silent: Handling Zero Content"
 date: 2026-08-14T21:57:43.889463+05:30
 draft: false
-images: ["images/jefferies-downgrades-apple-stock-cites-all-glass-iphone-cancellation-rumor.jpg"]
-thumbnail: "images/jefferies-downgrades-apple-stock-cites-all-glass-iphone-cancellation-rumor.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jefferies-downgrades-apple-stock-cites-all-glass-iphone-cancellation-rumor.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jefferies-downgrades-apple-stock-cites-all-glass-iphone-cancellation-rumor.webp"
 description: "Explore why empty news feeds happen, the technical reasons behind missing stories, SEO implications, and strategies to keep audiences engaged."
 categories: ["Software"]
 tags: ["Content Strategy", "SEO", "News Aggregation"]

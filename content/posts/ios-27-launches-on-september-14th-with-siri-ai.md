@@ -2,8 +2,8 @@
 title: "iOS 27 Arrives Sep 14: Siri AI Upgrade & UI Tweaks"
 date: 2026-09-12T00:13:25.908617+05:30
 draft: false
-images: ["images/ios-27-launches-on-september-14th-with-siri-ai.jpg"]
-thumbnail: "images/ios-27-launches-on-september-14th-with-siri-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-launches-on-september-14th-with-siri-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-launches-on-september-14th-with-siri-ai.webp"
 description: "Apple releases iOS 27 on September 14, debuting the Siri AI beta, a Liquid Glass opacity slider, refreshed app icons, and extra‑large widgets."
 categories: ["Software"]
 tags: ["iOS 27", "Siri AI", "Apple Update"]

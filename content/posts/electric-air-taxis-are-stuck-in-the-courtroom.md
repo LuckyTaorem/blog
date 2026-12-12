@@ -2,8 +2,8 @@
 title: "Air Taxis Stuck"
 date: 2026-06-21T19:42:40.510888+00:00
 draft: false
-images: ["images/electric-air-taxis-are-stuck-in-the-courtroom.jpg"]
-thumbnail: "images/electric-air-taxis-are-stuck-in-the-courtroom.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/electric-air-taxis-are-stuck-in-the-courtroom.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/electric-air-taxis-are-stuck-in-the-courtroom.webp"
 description: "Air taxis face lawsuits and challenges in the US market."
 categories: ["Hardware"]
 tags: ["Air Taxis", "Aviation", "Lawsuits"]

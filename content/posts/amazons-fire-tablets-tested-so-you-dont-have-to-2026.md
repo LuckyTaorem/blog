@@ -2,8 +2,8 @@
 title: "Best Tablets Tested"
 date: 2026-06-20T04:05:25.908623+00:00
 draft: false
-images: ["images/amazons-fire-tablets-tested-so-you-dont-have-to-2026.jpg"]
-thumbnail: "images/amazons-fire-tablets-tested-so-you-dont-have-to-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-fire-tablets-tested-so-you-dont-have-to-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-fire-tablets-tested-so-you-dont-have-to-2026.webp"
 description: "Discover the best tablets for every occasion, from travel to kids' entertainment"
 categories: ["Hardware"]
 tags: ["Tablets", "Mobile Devices", "Gadget Reviews"]

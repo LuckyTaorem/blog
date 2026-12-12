@@ -2,8 +2,8 @@
 title: "Asus Xbox Ally X20 Handheld Now Pre‑Orderable Solo"
 date: 2026-08-27T20:04:35.742733+05:30
 draft: false
-images: ["images/the-oled-xbox-ally-x20-officially-starts-at-1300.jpg"]
-thumbnail: "images/the-oled-xbox-ally-x20-officially-starts-at-1300.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-oled-xbox-ally-x20-officially-starts-at-1300.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-oled-xbox-ally-x20-officially-starts-at-1300.webp"
 description: "Asus now lets you pre‑order the $1,300 Xbox Ally X20 handheld alone, shipping Oct 15, ending the AR‑glasses bundle and featuring a gold‑trim chassis."
 categories: ["Gaming"]
 tags: ["Xbox Ally X20", "Asus", "handheld gaming"]

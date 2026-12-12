@@ -2,8 +2,8 @@
 title: "Apple Watch Ultra 4 vs Samsung Galaxy Ultra 2: Design"
 date: 2026-09-24T14:12:50.461469+05:30
 draft: false
-images: ["images/apple-watch-ultra-4-vs-galaxy-watch-ultra-2-comparing-their-features-durability-and-displays.jpg"]
-thumbnail: "images/apple-watch-ultra-4-vs-galaxy-watch-ultra-2-comparing-their-features-durability-and-displays.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-ultra-4-vs-galaxy-watch-ultra-2-comparing-their-features-durability-and-displays.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-ultra-4-vs-galaxy-watch-ultra-2-comparing-their-features-durability-and-displays.webp"
 description: "A dive into the Apple Watch Ultra 4 and Samsung Galaxy Watch Ultra 2, comparing design, durability, hardware, display, battery, and health features."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Samsung Galaxy", "Wearables"]

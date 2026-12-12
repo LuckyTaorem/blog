@@ -2,8 +2,8 @@
 title: "US Loses Measles Elimination Status as Outbreak Surges"
 date: 2026-11-25T05:32:38.837445+05:30
 draft: false
-images: ["images/the-shameful-measles-data-that-lost-the-us-its-elimination-status.jpg"]
-thumbnail: "images/the-shameful-measles-data-that-lost-the-us-its-elimination-status.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-shameful-measles-data-that-lost-the-us-its-elimination-status.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-shameful-measles-data-that-lost-the-us-its-elimination-status.webp"
 description: "Health officials say the US lost measles elimination status as cases top 5,400 this year, driven by a deadly Pennsylvania outbreak nationwide."
 categories: ["Healthcare Tech"]
 tags: ["Measles", "Public Health", "Epidemic"]

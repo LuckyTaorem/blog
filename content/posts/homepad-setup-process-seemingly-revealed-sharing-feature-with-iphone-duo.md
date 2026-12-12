@@ -2,8 +2,8 @@
 title: "Apple HomePad Setup Shares Feature with iPhone Duo"
 date: 2026-10-10T01:49:02.853109+05:30
 draft: false
-images: ["images/homepad-setup-process-seemingly-revealed-sharing-feature-with-iphone-duo.jpg"]
-thumbnail: "images/homepad-setup-process-seemingly-revealed-sharing-feature-with-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homepad-setup-process-seemingly-revealed-sharing-feature-with-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homepad-setup-process-seemingly-revealed-sharing-feature-with-iphone-duo.webp"
 description: "A leaker shows Apple’s upcoming HomePad will be set up via the Home app, echoing a core setup feature of the rumored iPhone Duo foldable device."
 categories: ["Hardware"]
 tags: ["Apple", "HomePad", "iPhone Duo"]

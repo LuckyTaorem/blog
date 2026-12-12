@@ -2,8 +2,8 @@
 title: "ULA: Vulcan Anomaly Caused by Fuel Supply, Not Engine"
 date: 2026-11-25T18:52:57.030206+05:30
 draft: false
-images: ["images/vulcan-failure-caused-by-inadequate-fuel-supply-to-engines-ula-says.jpg"]
-thumbnail: "images/vulcan-failure-caused-by-inadequate-fuel-supply-to-engines-ula-says.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vulcan-failure-caused-by-inadequate-fuel-supply-to-engines-ula-says.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vulcan-failure-caused-by-inadequate-fuel-supply-to-engines-ula-says.webp"
 description: "ULA confirms the Vulcan rocket’s Leo 1 launch anomaly stemmed from insufficient fuel to Blue Origin’s BE‑4 engines, not engine performance overall."
 categories: ["Space"]
 tags: ["Vulcan", "BE-4", "ULA"]

@@ -2,8 +2,8 @@
 title: "iPhone 18 & iPhone Air 2: New Release Timing Explained"
 date: 2026-11-28T17:45:37.709904+05:30
 draft: false
-images: ["images/iphone-18-iphone-air-2-get-new-release-timing-updates.jpg"]
-thumbnail: "images/iphone-18-iphone-air-2-get-new-release-timing-updates.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-iphone-air-2-get-new-release-timing-updates.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-iphone-air-2-get-new-release-timing-updates.webp"
 description: "Apple's iPhone 18 and iPhone Air 2 get fresh release‑timing updates, sparking analysis of market impact, technical expectations, and the future roadmap."
 categories: ["Hardware"]
 tags: ["iPhone 18", "iPhone Air 2", "release timing"]

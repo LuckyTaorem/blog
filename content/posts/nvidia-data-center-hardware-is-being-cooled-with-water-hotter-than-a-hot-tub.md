@@ -2,8 +2,8 @@
 title: "NVIDIA's 113°F Liquid‑Cooled Data Centers Cut Costs"
 date: 2026-07-22T22:29:52.964643+05:30
 draft: false
-images: ["images/nvidia-data-center-hardware-is-being-cooled-with-water-hotter-than-a-hot-tub.jpg"]
-thumbnail: "images/nvidia-data-center-hardware-is-being-cooled-with-water-hotter-than-a-hot-tub.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-data-center-hardware-is-being-cooled-with-water-hotter-than-a-hot-tub.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-data-center-hardware-is-being-cooled-with-water-hotter-than-a-hot-tub.webp"
 description: "NVIDIA’s Rubin generation uses a 113 °F closed‑loop liquid‑cooling system that eliminates chillers, cuts energy use by up to 4 % per degree, saves millions annually, and reduces noise and water consumption dramatically."
 categories: ["Hardware"]
 tags: ["Liquid Cooling", "Data Center", "AI Infrastructure"]

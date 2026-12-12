@@ -2,8 +2,8 @@
 title: "Star Wars Zero Company: Strategy, Discounts & Fan Dream"
 date: 2026-10-23T14:18:26.143225+05:30
 draft: false
-images: ["images/star-wars-zero-company-is-a-must-play-strategy-game-at-20-percent-off.jpg"]
-thumbnail: "images/star-wars-zero-company-is-a-must-play-strategy-game-at-20-percent-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/star-wars-zero-company-is-a-must-play-strategy-game-at-20-percent-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/star-wars-zero-company-is-a-must-play-strategy-game-at-20-percent-off.webp"
 description: "Explore the XCOM‑style Star Wars Zero Company, its Amazon physical editions, missions with consequences, character creator, and why fans should play."
 categories: ["Gaming"]
 tags: ["Star Wars", "Zero Company", "Turn-based strategy"]

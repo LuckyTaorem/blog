@@ -2,8 +2,8 @@
 title: "Apple Positions iPhone as AI’s Intelligent Personal Hub"
 date: 2026-09-10T13:51:28.739484+05:30
 draft: false
-images: ["images/apple-ceo-john-ternus-says-the-best-ai-device-is-still-the-iphone.jpg"]
-thumbnail: "images/apple-ceo-john-ternus-says-the-best-ai-device-is-still-the-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-says-the-best-ai-device-is-still-the-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-says-the-best-ai-device-is-still-the-iphone.webp"
 description: "At Apple’s Surprise and Shine event, CEO John Ternus named the iPhone the ideal AI hub, highlighting on‑device privacy and ecosystem integration."
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "iPhone", "AI Strategy"]

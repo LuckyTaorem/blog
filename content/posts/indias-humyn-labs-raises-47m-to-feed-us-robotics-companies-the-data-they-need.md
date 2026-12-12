@@ -2,8 +2,8 @@
 title: "Humyn Labs Raises $47M to Fuel US Robotics Data"
 date: 2026-11-21T03:51:12.246560+05:30
 draft: false
-images: ["images/indias-humyn-labs-raises-47m-to-feed-us-robotics-companies-the-data-they-need.jpg"]
-thumbnail: "images/indias-humyn-labs-raises-47m-to-feed-us-robotics-companies-the-data-they-need.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indias-humyn-labs-raises-47m-to-feed-us-robotics-companies-the-data-they-need.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indias-humyn-labs-raises-47m-to-feed-us-robotics-companies-the-data-they-need.webp"
 description: "Humyn Labs secures $47M Series A, led by Accel, to scale real‑world data collection across 20+ countries, feeding U.S. AI and robotics developers."
 categories: ["Robotics"]
 tags: ["Humyn Labs", "Series A", "AI data"]

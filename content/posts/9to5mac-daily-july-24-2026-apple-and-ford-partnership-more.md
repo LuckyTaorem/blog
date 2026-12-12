@@ -2,8 +2,8 @@
 title: "Why AI Content Policies Matter for Platforms in 2026"
 date: 2026-07-29T22:23:34.894113+05:30
 draft: false
-images: ["images/9to5mac-daily-july-24-2026-apple-and-ford-partnership-more.jpg"]
-thumbnail: "images/9to5mac-daily-july-24-2026-apple-and-ford-partnership-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-july-24-2026-apple-and-ford-partnership-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-july-24-2026-apple-and-ford-partnership-more.webp"
 description: "An in‑depth look at how AI‑driven moderation policies shape user experience, legal risk, platform strategy in 2026, and what it means for creators."
 categories: ["Artificial Intelligence"]
 tags: ["AI moderation", "content policy", "platform risk"]

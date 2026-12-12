@@ -2,8 +2,8 @@
 title: "EU Regulations Force Apple Pencil Upgrade"
 date: 2026-07-14T19:21:25.424719+05:30
 draft: false
-images: ["images/eu-regulations-could-force-an-apple-pencil-upgrade-in-early-2027.jpg"]
-thumbnail: "images/eu-regulations-could-force-an-apple-pencil-upgrade-in-early-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eu-regulations-could-force-an-apple-pencil-upgrade-in-early-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eu-regulations-could-force-an-apple-pencil-upgrade-in-early-2027.webp"
 description: "EU regulations may require Apple to redesign the Apple Pencil with easily replaceable batteries by 2027."
 categories: ["Hardware"]
 tags: ["Apple", "EU Regulations", "Apple Pencil"]

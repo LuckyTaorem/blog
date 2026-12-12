@@ -2,8 +2,8 @@
 title: "USB‑C on Your Phone: More Than Just Charging and Data"
 date: 2026-08-10T21:54:45.671620+05:30
 draft: false
-images: ["images/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do.jpg"]
-thumbnail: "images/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/your-phones-usb-c-port-does-a-lot-more-than-just-charge-heres-what-else-it-can-do.webp"
 description: "Explore how modern smartphones leverage USB‑C for reverse charging, external storage, peripherals, audio, gaming, and niche professional tools."
 categories: ["Hardware"]
 tags: ["USB-C", "Smartphone", "Peripheral Connectivity"]

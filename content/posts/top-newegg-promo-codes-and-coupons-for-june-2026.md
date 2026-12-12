@@ -2,8 +2,8 @@
 title: "Newegg Promo Codes"
 date: 2026-07-03T12:19:21.606991+05:30
 draft: false
-images: ["images/top-newegg-promo-codes-and-coupons-for-june-2026.jpg"]
-thumbnail: "images/top-newegg-promo-codes-and-coupons-for-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-newegg-promo-codes-and-coupons-for-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-newegg-promo-codes-and-coupons-for-june-2026.webp"
 description: "Save big with Newegg promo codes, discounts, and deals on electronics, gaming, and more in 2026."
 categories: ["Hardware"]
 tags: ["Newegg", "Promo Codes", "Discounts", "Electronics", "Gaming"]

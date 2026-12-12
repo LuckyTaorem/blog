@@ -2,8 +2,8 @@
 title: "Apple Store Outage Pre‑iPhone 18 Pro & Duo Fold"
 date: 2026-09-16T00:41:05.772395+05:30
 draft: false
-images: ["images/apple-store-is-down-ahead-of-iphone-18-pro-iphone-duo-foldable-and-more-announcements.jpg"]
-thumbnail: "images/apple-store-is-down-ahead-of-iphone-18-pro-iphone-duo-foldable-and-more-announcements.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-store-is-down-ahead-of-iphone-18-pro-iphone-duo-foldable-and-more-announcements.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-store-is-down-ahead-of-iphone-18-pro-iphone-duo-foldable-and-more-announcements.webp"
 description: "Apple’s online store went offline just before the iPhone 18 Pro and iPhone Duo foldable launch, raising questions about infrastructure readiness and event‑day reliability for millions of customers worldwide."
 categories: ["Hardware"]
 tags: ["Apple", "Apple Store", "iPhone 18 Pro", "iPhone Duo", "Event Reliability"]

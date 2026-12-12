@@ -2,8 +2,8 @@
 title: "Lawsuit Targets Secret Trump AI Safety Review Framework"
 date: 2026-09-05T23:00:31.561429+05:30
 draft: false
-images: ["images/trump-may-be-forced-to-reveal-secret-rules-feds-use-for-ai-safety-testing.jpg"]
-thumbnail: "images/trump-may-be-forced-to-reveal-secret-rules-feds-use-for-ai-safety-testing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-may-be-forced-to-reveal-secret-rules-feds-use-for-ai-safety-testing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-may-be-forced-to-reveal-secret-rules-feds-use-for-ai-safety-testing.webp"
 description: "Four federal agencies are sued over a hidden Trump-era AI safety framework, sparking calls for transparency and legal clarity and accountability."
 categories: ["Legal/Compliance"]
 tags: ["AI safety", "government lawsuit", "transparency"]

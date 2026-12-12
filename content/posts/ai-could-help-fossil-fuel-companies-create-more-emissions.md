@@ -2,8 +2,8 @@
 title: "AI Boosts Fossil Fuel Output, Threatening Climate Gains"
 date: 2026-08-13T12:47:16.755271+05:30
 draft: false
-images: ["images/ai-could-help-fossil-fuel-companies-create-more-emissions.jpg"]
-thumbnail: "images/ai-could-help-fossil-fuel-companies-create-more-emissions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-could-help-fossil-fuel-companies-create-more-emissions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-could-help-fossil-fuel-companies-create-more-emissions.webp"
 description: "Research in npj Climate Action warns AI‑driven efficiency in oil and gas could add 1‑5% of global emissions, exposing hidden 'enabled' carbon."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Fossil Fuels", "Emissions"]

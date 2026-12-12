@@ -2,8 +2,8 @@
 title: "Apple Alerts 99 Nations of Zero‑Click Spyware Threat"
 date: 2026-11-13T16:58:23.652368+05:30
 draft: false
-images: ["images/apple-recently-notified-users-in-99-countries-of-potential-mercenary-spyware-attacks.jpg"]
-thumbnail: "images/apple-recently-notified-users-in-99-countries-of-potential-mercenary-spyware-attacks.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-recently-notified-users-in-99-countries-of-potential-mercenary-spyware-attacks.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-recently-notified-users-in-99-countries-of-potential-mercenary-spyware-attacks.webp"
 description: "Apple warned users in 99 countries of a zero‑click spyware exploit, prompting German officials to enable Lockdown Mode and begin investigations."
 categories: ["Security"]
 tags: ["Apple", "Spyware", "Zero-click"]

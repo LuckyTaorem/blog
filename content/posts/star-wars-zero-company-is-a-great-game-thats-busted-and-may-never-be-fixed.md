@@ -2,8 +2,8 @@
 title: "Star Wars Zero Company: Tactics Gem Marred by Bugs"
 date: 2026-09-06T23:11:09.523367+05:30
 draft: false
-images: ["images/star-wars-zero-company-is-a-great-game-thats-busted-and-may-never-be-fixed.jpg"]
-thumbnail: "images/star-wars-zero-company-is-a-great-game-thats-busted-and-may-never-be-fixed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/star-wars-zero-company-is-a-great-game-thats-busted-and-may-never-be-fixed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/star-wars-zero-company-is-a-great-game-thats-busted-and-may-never-be-fixed.webp"
 description: "Star Wars Zero Company launches with strong reviews but suffers UE5 performance woes, staff furloughs, and legal turmoil, leaving its future uncertain."
 categories: ["Gaming"]
 tags: ["Star Wars Zero Company", "UE5 performance", "Game development"]

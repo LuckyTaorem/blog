@@ -2,8 +2,8 @@
 title: "MIT Tech Review Turns Impossible Into Inspiration"
 date: 2026-11-01T00:59:32.404640+05:30
 draft: false
-images: ["images/we-can-do-impossible-things.jpg"]
-thumbnail: "images/we-can-do-impossible-things.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/we-can-do-impossible-things.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/we-can-do-impossible-things.webp"
 description: "New editor of MIT Technology Review launches a print issue celebrating audacious science, from lunar living to AI kill switches, urging boldness."
 categories: ["Artificial Intelligence"]
 tags: ["MIT", "Impossible Ideas", "Tech Journalism"]

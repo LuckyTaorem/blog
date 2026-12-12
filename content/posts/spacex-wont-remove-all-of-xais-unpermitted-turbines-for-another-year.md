@@ -2,8 +2,8 @@
 title: "SpaceX Pushes xAI Turbine Removal to July 2027"
 date: 2026-08-01T14:41:31.514429+05:30
 draft: false
-images: ["images/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year.jpg"]
-thumbnail: "images/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year.webp"
 description: "SpaceX will keep 69 unpermitted gas turbines powering xAI’s Colossus data centers until July 2027, sparking legal battles and environmental concerns."
 categories: ["Artificial Intelligence"]
 tags: ["SpaceX", "xAI", "Gas Turbines"]

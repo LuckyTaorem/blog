@@ -2,8 +2,8 @@
 title: "Apple Releases Updated Magic Keyboard with One Change"
 date: 2026-08-30T14:58:18.548595+05:30
 draft: false
-images: ["images/apple-releases-new-magic-keyboards-with-one-notable-change.jpg"]
-thumbnail: "images/apple-releases-new-magic-keyboards-with-one-notable-change.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-magic-keyboards-with-one-notable-change.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-magic-keyboards-with-one-notable-change.webp"
 description: "Apple's new Magic Keyboard adds a subtle redesign, sparking discussion on its impact for iPad users, the accessory market, and hardware roadmap."
 categories: ["Hardware"]
 tags: ["Apple", "Magic Keyboard", "iPad accessories"]

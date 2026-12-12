@@ -2,8 +2,8 @@
 title: "Also’s Kenya E‑Moto Pilot: Why the Project Walked Away"
 date: 2026-11-04T23:32:01.275283+05:30
 draft: false
-images: ["images/rivian-spinout-also-was-working-on-an-e-moto-project-in-kenya-until-it-walked-away.jpg"]
-thumbnail: "images/rivian-spinout-also-was-working-on-an-e-moto-project-in-kenya-until-it-walked-away.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rivian-spinout-also-was-working-on-an-e-moto-project-in-kenya-until-it-walked-away.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rivian-spinout-also-was-working-on-an-e-moto-project-in-kenya-until-it-walked-away.webp"
 description: "Explore why Also’s Kenya electric‑motorcycle pilot vanished, the technical hurdles, market impact, and what it means for Africa’s EV future."
 categories: ["Hardware"]
 tags: ["Electric Vehicles", "Micromobility", "Africa"]

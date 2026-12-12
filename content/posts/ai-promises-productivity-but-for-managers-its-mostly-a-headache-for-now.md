@@ -2,8 +2,8 @@
 title: "AI Boosts Productivity, But Managers Face New Headaches"
 date: 2026-10-23T00:53:38.891368+05:30
 draft: false
-images: ["images/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now.jpg"]
-thumbnail: "images/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now.webp"
 description: "Enterprise AI tools raise productivity, yet managers struggle with evaluation, bias, tool sprawl, and oversight as AI outpaces governance now."
 categories: ["Artificial Intelligence"]
 tags: ["AI productivity", "managerial challenges", "workforce automation"]

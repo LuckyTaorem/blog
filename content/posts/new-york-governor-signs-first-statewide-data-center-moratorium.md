@@ -2,8 +2,8 @@
 title: "New York Enacts Data Center Moratorium"
 date: 2026-07-16T22:21:52.001478+05:30
 draft: false
-images: ["images/new-york-governor-signs-first-statewide-data-center-moratorium.jpg"]
-thumbnail: "images/new-york-governor-signs-first-statewide-data-center-moratorium.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-governor-signs-first-statewide-data-center-moratorium.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-governor-signs-first-statewide-data-center-moratorium.webp"
 description: "New York Governor signs executive order for statewide data center moratorium, citing environmental concerns and energy impact"
 categories: ["Software"]
 tags: ["Data Centers", "New York", "Moratorium"]

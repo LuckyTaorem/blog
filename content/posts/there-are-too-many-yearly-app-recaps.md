@@ -2,8 +2,8 @@
 title: "Why Yearly App Recaps Became a Must‑Have Feature"
 date: 2026-12-08T10:04:34.012578+05:30
 draft: false
-images: ["images/there-are-too-many-yearly-app-recaps.jpg"]
-thumbnail: "images/there-are-too-many-yearly-app-recaps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/there-are-too-many-yearly-app-recaps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/there-are-too-many-yearly-app-recaps.webp"
 description: "Explore the origins of yearly app recaps, from Facebook’s 2012 Year in Review to Spotify’s viral spin, and why they matter for engagement strategy."
 categories: ["Business"]
 tags: ["Yearly Recap", "Facebook", "Spotify"]

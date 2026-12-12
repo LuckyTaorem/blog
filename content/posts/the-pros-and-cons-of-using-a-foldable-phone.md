@@ -2,8 +2,8 @@
 title: "Foldable Phones: Pros, Cons, and Market Outlook"
 date: 2026-09-30T01:43:21.548878+05:30
 draft: false
-images: ["images/the-pros-and-cons-of-using-a-foldable-phone.jpg"]
-thumbnail: "images/the-pros-and-cons-of-using-a-foldable-phone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pros-and-cons-of-using-a-foldable-phone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pros-and-cons-of-using-a-foldable-phone.webp"
 description: "Explore the rise of foldable smartphones—examining their unique advantages, durability concerns, cost barriers, and what the future holds for this niche market."
 categories: ["Mobile Development"]
 tags: ["Foldable Phones", "Smartphone Market", "Tech Trends"]

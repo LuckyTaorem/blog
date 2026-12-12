@@ -2,8 +2,8 @@
 title: "December’s Blockbuster Showdown: Avengers, Dune & Indie Gems"
 date: 2026-12-04T19:20:45.675836+05:30
 draft: false
-images: ["images/the-best-movies-to-see-in-theaters-right-now.jpg"]
-thumbnail: "images/the-best-movies-to-see-in-theaters-right-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-movies-to-see-in-theaters-right-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-movies-to-see-in-theaters-right-now.webp"
 description: "WIRED’s December picks span Marvel’s Avengers: Doomsday, Dune: Part 3, and a daring slate of indie, documentary and animated releases reshaping the holiday box office."
 categories: ["Movie"]
 tags: ["Avengers Doomsday", "Dune Part 3", "December releases"]

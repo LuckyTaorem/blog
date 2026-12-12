@@ -2,8 +2,8 @@
 title: "Organ Transplant Breakthrough & China's Chip Race"
 date: 2026-07-31T22:39:00.478331+05:30
 draft: false
-images: ["images/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips.jpg"]
-thumbnail: "images/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-an-organ-transplant-breakthrough-and-homegrown-chinese-chips.webp"
 description: "A device preserving organs at -4°C without ice could revolutionize transplants. China’s chip push and AI risks also reshape tech."
 categories: ["Healthcare Tech"]
 tags: ["Organ Transplants", "Semiconductors", "AI Risks", "Medical Tech", "China Tech"]

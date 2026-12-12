@@ -2,8 +2,8 @@
 title: "LLM Breakthroughs, AI Funding, and Ethics in 2026"
 date: 2026-08-15T14:36:01.990923+05:30
 draft: false
-images: ["images/the-download-the-next-big-thing-in-llms-and-how-ai-academic-research-is-shifting.jpg"]
-thumbnail: "images/the-download-the-next-big-thing-in-llms-and-how-ai-academic-research-is-shifting.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-the-next-big-thing-in-llms-and-how-ai-academic-research-is-shifting.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-the-next-big-thing-in-llms-and-how-ai-academic-research-is-shifting.webp"
 description: "Explore new LLM designs, $500B Nvidia funding, AI ethics debates, and how social media giants are reshaping content for creators and regulators."
 categories: ["Artificial Intelligence"]
 tags: ["LLM", "AI Funding", "Ethics"]

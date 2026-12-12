@@ -2,8 +2,8 @@
 title: "Why Empty Tech News Summaries Hurt Journalism"
 date: 2026-09-17T00:31:30.561398+05:30
 draft: false
-images: ["images/9to5mac-daily-september-8-2026-homepod-rumors-app-store-changes.jpg"]
-thumbnail: "images/9to5mac-daily-september-8-2026-homepod-rumors-app-store-changes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-september-8-2026-homepod-rumors-app-store-changes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-september-8-2026-homepod-rumors-app-store-changes.webp"
 description: "An in‑depth look at why blank tech news summaries erode credibility, hurt SEO, and damage the global ecosystem of readers, publishers, and developers."
 categories: ["Business"]
 tags: ["Tech Journalism", "Content Quality", "SEO"]

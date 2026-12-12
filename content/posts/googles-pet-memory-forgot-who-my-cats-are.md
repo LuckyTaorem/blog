@@ -2,8 +2,8 @@
 title: "Google Pet Memory: AI Pet ID for Gemini Smart Home"
 date: 2026-08-20T21:32:24.493957+05:30
 draft: false
-images: ["images/googles-pet-memory-forgot-who-my-cats-are.jpg"]
-thumbnail: "images/googles-pet-memory-forgot-who-my-cats-are.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-pet-memory-forgot-who-my-cats-are.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-pet-memory-forgot-who-my-cats-are.webp"
 description: "Google adds Pet Memory to Gemini for Home, letting Nest cameras identify individual pets and automatically adjust lighting, temperature, and alerts."
 categories: ["Artificial Intelligence"]
 tags: ["Google", "Smart Home", "AI"]

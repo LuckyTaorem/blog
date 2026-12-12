@@ -2,8 +2,8 @@
 title: "Transformers: The Movie Review – Still the Best"
 date: 2026-09-24T00:41:07.812287+05:30
 draft: false
-images: ["images/the-transformers-the-movie-re-review-still-the-best-and-its-not-close.jpg"]
-thumbnail: "images/the-transformers-the-movie-re-review-still-the-best-and-its-not-close.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-transformers-the-movie-re-review-still-the-best-and-its-not-close.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-transformers-the-movie-re-review-still-the-best-and-its-not-close.webp"
 description: "Dive deep into Sam Rutherford’s verdict that Transformers: The Movie still tops the franchise, exploring CGI, action, and its lasting legacy for fans."
 categories: ["Movie"]
 tags: ["Transformers", "Movie Review", "Sci-Fi"]

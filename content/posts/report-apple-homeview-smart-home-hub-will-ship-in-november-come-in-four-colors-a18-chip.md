@@ -2,8 +2,8 @@
 title: "Apple Introduces Home View Hub at Welcome Home Event"
 date: 2026-10-17T00:28:29.019415+05:30
 draft: false
-images: ["images/report-apple-homeview-smart-home-hub-will-ship-in-november-come-in-four-colors-a18-chip.jpg"]
-thumbnail: "images/report-apple-homeview-smart-home-hub-will-ship-in-november-come-in-four-colors-a18-chip.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-apple-homeview-smart-home-hub-will-ship-in-november-come-in-four-colors-a18-chip.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-apple-homeview-smart-home-hub-will-ship-in-november-come-in-four-colors-a18-chip.webp"
 description: "Apple's Home View smart‑home hub, announced for October 13, expands the HomePod line and aims for a November launch with deeper Siri integration."
 categories: ["Hardware"]
 tags: ["Apple", "Home View", "Smart Home"]

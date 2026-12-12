@@ -2,8 +2,8 @@
 title: "Seedcamp Raises $320M"
 date: 2026-06-22T13:41:19.440234+00:00
 draft: false
-images: ["images/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint.jpg"]
-thumbnail: "images/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint.webp"
 description: "Seedcamp raises $320M for new fund to expand US footprint and invest in startups"
 categories: ["Software"]
 tags: ["Seedcamp", "Venture Capital", "Startups", "Fundraising"]

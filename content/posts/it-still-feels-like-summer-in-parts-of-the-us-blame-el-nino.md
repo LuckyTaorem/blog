@@ -2,8 +2,8 @@
 title: "El Niño Heat Domes Keep US Autumn Unseasonably Warm"
 date: 2026-09-23T00:33:57.156058+05:30
 draft: false
-images: ["images/it-still-feels-like-summer-in-parts-of-the-us-blame-el-nino.jpg"]
-thumbnail: "images/it-still-feels-like-summer-in-parts-of-the-us-blame-el-nino.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/it-still-feels-like-summer-in-parts-of-the-us-blame-el-nino.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/it-still-feels-like-summer-in-parts-of-the-us-blame-el-nino.webp"
 description: "A strong El Niño and climate change drive heat domes, keeping September 5‑10°F above normal across the US and stressing regional water resources."
 categories: ["Space"]
 tags: ["El Niño", "Heat Domes", "Climate Change"]

@@ -2,8 +2,8 @@
 title: "Platform Policy Changes Redefine Tech Marketing"
 date: 2026-07-30T22:34:00.536408+05:30
 draft: false
-images: ["images/psa-check-your-banking-app-for-a-potentially-important-setting.jpg"]
-thumbnail: "images/psa-check-your-banking-app-for-a-potentially-important-setting.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-check-your-banking-app-for-a-potentially-important-setting.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-check-your-banking-app-for-a-potentially-important-setting.webp"
 description: "How Amazon’s Prime Day tactics, YouTube’s AI monetization rules, and X’s reply‑first algorithm are reshaping tech marketing and consumer behavior."
 categories: ["Business"]
 tags: ["Platform Policies", "Tech Marketing", "Consumer Behavior"]

@@ -2,8 +2,8 @@
 title: "OpenAI’s EU AI Act Plan: Governance, Safety, Cyber"
 date: 2026-08-07T21:58:31.343653+05:30
 draft: false
-images: ["images/advancing-responsible-ai-across-europe.jpg"]
-thumbnail: "images/advancing-responsible-ai-across-europe.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/advancing-responsible-ai-across-europe.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/advancing-responsible-ai-across-europe.webp"
 description: "OpenAI outlines its comprehensive strategy to meet the EU AI Act, detailing governance frameworks, safety protocols, transparency tools, and a cyber action plan."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "EU AI Act", "AI Governance"]

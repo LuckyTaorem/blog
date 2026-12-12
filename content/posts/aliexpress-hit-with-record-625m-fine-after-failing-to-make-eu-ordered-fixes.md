@@ -2,8 +2,8 @@
 title: "EU Slaps AliExpress with Record $625M DSA Fine"
 date: 2026-07-22T11:41:44.731039+05:30
 draft: false
-images: ["images/aliexpress-hit-with-record-625m-fine-after-failing-to-make-eu-ordered-fixes.jpg"]
-thumbnail: "images/aliexpress-hit-with-record-625m-fine-after-failing-to-make-eu-ordered-fixes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/aliexpress-hit-with-record-625m-fine-after-failing-to-make-eu-ordered-fixes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/aliexpress-hit-with-record-625m-fine-after-failing-to-make-eu-ordered-fixes.webp"
 description: "EU Commission fines AliExpress $625 million under the DSA for not removing counterfeit and unsafe goods, forcing a new era of e‑commerce compliance."
 categories: ["Legal/Compliance"]
 tags: ["AliExpress", "Digital Services Act", "EU fine"]

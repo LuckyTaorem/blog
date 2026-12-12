@@ -2,8 +2,8 @@
 title: "Why Hiring Needs More Friction in the AI Era Now"
 date: 2026-08-28T17:46:57.750539+05:30
 draft: false
-images: ["images/it-should-be-harder-to-apply-for-a-job-no-really.jpg"]
-thumbnail: "images/it-should-be-harder-to-apply-for-a-job-no-really.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/it-should-be-harder-to-apply-for-a-job-no-really.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/it-should-be-harder-to-apply-for-a-job-no-really.webp"
 description: "Generative AI has turned job applications into a flood of low‑quality submissions, prompting recruiters to add friction and protect quality hires."
 categories: ["Artificial Intelligence"]
 tags: ["AI hiring", "recruitment friction", "job market"]

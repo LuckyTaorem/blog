@@ -2,8 +2,8 @@
 title: "Meta’s Nudify Ads: Deepfake Abuse Exposed 2026"
 date: 2026-08-25T00:27:41.303505+05:30
 draft: false
-images: ["images/meta-ran-ads-for-an-app-that-promised-to-nudify-female-politicians.jpg"]
-thumbnail: "images/meta-ran-ads-for-an-app-that-promised-to-nudify-female-politicians.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-ran-ads-for-an-app-that-promised-to-nudify-female-politicians.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-ran-ads-for-an-app-that-promised-to-nudify-female-politicians.webp"
 description: "Meta ran targeted ads for Kromix, a nudify app that creates deepfake porn of female politicians, exposing severe policy gaps and enforcement challenges."
 categories: ["Security"]
 tags: ["Meta", "Deepfake", "Nudify", "AI", "Policy Enforcement"]

@@ -2,8 +2,8 @@
 title: "Lyft and Waymo Launch Driverless Rides in Nashville"
 date: 2026-09-13T14:00:31.506155+05:30
 draft: false
-images: ["images/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos.jpg"]
-thumbnail: "images/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lyft-sees-a-future-for-its-drivers-in-a-driverless-world-servicing-waymos.webp"
 description: "Lyft’s partnership with Waymo adds autonomous rides to its Nashville app, mixing robot taxis with human drivers and reshaping the ride‑hail market."
 categories: ["Robotics"]
 tags: ["Lyft", "Waymo", "Autonomous Vehicles"]

@@ -2,8 +2,8 @@
 title: "Understanding the Thermal Ceiling in Portable Power"
 date: 2026-09-19T13:45:04.308056+05:30
 draft: false
-images: ["images/understanding-the-thermal-ceiling-in-portable-power.jpg"]
-thumbnail: "images/understanding-the-thermal-ceiling-in-portable-power.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/understanding-the-thermal-ceiling-in-portable-power.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/understanding-the-thermal-ceiling-in-portable-power.webp"
 description: "Anker’s Mag Go Power Bank 2 Pro adds active cooling to keep wireless charging under the thermal ceiling, delivering true sustained 25 W output."
 categories: ["Hardware"]
 tags: ["thermal management", "wireless charging", "Anker"]

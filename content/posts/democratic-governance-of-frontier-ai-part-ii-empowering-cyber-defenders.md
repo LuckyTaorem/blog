@@ -2,8 +2,8 @@
 title: "AI Cyber Defense: Seizing the Defender’s Window"
 date: 2026-11-03T04:42:49.605047+05:30
 draft: false
-images: ["images/democratic-governance-of-frontier-ai-part-ii-empowering-cyber-defenders.jpg"]
-thumbnail: "images/democratic-governance-of-frontier-ai-part-ii-empowering-cyber-defenders.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/democratic-governance-of-frontier-ai-part-ii-empowering-cyber-defenders.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/democratic-governance-of-frontier-ai-part-ii-empowering-cyber-defenders.webp"
 description: "A new AI‑security blueprint urges rapid deployment of advanced tools to defenders, outlining safety, modernization, and resilient public institutions."
 categories: ["Security"]
 tags: ["AI", "Cybersecurity", "Defender's Window"]

@@ -2,8 +2,8 @@
 title: "SteelSeries Gaming Headset Sale"
 date: 2026-07-13T23:01:17.038856+05:30
 draft: false
-images: ["images/one-of-steelseries-best-gaming-headsets-is-over-100-off.jpg"]
-thumbnail: "images/one-of-steelseries-best-gaming-headsets-is-over-100-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/one-of-steelseries-best-gaming-headsets-is-over-100-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/one-of-steelseries-best-gaming-headsets-is-over-100-off.webp"
 description: "SteelSeries Arctis Nova Pro Wireless gaming headset is on sale for $239.99, a discount of $100-$150 compared to its usual price"
 categories: ["Gaming"]
 tags: ["SteelSeries", "Gaming Headset", "Sale"]

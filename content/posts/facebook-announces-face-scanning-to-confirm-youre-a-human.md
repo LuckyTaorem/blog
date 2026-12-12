@@ -2,8 +2,8 @@
 title: "Facebook Deploys Face‑Scanning to Verify Human Users"
 date: 2026-07-30T11:38:29.334150+05:30
 draft: false
-images: ["images/facebook-announces-face-scanning-to-confirm-youre-a-human.jpg"]
-thumbnail: "images/facebook-announces-face-scanning-to-confirm-youre-a-human.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-announces-face-scanning-to-confirm-youre-a-human.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-announces-face-scanning-to-confirm-youre-a-human.webp"
 description: "Facebook rolls out mandatory face‑scanning login to verify users are human, igniting privacy and security debates about the future of online identity."
 categories: ["Security"]
 tags: ["Face Scanning", "Biometrics", "Privacy"]

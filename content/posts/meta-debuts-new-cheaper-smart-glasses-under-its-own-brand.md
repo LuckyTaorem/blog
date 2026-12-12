@@ -2,8 +2,8 @@
 title: "Meta Debuts New Smart Glasses"
 date: 2026-07-04T12:07:13.204663+05:30
 draft: false
-images: ["images/meta-debuts-new-cheaper-smart-glasses-under-its-own-brand.jpg"]
-thumbnail: "images/meta-debuts-new-cheaper-smart-glasses-under-its-own-brand.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-debuts-new-cheaper-smart-glasses-under-its-own-brand.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-debuts-new-cheaper-smart-glasses-under-its-own-brand.webp"
 description: "Meta launches new smart glasses with camera and speakers, starting at $299"
 categories: ["Hardware"]
 tags: ["Meta", "Smart Glasses", "Wearables", "Tech News"]

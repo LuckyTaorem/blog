@@ -2,8 +2,8 @@
 title: "AI Spending Slump in August 2026: Doldrums or Warning?"
 date: 2026-09-11T02:53:54.895885+05:30
 draft: false
-images: ["images/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign.jpg"]
-thumbnail: "images/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-spend-per-employee-slumped-at-top-firms-in-august-summer-doldrums-or-a-warning-sign.webp"
 description: "Ramp’s data shows AI adoption barely budged in August 2026, sparking debate over a seasonal lull versus deeper market strain for enterprise budgets."
 categories: ["Business"]
 tags: ["AI spending", "Ramp data", "Enterprise AI"]

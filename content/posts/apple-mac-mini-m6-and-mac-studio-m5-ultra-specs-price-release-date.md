@@ -2,8 +2,8 @@
 title: "Apple M6 Mac Mini & M5 Ultra Mac Studio: Specs & Pricing"
 date: 2026-08-28T06:03:02.211805+05:30
 draft: false
-images: ["images/apple-mac-mini-m6-and-mac-studio-m5-ultra-specs-price-release-date.jpg"]
-thumbnail: "images/apple-mac-mini-m6-and-mac-studio-m5-ultra-specs-price-release-date.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-mac-mini-m6-and-mac-studio-m5-ultra-specs-price-release-date.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-mac-mini-m6-and-mac-studio-m5-ultra-specs-price-release-date.webp"
 description: "Apple introduces the 2nm M6 Mac Mini and quad‑die M5 Ultra Mac Studio, boosting CPU, GPU, and AI performance while raising prices and shipping Sep 22."
 categories: ["Hardware"]
 tags: ["Apple Silicon", "Mac Mini", "Mac Studio"]

@@ -2,8 +2,8 @@
 title: "Tim Heidecker’s Joe Rogan Parody Hits The Onion Stream"
 date: 2026-10-05T00:15:43.144041+05:30
 draft: false
-images: ["images/tim-heidecker-is-bringing-his-joe-rogan-parody-show-to-the-onion.jpg"]
-thumbnail: "images/tim-heidecker-is-bringing-his-joe-rogan-parody-show-to-the-onion.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tim-heidecker-is-bringing-his-joe-rogan-parody-show-to-the-onion.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tim-heidecker-is-bringing-his-joe-rogan-parody-show-to-the-onion.webp"
 description: "Tim Heidecker debuts a Joe Rogan parody podcast on The Onion, mocking AI hype, pronoun wars, and a fake supplement, with guests Rajat Suresh and Jeremy Levick today."
 categories: ["Creative/Design"]
 tags: ["Tim Heidecker", "Joe Rogan parody", "The Onion"]

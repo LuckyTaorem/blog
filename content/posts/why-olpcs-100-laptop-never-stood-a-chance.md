@@ -2,8 +2,8 @@
 title: "Why OLPC’s $100 Laptop Failed: Lessons from XO‑1"
 date: 2026-09-29T02:54:32.868048+05:30
 draft: false
-images: ["images/why-olpcs-100-laptop-never-stood-a-chance.jpg"]
-thumbnail: "images/why-olpcs-100-laptop-never-stood-a-chance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-olpcs-100-laptop-never-stood-a-chance.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-olpcs-100-laptop-never-stood-a-chance.webp"
 description: "A deep dive into why the One Laptop Per Child’s $100 XO‑1 never scaled, examining design choices, market realities, and future education tech lessons."
 categories: ["Education"]
 tags: ["OLPC","XO-1","Education Technology"]

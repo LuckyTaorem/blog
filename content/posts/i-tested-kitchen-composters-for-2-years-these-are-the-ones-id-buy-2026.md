@@ -2,8 +2,8 @@
 title: "Two-Year Test of Kitchen Composters: What Works?"
 date: 2026-09-03T13:45:58.738617+05:30
 draft: false
-images: ["images/i-tested-kitchen-composters-for-2-years-these-are-the-ones-id-buy-2026.jpg"]
-thumbnail: "images/i-tested-kitchen-composters-for-2-years-these-are-the-ones-id-buy-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-tested-kitchen-composters-for-2-years-these-are-the-ones-id-buy-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-tested-kitchen-composters-for-2-years-these-are-the-ones-id-buy-2026.webp"
 description: "Two years of testing reveal which electric kitchen composters truly turn scraps into usable compost, and which are merely volume‑reducers daily."
 categories: ["Hardware"]
 tags: ["kitchen composters", "food waste", "eco appliances"]

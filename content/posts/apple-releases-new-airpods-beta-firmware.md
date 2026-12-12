@@ -2,8 +2,8 @@
 title: "Apple AirPods Beta Firmware 9B5045a: Developer Guide"
 date: 2026-11-14T16:20:37.138854+05:30
 draft: false
-images: ["images/apple-releases-new-airpods-beta-firmware.jpg"]
-thumbnail: "images/apple-releases-new-airpods-beta-firmware.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-airpods-beta-firmware.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-airpods-beta-firmware.webp"
 description: "Explore Apple’s latest AirPods beta firmware 9B5045a, how to enable beta updates, installation nuances, and what it means for developers and users."
 categories: ["Software"]
 tags: ["AirPods", "Firmware", "Apple"]

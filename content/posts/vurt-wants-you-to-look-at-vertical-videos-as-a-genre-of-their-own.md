@@ -2,8 +2,8 @@
 title: "Vurt’s Vertical Video Revolution: TV‑First Strategy"
 date: 2026-10-13T16:27:34.843936+05:30
 draft: false
-images: ["images/vurt-wants-you-to-look-at-vertical-videos-as-a-genre-of-their-own.jpg"]
-thumbnail: "images/vurt-wants-you-to-look-at-vertical-videos-as-a-genre-of-their-own.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vurt-wants-you-to-look-at-vertical-videos-as-a-genre-of-their-own.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vurt-wants-you-to-look-at-vertical-videos-as-a-genre-of-their-own.webp"
 description: "Explore how Vurt flips vertical video norms, targeting widescreen TVs amid a streaming arms race with Disney+, HBO Max, TikTok, and Instagram."
 categories: ["Business"]
 tags: ["Vertical Video", "Streaming", "TV Technology"]

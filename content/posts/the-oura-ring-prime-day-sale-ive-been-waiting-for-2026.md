@@ -2,8 +2,8 @@
 title: "Oura Ring 4 Prime Day Deal: Why This Smart Ring Is Worth It"
 date: 2026-07-05T22:07:03.304797+05:30
 draft: false
-images: ["images/the-oura-ring-prime-day-sale-ive-been-waiting-for-2026.jpg"]
-thumbnail: "images/the-oura-ring-prime-day-sale-ive-been-waiting-for-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-oura-ring-prime-day-sale-ive-been-waiting-for-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-oura-ring-prime-day-sale-ive-been-waiting-for-2026.webp"
 description: "Oura Ring 4 is nearly half off for Prime Day. Discover why this smart ring is a top fitness & sleep tracker, and if the deal is worth it."
 categories: ["Hardware"]
 tags: ["Wearables", "Fitness Trackers", "Smart Rings", "Prime Day Deals", "Sleep Tracking"]

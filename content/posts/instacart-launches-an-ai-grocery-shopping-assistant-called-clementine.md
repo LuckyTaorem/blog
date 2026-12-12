@@ -2,8 +2,8 @@
 title: "Instacart Unveils Clementine: AI Grocery Assistant"
 date: 2026-09-11T02:54:45.246759+05:30
 draft: false
-images: ["images/instacart-launches-an-ai-grocery-shopping-assistant-called-clementine.jpg"]
-thumbnail: "images/instacart-launches-an-ai-grocery-shopping-assistant-called-clementine.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instacart-launches-an-ai-grocery-shopping-assistant-called-clementine.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instacart-launches-an-ai-grocery-shopping-assistant-called-clementine.webp"
 description: "Instacart launches Clementine, a conversational AI that turns chats, recipes and photos into ready‑to‑buy carts, boosting meal planning and budgeting."
 categories: ["Artificial Intelligence"]
 tags: ["Instacart", "Clementine", "Conversational AI"]

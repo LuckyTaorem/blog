@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo Review: First Foldable iPhone Unveiled"
 date: 2026-10-28T01:42:09.657349+05:30
 draft: false
-images: ["images/apple-iphone-duo-review-a-first-class-foldable.jpg"]
-thumbnail: "images/apple-iphone-duo-review-a-first-class-foldable.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-iphone-duo-review-a-first-class-foldable.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-iphone-duo-review-a-first-class-foldable.webp"
 description: "Apple’s $1,999 iPhone Duo adds a titanium dual‑screen, A20 Pro chip and iOS 27 multitasking, yet its weight, price and app gaps spark debate."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Foldable Phones", "Apple Hardware"]

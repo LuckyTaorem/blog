@@ -2,8 +2,8 @@
 title: "Apple Sports App Boosts Soccer Coverage for Fans"
 date: 2026-07-23T22:29:52.825780+05:30
 draft: false
-images: ["images/apples-sports-app-expands-soccer-features-heres-whats-new.jpg"]
-thumbnail: "images/apples-sports-app-expands-soccer-features-heres-whats-new.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-sports-app-expands-soccer-features-heres-whats-new.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-sports-app-expands-soccer-features-heres-whats-new.webp"
 description: "Apple expands its Sports app with richer soccer data, live updates, and deeper league integration, marking a strategic push into sports streaming."
 categories: ["Mobile Development"]
 tags: ["Apple", "Sports App", "Soccer"]

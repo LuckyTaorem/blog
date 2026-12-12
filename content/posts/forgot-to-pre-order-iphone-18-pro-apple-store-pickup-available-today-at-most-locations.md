@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro & Pro Max Ship Globally – Pickup Guide"
 date: 2026-09-28T00:44:15.703203+05:30
 draft: false
-images: ["images/forgot-to-pre-order-iphone-18-pro-apple-store-pickup-available-today-at-most-locations.jpg"]
-thumbnail: "images/forgot-to-pre-order-iphone-18-pro-apple-store-pickup-available-today-at-most-locations.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/forgot-to-pre-order-iphone-18-pro-apple-store-pickup-available-today-at-most-locations.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/forgot-to-pre-order-iphone-18-pro-apple-store-pickup-available-today-at-most-locations.webp"
 description: "Apple begins worldwide delivery of the iPhone 18 Pro and Pro Max, detailing pricing, storage tiers, wait times, and same‑day store pickup logistics."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro","Apple Store Pickup","Tech Release"]

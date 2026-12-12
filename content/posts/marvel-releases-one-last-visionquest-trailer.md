@@ -2,8 +2,8 @@
 title: "Marvel Drops Final Vision Quest Trailer, Trilogy Ends"
 date: 2026-10-06T16:12:40.439049+05:30
 draft: false
-images: ["images/marvel-releases-one-last-visionquest-trailer.jpg"]
-thumbnail: "images/marvel-releases-one-last-visionquest-trailer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/marvel-releases-one-last-visionquest-trailer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/marvel-releases-one-last-visionquest-trailer.webp"
 description: "Marvel Studios unveils the final Vision Quest trailer, confirming the limited‑series debut in two weeks and closing the Wanda‑Vision‑Agatha trilogy."
 categories: ["Movie"]
 tags: ["Vision Quest","Marvel","TV Trilogy"]

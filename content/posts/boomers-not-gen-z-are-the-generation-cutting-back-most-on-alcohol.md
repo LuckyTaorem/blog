@@ -2,8 +2,8 @@
 title: "Boomers Cut Back on Alcohol"
 date: 2026-07-18T11:15:55.108344+05:30
 draft: false
-images: ["images/boomers-not-gen-z-are-the-generation-cutting-back-most-on-alcohol.jpg"]
-thumbnail: "images/boomers-not-gen-z-are-the-generation-cutting-back-most-on-alcohol.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/boomers-not-gen-z-are-the-generation-cutting-back-most-on-alcohol.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/boomers-not-gen-z-are-the-generation-cutting-back-most-on-alcohol.webp"
 description: "Baby boomers reduce alcohol consumption, lowest drinking rate among generations, moderation takes hold"
 categories: ["Healthcare Tech"]
 tags: ["alcohol consumption", "baby boomers", "moderation"]

@@ -2,8 +2,8 @@
 title: "Pangram Sets Gold Standard for AI Text Detection"
 date: 2026-09-05T19:45:30.823812+05:30
 draft: false
-images: ["images/pangram-has-emerged-as-the-gold-standard-of-ai-detection-should-you-trust-it.jpg"]
-thumbnail: "images/pangram-has-emerged-as-the-gold-standard-of-ai-detection-should-you-trust-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pangram-has-emerged-as-the-gold-standard-of-ai-detection-should-you-trust-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pangram-has-emerged-as-the-gold-standard-of-ai-detection-should-you-trust-it.webp"
 description: "Brooklyn AI startup Pangram claims the gold‑standard in AI‑generated text detection, prompting book cancellations, a Substack tie‑in, and bias debates."
 categories: ["Artificial Intelligence"]
 tags: ["AI detection", "Pangram", "Publishing"]

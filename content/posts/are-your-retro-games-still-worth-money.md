@@ -2,8 +2,8 @@
 title: "Are Retro Games Still Worth Money? A Collector’s Guide"
 date: 2026-08-25T00:28:59.690909+05:30
 draft: false
-images: ["images/are-your-retro-games-still-worth-money.jpg"]
-thumbnail: "images/are-your-retro-games-still-worth-money.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/are-your-retro-games-still-worth-money.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/are-your-retro-games-still-worth-money.webp"
 description: "Explore how rarity, condition, and nostalgia affect retro game values, with grading tips, price tools, eBay selling tactics, and security advice."
 categories: ["Gaming"]
 tags: ["Retro Gaming", "Game Collecting", "Valuation"]

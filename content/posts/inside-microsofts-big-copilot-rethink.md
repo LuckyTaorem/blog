@@ -2,8 +2,8 @@
 title: "Microsoft’s Copilot Redefined: The New OS for Work"
 date: 2026-10-04T15:35:19.841340+05:30
 draft: false
-images: ["images/inside-microsofts-big-copilot-rethink.jpg"]
-thumbnail: "images/inside-microsofts-big-copilot-rethink.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-microsofts-big-copilot-rethink.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-microsofts-big-copilot-rethink.webp"
 description: "Satya Nadella’s briefing reveals Copilot’s enterprise AI suite—coding, agents, and full Office integration—positioned as the OS for modern work today."
 categories: ["Artificial Intelligence"]
 tags: ["Microsoft", "Copilot", "AI OS"]

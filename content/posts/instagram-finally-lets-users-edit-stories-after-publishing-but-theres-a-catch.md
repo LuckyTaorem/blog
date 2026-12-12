@@ -2,8 +2,8 @@
 title: "Instagram Now Lets You Edit Stories After Posting"
 date: 2026-11-28T05:09:35.936687+05:30
 draft: false
-images: ["images/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch.jpg"]
-thumbnail: "images/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch.webp"
 description: "Instagram rolls out a new edit‑after‑publish option for Stories, letting creators tweak content on the fly while raising questions about limits."
 categories: ["Mobile Development"]
 tags: ["Instagram", "Stories", "Feature Update"]

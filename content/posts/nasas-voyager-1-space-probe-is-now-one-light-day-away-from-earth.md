@@ -2,8 +2,8 @@
 title: "Voyager 1 Hits One Light‑Day From Earth After 49 Years"
 date: 2026-11-27T05:28:25.291415+05:30
 draft: false
-images: ["images/nasas-voyager-1-space-probe-is-now-one-light-day-away-from-earth.jpg"]
-thumbnail: "images/nasas-voyager-1-space-probe-is-now-one-light-day-away-from-earth.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasas-voyager-1-space-probe-is-now-one-light-day-away-from-earth.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasas-voyager-1-space-probe-is-now-one-light-day-away-from-earth.webp"
 description: "NASA confirms Voyager 1 is now one light‑day away, 16 billion miles from Earth, marking a historic communication lag and a 49‑year journey today."
 categories: ["Space"]
 tags: ["Voyager 1", "interstellar", "light‑day"]

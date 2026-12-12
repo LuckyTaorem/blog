@@ -2,8 +2,8 @@
 title: "Peacock Promo Codes: 40% Off June 2026"
 date: 2026-06-18T13:32:00.820367+00:00
 draft: false
-images: ["images/peacock-promo-codes-40-off-june-2026.jpg"]
-thumbnail: "images/peacock-promo-codes-40-off-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/peacock-promo-codes-40-off-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/peacock-promo-codes-40-off-june-2026.webp"
 description: "Save up to $80 on Peacock TV subscription plans with our exclusive promo codes and coupons for new and existing customers this month."
 categories: ["Data Science"]
 tags: ["Peacock TV", "Streaming Services", "Promo Codes", "Streaming Deals"]

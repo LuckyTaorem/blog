@@ -2,8 +2,8 @@
 title: "ICE Enforcement Drives Latino Voter Surge in 2024"
 date: 2026-11-07T16:06:59.986829+05:30
 draft: false
-images: ["images/ice-is-inspiring-latinos-to-vote-in-historic-numbers.jpg"]
-thumbnail: "images/ice-is-inspiring-latinos-to-vote-in-historic-numbers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ice-is-inspiring-latinos-to-vote-in-historic-numbers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ice-is-inspiring-latinos-to-vote-in-historic-numbers.webp"
 description: "Aggressive ICE actions in 2024 sparked a record Latino early‑voting surge, reshaping Texas, Arizona, Georgia, and Nevada races, proving grassroots power."
 categories: ["Security"]
 tags: ["ICE", "Latino Voter Turnout", "GOTV"]

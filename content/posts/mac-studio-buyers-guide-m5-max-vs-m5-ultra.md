@@ -2,8 +2,8 @@
 title: "Mac Studio M5 Max vs M5 Ultra: Complete Buying Guide"
 date: 2026-09-10T00:18:40.440204+05:30
 draft: false
-images: ["images/mac-studio-buyers-guide-m5-max-vs-m5-ultra.jpg"]
-thumbnail: "images/mac-studio-buyers-guide-m5-max-vs-m5-ultra.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mac-studio-buyers-guide-m5-max-vs-m5-ultra.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mac-studio-buyers-guide-m5-max-vs-m5-ultra.webp"
 description: "Apple's new Mac Studio M5 Max and M5 Ultra bring massive CPU, GPU, and AI upgrades, but a $3,000 price gap and memory shortages force buyers to weigh performance versus cost, while Thunderbolt 5, Wi‑Fi 7, and next‑gen SSDs reshape professional workflows."
 categories: ["Hardware"]
 tags: ["Mac Studio", "M5 Max", "M5 Ultra"]

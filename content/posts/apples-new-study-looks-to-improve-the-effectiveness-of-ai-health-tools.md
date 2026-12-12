@@ -2,8 +2,8 @@
 title: "Apple Starts Health AI Study to Rate iOS Chatbot"
 date: 2026-11-17T17:50:26.150943+05:30
 draft: false
-images: ["images/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools.jpg"]
-thumbnail: "images/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools.webp"
 description: "Apple teams with Open Evidence to launch the Health AI Usage Study, letting iOS users ask questions and rate answers on accuracy, detail, relevance."
 categories: ["Healthcare Tech"]
 tags: ["Apple", "AI", "Health"]

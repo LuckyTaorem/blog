@@ -2,8 +2,8 @@
 title: "DuckDuckGo Survey Shows How Users Share Data with AI"
 date: 2026-08-31T12:42:21.996135+05:30
 draft: false
-images: ["images/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai.jpg"]
-thumbnail: "images/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/duckduckgo-survey-highlights-how-much-personal-information-users-share-with-ai.webp"
 description: "A DuckDuckGo survey uncovers how often people reveal personal details to AI tools, highlighting privacy risks and prompting industry‑wide reflection."
 categories: ["Security"]
 tags: ["AI Privacy", "DuckDuckGo", "Data Sharing"]

@@ -2,8 +2,8 @@
 title: "Netflix CEO Admits Broadcast TV Captures Audiences"
 date: 2026-11-24T19:41:31.580832+05:30
 draft: false
-images: ["images/netflix-ceo-admits-app-may-bury-stuff-you-want-to-watch-under-stuff-you-dont.jpg"]
-thumbnail: "images/netflix-ceo-admits-app-may-bury-stuff-you-want-to-watch-under-stuff-you-dont.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflix-ceo-admits-app-may-bury-stuff-you-want-to-watch-under-stuff-you-dont.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflix-ceo-admits-app-may-bury-stuff-you-want-to-watch-under-stuff-you-dont.webp"
 description: "Netflix co‑CEO Ted Sarandos told Bloomberg that even with 325 million subscribers, traditional broadcast TV still draws a share of viewers’ time."
 categories: ["Business"]
 tags: ["Netflix", "Broadcast TV", "Streaming Industry"]

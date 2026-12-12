@@ -2,8 +2,8 @@
 title: "Steam Machine Review"
 date: 2026-06-24T15:27:28.144548+05:30
 draft: false
-images: ["images/the-steam-machine-is-the-most-ambitious-game-console-ive-ever-played.jpg"]
-thumbnail: "images/the-steam-machine-is-the-most-ambitious-game-console-ive-ever-played.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-steam-machine-is-the-most-ambitious-game-console-ive-ever-played.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-steam-machine-is-the-most-ambitious-game-console-ive-ever-played.webp"
 description: "Discover the Steam Machine, a game console like no other, with its PC-like capabilities and innovative features."
 categories: ["Gaming"]
 tags: ["Steam Machine", "Game Console", "PC Gaming"]

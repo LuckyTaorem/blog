@@ -2,8 +2,8 @@
 title: "Steam Machine Tech Review"
 date: 2026-07-10T22:50:28.086815+05:30
 draft: false
-images: ["images/the-steam-machine-fits-my-tv-my-desk-and-my-life.jpg"]
-thumbnail: "images/the-steam-machine-fits-my-tv-my-desk-and-my-life.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-steam-machine-fits-my-tv-my-desk-and-my-life.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-steam-machine-fits-my-tv-my-desk-and-my-life.webp"
 description: "Discover the Steam Machine's capabilities and pricing, with hundreds of games and Steam features."
 categories: ["Gaming"]
 tags: ["Steam Machine", "Gaming Console", "Valve"]

@@ -2,8 +2,8 @@
 title: "Dyson Camera Jet Toothbrush: Water in Battery Issue"
 date: 2026-09-12T13:37:05.326665+05:30
 draft: false
-images: ["images/some-of-dysons-500-toothbrushes-are-breaking.jpg"]
-thumbnail: "images/some-of-dysons-500-toothbrushes-are-breaking.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-of-dysons-500-toothbrushes-are-breaking.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-of-dysons-500-toothbrushes-are-breaking.webp"
 description: "Early reports show Dyson's $499 Camera Jet toothbrush suffers water intrusion in the battery compartment, causing instant failure and safety concerns."
 categories: ["Hardware"]
 tags: ["Dyson", "Camera Jet", "Battery Failure"]

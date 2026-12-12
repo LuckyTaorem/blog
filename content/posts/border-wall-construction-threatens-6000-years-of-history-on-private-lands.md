@@ -2,8 +2,8 @@
 title: "Border Wall Endangers 6,000 Years of Archaeology"
 date: 2026-08-28T17:46:06.116667+05:30
 draft: false
-images: ["images/border-wall-construction-threatens-6000-years-of-history-on-private-lands.jpg"]
-thumbnail: "images/border-wall-construction-threatens-6000-years-of-history-on-private-lands.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/border-wall-construction-threatens-6000-years-of-history-on-private-lands.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/border-wall-construction-threatens-6000-years-of-history-on-private-lands.webp"
 description: "Construction of a 30‑foot steel bollard wall across West Texas threatens thousands of undocumented indigenous sites, from rock art to burial grounds."
 categories: ["Security"]
 tags: ["border wall", "archaeology", "cultural heritage"]

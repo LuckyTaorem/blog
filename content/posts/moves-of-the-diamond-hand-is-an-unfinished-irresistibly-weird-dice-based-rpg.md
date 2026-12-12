@@ -2,8 +2,8 @@
 title: "Dive Into the Chaos: A Deep Dive into Moves of the Diamond Hand"
 date: 2026-06-20T15:49:00.142053+00:00
 draft: false
-images: ["images/moves-of-the-diamond-hand-is-an-unfinished-irresistibly-weird-dice-based-rpg.jpg"]
-thumbnail: "images/moves-of-the-diamond-hand-is-an-unfinished-irresistibly-weird-dice-based-rpg.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/moves-of-the-diamond-hand-is-an-unfinished-irresistibly-weird-dice-based-rpg.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/moves-of-the-diamond-hand-is-an-unfinished-irresistibly-weird-dice-based-rpg.webp"
 description: "Explore the chaotic charm of Moves of the Diamond Hand – a wild, sandbox-style RPG with dice, character choices, and creative freedom. Learn what makes this indie gem stand out in 2026."
 categories: ["Gaming"]
 tags: ["Indie Game", "RPG", "Dice Mechanics", "Creative Play", "Game Design"]

@@ -2,8 +2,8 @@
 title: "Why This Week Is a Dream for Technical Documentation"
 date: 2026-10-19T14:44:57.150944+05:30
 draft: false
-images: ["images/its-a-dream-week-for-tech-docs.jpg"]
-thumbnail: "images/its-a-dream-week-for-tech-docs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/its-a-dream-week-for-tech-docs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/its-a-dream-week-for-tech-docs.webp"
 description: "A deep dive into the surge of new tools, standards, and collaborations reshaping technical documentation this week for developers and enterprises."
 categories: ["Software"]
 tags: ["technical documentation", "doc tools", "industry trends"]

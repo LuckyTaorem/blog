@@ -2,8 +2,8 @@
 title: "Windows Server 2028 Preview Brings Hardened Server Core"
 date: 2026-11-24T19:42:12.794639+05:30
 draft: false
-images: ["images/windows-server-2028-trades-compatibility-for-out-of-the-box-security.jpg"]
-thumbnail: "images/windows-server-2028-trades-compatibility-for-out-of-the-box-security.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/windows-server-2028-trades-compatibility-for-out-of-the-box-security.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/windows-server-2028-trades-compatibility-for-out-of-the-box-security.webp"
 description: "Microsoft’s Windows Server 2028 Public Preview ships with Hardened Server Core, a security‑by‑default configuration aligned with DISA STIG benchmarks."
 categories: ["Security"]
 tags: ["Windows Server 2028","Hardened Server Core","DISA STIG"]

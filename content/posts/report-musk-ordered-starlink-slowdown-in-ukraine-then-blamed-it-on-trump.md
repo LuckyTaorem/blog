@@ -2,8 +2,8 @@
 title: "Starlink Throttle: Ukraine, Trump, and Tech Fallout"
 date: 2026-10-26T00:03:31.698962+05:30
 draft: false
-images: ["images/report-musk-ordered-starlink-slowdown-in-ukraine-then-blamed-it-on-trump.jpg"]
-thumbnail: "images/report-musk-ordered-starlink-slowdown-in-ukraine-then-blamed-it-on-trump.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-musk-ordered-starlink-slowdown-in-ukraine-then-blamed-it-on-trump.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-musk-ordered-starlink-slowdown-in-ukraine-then-blamed-it-on-trump.webp"
 description: "SpaceX’s abrupt throttling of Ukraine’s military Starlink network sparked panic in Kyiv and confusion within the Trump administration, igniting debates."
 categories: ["Security"]
 tags: ["Starlink", "SpaceX", "Security"]

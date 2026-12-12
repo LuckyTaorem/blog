@@ -2,8 +2,8 @@
 title: "Ron Johnson’s New Book Reveals Apple Retail Secrets"
 date: 2026-09-27T00:11:16.475936+05:30
 draft: false
-images: ["images/shop-different-apple-retail-pioneer-ron-johnson-shares-the-inside-story.jpg"]
-thumbnail: "images/shop-different-apple-retail-pioneer-ron-johnson-shares-the-inside-story.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shop-different-apple-retail-pioneer-ron-johnson-shares-the-inside-story.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shop-different-apple-retail-pioneer-ron-johnson-shares-the-inside-story.webp"
 description: "Explore how Ron Johnson’s new book, co‑written with Zander Nethercutt, uncovers the design, strategy, and trials behind Apple’s iconic retail stores."
 categories: ["Business"]
 tags: ["Apple Retail", "Ron Johnson", "Book Release"]

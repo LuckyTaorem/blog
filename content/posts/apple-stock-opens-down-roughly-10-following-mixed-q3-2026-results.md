@@ -2,8 +2,8 @@
 title: "Apple Stock Drops 10% on Mixed Q3 2026 Results"
 date: 2026-08-06T11:43:46.730322+05:30
 draft: false
-images: ["images/apple-stock-opens-down-roughly-10-following-mixed-q3-2026-results.jpg"]
-thumbnail: "images/apple-stock-opens-down-roughly-10-following-mixed-q3-2026-results.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stock-opens-down-roughly-10-following-mixed-q3-2026-results.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stock-opens-down-roughly-10-following-mixed-q3-2026-results.webp"
 description: "Apple shares fell 10% after Q3 2026 earnings revealed strong revenue but weak services growth and App Store changes, sparking investor concerns."
 categories: ["Business"]
 tags: ["Apple", "Q3 2026", "Stock Market"]

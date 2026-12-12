@@ -2,8 +2,8 @@
 title: "Interactive Fan Site Lets You Design the Next iPhone"
 date: 2026-09-27T15:01:49.305275+05:30
 draft: false
-images: ["images/fan-site-lets-you-design-the-next-iphone.jpg"]
-thumbnail: "images/fan-site-lets-you-design-the-next-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fan-site-lets-you-design-the-next-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fan-site-lets-you-design-the-next-iphone.webp"
 description: "Explore Neal Agarwal’s 3D iPhone design tool that lets users drag‑and‑drop components, generate mock Apple presentations, and export custom builds."
 categories: ["Software"]
 tags: ["iPhone", "Design", "Fan Site"]

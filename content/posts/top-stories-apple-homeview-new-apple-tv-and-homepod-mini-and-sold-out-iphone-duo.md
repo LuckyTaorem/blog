@@ -2,8 +2,8 @@
 title: "Apple Launches Home View Hub, TV 4K & iPhone Duo"
 date: 2026-10-22T14:23:15.136759+05:30
 draft: false
-images: ["images/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo.jpg"]
-thumbnail: "images/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-stories-apple-homeview-new-apple-tv-and-homepod-mini-and-sold-out-iphone-duo.webp"
 description: "Apple’s ‘Welcome Home’ launch adds a $299 Home View hub, a revamped Apple TV 4K, a $149 HomePod mini 2, and a chaotic iPhone Duo pre‑order rush globally."
 categories: ["Hardware"]
 tags: ["Apple", "Home View", "Apple TV 4K", "iPhone Duo", "Smart Home"]

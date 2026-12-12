@@ -2,8 +2,8 @@
 title: "M6 vs M4 Mac mini: Upgrade Impact for Developers"
 date: 2026-08-30T14:59:38.073508+05:30
 draft: false
-images: ["images/m6-mac-mini-vs-m4-mac-mini-here-are-all-the-new-features.jpg"]
-thumbnail: "images/m6-mac-mini-vs-m4-mac-mini-here-are-all-the-new-features.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m6-mac-mini-vs-m4-mac-mini-here-are-all-the-new-features.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m6-mac-mini-vs-m4-mac-mini-here-are-all-the-new-features.webp"
 description: "Explore the differences between Apple’s M6 and M4 Mac mini, why the upgrade matters, industry implications, and what to expect for future users."
 categories: ["Hardware"]
 tags: ["Apple Silicon", "Mac mini", "Hardware"]

@@ -2,8 +2,8 @@
 title: "Perseverance Rover Sets New Mars Distance Record"
 date: 2026-08-10T10:39:06.446969+05:30
 draft: false
-images: ["images/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success.jpg"]
-thumbnail: "images/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-self-driving-vehicle-on-mars-has-proven-to-be-a-smashing-success.webp"
 description: "Perseverance rover will break Opportunity’s 45‑km Mars travel record next week, marking a new milestone for robotic exploration for humanity."
 categories: ["Space"]
 tags: ["NASA", "Perseverance", "Mars Rover"]

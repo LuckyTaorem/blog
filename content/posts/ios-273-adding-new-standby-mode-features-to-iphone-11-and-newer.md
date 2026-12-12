@@ -2,8 +2,8 @@
 title: "iOS 27.3 Expands StandBy to iPhone 11+ – What It Means"
 date: 2026-11-14T03:02:30.049980+05:30
 draft: false
-images: ["images/ios-273-adding-new-standby-mode-features-to-iphone-11-and-newer.jpg"]
-thumbnail: "images/ios-273-adding-new-standby-mode-features-to-iphone-11-and-newer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adding-new-standby-mode-features-to-iphone-11-and-newer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adding-new-standby-mode-features-to-iphone-11-and-newer.webp"
 description: "Apple’s iOS 27.3 rolls out expanded StandBy mode to iPhone 11 and newer, adding customizable clocks, photos, calendar, weather and more for convenience."
 categories: ["Software"]
 tags: ["iOS", "StandBy", "Apple"]

@@ -2,8 +2,8 @@
 title: "Netflix sued after unencrypted drive of Cage film taken"
 date: 2026-08-03T12:16:42.122549+05:30
 draft: false
-images: ["images/man-invested-45m-in-a-nicolas-cage-movie-it-got-stolen-off-netflixs-desk.jpg"]
-thumbnail: "images/man-invested-45m-in-a-nicolas-cage-movie-it-got-stolen-off-netflixs-desk.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/man-invested-45m-in-a-nicolas-cage-movie-it-got-stolen-off-netflixs-desk.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/man-invested-45m-in-a-nicolas-cage-movie-it-got-stolen-off-netflixs-desk.webp"
 description: "Netflix is sued after an unencrypted drive with the unreleased 2026 Nicolas Cage blockbuster 'Fortitude' was stolen, spotlighting security lapses."
 categories: ["Security"]
 tags: ["Netflix", "Data breach", "Legal"]

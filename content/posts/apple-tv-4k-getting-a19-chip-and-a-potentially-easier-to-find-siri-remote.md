@@ -2,8 +2,8 @@
 title: "Apple TV 4K Upgraded to A19 Chip, New Siri Remote"
 date: 2026-10-17T13:31:00.142269+05:30
 draft: false
-images: ["images/apple-tv-4k-getting-a19-chip-and-a-potentially-easier-to-find-siri-remote.jpg"]
-thumbnail: "images/apple-tv-4k-getting-a19-chip-and-a-potentially-easier-to-find-siri-remote.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-4k-getting-a19-chip-and-a-potentially-easier-to-find-siri-remote.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-4k-getting-a19-chip-and-a-potentially-easier-to-find-siri-remote.webp"
 description: "Apple's 2023 Apple TV 4K lands Oct 30 with an A19 chip, a speaker‑enabled Siri Remote, built‑in microphones for direct Siri, and a new HomePod mini."
 categories: ["Hardware"]
 tags: ["Apple TV", "A19 chip", "Siri Remote"]

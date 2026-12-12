@@ -2,8 +2,8 @@
 title: "Samsung Galaxy Tab S12 Ultra vs S11 Ultra: Deep Dive"
 date: 2026-10-07T16:03:11.627531+05:30
 draft: false
-images: ["images/samsung-galaxy-tab-s12-ultra-vs-galaxy-tab-s11-ultra-the-difference-one-year-can-make.jpg"]
-thumbnail: "images/samsung-galaxy-tab-s12-ultra-vs-galaxy-tab-s11-ultra-the-difference-one-year-can-make.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-galaxy-tab-s12-ultra-vs-galaxy-tab-s11-ultra-the-difference-one-year-can-make.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-galaxy-tab-s12-ultra-vs-galaxy-tab-s11-ultra-the-difference-one-year-can-make.webp"
 description: "A technical comparison of Samsung’s Galaxy Tab S12 Ultra vs S11 Ultra, covering spec upgrades, performance boost, price jump and market relevance."
 categories: ["Hardware"]
 tags: ["Samsung", "Galaxy Tab", "Tablet Comparison"]

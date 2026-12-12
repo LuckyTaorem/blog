@@ -2,8 +2,8 @@
 title: "Google Gemini Lets You Edit Its Memory – Full Guide"
 date: 2026-11-27T18:30:59.423024+05:30
 draft: false
-images: ["images/you-can-now-see-and-edit-what-google-gemini-remembers-about-you.jpg"]
-thumbnail: "images/you-can-now-see-and-edit-what-google-gemini-remembers-about-you.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-now-see-and-edit-what-google-gemini-remembers-about-you.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-now-see-and-edit-what-google-gemini-remembers-about-you.webp"
 description: "Google rolls out a Personal Intelligence feature for Gemini, letting users view, edit, and delete the AI’s memory to control future responses."
 categories: ["Artificial Intelligence"]
 tags: ["Google Gemini", "AI memory", "privacy"]

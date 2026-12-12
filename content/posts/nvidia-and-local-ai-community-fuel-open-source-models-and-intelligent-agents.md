@@ -2,8 +2,8 @@
 title: "NVIDIA Local AI: Nemotron 3.5 Lightning & Open‑Source"
 date: 2026-08-19T09:39:01.645286+05:30
 draft: false
-images: ["images/nvidia-and-local-ai-community-fuel-open-source-models-and-intelligent-agents.jpg"]
-thumbnail: "images/nvidia-and-local-ai-community-fuel-open-source-models-and-intelligent-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-and-local-ai-community-fuel-open-source-models-and-intelligent-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-and-local-ai-community-fuel-open-source-models-and-intelligent-agents.webp"
 description: "NVIDIA unveils Nemotron 3.5 Lightning, a 30B MoE model, and NeMo Switchyard, boosting local AI performance while expanding open‑source ecosystems."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "Local AI", "Open Source"]

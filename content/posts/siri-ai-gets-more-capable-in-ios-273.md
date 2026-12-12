@@ -2,8 +2,8 @@
 title: "Siri AI Gains New App Actions and Languages in iOS 27.3"
 date: 2026-11-15T01:32:12.383479+05:30
 draft: false
-images: ["images/siri-ai-gets-more-capable-in-ios-273.jpg"]
-thumbnail: "images/siri-ai-gets-more-capable-in-ios-273.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-gets-more-capable-in-ios-273.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-gets-more-capable-in-ios-273.webp"
 description: "iOS 27.3 upgrades Siri AI with deep actions in Calendar, Mail, Safari, Files, adds Traditional Chinese, Vietnamese, Turkish, Norwegian, and opens App Intents for developers."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "iOS 27.3", "AI Integration"]

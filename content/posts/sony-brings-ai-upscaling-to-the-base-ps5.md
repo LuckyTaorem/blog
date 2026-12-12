@@ -2,8 +2,8 @@
 title: "Sony Adds AI Upscaling to Base PS5: What It Means"
 date: 2026-10-07T16:02:59.984781+05:30
 draft: false
-images: ["images/sony-brings-ai-upscaling-to-the-base-ps5.jpg"]
-thumbnail: "images/sony-brings-ai-upscaling-to-the-base-ps5.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-brings-ai-upscaling-to-the-base-ps5.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-brings-ai-upscaling-to-the-base-ps5.webp"
 description: "Sony’s new AI upscaling, QSSR, now powers the base PS5, boosting visuals in titles like Wolverine and Ghost of Yōtei. Explore tech, impact, and future."
 categories: ["Gaming"]
 tags: ["AI Upscaling", "PlayStation", "Game Development"]

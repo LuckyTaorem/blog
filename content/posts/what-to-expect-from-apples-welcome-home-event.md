@@ -2,8 +2,8 @@
 title: "Apple’s ‘Welcome Home’ Event: New Hub, TV & Mini"
 date: 2026-10-13T16:27:45.816384+05:30
 draft: false
-images: ["images/what-to-expect-from-apples-welcome-home-event.jpg"]
-thumbnail: "images/what-to-expect-from-apples-welcome-home-event.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-to-expect-from-apples-welcome-home-event.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-to-expect-from-apples-welcome-home-event.webp"
 description: "Apple’s Oct 13 ‘Welcome Home’ event in New York will unveil a smart‑home hub, Apple TV and HomePod mini, while the touchscreen MacBook arrives later."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "Welcome Home Event"]

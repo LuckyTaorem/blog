@@ -2,8 +2,8 @@
 title: "Samsung Galaxy Ring Gets FDA OK for AI Sleep Apnea"
 date: 2026-11-10T17:09:38.057330+05:30
 draft: false
-images: ["images/samsungs-galaxy-ring-gets-fda-approval-for-advanced-sleep-apnea-detection.jpg"]
-thumbnail: "images/samsungs-galaxy-ring-gets-fda-approval-for-advanced-sleep-apnea-detection.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsungs-galaxy-ring-gets-fda-approval-for-advanced-sleep-apnea-detection.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsungs-galaxy-ring-gets-fda-approval-for-advanced-sleep-apnea-detection.webp"
 description: "Samsung’s Galaxy Ring now features FDA‑cleared AI‑driven sleep apnea detection, offering hourly breathing‑disruption metrics and new health insights."
 categories: ["Healthcare Tech"]
 tags: ["Samsung", "Galaxy Ring", "Sleep Apnea", "AI Health"]

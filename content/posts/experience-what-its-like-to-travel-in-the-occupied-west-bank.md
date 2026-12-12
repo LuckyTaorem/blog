@@ -2,8 +2,8 @@
 title: "West Bank Barriers: Daily Reality for 3.5M Palestinians"
 date: 2026-10-05T00:14:54.950963+05:30
 draft: false
-images: ["images/experience-what-its-like-to-travel-in-the-occupied-west-bank.jpg"]
-thumbnail: "images/experience-what-its-like-to-travel-in-the-occupied-west-bank.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/experience-what-its-like-to-travel-in-the-occupied-west-bank.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/experience-what-its-like-to-travel-in-the-occupied-west-bank.webp"
 description: "Explore how checkpoints and the separation wall shape everyday life for 3.5 million Palestinians, the security tech behind them, and future prospects."
 categories: ["Legal/Compliance"]
 tags: ["West Bank", "Checkpoints", "Human Rights"]

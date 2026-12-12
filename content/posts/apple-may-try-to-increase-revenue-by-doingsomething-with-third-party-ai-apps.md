@@ -2,8 +2,8 @@
 title: "Apple Considers Third‑Party AI Apps to Grow Services"
 date: 2026-11-05T16:56:05.487698+05:30
 draft: false
-images: ["images/apple-may-try-to-increase-revenue-by-doingsomething-with-third-party-ai-apps.jpg"]
-thumbnail: "images/apple-may-try-to-increase-revenue-by-doingsomething-with-third-party-ai-apps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-may-try-to-increase-revenue-by-doingsomething-with-third-party-ai-apps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-may-try-to-increase-revenue-by-doingsomething-with-third-party-ai-apps.webp"
 description: "Apple’s CFO hints at using third‑party AI apps on the App Store to offset services slowdown amid gaming slump, pressure, and Epic’s lawsuit."
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "AI Apps", "App Store"]

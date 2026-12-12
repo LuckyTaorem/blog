@@ -2,8 +2,8 @@
 title: "Brain‑Boosting Toys: Play That Shapes Future Geniuses"
 date: 2026-08-01T11:45:23.218980+05:30
 draft: false
-images: ["images/some-of-our-favorite-brain-boosting-toys-for-kids-of-all-ages.jpg"]
-thumbnail: "images/some-of-our-favorite-brain-boosting-toys-for-kids-of-all-ages.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-of-our-favorite-brain-boosting-toys-for-kids-of-all-ages.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-of-our-favorite-brain-boosting-toys-for-kids-of-all-ages.webp"
 description: "Explore the latest innovative toys that push kids’ mental and physical limits, from AI‑powered pets to modular music sequencers, and why they matter."
 categories: ["Education"]
 tags: ["STEM toys", "AI education", "Kids tech"]

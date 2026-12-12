@@ -2,8 +2,8 @@
 title: "AI Agents Map Mouse Brain in 32 Minutes via Reasoning"
 date: 2026-11-03T04:41:18.138451+05:30
 draft: false
-images: ["images/using-thousands-of-ai-agents-to-uncover-new-leads-in-biological-data.jpg"]
-thumbnail: "images/using-thousands-of-ai-agents-to-uncover-new-leads-in-biological-data.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/using-thousands-of-ai-agents-to-uncover-new-leads-in-biological-data.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/using-thousands-of-ai-agents-to-uncover-new-leads-in-biological-data.webp"
 description: "OpenAI, Perturb AI and Scripps Research deployed thousands of GPT‑Rosalind agents to dissect a CRISPR atlas, creating a reasoning atlas in 32 minutes."
 categories: ["Healthcare Tech"]
 tags: ["AI", "CRISPR", "Distributed Computing"]

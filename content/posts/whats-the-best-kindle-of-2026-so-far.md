@@ -2,8 +2,8 @@
 title: "2026 Kindle Review: Paperwhite, Colorsoft & Pricing"
 date: 2026-10-05T00:16:58.647293+05:30
 draft: false
-images: ["images/whats-the-best-kindle-of-2026-so-far.jpg"]
-thumbnail: "images/whats-the-best-kindle-of-2026-so-far.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-best-kindle-of-2026-so-far.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-best-kindle-of-2026-so-far.webp"
 description: "An in‑depth October 2026 guide to Amazon’s Kindle lineup, covering the 12th‑gen Paperwhite, new Colorsoft models, price hikes, and buying tips for readers."
 categories: ["Hardware"]
 tags: ["Kindle", "E‑reader", "2026"]

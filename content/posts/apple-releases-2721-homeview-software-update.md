@@ -2,8 +2,8 @@
 title: "Apple Releases Home View 27.2.1 Update – First Patch"
 date: 2026-11-30T03:44:32.091484+05:30
 draft: false
-images: ["images/apple-releases-2721-homeview-software-update.jpg"]
-thumbnail: "images/apple-releases-2721-homeview-software-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-2721-homeview-software-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-2721-homeview-software-update.webp"
 description: "Apple's Home View receives its first post‑launch software patch, version 27.2.1, with no new features disclosed and no CVE entries listed to date."
 categories: ["Software"]
 tags: ["Apple", "Home View", "Software Update"]

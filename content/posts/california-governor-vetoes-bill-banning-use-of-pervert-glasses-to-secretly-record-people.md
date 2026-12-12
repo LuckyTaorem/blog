@@ -2,8 +2,8 @@
 title: "California Vetoes Bill Banning Secret Recording Glasses"
 date: 2026-10-03T01:37:03.664125+05:30
 draft: false
-images: ["images/california-governor-vetoes-bill-banning-use-of-pervert-glasses-to-secretly-record-people.jpg"]
-thumbnail: "images/california-governor-vetoes-bill-banning-use-of-pervert-glasses-to-secretly-record-people.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/california-governor-vetoes-bill-banning-use-of-pervert-glasses-to-secretly-record-people.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/california-governor-vetoes-bill-banning-use-of-pervert-glasses-to-secretly-record-people.webp"
 description: "Gov. Newsom vetoes SB 1130, stopping the first U.S. law to criminalize hidden‑recording wearables and igniting a privacy‑tech regulatory debate."
 categories: ["Legal/Compliance"]
 tags: ["wearable tech", "privacy law", "California"]

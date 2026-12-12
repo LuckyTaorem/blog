@@ -2,8 +2,8 @@
 title: "iRobot's Roomba Max 875: The Most Powerful Robot Yet"
 date: 2026-09-07T14:05:29.674468+05:30
 draft: false
-images: ["images/irobots-new-1199-roomba-max-875-combo-is-its-most-powerful-robot-yet.jpg"]
-thumbnail: "images/irobots-new-1199-roomba-max-875-combo-is-its-most-powerful-robot-yet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/irobots-new-1199-roomba-max-875-combo-is-its-most-powerful-robot-yet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/irobots-new-1199-roomba-max-875-combo-is-its-most-powerful-robot-yet.webp"
 description: "Explore iRobot's Roomba Max 875 Combo, its Seal Force suction, ultrasonic mist, and how it sets a new benchmark in home robotics for consumers and makers."
 categories: ["Robotics"]
 tags: ["Roomba", "iRobot", "Home Automation"]

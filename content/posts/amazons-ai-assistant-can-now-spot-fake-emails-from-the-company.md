@@ -2,8 +2,8 @@
 title: "Amazon’s Alexa for Shopping Can Verify Real Messages"
 date: 2026-09-05T00:03:14.098247+05:30
 draft: false
-images: ["images/amazons-ai-assistant-can-now-spot-fake-emails-from-the-company.jpg"]
-thumbnail: "images/amazons-ai-assistant-can-now-spot-fake-emails-from-the-company.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-ai-assistant-can-now-spot-fake-emails-from-the-company.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-ai-assistant-can-now-spot-fake-emails-from-the-company.webp"
 description: "Amazon’s Alexa for Shopping uses AI to compare any email, text or call against its archive, confirming authenticity only when completely certain."
 categories: ["Security"]
 tags: ["Alexa", "AI verification", "phishing protection"]

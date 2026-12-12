@@ -2,8 +2,8 @@
 title: "MacRumors & iMazing Giveaway: Win iPhone Duo + Software"
 date: 2026-09-27T00:11:04.359378+05:30
 draft: false
-images: ["images/macrumors-giveaway-win-an-iphone-duo-from-imazing.jpg"]
-thumbnail: "images/macrumors-giveaway-win-an-iphone-duo-from-imazing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macrumors-giveaway-win-an-iphone-duo-from-imazing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macrumors-giveaway-win-an-iphone-duo-from-imazing.webp"
 description: "Enter the MacRumors x iMazing giveaway for a chance to win the new iPhone Duo and a full iMazing license, plus ten extra software copies globally."
 categories: ["Software"]
 tags: ["iMazing","MacRumors Giveaway","iPhone Duo"]

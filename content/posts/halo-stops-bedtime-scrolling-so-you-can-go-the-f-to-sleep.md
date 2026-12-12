@@ -2,8 +2,8 @@
 title: "Unlock Better Sleep: Stop Bedtime Scrolling Now"
 date: 2026-06-18T13:30:13.058818+00:00
 draft: false
-images: ["images/halo-stops-bedtime-scrolling-so-you-can-go-the-f-to-sleep.jpg"]
-thumbnail: "images/halo-stops-bedtime-scrolling-so-you-can-go-the-f-to-sleep.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/halo-stops-bedtime-scrolling-so-you-can-go-the-f-to-sleep.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/halo-stops-bedtime-scrolling-so-you-can-go-the-f-to-sleep.webp"
 description: "Break bedtime scrolling habit with Halo, a revolutionary app-blocker that helps you sleep better."
 categories: ["Hardware"]
 tags: ["sleep tech", "productivity", "gadget review", "app blocker"]

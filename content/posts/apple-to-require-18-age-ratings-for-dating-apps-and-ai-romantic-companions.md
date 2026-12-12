@@ -2,8 +2,8 @@
 title: "Apple Enforces 18+ Rating for Dating & AI Romance Apps"
 date: 2026-11-14T03:01:25.805319+05:30
 draft: false
-images: ["images/apple-to-require-18-age-ratings-for-dating-apps-and-ai-romantic-companions.jpg"]
-thumbnail: "images/apple-to-require-18-age-ratings-for-dating-apps-and-ai-romantic-companions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-to-require-18-age-ratings-for-dating-apps-and-ai-romantic-companions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-to-require-18-age-ratings-for-dating-apps-and-ai-romantic-companions.webp"
 description: "Apple will require developers to declare location‑sharing and dating features, assigning a mandatory 18+ rating to dating and AI romance apps worldwide."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "App Store", "Age Rating", "Dating Apps"]

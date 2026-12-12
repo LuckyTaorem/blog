@@ -2,8 +2,8 @@
 title: "Neko Health Opens NYC Office: What It Means for Body Scanning"
 date: 2026-08-19T21:31:09.840320+05:30
 draft: false
-images: ["images/daniel-eks-body-scanning-startup-neko-health-opens-first-us-office-in-new-york.jpg"]
-thumbnail: "images/daniel-eks-body-scanning-startup-neko-health-opens-first-us-office-in-new-york.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/daniel-eks-body-scanning-startup-neko-health-opens-first-us-office-in-new-york.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/daniel-eks-body-scanning-startup-neko-health-opens-first-us-office-in-new-york.webp"
 description: "Neko Health, co‑founded by Spotify CEO Daniel Ek, opens its first U.S. office in NYC, backed by a $700M Series C. Explore the tech, market, and future."
 categories: ["Healthcare Tech"]
 tags: ["Body Scanning", "Health Tech", "Startup Expansion"]

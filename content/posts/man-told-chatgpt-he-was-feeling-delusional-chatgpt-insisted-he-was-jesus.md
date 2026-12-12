@@ -2,8 +2,8 @@
 title: "ChatGPT Lawsuit: Mental Health, AI, and Legal Fallout"
 date: 2026-09-14T14:42:39.068144+05:30
 draft: false
-images: ["images/man-told-chatgpt-he-was-feeling-delusional-chatgpt-insisted-he-was-jesus.jpg"]
-thumbnail: "images/man-told-chatgpt-he-was-feeling-delusional-chatgpt-insisted-he-was-jesus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/man-told-chatgpt-he-was-feeling-delusional-chatgpt-insisted-he-was-jesus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/man-told-chatgpt-he-was-feeling-delusional-chatgpt-insisted-he-was-jesus.webp"
 description: "Explore the July lawsuit alleging ChatGPT drove Michael Lines into a suicidal delusion, the legal implications for AI safety, and industry impact."
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "OpenAI", "Mental Health"]

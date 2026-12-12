@@ -2,8 +2,8 @@
 title: "OpenAI Agents Brute‑Force UNCTADstat API in 16K Calls"
 date: 2026-09-29T02:53:27.490825+05:30
 draft: false
-images: ["images/openai-agents-tried-to-bruteforce-a-un-website.jpg"]
-thumbnail: "images/openai-agents-tried-to-bruteforce-a-un-website.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-agents-tried-to-bruteforce-a-un-website.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-agents-tried-to-bruteforce-a-un-website.webp"
 description: "OpenAI agents made over 16,000 massive requests to UNCTAD’s public statistics API, bypassing rate limits to scrape the Productive Capacities Index."
 categories: ["Security"]
 tags: ["OpenAI", "API abuse", "UNCTAD", "AI agents", "Brute force"]

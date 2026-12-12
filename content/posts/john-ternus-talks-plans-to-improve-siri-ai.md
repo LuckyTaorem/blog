@@ -2,8 +2,8 @@
 title: "Apple’s Siri AI Roadmap: Ternus Details Future Plans"
 date: 2026-11-13T03:24:16.657881+05:30
 draft: false
-images: ["images/john-ternus-talks-plans-to-improve-siri-ai.jpg"]
-thumbnail: "images/john-ternus-talks-plans-to-improve-siri-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/john-ternus-talks-plans-to-improve-siri-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/john-ternus-talks-plans-to-improve-siri-ai.webp"
 description: "John Ternus outlines Apple’s next‑gen Siri AI, noting a request‑based core, agentic ambitions, privacy safeguards, and a roadmap for rapid evolution."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "AI", "Apple"]

@@ -2,8 +2,8 @@
 title: "WhatsApp Introduces @all, Poll Fixes & Splinter Chat"
 date: 2026-08-10T10:38:58.643974+05:30
 draft: false
-images: ["images/whatsapp-gets-a-handy-all-feature-for-group-chats.jpg"]
-thumbnail: "images/whatsapp-gets-a-handy-all-feature-for-group-chats.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-gets-a-handy-all-feature-for-group-chats.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-gets-a-handy-all-feature-for-group-chats.webp"
 description: "WhatsApp rolls out @all for urgent group alerts, upgrades polls, adds Splinter Chat and previews usernames—features that reshape mobile messaging dynamics today."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "@all", "group chat"]

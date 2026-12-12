@@ -2,8 +2,8 @@
 title: "Steam Machine Price Revealed"
 date: 2026-06-24T15:27:04.940443+05:30
 draft: false
-images: ["images/valve-explains-why-it-isnt-subsidizing-the-steam-machine.jpg"]
-thumbnail: "images/valve-explains-why-it-isnt-subsidizing-the-steam-machine.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-explains-why-it-isnt-subsidizing-the-steam-machine.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-explains-why-it-isnt-subsidizing-the-steam-machine.webp"
 description: "Valve announces Steam Machine price, starting at $1,049 for 512GB model"
 categories: ["Gaming"]
 tags: ["Steam Machine", "Valve", "Gaming Console", "Xbox Series X", "PS5"]

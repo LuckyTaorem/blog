@@ -2,8 +2,8 @@
 title: "Apple’s Oscar‑Winner Film Debuts Trailer: What It Means"
 date: 2026-09-08T13:47:58.675741+05:30
 draft: false
-images: ["images/apples-new-film-from-best-picture-oscar-winner-gets-first-trailer.jpg"]
-thumbnail: "images/apples-new-film-from-best-picture-oscar-winner-gets-first-trailer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-film-from-best-picture-oscar-winner-gets-first-trailer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-film-from-best-picture-oscar-winner-gets-first-trailer.webp"
 description: "Apple TV+ releases the first trailer for its new film, helmed by an Oscar‑winning director, and explores the tech‑driven shift in storytelling."
 categories: ["Movie"]
 tags: ["Apple", "Film", "Trailer"]

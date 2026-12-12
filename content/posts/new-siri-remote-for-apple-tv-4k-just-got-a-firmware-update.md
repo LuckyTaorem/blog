@@ -2,8 +2,8 @@
 title: "Apple TV 4K Siri Remote Gets Crucial Firmware Update"
 date: 2026-11-29T03:43:00.475912+05:30
 draft: false
-images: ["images/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update.jpg"]
-thumbnail: "images/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-siri-remote-for-apple-tv-4k-just-got-a-firmware-update.webp"
 description: "Apple releases a firmware update for the Siri Remote, improving responsiveness, fixing bugs, and paving the way for smoother Apple TV 4K experiences."
 categories: ["Hardware"]
 tags: ["Apple TV", "Siri Remote", "Firmware Update"]

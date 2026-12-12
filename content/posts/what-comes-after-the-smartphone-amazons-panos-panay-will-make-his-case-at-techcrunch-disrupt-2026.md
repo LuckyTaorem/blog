@@ -2,8 +2,8 @@
 title: "Amazon’s Panay on Post‑Smartphone Future at Disrupt 2026"
 date: 2026-08-12T22:00:31.115082+05:30
 draft: false
-images: ["images/what-comes-after-the-smartphone-amazons-panos-panay-will-make-his-case-at-techcrunch-disrupt-2026.jpg"]
-thumbnail: "images/what-comes-after-the-smartphone-amazons-panos-panay-will-make-his-case-at-techcrunch-disrupt-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-comes-after-the-smartphone-amazons-panos-panay-will-make-his-case-at-techcrunch-disrupt-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-comes-after-the-smartphone-amazons-panos-panay-will-make-his-case-at-techcrunch-disrupt-2026.webp"
 description: "Explore Amazon’s Panos Panay’s vision for AI‑driven devices beyond smartphones, the implications for hardware, and why TechCrunch Disrupt 2026 matters."
 categories: ["Hardware"]
 tags: ["Amazon", "Panos Panay", "TechCrunch Disrupt", "AI Hardware", "Alexa+"]

@@ -2,8 +2,8 @@
 title: "Samsung Frame TV Sale: 55‑Inch Model Drops to $898"
 date: 2026-10-24T01:00:10.044603+05:30
 draft: false
-images: ["images/samsungs-latest-55-inch-frame-tv-is-down-to-its-lowest-price-yet.jpg"]
-thumbnail: "images/samsungs-latest-55-inch-frame-tv-is-down-to-its-lowest-price-yet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsungs-latest-55-inch-frame-tv-is-down-to-its-lowest-price-yet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsungs-latest-55-inch-frame-tv-is-down-to-its-lowest-price-yet.webp"
 description: "Samsung’s 2026 Frame TV 55‑inch is $400 off on Amazon, now $897.99, featuring built‑in ports, 144 Hz refresh, HDR10+, Atmos and Art Store access."
 categories: ["Hardware"]
 tags: ["Samsung", "Frame TV", "Amazon Sale"]

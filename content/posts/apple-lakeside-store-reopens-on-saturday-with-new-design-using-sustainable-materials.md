@@ -2,8 +2,8 @@
 title: "Apple Lakeside Store Reopens with Sustainable Design"
 date: 2026-09-16T00:40:55.911344+05:30
 draft: false
-images: ["images/apple-lakeside-store-reopens-on-saturday-with-new-design-using-sustainable-materials.jpg"]
-thumbnail: "images/apple-lakeside-store-reopens-on-saturday-with-new-design-using-sustainable-materials.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-lakeside-store-reopens-on-saturday-with-new-design-using-sustainable-materials.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-lakeside-store-reopens-on-saturday-with-new-design-using-sustainable-materials.webp"
 description: "Apple's Lakeside store in Essex reopens after a redesign that uses recycled materials, energy‑saving lighting and new accessibility features for all."
 categories: ["Business"]
 tags: ["Apple", "Sustainable Design", "Retail Accessibility"]

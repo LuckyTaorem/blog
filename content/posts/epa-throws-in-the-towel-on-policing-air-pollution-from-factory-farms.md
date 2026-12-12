@@ -2,8 +2,8 @@
 title: "EPA Halts Factory Farm Air Monitoring After 20 Years"
 date: 2026-11-08T16:15:58.894057+05:30
 draft: false
-images: ["images/epa-throws-in-the-towel-on-policing-air-pollution-from-factory-farms.jpg"]
-thumbnail: "images/epa-throws-in-the-towel-on-policing-air-pollution-from-factory-farms.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/epa-throws-in-the-towel-on-policing-air-pollution-from-factory-farms.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/epa-throws-in-the-towel-on-policing-air-pollution-from-factory-farms.webp"
 description: "The EPA will end a two‑decade effort to monitor factory‑farm emissions, a decision that could impact public health and reshape agricultural policy."
 categories: ["Legal/Compliance"]
 tags: ["EPA", "factory farms", "air pollution"]

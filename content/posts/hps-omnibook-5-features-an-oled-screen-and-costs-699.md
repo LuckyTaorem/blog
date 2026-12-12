@@ -2,8 +2,8 @@
 title: "HP OmniBook 5 Review: OLED, 42‑Hour Battery, $699 Laptop"
 date: 2026-10-08T16:22:14.923925+05:30
 draft: false
-images: ["images/hps-omnibook-5-features-an-oled-screen-and-costs-699.jpg"]
-thumbnail: "images/hps-omnibook-5-features-an-oled-screen-and-costs-699.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hps-omnibook-5-features-an-oled-screen-and-costs-699.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hps-omnibook-5-features-an-oled-screen-and-costs-699.webp"
 description: "HP’s OmniBook 5 offers a 2.5K OLED screen, 42‑hour battery and an Intel Core i7‑class CPU in a 2.5‑lb, $699 laptop, challenging Acer and Apple."
 categories: ["Hardware"]
 tags: ["HP", "OmniBook 5", "OLED laptop"]

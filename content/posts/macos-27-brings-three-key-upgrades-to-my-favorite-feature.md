@@ -2,8 +2,8 @@
 title: "macOS 27 Adds Three Key iPhone Mirroring Enhancements"
 date: 2026-10-16T13:59:15.417179+05:30
 draft: false
-images: ["images/macos-27-brings-three-key-upgrades-to-my-favorite-feature.jpg"]
-thumbnail: "images/macos-27-brings-three-key-upgrades-to-my-favorite-feature.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-brings-three-key-upgrades-to-my-favorite-feature.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-brings-three-key-upgrades-to-my-favorite-feature.webp"
 description: "Explore how macOS 27’s new resizable mirroring window, Control Center access, and DRM support reshape iPhone‑to‑Mac workflows, Sony’s AirPlay sale."
 categories: ["Software"]
 tags: ["macOS", "iPhone Mirroring", "Apple"]

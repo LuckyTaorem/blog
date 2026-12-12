@@ -2,8 +2,8 @@
 title: "Apple Unveils New Mac Studio with M5 Max & Ultra"
 date: 2026-08-27T20:03:08.201490+05:30
 draft: false
-images: ["images/apple-launches-new-mac-studios-with-its-most-powerful-chip-ever-the-m5-ultra.jpg"]
-thumbnail: "images/apple-launches-new-mac-studios-with-its-most-powerful-chip-ever-the-m5-ultra.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-new-mac-studios-with-its-most-powerful-chip-ever-the-m5-ultra.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-new-mac-studios-with-its-most-powerful-chip-ever-the-m5-ultra.webp"
 description: "Apple refreshes Mac Studio with M5 Max and new M5 Ultra chips, unifying the line and delivering unprecedented performance in the same compact chassis."
 categories: ["Hardware"]
 tags: ["Mac Studio", "M5 Ultra", "Apple Silicon"]

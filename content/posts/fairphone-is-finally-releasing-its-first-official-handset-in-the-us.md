@@ -2,8 +2,8 @@
 title: "Fairphone Gen 6+ Hits U.S. Market: Sustainable Phone"
 date: 2026-08-22T09:37:54.022766+05:30
 draft: false
-images: ["images/fairphone-is-finally-releasing-its-first-official-handset-in-the-us.jpg"]
-thumbnail: "images/fairphone-is-finally-releasing-its-first-official-handset-in-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fairphone-is-finally-releasing-its-first-official-handset-in-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fairphone-is-finally-releasing-its-first-official-handset-in-the-us.webp"
 description: "Fairphone releases its first U.S. handset, the Gen 6+, offering 12 GB RAM, 120 Hz OLED, 50 MP Sony camera, 7‑year updates, and the only fully e‑waste neutral phone in America."
 categories: ["Hardware"]
 tags: ["Fairphone", "Sustainability", "Android"]

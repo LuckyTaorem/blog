@@ -2,8 +2,8 @@
 title: "ULA Vulcan Failure Destroys 40 Amazon Leo Satellites"
 date: 2026-11-18T04:37:17.992358+05:30
 draft: false
-images: ["images/ula-vulcan-rocket-failure-destroys-40-amazon-leo-satellites.jpg"]
-thumbnail: "images/ula-vulcan-rocket-failure-destroys-40-amazon-leo-satellites.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ula-vulcan-rocket-failure-destroys-40-amazon-leo-satellites.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ula-vulcan-rocket-failure-destroys-40-amazon-leo-satellites.webp"
 description: "ULA's inaugural Vulcan launch suffered a 10‑minute anomaly, destroying 40 Amazon Leo satellites and jeopardizing tight FCC deployment deadlines."
 categories: ["Space"]
 tags: ["ULA", "Vulcan", "Amazon Leo"]

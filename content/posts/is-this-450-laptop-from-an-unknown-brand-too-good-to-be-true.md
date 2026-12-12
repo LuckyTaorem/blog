@@ -2,8 +2,8 @@
 title: "Chuwi Uni Book $450 Laptop: Too Good to Be True? Review"
 date: 2026-08-08T21:29:20.362052+05:30
 draft: false
-images: ["images/is-this-450-laptop-from-an-unknown-brand-too-good-to-be-true.jpg"]
-thumbnail: "images/is-this-450-laptop-from-an-unknown-brand-too-good-to-be-true.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-this-450-laptop-from-an-unknown-brand-too-good-to-be-true.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-this-450-laptop-from-an-unknown-brand-too-good-to-be-true.webp"
 description: "Explore Chuwi’s $450 Uni Book aluminum laptop, Intel Wildcat Lake CPU, abundant ports, and why it threatens the $599‑$699 MacBook Neo market."
 categories: ["Hardware"]
 tags: ["Chuwi", "Uni Book", "budget laptop"]

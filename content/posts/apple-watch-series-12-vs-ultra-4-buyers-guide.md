@@ -2,8 +2,8 @@
 title: "Apple Watch Series 12 vs Ultra 4: Full Buyer’s Guide"
 date: 2026-09-26T14:19:43.611798+05:30
 draft: false
-images: ["images/apple-watch-series-12-vs-ultra-4-buyers-guide.jpg"]
-thumbnail: "images/apple-watch-series-12-vs-ultra-4-buyers-guide.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-vs-ultra-4-buyers-guide.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-vs-ultra-4-buyers-guide.webp"
 description: "Compare Apple Watch Series 12 and Ultra 4 on hardware, design, outdoor features, battery life, and price to decide which device fits your lifestyle."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Series 12", "Ultra 4"]

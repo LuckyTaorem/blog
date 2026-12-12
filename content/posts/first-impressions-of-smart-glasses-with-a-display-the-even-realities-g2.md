@@ -2,8 +2,8 @@
 title: "Even Realities G2 Smart Glasses: First Impressions"
 date: 2026-08-07T05:52:09.207719+05:30
 draft: false
-images: ["images/first-impressions-of-smart-glasses-with-a-display-the-even-realities-g2.jpg"]
-thumbnail: "images/first-impressions-of-smart-glasses-with-a-display-the-even-realities-g2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/first-impressions-of-smart-glasses-with-a-display-the-even-realities-g2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/first-impressions-of-smart-glasses-with-a-display-the-even-realities-g2.webp"
 description: "Ben Lovejoy’s first‑look at Even Realities G2 smart glasses reviews the display, ergonomics and ecosystem relevance, assessing market impact."
 categories: ["Hardware"]
 tags: ["Even Realities", "Smart Glasses", "Ben Lovejoy"]

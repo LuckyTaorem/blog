@@ -2,8 +2,8 @@
 title: "Moonlock iPhone App Launches to Stop Phishing Scams"
 date: 2026-11-30T19:48:36.165930+05:30
 draft: false
-images: ["images/macpaws-moonlock-cybersecurity-app-launches-for-iphone.jpg"]
-thumbnail: "images/macpaws-moonlock-cybersecurity-app-launches-for-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macpaws-moonlock-cybersecurity-app-launches-for-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macpaws-moonlock-cybersecurity-app-launches-for-iphone.webp"
 description: "MacPaw launches Moonlock, an iPhone‑only security app with Scam Detect, Safe SMS, Security Score and breach alerts, starting at $13.50 per month."
 categories: ["Security"]
 tags: ["Moonlock", "iPhone security", "MacPaw"]

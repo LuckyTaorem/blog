@@ -2,8 +2,8 @@
 title: "PS5 Pro Shortage Deepens as GTA 6 Looms: What It Means"
 date: 2026-10-15T14:03:58.124369+05:30
 draft: false
-images: ["images/were-in-the-middle-of-a-ps5-pro-shortage-and-gta-6-will-only-make-it-worse.jpg"]
-thumbnail: "images/were-in-the-middle-of-a-ps5-pro-shortage-and-gta-6-will-only-make-it-worse.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/were-in-the-middle-of-a-ps5-pro-shortage-and-gta-6-will-only-make-it-worse.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/were-in-the-middle-of-a-ps5-pro-shortage-and-gta-6-will-only-make-it-worse.webp"
 description: "The PS5 Pro faces a chronic shortage amplified by GTA 6 hype, chip scarcity, and soaring component prices, pushing retail prices past $1,500."
 categories: ["Gaming"]
 tags: ["PS5 Pro", "GTA 6", "chip shortage"]

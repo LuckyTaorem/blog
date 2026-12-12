@@ -2,8 +2,8 @@
 title: "Germ DM Android: Secure Multi‑Identity Messaging"
 date: 2026-11-23T19:06:15.207204+05:30
 draft: false
-images: ["images/exclusive-germ-dm-is-a-signal-alternative-thats-now-on-android.jpg"]
-thumbnail: "images/exclusive-germ-dm-is-a-signal-alternative-thats-now-on-android.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exclusive-germ-dm-is-a-signal-alternative-thats-now-on-android.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exclusive-germ-dm-is-a-signal-alternative-thats-now-on-android.webp"
 description: "Germ DM launches on Android with multi‑identity burner cards, MLS encryption and Bluesky integration, offering a privacy‑focused Signal alternative."
 categories: ["Security"]
 tags: ["Germ DM", "Secure Messaging", "Android"]

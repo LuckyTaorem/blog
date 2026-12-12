@@ -2,8 +2,8 @@
 title: "Kyber: The Secret Tech Powering Millions of Future Robots"
 date: 2026-06-20T08:27:46.452016+00:00
 draft: false
-images: ["images/he-made-your-free-video-player-run-smoothly-now-hes-doing-that-for-robots.jpg"]
-thumbnail: "images/he-made-your-free-video-player-run-smoothly-now-hes-doing-that-for-robots.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/he-made-your-free-video-player-run-smoothly-now-hes-doing-that-for-robots.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/he-made-your-free-video-player-run-smoothly-now-hes-doing-that-for-robots.webp"
 description: "How VLC’s creator built Kyber, an SDK to control robots in real-time with zero lag. Discover its tech, use cases, and why Lightspeed invested $5M."
 categories: ["Robotics"]
 tags: ["AI", "Robotics", "Open Source", "Cloud Computing", "IoT"]

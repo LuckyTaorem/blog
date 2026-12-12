@@ -2,8 +2,8 @@
 title: "Why Apple Won’t Let Siri Be Your Virtual Therapist"
 date: 2026-09-08T13:50:04.093593+05:30
 draft: false
-images: ["images/siri-ai-wont-be-your-friend-and-heres-why-that-really-matters.jpg"]
-thumbnail: "images/siri-ai-wont-be-your-friend-and-heres-why-that-really-matters.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-wont-be-your-friend-and-heres-why-that-really-matters.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-wont-be-your-friend-and-heres-why-that-really-matters.webp"
 description: "Survey finds Americans treat AI chatbots as friends or therapists, prompting Apple to program Siri AI to block pseudo‑relationships and protect wellbeing."
 categories: ["Artificial Intelligence"]
 tags: ["AI ethics", "Siri", "Chatbot relationships"]

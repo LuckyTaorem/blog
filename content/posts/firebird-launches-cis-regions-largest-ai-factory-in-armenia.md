@@ -2,8 +2,8 @@
 title: "Firebird Unveils CIS’s Largest AI Factory in Armenia"
 date: 2026-08-12T10:45:16.296588+05:30
 draft: false
-images: ["images/firebird-launches-cis-regions-largest-ai-factory-in-armenia.jpg"]
-thumbnail: "images/firebird-launches-cis-regions-largest-ai-factory-in-armenia.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/firebird-launches-cis-regions-largest-ai-factory-in-armenia.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/firebird-launches-cis-regions-largest-ai-factory-in-armenia.webp"
 description: "Firebird’s new AI factory in Armenia, powered by NVIDIA and Dell, brings 300 MW of compute, 70k+ GPUs and a 2‑GW roadmap to the CIS region by 2027."
 categories: ["Artificial Intelligence"]
 tags: ["AI infrastructure", "NVIDIA", "Armenia"]

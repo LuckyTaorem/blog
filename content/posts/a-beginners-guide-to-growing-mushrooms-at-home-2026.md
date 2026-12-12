@@ -2,8 +2,8 @@
 title: "Complete Guide to Growing Mushrooms at Home in 2026"
 date: 2026-07-20T16:19:57.021633+05:30
 draft: false
-images: ["images/a-beginners-guide-to-growing-mushrooms-at-home-2026.jpg"]
-thumbnail: "images/a-beginners-guide-to-growing-mushrooms-at-home-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-beginners-guide-to-growing-mushrooms-at-home-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-beginners-guide-to-growing-mushrooms-at-home-2026.webp"
 description: "Explore five proven methods, kits, and expert tips for cultivating gourmet mushrooms indoors and outdoors with minimal equipment for steady yields."
 categories: ["Other"]
 tags: ["mushroom cultivation", "home gardening", "DIY kits"]

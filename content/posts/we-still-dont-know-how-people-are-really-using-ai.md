@@ -2,8 +2,8 @@
 title: "AI Observatory Uncovers Real Usage Gaps in Chatbots"
 date: 2026-08-24T09:56:12.150509+05:30
 draft: false
-images: ["images/we-still-dont-know-how-people-are-really-using-ai.jpg"]
-thumbnail: "images/we-still-dont-know-how-people-are-really-using-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/we-still-dont-know-how-people-are-really-using-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/we-still-dont-know-how-people-are-really-using-ai.webp"
 description: "Independent AI Observatory reveals higher sensitive‑topic usage and longer conversations than company reports, reshaping how we assess generative AI."
 categories: ["Artificial Intelligence"]
 tags: ["AI usage", "AI Observatory", "Generative AI", "Data Transparency"]

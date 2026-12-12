@@ -2,8 +2,8 @@
 title: "Nvidia RTX Spark Mini PCs Launch: Compact Powerhouse"
 date: 2026-11-22T02:32:33.007206+05:30
 draft: false
-images: ["images/the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-msi.jpg"]
-thumbnail: "images/the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-msi.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-msi.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-msi.webp"
 description: "Nvidia's RTX Spark N1X mini PCs land from Asus, Dell and MSI, featuring a 6144‑core Blackwell GPU and 20‑core Grace CPU in a desktop‑size chassis."
 categories: ["Hardware"]
 tags: ["Nvidia", "RTX Spark", "Mini PC"]

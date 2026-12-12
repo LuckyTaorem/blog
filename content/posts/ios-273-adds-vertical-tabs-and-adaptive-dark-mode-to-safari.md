@@ -2,8 +2,8 @@
 title: "Safari 27.3: Vertical Tabs, Adaptive Dark Mode & Siri AI"
 date: 2026-11-14T16:19:15.142287+05:30
 draft: false
-images: ["images/ios-273-adds-vertical-tabs-and-adaptive-dark-mode-to-safari.jpg"]
-thumbnail: "images/ios-273-adds-vertical-tabs-and-adaptive-dark-mode-to-safari.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adds-vertical-tabs-and-adaptive-dark-mode-to-safari.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adds-vertical-tabs-and-adaptive-dark-mode-to-safari.webp"
 description: "Apple’s Safari 27.3 introduces vertical tabs, adaptive dark mode, and Siri AI actions, reshaping browsing on iPhone, iPad, and Mac for developers and users."
 categories: ["Software"]
 tags: ["Safari", "Vertical Tabs", "Adaptive Dark Mode"]

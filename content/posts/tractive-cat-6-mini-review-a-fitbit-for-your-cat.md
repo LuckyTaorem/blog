@@ -2,8 +2,8 @@
 title: "Tractive Cat 6 Mini Review: Health Tracking & GPS"
 date: 2026-10-06T03:38:59.622552+05:30
 draft: false
-images: ["images/tractive-cat-6-mini-review-a-fitbit-for-your-cat.jpg"]
-thumbnail: "images/tractive-cat-6-mini-review-a-fitbit-for-your-cat.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tractive-cat-6-mini-review-a-fitbit-for-your-cat.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tractive-cat-6-mini-review-a-fitbit-for-your-cat.webp"
 description: "Explore the Tractive Cat 6 Mini’s new health sensors, GPS accuracy, battery life, and how it stacks against rivals like Fi Mini in our in‑depth review real‑time for cat owners!"
 categories: ["Hardware"]
 tags: ["Smart Collar", "Pet Tech", "Health Monitoring"]

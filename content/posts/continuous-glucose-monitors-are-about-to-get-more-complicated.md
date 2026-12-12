@@ -2,8 +2,8 @@
 title: "Abbott Libre Duo: FDA‑Approved 2‑in‑1 CGM for Diabetes"
 date: 2026-09-05T13:22:45.591099+05:30
 draft: false
-images: ["images/continuous-glucose-monitors-are-about-to-get-more-complicated.jpg"]
-thumbnail: "images/continuous-glucose-monitors-are-about-to-get-more-complicated.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/continuous-glucose-monitors-are-about-to-get-more-complicated.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/continuous-glucose-monitors-are-about-to-get-more-complicated.webp"
 description: "Abbott’s Libre Duo is the first FDA‑cleared 2‑in‑1 CGM, pairing glucose tracking with optional sensor data to tighten diabetes management for patients."
 categories: ["Healthcare Tech"]
 tags: ["Abbott", "Libre Duo", "CGM"]

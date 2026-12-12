@@ -2,8 +2,8 @@
 title: "What the “C” Means on USB‑C Ports – Myths, Facts & Use"
 date: 2026-11-10T17:08:55.544385+05:30
 draft: false
-images: ["images/whats-the-meaning-of-the-c-on-your-usb-c-ports.jpg"]
-thumbnail: "images/whats-the-meaning-of-the-c-on-your-usb-c-ports.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-meaning-of-the-c-on-your-usb-c-ports.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-meaning-of-the-c-on-your-usb-c-ports.webp"
 description: "Explore why the “C” on USB‑C ports isn’t an acronym, debunk common myths, understand technical capabilities, industry impact, and what to expect next."
 categories: ["Hardware"]
 tags: ["USB-C", "Connector Myths", "Tech Explained"]

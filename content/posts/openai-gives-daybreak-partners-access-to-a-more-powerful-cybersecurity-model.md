@@ -2,8 +2,8 @@
 title: "OpenAI Expands Daybreak, Unleashes GPT-5.6-Cyber Model"
 date: 2026-08-14T10:46:18.150198+05:30
 draft: false
-images: ["images/openai-gives-daybreak-partners-access-to-a-more-powerful-cybersecurity-model.jpg"]
-thumbnail: "images/openai-gives-daybreak-partners-access-to-a-more-powerful-cybersecurity-model.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-gives-daybreak-partners-access-to-a-more-powerful-cybersecurity-model.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-gives-daybreak-partners-access-to-a-more-powerful-cybersecurity-model.webp"
 description: "OpenAI adds top cybersecurity firms to its Daybreak program, granting access to the new GPT‑5.6‑Cyber model that can tackle high‑risk dual‑use tasks."
 categories: ["Security"]
 tags: ["OpenAI","Daybreak","Cybersecurity"]

@@ -2,8 +2,8 @@
 title: "AI Chatbots Surpass Humans Trust‑Building Romance Scams"
 date: 2026-08-03T12:17:34.715749+05:30
 draft: false
-images: ["images/ai-scammers-outperform-humans-when-it-comes-to-building-trust.jpg"]
-thumbnail: "images/ai-scammers-outperform-humans-when-it-comes-to-building-trust.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-scammers-outperform-humans-when-it-comes-to-building-trust.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-scammers-outperform-humans-when-it-comes-to-building-trust.webp"
 description: "Study shows AI chatbots can out‑perform human scammers at building trust in multi‑month ‘pig‑butchering’ romance frauds, raising security alarms."
 categories: ["Security"]
 tags: ["AI", "Scam", "Pig Butchering"]

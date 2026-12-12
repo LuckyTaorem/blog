@@ -2,8 +2,8 @@
 title: "Reporting the Unreportable: Writing When No Facts Exist"
 date: 2026-09-26T00:58:47.402102+05:30
 draft: false
-images: ["images/iphone-duo-videos-reveal-split-keyboard-app-multitasking-more.jpg"]
-thumbnail: "images/iphone-duo-videos-reveal-split-keyboard-app-multitasking-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-videos-reveal-split-keyboard-app-multitasking-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-videos-reveal-split-keyboard-app-multitasking-more.webp"
 description: "Learn how tech journalists can craft SEO‑friendly, engaging articles when source material is scarce, using proven techniques and real examples."
 categories: ["Other"]
 tags: ["journalism", "SEO", "content strategy"]

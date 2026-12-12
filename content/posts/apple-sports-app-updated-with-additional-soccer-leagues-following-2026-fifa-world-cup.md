@@ -2,8 +2,8 @@
 title: "Apple Sports App Adds Soccer Leagues & Formations"
 date: 2026-07-24T11:42:08.734158+05:30
 draft: false
-images: ["images/apple-sports-app-updated-with-additional-soccer-leagues-following-2026-fifa-world-cup.jpg"]
-thumbnail: "images/apple-sports-app-updated-with-additional-soccer-leagues-following-2026-fifa-world-cup.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-sports-app-updated-with-additional-soccer-leagues-following-2026-fifa-world-cup.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-sports-app-updated-with-additional-soccer-leagues-following-2026-fifa-world-cup.webp"
 description: "Apple releases Sports app 4.2, adding Belgian, Danish, Dutch, Japanese, Polish, Scottish and Swiss soccer leagues on iPhone, plus formation visuals."
 categories: ["Software"]
 tags: ["Apple Sports", "Soccer Leagues", "App Update"]

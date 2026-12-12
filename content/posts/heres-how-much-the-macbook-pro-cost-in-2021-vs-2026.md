@@ -2,8 +2,8 @@
 title: "MacBook Pro 2021 vs 2026: Inflation, AI & $300 Hike"
 date: 2026-10-16T00:53:20.344225+05:30
 draft: false
-images: ["images/heres-how-much-the-macbook-pro-cost-in-2021-vs-2026.jpg"]
-thumbnail: "images/heres-how-much-the-macbook-pro-cost-in-2021-vs-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-much-the-macbook-pro-cost-in-2021-vs-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-much-the-macbook-pro-cost-in-2021-vs-2026.webp"
 description: "A deep dive into how inflation, AI‑driven supply‑chain strain and Apple’s $300 price hike reshape MacBook Pro costs from 2021 to 2026 today."
 categories: ["Hardware"]
 tags: ["MacBook Pro", "Price Inflation", "AI Supply Chain"]

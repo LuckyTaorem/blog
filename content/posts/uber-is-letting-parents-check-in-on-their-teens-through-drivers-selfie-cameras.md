@@ -2,8 +2,8 @@
 title: "Uber Adds Live Driver Camera to Teen Accounts"
 date: 2026-08-27T20:01:40.308659+05:30
 draft: false
-images: ["images/uber-is-letting-parents-check-in-on-their-teens-through-drivers-selfie-cameras.jpg"]
-thumbnail: "images/uber-is-letting-parents-check-in-on-their-teens-through-drivers-selfie-cameras.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-is-letting-parents-check-in-on-their-teens-through-drivers-selfie-cameras.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-is-letting-parents-check-in-on-their-teens-through-drivers-selfie-cameras.webp"
 description: "Uber’s updated Teen Account now streams live video from the driver’s selfie camera, giving parents real‑time visual safety for under‑age riders."
 categories: ["Business"]
 tags: ["Uber", "Teen Safety", "Live Video"]

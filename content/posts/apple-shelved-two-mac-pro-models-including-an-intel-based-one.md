@@ -2,8 +2,8 @@
 title: "Apple Shelved Mac Pro Prototypes, Ending 20‑Year Run"
 date: 2026-07-24T22:36:51.786675+05:30
 draft: false
-images: ["images/apple-shelved-two-mac-pro-models-including-an-intel-based-one.jpg"]
-thumbnail: "images/apple-shelved-two-mac-pro-models-including-an-intel-based-one.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-shelved-two-mac-pro-models-including-an-intel-based-one.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-shelved-two-mac-pro-models-including-an-intel-based-one.webp"
 description: "Apple quietly canceled two unreleased Mac Pro models—an Intel‑based J170 and an M3 Ultra‑powered J190—ending the line’s 20‑year run, Bloomberg reports."
 categories: ["Hardware"]
 tags: ["Mac Pro","Apple","Unreleased Hardware"]

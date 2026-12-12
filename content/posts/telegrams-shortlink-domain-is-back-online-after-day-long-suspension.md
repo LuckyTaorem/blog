@@ -2,8 +2,8 @@
 title: "Telegram Domain Suspension"
 date: 2026-07-15T11:24:54.706399+05:30
 draft: false
-images: ["images/telegrams-shortlink-domain-is-back-online-after-day-long-suspension.jpg"]
-thumbnail: "images/telegrams-shortlink-domain-is-back-online-after-day-long-suspension.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/telegrams-shortlink-domain-is-back-online-after-day-long-suspension.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/telegrams-shortlink-domain-is-back-online-after-day-long-suspension.webp"
 description: "Telegram's shortlink domain suspended due to serverhold block"
 categories: ["Security"]
 tags: ["Telegram", "Domain Suspension", "Security"]

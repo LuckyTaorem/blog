@@ -2,8 +2,8 @@
 title: "Apple Watch Sales Rise"
 date: 2026-07-03T22:27:55.671531+05:30
 draft: false
-images: ["images/apple-watch-sales-rise-but-cant-get-back-to-previous-highs.jpg"]
-thumbnail: "images/apple-watch-sales-rise-but-cant-get-back-to-previous-highs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-sales-rise-but-cant-get-back-to-previous-highs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-sales-rise-but-cant-get-back-to-previous-highs.webp"
 description: "Apple Watch sales rose in Q1 2026, but still below 2021 highs, with a market share of 23%."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Smartwatches", "Wearables"]

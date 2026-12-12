@@ -2,8 +2,8 @@
 title: "Judge Rejects DOJ Push to Force Google Sell Ad X"
 date: 2026-09-06T13:37:08.038040+05:30
 draft: false
-images: ["images/google-wont-be-forced-to-sell-its-ad-exchange-following-antitrust-ruling.jpg"]
-thumbnail: "images/google-wont-be-forced-to-sell-its-ad-exchange-following-antitrust-ruling.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-wont-be-forced-to-sell-its-ad-exchange-following-antitrust-ruling.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-wont-be-forced-to-sell-its-ad-exchange-following-antitrust-ruling.webp"
 description: "A federal judge denies the DOJ’s request to divest Google’s Ad X exchange, opting for behavioral remedies that keep the platform but open it to rivals."
 categories: ["Legal/Compliance"]
 tags: ["Google", "AdX", "Antitrust"]

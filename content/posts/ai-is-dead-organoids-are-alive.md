@@ -2,8 +2,8 @@
 title: "Brain Organoids as Biocomputers: AI’s New Frontier"
 date: 2026-08-13T13:42:27.506697+05:30
 draft: false
-images: ["images/ai-is-dead-organoids-are-alive.jpg"]
-thumbnail: "images/ai-is-dead-organoids-are-alive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-is-dead-organoids-are-alive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-is-dead-organoids-are-alive.webp"
 description: "Researchers turn lab‑grown brain organoids into programmable, energy‑efficient computers, promising self‑repairing AI for robotics, gaming and beyond."
 categories: ["Artificial Intelligence"]
 tags: ["biocomputing", "brain organoids", "AI hardware"]

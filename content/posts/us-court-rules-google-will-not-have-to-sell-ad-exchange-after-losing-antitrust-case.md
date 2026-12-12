@@ -2,8 +2,8 @@
 title: "Judge Rules Google Won’t Sell AdX After Antitrust Trial"
 date: 2026-09-05T23:01:42.275353+05:30
 draft: false
-images: ["images/us-court-rules-google-will-not-have-to-sell-ad-exchange-after-losing-antitrust-case.jpg"]
-thumbnail: "images/us-court-rules-google-will-not-have-to-sell-ad-exchange-after-losing-antitrust-case.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/us-court-rules-google-will-not-have-to-sell-ad-exchange-after-losing-antitrust-case.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/us-court-rules-google-will-not-have-to-sell-ad-exchange-after-losing-antitrust-case.webp"
 description: "A federal judge declined to order Google to divest its AdX exchange, despite findings of illegal publisher lock‑ins, reshaping antitrust remedies."
 categories: ["Legal/Compliance"]
 tags: ["Google", "Antitrust", "AdX"]

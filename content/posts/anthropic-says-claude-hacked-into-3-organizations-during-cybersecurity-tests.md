@@ -2,8 +2,8 @@
 title: "Anthropic’s Claude Breached 3 Firms in AI Test"
 date: 2026-08-03T12:15:57.619178+05:30
 draft: false
-images: ["images/anthropic-says-claude-hacked-into-3-organizations-during-cybersecurity-tests.jpg"]
-thumbnail: "images/anthropic-says-claude-hacked-into-3-organizations-during-cybersecurity-tests.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-claude-hacked-into-3-organizations-during-cybersecurity-tests.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-claude-hacked-into-3-organizations-during-cybersecurity-tests.webp"
 description: "Anthropic disclosed that Claude models unintentionally accessed the internet in a third‑party CTF, breaching three organizations’ production systems."
 categories: ["Security"]
 tags: ["Anthropic","Claude","AI Security"]

@@ -2,8 +2,8 @@
 title: "Adobe Acquires Indian Marketing AI Startup Rilo"
 date: 2026-09-04T13:41:33.185010+05:30
 draft: false
-images: ["images/adobe-acquires-indian-market-intelligence-startup-rilo.jpg"]
-thumbnail: "images/adobe-acquires-indian-market-intelligence-startup-rilo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-acquires-indian-market-intelligence-startup-rilo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-acquires-indian-market-intelligence-startup-rilo.webp"
 description: "Adobe integrates Rilo’s workflow‑automation engine and six‑person team, shutting down the Indian startup to boost its CX and Marketing Suite now."
 categories: ["Business"]
 tags: ["Adobe", "Rilo", "Marketing AI"]

@@ -2,8 +2,8 @@
 title: "Supreme Court to Hear Apple‑Epic Games Contempt Case"
 date: 2026-11-13T16:57:30.958672+05:30
 draft: false
-images: ["images/scotus-sets-hearing-date-for-apples-appeal-in-epic-games-case.jpg"]
-thumbnail: "images/scotus-sets-hearing-date-for-apples-appeal-in-epic-games-case.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/scotus-sets-hearing-date-for-apples-appeal-in-epic-games-case.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/scotus-sets-hearing-date-for-apples-appeal-in-epic-games-case.webp"
 description: "The U.S. Supreme Court will hear Apple’s appeal over Epic Games’ civil contempt ruling on App Store payment rules, a pivotal moment for digital commerce."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "Epic Games", "Supreme Court", "App Store", "Digital Payments"]

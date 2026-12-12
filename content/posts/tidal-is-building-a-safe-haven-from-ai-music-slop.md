@@ -2,8 +2,8 @@
 title: "Tidal's Bold Move: Banning AI Music to Create a Safe Haven"
 date: 2026-12-08T10:05:43.793442+05:30
 draft: false
-images: ["images/tidal-is-building-a-safe-haven-from-ai-music-slop.jpg"]
-thumbnail: "images/tidal-is-building-a-safe-haven-from-ai-music-slop.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tidal-is-building-a-safe-haven-from-ai-music-slop.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tidal-is-building-a-safe-haven-from-ai-music-slop.webp"
 description: "Tidal is removing all 100% AI-generated music from its platform, starting December 9, to differentiate itself from competitors like Spotify and YouTube Music."
 categories: ["Artificial Intelligence"]
 tags: ["AI Music", "Tidal", "Streaming Services"]

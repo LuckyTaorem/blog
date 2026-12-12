@@ -2,8 +2,8 @@
 title: "Steam Approval Backlog Delays Indie Game Launches"
 date: 2026-11-06T16:54:49.331543+05:30
 draft: false
-images: ["images/indie-games-are-missing-launch-dates-because-steam-is-backed-up.jpg"]
-thumbnail: "images/indie-games-are-missing-launch-dates-because-steam-is-backed-up.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indie-games-are-missing-launch-dates-because-steam-is-backed-up.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indie-games-are-missing-launch-dates-because-steam-is-backed-up.webp"
 description: "Steam’s approval backlog forces indie studios like Studio Daimon to delay early‑access launches, putting titles such as Food Devils at risk."
 categories: ["Gaming"]
 tags: ["Steam", "Indie Development", "Game Launch Delays"]

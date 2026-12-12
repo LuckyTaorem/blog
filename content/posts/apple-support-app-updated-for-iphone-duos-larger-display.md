@@ -2,8 +2,8 @@
 title: "Apple Support App Now Optimized for iPhone Duo"
 date: 2026-10-30T02:02:02.718604+05:30
 draft: false
-images: ["images/apple-support-app-updated-for-iphone-duos-larger-display.jpg"]
-thumbnail: "images/apple-support-app-updated-for-iphone-duos-larger-display.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-support-app-updated-for-iphone-duos-larger-display.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-support-app-updated-for-iphone-duos-larger-display.webp"
 description: "Apple updates its Support app to fix letterboxing on the iPhone Duo’s wide screen and adds Split View, enhancing multitasking and user experience."
 categories: ["Software"]
 tags: ["Apple Support", "iPhone Duo", "App Update"]

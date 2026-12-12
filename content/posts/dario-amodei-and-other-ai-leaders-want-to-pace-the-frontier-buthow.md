@@ -2,8 +2,8 @@
 title: "Anthropic’s ‘Pace the Frontier’ Plan: AI Safety in Focus"
 date: 2026-09-19T23:41:03.403790+05:30
 draft: false
-images: ["images/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow.jpg"]
-thumbnail: "images/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow.webp"
 description: "Explore Anthropic CEO Dario Amodei’s new ‘pace the frontier’ AI safety plan, industry reactions, and its implications for global AI governance."
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "Anthropic", "Industry Reaction"]

@@ -2,8 +2,8 @@
 title: "King’s Trust & OpenAI £1M AI Skills Programme for Youth"
 date: 2026-11-19T17:32:02.881235+05:30
 draft: false
-images: ["images/the-kings-trust-and-openai-launch-1m-partnership.jpg"]
-thumbnail: "images/the-kings-trust-and-openai-launch-1m-partnership.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-kings-trust-and-openai-launch-1m-partnership.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-kings-trust-and-openai-launch-1m-partnership.webp"
 description: "King’s Trust partners with OpenAI, investing £1 million to train up to 25,000 UK youths in AI skills, boosting employability and industry readiness."
 categories: ["Education"]
 tags: ["AI education", "UK youth", "OpenAI partnership"]

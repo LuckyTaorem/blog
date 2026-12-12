@@ -2,8 +2,8 @@
 title: "Apple’s OLED iPad mini 8: Design, Specs, and Impact"
 date: 2026-11-15T16:56:04.502622+05:30
 draft: false
-images: ["images/hands-on-the-oled-ipad-mini-is-almost-an-ipad-pro-mini.jpg"]
-thumbnail: "images/hands-on-the-oled-ipad-mini-is-almost-an-ipad-pro-mini.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hands-on-the-oled-ipad-mini-is-almost-an-ipad-pro-mini.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hands-on-the-oled-ipad-mini-is-almost-an-ipad-pro-mini.webp"
 description: "A deep dive into Apple’s OLED iPad mini 8, covering its thinner chassis, A20 Pro chip, 8.5‑inch display, IP67 rating, and why it matters for tablets."
 categories: ["Hardware"]
 tags: ["iPad mini", "OLED", "Apple"]

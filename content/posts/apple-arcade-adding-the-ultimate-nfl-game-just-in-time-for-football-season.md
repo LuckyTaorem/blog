@@ -2,8 +2,8 @@
 title: "Apple Arcade Adds NFL Game"
 date: 2026-07-20T12:03:51.366743+05:30
 draft: false
-images: ["images/apple-arcade-adding-the-ultimate-nfl-game-just-in-time-for-football-season.jpg"]
-thumbnail: "images/apple-arcade-adding-the-ultimate-nfl-game-just-in-time-for-football-season.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-arcade-adding-the-ultimate-nfl-game-just-in-time-for-football-season.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-arcade-adding-the-ultimate-nfl-game-just-in-time-for-football-season.webp"
 description: "Apple Arcade is adding a new NFL game for football season, expanding its gaming portfolio with a subscription-based service."
 categories: ["Gaming"]
 tags: ["Apple Arcade", "NFL Game", "Gaming Service"]

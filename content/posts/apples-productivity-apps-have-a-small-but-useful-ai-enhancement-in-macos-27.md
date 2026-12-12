@@ -2,8 +2,8 @@
 title: "Apple's AI Boost"
 date: 2026-06-23T06:05:06.259887+00:00
 draft: false
-images: ["images/apples-productivity-apps-have-a-small-but-useful-ai-enhancement-in-macos-27.jpg"]
-thumbnail: "images/apples-productivity-apps-have-a-small-but-useful-ai-enhancement-in-macos-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-productivity-apps-have-a-small-but-useful-ai-enhancement-in-macos-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-productivity-apps-have-a-small-but-useful-ai-enhancement-in-macos-27.webp"
 description: "Apple's new AI enhancements in productivity apps and photo editing tools"
 categories: ["Software"]
 tags: ["Apple", "AI", "Productivity Apps"]

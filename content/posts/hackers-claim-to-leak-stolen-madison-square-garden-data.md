@@ -2,8 +2,8 @@
 title: "Face Recognition Tech Sparks Concern"
 date: 2026-06-20T14:05:24.394538+00:00
 draft: false
-images: ["images/hackers-claim-to-leak-stolen-madison-square-garden-data.jpg"]
-thumbnail: "images/hackers-claim-to-leak-stolen-madison-square-garden-data.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hackers-claim-to-leak-stolen-madison-square-garden-data.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hackers-claim-to-leak-stolen-madison-square-garden-data.webp"
 description: "Explore the latest on face recognition tech, its uses, and the concerns surrounding it, including Meta's testing of military-built software"
 categories: ["Security"]
 tags: ["Face Recognition", "Surveillance", "Meta"]

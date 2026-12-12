@@ -2,8 +2,8 @@
 title: "United Gate‑Delivery Pilot: Food, Meds & Essentials"
 date: 2026-09-07T14:05:18.822078+05:30
 draft: false
-images: ["images/united-airlines-will-deliver-food-and-other-essentials-to-your-gate.jpg"]
-thumbnail: "images/united-airlines-will-deliver-food-and-other-essentials-to-your-gate.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/united-airlines-will-deliver-food-and-other-essentials-to-your-gate.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/united-airlines-will-deliver-food-and-other-essentials-to-your-gate.webp"
 description: "United Airlines tests a gate‑delivery service at Newark, letting passengers order meals, meds and travel gear via the app, with plans to expand."
 categories: ["Business"]
 tags: ["United Airlines", "gate delivery", "travel tech"]

@@ -2,8 +2,8 @@
 title: "Writing Tech News Without Concrete Facts: A Guide"
 date: 2026-09-26T00:59:12.662279+05:30
 draft: false
-images: ["images/ios-27-my-favorite-new-iphone-features-other-than-ai.jpg"]
-thumbnail: "images/ios-27-my-favorite-new-iphone-features-other-than-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-my-favorite-new-iphone-features-other-than-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-my-favorite-new-iphone-features-other-than-ai.webp"
 description: "Learn how tech writers can produce accurate, engaging stories when facts are scarce, using verification, context, and ethical practices for audiences."
 categories: ["Business"]
 tags: ["tech journalism", "content strategy", "verification"]

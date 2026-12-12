@@ -2,8 +2,8 @@
 title: "Range Rover EV Mirrors Classic Design, 330‑Mile Range"
 date: 2026-09-05T00:04:12.424229+05:30
 draft: false
-images: ["images/range-rovers-new-ev-looks-just-like-a-regular-range-rover-thats-refreshing.jpg"]
-thumbnail: "images/range-rovers-new-ev-looks-just-like-a-regular-range-rover-thats-refreshing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/range-rovers-new-ev-looks-just-like-a-regular-range-rover-thats-refreshing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/range-rovers-new-ev-looks-just-like-a-regular-range-rover-thats-refreshing.webp"
 description: "Land Rover’s upcoming Range Rover Electric retains the iconic silhouette, delivering 330‑mile range, twin 260 kW motors and a 118.5 kWh battery."
 categories: ["Hardware"]
 tags: ["Range Rover", "Electric SUV", "Automotive Technology"]

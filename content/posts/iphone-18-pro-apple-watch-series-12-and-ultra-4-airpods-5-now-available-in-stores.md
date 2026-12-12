@@ -2,8 +2,8 @@
 title: "Writing Tech Stories When Sources Run Dry and No Facts"
 date: 2026-09-25T14:34:18.966607+05:30
 draft: false
-images: ["images/iphone-18-pro-apple-watch-series-12-and-ultra-4-airpods-5-now-available-in-stores.jpg"]
-thumbnail: "images/iphone-18-pro-apple-watch-series-12-and-ultra-4-airpods-5-now-available-in-stores.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-apple-watch-series-12-and-ultra-4-airpods-5-now-available-in-stores.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-apple-watch-series-12-and-ultra-4-airpods-5-now-available-in-stores.webp"
 description: "Learn how tech journalists can craft deep, SEO‑friendly stories when source material is scarce, using real security and hardware examples today."
 categories: ["Other"]
 tags: ["Tech Journalism", "Content Strategy", "SEO"]

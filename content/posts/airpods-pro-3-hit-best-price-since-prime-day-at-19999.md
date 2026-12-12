@@ -2,8 +2,8 @@
 title: "AirPods Pro 3 Hit Best Price"
 date: 2026-07-14T19:20:20.233729+05:30
 draft: false
-images: ["images/airpods-pro-3-hit-best-price-since-prime-day-at-19999.jpg"]
-thumbnail: "images/airpods-pro-3-hit-best-price-since-prime-day-at-19999.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-pro-3-hit-best-price-since-prime-day-at-19999.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-pro-3-hit-best-price-since-prime-day-at-19999.webp"
 description: "AirPods Pro 3 available for $199.99 on Amazon, best price since Prime Day."
 categories: ["Hardware"]
 tags: ["AirPods Pro 3", "Amazon", "Apple"]

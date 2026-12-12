@@ -2,8 +2,8 @@
 title: "Yvonne Bajela’s $17M Fund Targets EU AI Startups"
 date: 2026-11-05T03:00:40.707029+05:30
 draft: false
-images: ["images/yvonne-bajela-is-bringing-17m-in-fresh-capital-to-europes-startup-scene.jpg"]
-thumbnail: "images/yvonne-bajela-is-bringing-17m-in-fresh-capital-to-europes-startup-scene.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/yvonne-bajela-is-bringing-17m-in-fresh-capital-to-europes-startup-scene.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/yvonne-bajela-is-bringing-17m-in-fresh-capital-to-europes-startup-scene.webp"
 description: "Yvonne Bajela closes an oversubscribed $17 million Evertrue Capital I, pledging £350k per deal to back 20 early‑stage AI startups across the UK and Europe."
 categories: ["Business"]
 tags: ["Yvonne Bajela", "Evertrue Capital", "AI startups"]

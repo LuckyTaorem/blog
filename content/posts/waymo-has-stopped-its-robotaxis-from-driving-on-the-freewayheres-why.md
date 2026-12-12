@@ -2,8 +2,8 @@
 title: "Waymo Halts Highway Robotaxis Over Construction Errors"
 date: 2026-11-25T18:53:07.864598+05:30
 draft: false
-images: ["images/waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why.jpg"]
-thumbnail: "images/waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-has-stopped-its-robotaxis-from-driving-on-the-freewayheres-why.webp"
 description: "Waymo’s robotaxi fleet is barred from California freeways after multiple construction‑zone incidents, prompting a software update and DMV shutdown."
 categories: ["Robotics"]
 tags: ["Waymo","Robotaxis","Autonomous Vehicles"]

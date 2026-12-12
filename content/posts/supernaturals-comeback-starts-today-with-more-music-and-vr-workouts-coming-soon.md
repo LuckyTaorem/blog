@@ -2,8 +2,8 @@
 title: "Supernatural VR Returns Independent with New Pricing"
 date: 2026-10-24T01:01:30.503432+05:30
 draft: false
-images: ["images/supernaturals-comeback-starts-today-with-more-music-and-vr-workouts-coming-soon.jpg"]
-thumbnail: "images/supernaturals-comeback-starts-today-with-more-music-and-vr-workouts-coming-soon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/supernaturals-comeback-starts-today-with-more-music-and-vr-workouts-coming-soon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/supernaturals-comeback-starts-today-with-more-music-and-vr-workouts-coming-soon.webp"
 description: "Supernatural leaves Meta, relaunches independently on Horizon Store with early‑access, remastered workouts, weekly updates, and a steep subscription price jump now."
 categories: ["Gaming"]
 tags: ["VR Fitness", "Supernatural", "Subscription"]

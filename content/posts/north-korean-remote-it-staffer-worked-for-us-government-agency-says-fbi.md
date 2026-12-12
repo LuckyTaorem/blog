@@ -2,8 +2,8 @@
 title: "FBI Probes North Korean Remote IT Worker in US Agency"
 date: 2026-08-12T21:59:02.270639+05:30
 draft: false
-images: ["images/north-korean-remote-it-staffer-worked-for-us-government-agency-says-fbi.jpg"]
-thumbnail: "images/north-korean-remote-it-staffer-worked-for-us-government-agency-says-fbi.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/north-korean-remote-it-staffer-worked-for-us-government-agency-says-fbi.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/north-korean-remote-it-staffer-worked-for-us-government-agency-says-fbi.webp"
 description: "FBI confirms a sanctioned North Korean was hired remotely by an unnamed U.S. federal agency, exposing vetting gaps and Pyongyang’s cyber‑crime hiring."
 categories: ["Security"]
 tags: ["North Korea", "FBI", "Cybercrime"]

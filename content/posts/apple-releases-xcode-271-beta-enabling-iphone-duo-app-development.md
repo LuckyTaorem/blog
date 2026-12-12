@@ -2,8 +2,8 @@
 title: "When news articles lack substance: a deep dive"
 date: 2026-09-25T00:57:35.999259+05:30
 draft: false
-images: ["images/apple-releases-xcode-271-beta-enabling-iphone-duo-app-development.jpg"]
-thumbnail: "images/apple-releases-xcode-271-beta-enabling-iphone-duo-app-development.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-xcode-271-beta-enabling-iphone-duo-app-development.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-xcode-271-beta-enabling-iphone-duo-app-development.webp"
 description: "Explore why thin‑content news pieces hurt SEO, how editors can turn empty placeholders into valuable tech coverage, and the broader industry ripple."
 categories: ["Business"]
 tags: ["SEO", "Content Strategy", "Tech Journalism"]

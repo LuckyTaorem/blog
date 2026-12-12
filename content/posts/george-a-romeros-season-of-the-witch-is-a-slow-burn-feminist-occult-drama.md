@@ -2,8 +2,8 @@
 title: "Romero’s Forgotten Exploitation Film: Season of the Witch"
 date: 2026-10-13T04:04:57.217646+05:30
 draft: false
-images: ["images/george-a-romeros-season-of-the-witch-is-a-slow-burn-feminist-occult-drama.jpg"]
-thumbnail: "images/george-a-romeros-season-of-the-witch-is-a-slow-burn-feminist-occult-drama.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/george-a-romeros-season-of-the-witch-is-a-slow-burn-feminist-occult-drama.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/george-a-romeros-season-of-the-witch-is-a-slow-burn-feminist-occult-drama.webp"
 description: "Explore George A. Romero’s 1973 flop, Season of the Witch (originally Hungry Wives), its exploitation roots, marketing missteps, and cult intrigue."
 categories: ["Movie"]
 tags: ["George A. Romero", "Season of the Witch", "Exploitation Cinema"]

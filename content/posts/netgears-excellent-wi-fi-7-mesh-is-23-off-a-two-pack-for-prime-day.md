@@ -2,8 +2,8 @@
 title: "Netgear Orbi 770 Review"
 date: 2026-07-07T10:35:31.509537+05:30
 draft: false
-images: ["images/netgears-excellent-wi-fi-7-mesh-is-23-off-a-two-pack-for-prime-day.jpg"]
-thumbnail: "images/netgears-excellent-wi-fi-7-mesh-is-23-off-a-two-pack-for-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netgears-excellent-wi-fi-7-mesh-is-23-off-a-two-pack-for-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netgears-excellent-wi-fi-7-mesh-is-23-off-a-two-pack-for-prime-day.webp"
 description: "Upgrade home Wi-Fi with Netgear's Orbi 770 Series, a top-notch Wi-Fi 7 mesh system"
 categories: ["Hardware"]
 tags: ["Netgear Orbi 770", "Wi-Fi 7", "Mesh Network", "Home Networking"]

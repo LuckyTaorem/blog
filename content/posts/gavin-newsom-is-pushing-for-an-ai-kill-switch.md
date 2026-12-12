@@ -2,8 +2,8 @@
 title: "California's AI Kill Switch Order: What It Means"
 date: 2026-09-20T23:49:36.544872+05:30
 draft: false
-images: ["images/gavin-newsom-is-pushing-for-an-ai-kill-switch.jpg"]
-thumbnail: "images/gavin-newsom-is-pushing-for-an-ai-kill-switch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gavin-newsom-is-pushing-for-an-ai-kill-switch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gavin-newsom-is-pushing-for-an-ai-kill-switch.webp"
 description: "Gov. Gavin Newsom's order creates an expert panel to draft AI safety rules, including independent audits, standardized reporting, and a kill‑switch."
 categories: ["Legal/Compliance"]
 tags: ["AI policy", "California", "kill switch"]

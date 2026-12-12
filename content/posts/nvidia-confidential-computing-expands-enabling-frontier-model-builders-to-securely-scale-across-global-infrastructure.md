@@ -2,8 +2,8 @@
 title: "NVIDIA Expands Confidential Computing for Secure AI"
 date: 2026-11-02T01:23:06.651616+05:30
 draft: false
-images: ["images/nvidia-confidential-computing-expands-enabling-frontier-model-builders-to-securely-scale-across-global-infrastructure.jpg"]
-thumbnail: "images/nvidia-confidential-computing-expands-enabling-frontier-model-builders-to-securely-scale-across-global-infrastructure.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-confidential-computing-expands-enabling-frontier-model-builders-to-securely-scale-across-global-infrastructure.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-confidential-computing-expands-enabling-frontier-model-builders-to-securely-scale-across-global-infrastructure.webp"
 description: "NVIDIA adds Open Shell, Confidential Bare Metal, containers and VMs, letting AI developers protect models and data on cloud and on‑prem hardware."
 categories: ["Security"]
 tags: ["NVIDIA", "Confidential Computing", "AI Security"]

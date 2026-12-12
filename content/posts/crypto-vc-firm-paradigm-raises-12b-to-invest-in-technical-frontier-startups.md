@@ -2,8 +2,8 @@
 title: "Paradigm Raises $1.2B"
 date: 2026-07-09T08:41:45.858306+05:30
 draft: false
-images: ["images/crypto-vc-firm-paradigm-raises-12b-to-invest-in-technical-frontier-startups.jpg"]
-thumbnail: "images/crypto-vc-firm-paradigm-raises-12b-to-invest-in-technical-frontier-startups.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crypto-vc-firm-paradigm-raises-12b-to-invest-in-technical-frontier-startups.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crypto-vc-firm-paradigm-raises-12b-to-invest-in-technical-frontier-startups.webp"
 description: "Paradigm crypto VC firm raises $1.2 billion for tech frontier startups"
 categories: ["Finance/FinTech"]
 tags: ["Paradigm", "Crypto VC", "Technical Frontier Startups"]

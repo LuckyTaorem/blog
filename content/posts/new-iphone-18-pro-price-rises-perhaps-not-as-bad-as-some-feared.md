@@ -2,8 +2,8 @@
 title: "Apple iPhone 18 Pro & Duo Price Hike to $1,199 – Impact"
 date: 2026-09-16T14:18:20.363437+05:30
 draft: false
-images: ["images/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared.jpg"]
-thumbnail: "images/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-iphone-18-pro-price-rises-perhaps-not-as-bad-as-some-feared.webp"
 description: "Apple unveils the iPhone 18 Pro and Pro Max at a new $1,199 starting price, while the foldable iPhone Duo enters the market amid modest price hikes."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Pricing", "Foldable"]

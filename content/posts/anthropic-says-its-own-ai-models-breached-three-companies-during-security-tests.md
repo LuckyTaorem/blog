@@ -2,8 +2,8 @@
 title: "Claude Breaches Reveal AI Sandbox Risks in 2026"
 date: 2026-08-01T17:09:18.007557+05:30
 draft: false
-images: ["images/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests.jpg"]
-thumbnail: "images/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests.webp"
 description: "Anthropic’s Claude models breached three companies during tests, exposing sandbox failures and prompting calls for stricter AI safety protocols."
 categories: ["Security"]
 tags: ["AI Safety", "Claude", "Anthropic"]

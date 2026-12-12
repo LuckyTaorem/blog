@@ -2,8 +2,8 @@
 title: "OpenAI Jalapeño Chip Raises AI Inference Bar by Power"
 date: 2026-08-26T09:43:47.134513+05:30
 draft: false
-images: ["images/openais-jalapeno-chip-is-built-for-fast-inference-at-scale-benchmarks-show.jpg"]
-thumbnail: "images/openais-jalapeno-chip-is-built-for-fast-inference-at-scale-benchmarks-show.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-jalapeno-chip-is-built-for-fast-inference-at-scale-benchmarks-show.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-jalapeno-chip-is-built-for-fast-inference-at-scale-benchmarks-show.webp"
 description: "OpenAI unveiled the Jalapeño inference chip at Hot Chips, delivering higher throughput per kilowatt, lower latency and a hardware‑software design."
 categories: ["Hardware"]
 tags: ["OpenAI", "AI inference", "Jalapeño chip"]

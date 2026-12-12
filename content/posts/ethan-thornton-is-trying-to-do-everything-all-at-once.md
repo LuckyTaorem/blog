@@ -2,8 +2,8 @@
 title: "Ethan Thornton Revolution"
 date: 2026-06-22T10:39:47.801386+00:00
 draft: false
-images: ["images/ethan-thornton-is-trying-to-do-everything-all-at-once.jpg"]
-thumbnail: "images/ethan-thornton-is-trying-to-do-everything-all-at-once.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ethan-thornton-is-trying-to-do-everything-all-at-once.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ethan-thornton-is-trying-to-do-everything-all-at-once.webp"
 description: "Ethan Thornton drops out of MIT to build weapons with Mach Industries"
 categories: ["Security"]
 tags: ["Mach Industries", "Ethan Thornton", "Defense Technology"]

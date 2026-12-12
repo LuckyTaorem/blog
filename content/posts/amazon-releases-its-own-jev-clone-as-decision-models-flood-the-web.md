@@ -2,8 +2,8 @@
 title: "AWS Strands Decider 2B: Open‑Source Decision Engine"
 date: 2026-10-03T01:36:16.246569+05:30
 draft: false
-images: ["images/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web.jpg"]
-thumbnail: "images/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-releases-its-own-jev-clone-as-decision-models-flood-the-web.webp"
 description: "Explore AWS’s Strands Decider 2B, a lightweight, high‑speed decision model that rivals Type Safe’s Jev, and its implications for AI agent workflows."
 categories: ["Artificial Intelligence"]
 tags: ["AWS", "AI", "Open Source"]

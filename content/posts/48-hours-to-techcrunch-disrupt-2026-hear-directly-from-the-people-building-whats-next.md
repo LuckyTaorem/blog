@@ -2,8 +2,8 @@
 title: "TechCrunch Disrupt 2026: AI, Robotics & Startup Battle"
 date: 2026-10-12T01:12:47.275734+05:30
 draft: false
-images: ["images/48-hours-to-techcrunch-disrupt-2026-hear-directly-from-the-people-building-whats-next.jpg"]
-thumbnail: "images/48-hours-to-techcrunch-disrupt-2026-hear-directly-from-the-people-building-whats-next.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/48-hours-to-techcrunch-disrupt-2026-hear-directly-from-the-people-building-whats-next.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/48-hours-to-techcrunch-disrupt-2026-hear-directly-from-the-people-building-whats-next.webp"
 description: "TechCrunch Disrupt 2026 returns to Moscone West with 10,000+ innovators, 250+ speakers, AI‑focused stages, and a $75 Layoff‑to‑Liftoff ticket."
 categories: ["Business"]
 tags: ["TechCrunch Disrupt", "AI", "Startups"]

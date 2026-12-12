@@ -2,8 +2,8 @@
 title: "OpenAI Unveils Jalapeño Chip: Faster AI Inference"
 date: 2026-08-27T14:20:53.923907+05:30
 draft: false
-images: ["images/openai-says-its-jalapeno-chip-can-power-faster-ai-responses-than-the-competition.jpg"]
-thumbnail: "images/openai-says-its-jalapeno-chip-can-power-faster-ai-responses-than-the-competition.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-says-its-jalapeno-chip-can-power-faster-ai-responses-than-the-competition.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-says-its-jalapeno-chip-can-power-faster-ai-responses-than-the-competition.webp"
 description: "OpenAI's Jalapeño ASIC promises lower latency and higher throughput for AI inference today, aiming to end the usual latency‑throughput trade‑off."
 categories: ["Hardware"]
 tags: ["OpenAI", "AI Chip", "Inference"]

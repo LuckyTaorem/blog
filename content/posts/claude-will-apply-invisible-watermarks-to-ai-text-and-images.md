@@ -2,8 +2,8 @@
 title: "Anthropic Adds Invisible Watermarks to Claude Output"
 date: 2026-08-13T12:03:56.424280+05:30
 draft: false
-images: ["images/claude-will-apply-invisible-watermarks-to-ai-text-and-images.jpg"]
-thumbnail: "images/claude-will-apply-invisible-watermarks-to-ai-text-and-images.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/claude-will-apply-invisible-watermarks-to-ai-text-and-images.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/claude-will-apply-invisible-watermarks-to-ai-text-and-images.webp"
 description: "Anthropic pledges to embed invisible watermarks and signed provenance metadata in Claude‑generated text and images, meeting EU AI transparency rules."
 categories: ["Artificial Intelligence"]
 tags: ["Claude", "Watermarking", "AI Transparency"]

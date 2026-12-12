@@ -2,8 +2,8 @@
 title: "iPhone Duo Cases & Protectors: Best Deals & Reviews"
 date: 2026-10-30T15:54:01.459649+05:30
 draft: false
-images: ["images/iphone-duo-accessories-roundup-cases-and-screen-protectors-from-otterbox-zagg-and-more.jpg"]
-thumbnail: "images/iphone-duo-accessories-roundup-cases-and-screen-protectors-from-otterbox-zagg-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-accessories-roundup-cases-and-screen-protectors-from-otterbox-zagg-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-accessories-roundup-cases-and-screen-protectors-from-otterbox-zagg-and-more.webp"
 description: "Find top iPhone Duo cases and screen protectors from OtterBox, ZAGG, Speck, with pricing, discounts and buying tips for pre‑order shoppers today."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "cases", "screen protectors"]

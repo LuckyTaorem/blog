@@ -2,8 +2,8 @@
 title: "AI’s Limits in Decoding Human Genome Regulation"
 date: 2026-10-20T02:12:56.190395+05:30
 draft: false
-images: ["images/why-ai-isnt-ready-to-tackle-our-convoluted-genomes.jpg"]
-thumbnail: "images/why-ai-isnt-ready-to-tackle-our-convoluted-genomes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-ai-isnt-ready-to-tackle-our-convoluted-genomes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-ai-isnt-ready-to-tackle-our-convoluted-genomes.webp"
 description: "AI foundation models still depend on correlation, not mechanism, leaving the intricate non‑coding regulatory network of our genome unexplained."
 categories: ["Artificial Intelligence"]
 tags: ["genomics", "AI models", "gene regulation"]

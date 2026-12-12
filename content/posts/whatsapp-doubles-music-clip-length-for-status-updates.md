@@ -2,8 +2,8 @@
 title: "Why Empty News Summaries Undermine Tech Journalism"
 date: 2026-09-17T00:31:23.477171+05:30
 draft: false
-images: ["images/whatsapp-doubles-music-clip-length-for-status-updates.jpg"]
-thumbnail: "images/whatsapp-doubles-music-clip-length-for-status-updates.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-doubles-music-clip-length-for-status-updates.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-doubles-music-clip-length-for-status-updates.webp"
 description: "Explore how blank news briefs erode credibility, affect SEO, and challenge editors, with technical solutions and future outlook for richer content."
 categories: ["Other"]
 tags: ["empty summaries", "content strategy", "SEO"]

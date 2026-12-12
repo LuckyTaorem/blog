@@ -2,8 +2,8 @@
 title: "Free Egg Freezing Startup Cofertility: A Deep Dive"
 date: 2026-09-13T14:01:45.516313+05:30
 draft: false
-images: ["images/a-new-startup-lets-you-freeze-your-eggs-for-free-but-is-anything-ever-free.jpg"]
-thumbnail: "images/a-new-startup-lets-you-freeze-your-eggs-for-free-but-is-anything-ever-free.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-new-startup-lets-you-freeze-your-eggs-for-free-but-is-anything-ever-free.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-new-startup-lets-you-freeze-your-eggs-for-free-but-is-anything-ever-free.webp"
 description: "Cofertility offers free egg freezing by splitting retrieved eggs with intended parents, reshaping fertility economics and raising ethical questions."
 categories: ["Healthcare Tech"]
 tags: ["egg freezing", "fertility startup", "Cofertility"]

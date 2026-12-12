@@ -2,8 +2,8 @@
 title: "Fusionality: Standardized Controls for Fusion Reactors"
 date: 2026-09-11T13:46:37.850051+05:30
 draft: false
-images: ["images/google-deepmind-alumni-are-building-tools-to-accelerate-fusion-power-for-the-grid.jpg"]
-thumbnail: "images/google-deepmind-alumni-are-building-tools-to-accelerate-fusion-power-for-the-grid.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-deepmind-alumni-are-building-tools-to-accelerate-fusion-power-for-the-grid.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-deepmind-alumni-are-building-tools-to-accelerate-fusion-power-for-the-grid.webp"
 description: "DeepMind alumni launch Fusionality, a startup offering next‑gen control hardware and AI‑enhanced simulation tools for magnetic‑confinement fusion."
 categories: ["Hardware"]
 tags: ["Fusion", "Control Systems", "AI"]

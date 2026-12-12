@@ -2,8 +2,8 @@
 title: "Fal Doubles Valuation to $16B Amid AI Inference Boom"
 date: 2026-11-04T16:57:06.965540+05:30
 draft: false
-images: ["images/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges.jpg"]
-thumbnail: "images/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges.webp"
 description: "San Francisco AI inference startup Fal raises $1.3B in Series F, pushes valuation to $16B as demand for video, image and audio model hosting soars."
 categories: ["Artificial Intelligence"]
 tags: ["AI inference","Funding","Fal"]

@@ -2,8 +2,8 @@
 title: "Uplift Promo Codes: $570 Off"
 date: 2026-06-18T13:32:58.113413+00:00
 draft: false
-images: ["images/uplift-promo-codes-570-off.jpg"]
-thumbnail: "images/uplift-promo-codes-570-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uplift-promo-codes-570-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uplift-promo-codes-570-off.webp"
 description: "Upgrade your home office with Uplift Desk discount codes, save on standing desks, chairs, and accessories, promoting good health and well-being."
 categories: ["Hardware"]
 tags: ["Home Office", "Standing Desks", "Ergonomic Chairs", "Promo Codes", "Home Decor"]

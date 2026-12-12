@@ -2,8 +2,8 @@
 title: "Osmo’s AI Nose: Smell Intelligence Meets Industry"
 date: 2026-12-02T18:43:24.756686+05:30
 draft: false
-images: ["images/this-smell-startup-says-its-ai-nose-is-as-good-as-a-humans.jpg"]
-thumbnail: "images/this-smell-startup-says-its-ai-nose-is-as-good-as-a-humans.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-smell-startup-says-its-ai-nose-is-as-good-as-a-humans.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-smell-startup-says-its-ai-nose-is-as-good-as-a-humans.webp"
 description: "Explore how Osmo’s groundbreaking olfactory AI, trained on 10M labels and 800M scent tokens, is reshaping fragrance, security, and health for the future."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Olfactory", "Innovation"]

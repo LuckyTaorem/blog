@@ -2,8 +2,8 @@
 title: "Google Pixel Price Hike"
 date: 2026-07-10T12:32:48.867483+05:30
 draft: false
-images: ["images/the-whole-pixel-line-could-get-more-expensive-this-year.jpg"]
-thumbnail: "images/the-whole-pixel-line-could-get-more-expensive-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-whole-pixel-line-could-get-more-expensive-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-whole-pixel-line-could-get-more-expensive-this-year.webp"
 description: "Google Pixel lineup might get more expensive this year, with a potential price increase of $30-$50"
 categories: ["Hardware"]
 tags: ["Google Pixel", "Price Increase", "Tech News"]

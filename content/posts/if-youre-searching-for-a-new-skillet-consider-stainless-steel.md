@@ -2,8 +2,8 @@
 title: "Stainless Steel Skillets"
 date: 2026-06-21T23:14:09.733082+00:00
 draft: false
-images: ["images/if-youre-searching-for-a-new-skillet-consider-stainless-steel.jpg"]
-thumbnail: "images/if-youre-searching-for-a-new-skillet-consider-stainless-steel.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-youre-searching-for-a-new-skillet-consider-stainless-steel.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-youre-searching-for-a-new-skillet-consider-stainless-steel.webp"
 description: "Discover the benefits of stainless steel skillets for cooking and learn how to choose the best one for your needs."
 categories: ["Hardware"]
 tags: ["Skillets", "Stainless Steel", "Cooking"]

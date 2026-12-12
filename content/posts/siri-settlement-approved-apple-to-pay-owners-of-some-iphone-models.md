@@ -2,8 +2,8 @@
 title: "Apple Settles Siri AI Delay Lawsuit for $250M"
 date: 2026-07-31T12:00:50.714017+05:30
 draft: false
-images: ["images/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models.jpg"]
-thumbnail: "images/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-settlement-approved-apple-to-pay-owners-of-some-iphone-models.webp"
 description: "Apple gains preliminary court approval for a $250 million settlement, offering up to $95 per eligible iPhone owner after the delayed Siri AI launch."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "Siri AI", "Settlement"]

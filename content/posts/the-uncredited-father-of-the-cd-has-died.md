@@ -2,8 +2,8 @@
 title: "James Russell: The Forgotten Light‑Beam Music Pioneer"
 date: 2026-12-07T19:35:00.654396+05:30
 draft: false
-images: ["images/the-uncredited-father-of-the-cd-has-died.jpg"]
-thumbnail: "images/the-uncredited-father-of-the-cd-has-died.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uncredited-father-of-the-cd-has-died.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uncredited-father-of-the-cd-has-died.webp"
 description: "James T. Russell’s 1964 light‑beam music storage concept, his 1970 patent, and why Sony and Philips declined to license this breakthrough."
 categories: ["Hardware"]
 tags: ["James Russell", "Optical Music Storage", "Digital Audio"]

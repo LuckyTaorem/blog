@@ -2,8 +2,8 @@
 title: "Altman Warns: Keep Humans in Control of AI's Future"
 date: 2026-11-20T17:34:55.534208+05:30
 draft: false
-images: ["images/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots.jpg"]
-thumbnail: "images/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots.webp"
 description: "Sam Altman and Greg Brockman argue against a gradual AI handover, citing recent security breaches and the need for new chain‑of‑thought monitoring."
 categories: ["Artificial Intelligence"]
 tags: ["AI governance", "human control", "chain of thought monitoring"]

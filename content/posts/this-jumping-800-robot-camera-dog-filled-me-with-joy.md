@@ -2,8 +2,8 @@
 title: "Robot Camera Dog Review"
 date: 2026-07-10T12:32:16.996892+05:30
 draft: false
-images: ["images/this-jumping-800-robot-camera-dog-filled-me-with-joy.jpg"]
-thumbnail: "images/this-jumping-800-robot-camera-dog-filled-me-with-joy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-jumping-800-robot-camera-dog-filled-me-with-joy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-jumping-800-robot-camera-dog-filled-me-with-joy.webp"
 description: "Discover the Mondo Robotics Beni, a two-legged robot camera dog with AI capabilities"
 categories: ["Robotics"]
 tags: ["Robotics", "Artificial Intelligence", "Camera"]

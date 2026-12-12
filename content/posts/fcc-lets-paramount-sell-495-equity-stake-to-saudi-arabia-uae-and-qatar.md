@@ -2,8 +2,8 @@
 title: "FCC Approves Paramount‑Skydance Gulf Sovereign Deal"
 date: 2026-09-23T14:17:44.040391+05:30
 draft: false
-images: ["images/fcc-lets-paramount-sell-495-equity-stake-to-saudi-arabia-uae-and-qatar.jpg"]
-thumbnail: "images/fcc-lets-paramount-sell-495-equity-stake-to-saudi-arabia-uae-and-qatar.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fcc-lets-paramount-sell-495-equity-stake-to-saudi-arabia-uae-and-qatar.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fcc-lets-paramount-sell-495-equity-stake-to-saudi-arabia-uae-and-qatar.webp"
 description: "The FCC gave Paramount‑Skydance a waiver, letting Saudi, UAE and Qatari funds own 49.5% and help finance its $111 B Warner Bros. Discovery deal."
 categories: ["Business"]
 tags: ["FCC", "Paramount", "Foreign Ownership"]

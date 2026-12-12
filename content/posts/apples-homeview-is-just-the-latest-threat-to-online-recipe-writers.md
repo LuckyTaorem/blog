@@ -2,8 +2,8 @@
 title: "Apple Home View: Recipe Hub or the Writer Threat"
 date: 2026-10-19T14:44:45.673153+05:30
 draft: false
-images: ["images/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers.jpg"]
-thumbnail: "images/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-homeview-is-just-the-latest-threat-to-online-recipe-writers.webp"
 description: "Apple's Home View smart display turns recipes into step‑by‑step guides, challenging writers adding calendar, messaging, ecosystem links."
 categories: ["Hardware"]
 tags: ["Apple", "Home View", "Smart Display"]

@@ -2,8 +2,8 @@
 title: "Why Silicon Valley Remains a Boys’ Club in 2026"
 date: 2026-09-22T14:18:24.704082+05:30
 draft: false
-images: ["images/submit-your-questions-why-is-silicon-valley-still-a-boys-club.jpg"]
-thumbnail: "images/submit-your-questions-why-is-silicon-valley-still-a-boys-club.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/submit-your-questions-why-is-silicon-valley-still-a-boys-club.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/submit-your-questions-why-is-silicon-valley-still-a-boys-club.webp"
 description: "WIRED probes why Silicon Valley stays a boys’ club in 2026, examining DEI backlash, ‘masculine energy’ leadership, and the future of women in tech."
 categories: ["Business"]
 tags: ["Silicon Valley", "Gender Diversity", "DEI"]

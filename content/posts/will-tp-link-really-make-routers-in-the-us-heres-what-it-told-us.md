@@ -2,8 +2,8 @@
 title: "TP‑Link’s $1B US Router Plan Stalls Over Trump’s Ban"
 date: 2026-10-23T14:19:40.296076+05:30
 draft: false
-images: ["images/will-tp-link-really-make-routers-in-the-us-heres-what-it-told-us.jpg"]
-thumbnail: "images/will-tp-link-really-make-routers-in-the-us-heres-what-it-told-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/will-tp-link-really-make-routers-in-the-us-heres-what-it-told-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/will-tp-link-really-make-routers-in-the-us-heres-what-it-told-us.webp"
 description: "TP‑Link’s first Wi‑Fi 8 routers are blocked by Trump’s foreign router ban, spurring a near‑$1 billion U.S. manufacturing pledge and industry debate."
 categories: ["Networking"]
 tags: ["TP-Link", "Wi-Fi 8", "US manufacturing"]

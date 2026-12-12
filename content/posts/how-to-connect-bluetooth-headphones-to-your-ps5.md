@@ -2,8 +2,8 @@
 title: "How to Add Bluetooth Audio to PS5 with a USB‑C Adapter"
 date: 2026-08-13T21:59:39.722333+05:30
 draft: false
-images: ["images/how-to-connect-bluetooth-headphones-to-your-ps5.jpg"]
-thumbnail: "images/how-to-connect-bluetooth-headphones-to-your-ps5.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-connect-bluetooth-headphones-to-your-ps5.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-connect-bluetooth-headphones-to-your-ps5.webp"
 description: "Learn why the PS5 lacks native Bluetooth audio, how a USB‑C Bluetooth adapter works, and which low‑latency headsets deliver Sony’s Tempest 3D sound."
 categories: ["Gaming"]
 tags: ["PlayStation 5", "Bluetooth", "Gaming Headset"]

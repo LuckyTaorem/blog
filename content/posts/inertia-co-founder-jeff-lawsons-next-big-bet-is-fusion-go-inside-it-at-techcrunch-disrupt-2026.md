@@ -2,8 +2,8 @@
 title: "Jeff Lawson’s Fusion Leap: Inertia’s Grid‑Scale Goal"
 date: 2026-09-20T14:19:56.928401+05:30
 draft: false
-images: ["images/inertia-co-founder-jeff-lawsons-next-big-bet-is-fusion-go-inside-it-at-techcrunch-disrupt-2026.jpg"]
-thumbnail: "images/inertia-co-founder-jeff-lawsons-next-big-bet-is-fusion-go-inside-it-at-techcrunch-disrupt-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inertia-co-founder-jeff-lawsons-next-big-bet-is-fusion-go-inside-it-at-techcrunch-disrupt-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inertia-co-founder-jeff-lawsons-next-big-bet-is-fusion-go-inside-it-at-techcrunch-disrupt-2026.webp"
 description: "At TechCrunch Disrupt 2026, Twilio co‑founder Jeff Lawson unveiled Inertia’s plan to commercialize fusion energy, spotlighting laser tech and supply‑chain talent and a bold talent‑driven strategy."
 categories: ["Hardware"]
 tags: ["Fusion Energy", "TechCrunch Disrupt", "Jeff Lawson"]

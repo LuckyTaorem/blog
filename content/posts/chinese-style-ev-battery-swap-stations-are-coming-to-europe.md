@@ -2,8 +2,8 @@
 title: "Chinese EV Battery Swap Stations Arrive in Europe"
 date: 2026-06-23T00:07:49.948046+00:00
 draft: false
-images: ["images/chinese-style-ev-battery-swap-stations-are-coming-to-europe.jpg"]
-thumbnail: "images/chinese-style-ev-battery-swap-stations-are-coming-to-europe.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chinese-style-ev-battery-swap-stations-are-coming-to-europe.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chinese-style-ev-battery-swap-stations-are-coming-to-europe.webp"
 description: "Discover how Chinese EV battery swap stations are revolutionizing European trucking. Faster, cheaper, and more efficient."
 categories: ["Hardware"]
 tags: ["EV", "Battery Swap", "Transportation"]

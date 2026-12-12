@@ -2,8 +2,8 @@
 title: "U.S. Data Centers Fuel a Surge in Gas Power Projects"
 date: 2026-08-28T17:51:05.754948+05:30
 draft: false
-images: ["images/data-centers-are-driving-an-alarming-gas-power-expansion-in-the-us.jpg"]
-thumbnail: "images/data-centers-are-driving-an-alarming-gas-power-expansion-in-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/data-centers-are-driving-an-alarming-gas-power-expansion-in-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/data-centers-are-driving-an-alarming-gas-power-expansion-in-the-us.webp"
 description: "New GEM research shows U.S. data‑center AI demand has nearly doubled gas‑fire capacity to 189 GW, raising climate risks and reshaping energy strategy."
 categories: ["Cloud Computing"]
 tags: ["data centers", "gas power", "AI energy"]

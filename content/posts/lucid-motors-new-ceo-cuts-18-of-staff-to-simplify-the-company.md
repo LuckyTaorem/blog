@@ -2,8 +2,8 @@
 title: "Lucid Motors Cuts 18% Workforce: EV Market Struggles"
 date: 2026-06-24T04:31:53.302947+05:30
 draft: false
-images: ["images/lucid-motors-new-ceo-cuts-18-of-staff-to-simplify-the-company.jpg"]
-thumbnail: "images/lucid-motors-new-ceo-cuts-18-of-staff-to-simplify-the-company.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lucid-motors-new-ceo-cuts-18-of-staff-to-simplify-the-company.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lucid-motors-new-ceo-cuts-18-of-staff-to-simplify-the-company.webp"
 description: "Lucid Motors slashes 18% of its workforce amid EV market cooldown, aiming to simplify operations and boost competitiveness under new CEO Silvio Napoli."
 categories: ["Business"]
 tags: ["Electric Vehicles", "Lucid Motors", "Automotive Industry"]

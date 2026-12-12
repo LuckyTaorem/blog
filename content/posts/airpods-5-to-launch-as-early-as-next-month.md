@@ -2,8 +2,8 @@
 title: "Apple AirPods 5 Set for September 9 Reveal Launch"
 date: 2026-09-02T00:16:31.048291+05:30
 draft: false
-images: ["images/airpods-5-to-launch-as-early-as-next-month.jpg"]
-thumbnail: "images/airpods-5-to-launch-as-early-as-next-month.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-5-to-launch-as-early-as-next-month.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-5-to-launch-as-early-as-next-month.webp"
 description: "Apple is poised to unveil two new AirPods 5 models on September 9, offering both ANC and non‑ANC options. Explore the tech, pricing, and impact."
 categories: ["Hardware"]
 tags: ["Apple", "AirPods", "Tech News"]

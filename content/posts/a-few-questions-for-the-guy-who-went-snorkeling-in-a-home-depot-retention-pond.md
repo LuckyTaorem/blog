@@ -2,8 +2,8 @@
 title: "Snorkeling a Home Depot Pond: Urban Wildlife Goes Viral"
 date: 2026-12-09T06:56:18.143721+05:30
 draft: false
-images: ["images/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond.jpg"]
-thumbnail: "images/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond.webp"
 description: "Biologist Joseph Ricketts snorkels a Home Depot retention pond, captures a hidden ecosystem, and sparks a 2‑million‑view YouTube sensation online."
 categories: ["Education"]
 tags: ["urban wildlife", "snorkeling", "retention pond"]

@@ -2,8 +2,8 @@
 title: "Sony Xperia 10 VIII: Mid‑Range Upgrade and Price Hike"
 date: 2026-08-29T15:51:37.649740+05:30
 draft: false
-images: ["images/sony-phones-in-an-update-to-the-midrange-xperia-10-and-slaps-a-sizable-price-hike-on-it.jpg"]
-thumbnail: "images/sony-phones-in-an-update-to-the-midrange-xperia-10-and-slaps-a-sizable-price-hike-on-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-phones-in-an-update-to-the-midrange-xperia-10-and-slaps-a-sizable-price-hike-on-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-phones-in-an-update-to-the-midrange-xperia-10-and-slaps-a-sizable-price-hike-on-it.webp"
 description: "Sony unveils the Xperia 10 VIII, a mid‑range Android upgrade with a brighter OLED, Snapdragon 6 Gen 3, 50 MP camera, but its UK price jumps to £549."
 categories: ["Hardware"]
 tags: ["Sony", "Xperia 10 VIII", "Mid-range smartphones"]

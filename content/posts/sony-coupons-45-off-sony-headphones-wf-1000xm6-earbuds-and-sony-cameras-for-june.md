@@ -2,8 +2,8 @@
 title: "Sony Discounts 45% Off"
 date: 2026-07-03T12:19:01.329373+05:30
 draft: false
-images: ["images/sony-coupons-45-off-sony-headphones-wf-1000xm6-earbuds-and-sony-cameras-for-june.jpg"]
-thumbnail: "images/sony-coupons-45-off-sony-headphones-wf-1000xm6-earbuds-and-sony-cameras-for-june.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-coupons-45-off-sony-headphones-wf-1000xm6-earbuds-and-sony-cameras-for-june.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-coupons-45-off-sony-headphones-wf-1000xm6-earbuds-and-sony-cameras-for-june.webp"
 description: "Save big on Sony electronics with promo codes and discounts"
 categories: ["Hardware"]
 tags: ["Sony", "Discounts", "Electronics"]

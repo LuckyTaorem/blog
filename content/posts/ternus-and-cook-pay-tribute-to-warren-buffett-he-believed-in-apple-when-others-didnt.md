@@ -2,8 +2,8 @@
 title: "Buffett’s Apple Legacy: Investment, Impact, and Lessons"
 date: 2026-12-06T17:57:02.578588+05:30
 draft: false
-images: ["images/ternus-and-cook-pay-tribute-to-warren-buffett-he-believed-in-apple-when-others-didnt.jpg"]
-thumbnail: "images/ternus-and-cook-pay-tribute-to-warren-buffett-he-believed-in-apple-when-others-didnt.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ternus-and-cook-pay-tribute-to-warren-buffett-he-believed-in-apple-when-others-didnt.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ternus-and-cook-pay-tribute-to-warren-buffett-he-believed-in-apple-when-others-didnt.webp"
 description: "Explore how Warren Buffett’s unprecedented investment in Apple shaped the company’s strategy, shareholder value, and the broader tech market today."
 categories: ["Finance/FinTech"]
 tags: ["Apple", "Warren Buffett", "Investment"]

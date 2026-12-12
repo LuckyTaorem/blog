@@ -2,8 +2,8 @@
 title: "OpenAI Launches Virtual Try-On & Favorites in ChatGPT"
 date: 2026-10-02T01:59:02.816961+05:30
 draft: false
-images: ["images/chatgpt-can-now-virtually-try-on-clothes-for-you.jpg"]
-thumbnail: "images/chatgpt-can-now-virtually-try-on-clothes-for-you.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpt-can-now-virtually-try-on-clothes-for-you.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpt-can-now-virtually-try-on-clothes-for-you.webp"
 description: "OpenAI adds AI‑driven virtual try‑on and Favorites library to ChatGPT, using Images 2.5 for quick visual fitting, reshaping online shopping today."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "Virtual Try-On", "AI Shopping"]

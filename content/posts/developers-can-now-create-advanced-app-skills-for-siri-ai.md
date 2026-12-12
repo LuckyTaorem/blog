@@ -2,8 +2,8 @@
 title: "Apple Opens Siri AI to Developers with App Skills"
 date: 2026-11-11T16:53:13.035525+05:30
 draft: false
-images: ["images/developers-can-now-create-advanced-app-skills-for-siri-ai.jpg"]
-thumbnail: "images/developers-can-now-create-advanced-app-skills-for-siri-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/developers-can-now-create-advanced-app-skills-for-siri-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/developers-can-now-create-advanced-app-skills-for-siri-ai.webp"
 description: "Apple’s new Siri AI ‘app skills’ let any iOS or macOS app create multi‑step voice actions, debuting in iOS 27.3 and macOS 27.3 for developers today."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "App Skills", "iOS 27.3"]

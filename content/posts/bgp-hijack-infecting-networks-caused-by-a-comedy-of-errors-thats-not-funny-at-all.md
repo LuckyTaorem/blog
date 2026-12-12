@@ -2,8 +2,8 @@
 title: "BGP Hijack Delivers Malware Through Softaculous Updates"
 date: 2026-09-06T13:35:11.954352+05:30
 draft: false
-images: ["images/bgp-hijack-infecting-networks-caused-by-a-comedy-of-errors-thats-not-funny-at-all.jpg"]
-thumbnail: "images/bgp-hijack-infecting-networks-caused-by-a-comedy-of-errors-thats-not-funny-at-all.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bgp-hijack-infecting-networks-caused-by-a-comedy-of-errors-thats-not-funny-at-all.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bgp-hijack-infecting-networks-caused-by-a-comedy-of-errors-thats-not-funny-at-all.webp"
 description: "A coordinated BGP hijack on Hetzner’s routing let attackers spoof Softaculous IPs, pushing malicious updates that infected many web‑hosting environments."
 categories: ["Security"]
 tags: ["BGP hijack", "Supply chain attack", "Softaculous"]

@@ -2,8 +2,8 @@
 title: "iPhone Clock App Oddities: The 4:39 Scroll Mystery"
 date: 2026-10-14T14:30:51.498459+05:30
 draft: false
-images: ["images/the-iphone-clock-app-has-an-oddity-not-many-people-know-about.jpg"]
-thumbnail: "images/the-iphone-clock-app-has-an-oddity-not-many-people-know-about.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-iphone-clock-app-has-an-oddity-not-many-people-know-about.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-iphone-clock-app-has-an-oddity-not-many-people-know-about.webp"
 description: "A deep dive into the iPhone Clock app’s hidden scroll limit, dynamic icon, low‑power animation, and why these quirks matter for iOS users for pros."
 categories: ["Mobile Development"]
 tags: ["iOS", "Clock App", "UI Quirks"]

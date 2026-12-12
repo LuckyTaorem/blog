@@ -2,8 +2,8 @@
 title: "How ChatGPT & Codex Are Speeding Up CAD and PCB Design"
 date: 2026-11-16T17:26:56.427116+05:30
 draft: false
-images: ["images/accelerating-engineering-for-the-physical-world.jpg"]
-thumbnail: "images/accelerating-engineering-for-the-physical-world.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/accelerating-engineering-for-the-physical-world.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/accelerating-engineering-for-the-physical-world.webp"
 description: "Discover how ChatGPT and Codex are reshaping engineering—automating CAD, PCB layout, and simulation to slash design cycles and boost productivity."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "CAD automation", "Engineering AI"]

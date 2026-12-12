@@ -2,8 +2,8 @@
 title: "Tesla Autopilot Crash"
 date: 2026-06-24T23:46:55.638503+05:30
 draft: false
-images: ["images/doorbell-cam-filmed-tesla-autopilot-crash-that-killed-woman-in-her-home.jpg"]
-thumbnail: "images/doorbell-cam-filmed-tesla-autopilot-crash-that-killed-woman-in-her-home.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/doorbell-cam-filmed-tesla-autopilot-crash-that-killed-woman-in-her-home.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/doorbell-cam-filmed-tesla-autopilot-crash-that-killed-woman-in-her-home.webp"
 description: "Tesla Autopilot feature under investigation after fatal crash"
 categories: ["Artificial Intelligence"]
 tags: ["Tesla", "Autopilot", "Artificial Intelligence", "Machine Learning"]

@@ -2,8 +2,8 @@
 title: "Sharp Emu Brings PS5 Games to PC at 60 fps smoothly"
 date: 2026-10-07T02:00:46.128736+05:30
 draft: false
-images: ["images/ps5-emulation-is-suddenly-making-big-strides-on-pc.jpg"]
-thumbnail: "images/ps5-emulation-is-suddenly-making-big-strides-on-pc.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ps5-emulation-is-suddenly-making-big-strides-on-pc.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ps5-emulation-is-suddenly-making-big-strides-on-pc.webp"
 description: "Sharp Emu’s latest alpha can load real PS5 eboot.bin files, run native CPU code and deliver 60 fps gameplay for several titles, reshaping PC gaming."
 categories: ["Gaming"]
 tags: ["PS5 Emulation", "Sharp Emu", "PC Gaming"]

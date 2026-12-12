@@ -2,8 +2,8 @@
 title: "Why Source Accuracy Is Critical for Tech Reporting"
 date: 2026-09-16T00:39:26.956259+05:30
 draft: false
-images: ["images/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more.jpg"]
-thumbnail: "images/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/last-minute-iphone-event-rumors-pre-order-time-airpods-5-features-more.webp"
 description: "Explore why precise source material is vital for tech journalism, its industry ripple effects, verification methods, and emerging standards."
 categories: ["Other"]
 tags: ["Tech Journalism", "Source Verification", "Media Ethics"]

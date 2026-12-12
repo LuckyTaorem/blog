@@ -2,8 +2,8 @@
 title: "Apple Unveils iPhone 18 Pro & Pro Max: Specs & Impact"
 date: 2026-09-18T13:57:18.150014+05:30
 draft: false
-images: ["images/apple-announces-iphone-18-pro-and-iphone-18-pro-max.jpg"]
-thumbnail: "images/apple-announces-iphone-18-pro-and-iphone-18-pro-max.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-iphone-18-pro-and-iphone-18-pro-max.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-iphone-18-pro-and-iphone-18-pro-max.webp"
 description: "Apple's iPhone 18 Pro and Pro Max launch with 6.3‑ and 6.9‑inch displays, A20 Pro chip, up to 30‑hour battery, 48 MP camera, and a 2 TB storage option."
 categories: ["Hardware"]
 tags: ["iPhone 18", "A20 Pro", "Apple"]

@@ -2,8 +2,8 @@
 title: "Smart Cities Scale AI with NVIDIA Physical & Agentic"
 date: 2026-11-16T02:03:28.287043+05:30
 draft: false
-images: ["images/cities-worldwide-build-and-scale-ai-services-with-nvidia-physical-and-agentic-ai.jpg"]
-thumbnail: "images/cities-worldwide-build-and-scale-ai-services-with-nvidia-physical-and-agentic-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cities-worldwide-build-and-scale-ai-services-with-nvidia-physical-and-agentic-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cities-worldwide-build-and-scale-ai-services-with-nvidia-physical-and-agentic-ai.webp"
 description: "NVIDIA’s physical and agentic AI turn city sensor streams into actionable insights through digital twins, vision agents, and shared GPU infrastructure."
 categories: ["Artificial Intelligence"]
 tags: ["Smart Cities", "Physical AI", "Agentic AI"]

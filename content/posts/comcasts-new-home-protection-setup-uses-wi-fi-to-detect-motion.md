@@ -2,8 +2,8 @@
 title: "Xfinity Shield: Comcast’s Wi‑Fi Motion Security Unveiled"
 date: 2026-08-22T07:48:20.892157+05:30
 draft: false
-images: ["images/comcasts-new-home-protection-setup-uses-wi-fi-to-detect-motion.jpg"]
-thumbnail: "images/comcasts-new-home-protection-setup-uses-wi-fi-to-detect-motion.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/comcasts-new-home-protection-setup-uses-wi-fi-to-detect-motion.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/comcasts-new-home-protection-setup-uses-wi-fi-to-detect-motion.webp"
 description: "Explore Comcast’s Xfinity Shield that uses Wi‑Fi signals for motion detection, cybersecurity, and family controls—free for Xfinity Internet users."
 categories: ["Security"]
 tags: ["Wi-Fi", "Home Security", "Comcast"]

@@ -2,8 +2,8 @@
 title: "Covering Sparse Tech News: Depth‑First Strategies"
 date: 2026-08-14T10:47:41.892351+05:30
 draft: false
-images: ["images/iphone-ultra-will-have-two-features-that-pro-users-should-love.jpg"]
-thumbnail: "images/iphone-ultra-will-have-two-features-that-pro-users-should-love.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-ultra-will-have-two-features-that-pro-users-should-love.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-ultra-will-have-two-features-that-pro-users-should-love.webp"
 description: "Learn how tech journalists turn minimal announcements into rich, SEO‑friendly stories with practical frameworks, impact analysis, and future outlook."
 categories: ["Other"]
 tags: ["tech journalism", "content strategy", "SEO"]

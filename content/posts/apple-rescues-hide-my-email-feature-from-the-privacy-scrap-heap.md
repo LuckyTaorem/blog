@@ -2,8 +2,8 @@
 title: "Apple Keeps Hide My Email on @icloud.com After Reversal"
 date: 2026-08-26T09:42:54.852771+05:30
 draft: false
-images: ["images/apple-rescues-hide-my-email-feature-from-the-privacy-scrap-heap.jpg"]
-thumbnail: "images/apple-rescues-hide-my-email-feature-from-the-privacy-scrap-heap.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-rescues-hide-my-email-feature-from-the-privacy-scrap-heap.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-rescues-hide-my-email-feature-from-the-privacy-scrap-heap.webp"
 description: "Apple reverses its plan to move Hide My Email to @private.icloud.com, keeping disposable addresses on @icloud.com after user backlash and staff."
 categories: ["Security"]
 tags: ["Apple", "Hide My Email", "iCloud+"]

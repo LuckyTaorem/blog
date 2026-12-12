@@ -2,8 +2,8 @@
 title: "iPhone 18 Upgrade Cycle Drives Unexpected Demand Surge"
 date: 2026-09-27T15:00:54.973578+05:30
 draft: false
-images: ["images/iphone-18-pro-demand-stronger-than-expected.jpg"]
-thumbnail: "images/iphone-18-pro-demand-stronger-than-expected.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-demand-stronger-than-expected.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-demand-stronger-than-expected.webp"
 description: "Evercore ISI’s study shows a surge in demand for Apple’s iPhone 18 Pro, Pro Max and iPhone Duo, with ASP expectations and a FY2027 revenue outlook."
 categories: ["Business"]
 tags: ["iPhone 18", "Evercore ISI", "Consumer Demand"]

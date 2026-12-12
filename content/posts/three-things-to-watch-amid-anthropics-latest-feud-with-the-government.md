@@ -2,8 +2,8 @@
 title: "Anthropic AI Feud"
 date: 2026-07-02T22:42:19.119580+05:30
 draft: false
-images: ["images/three-things-to-watch-amid-anthropics-latest-feud-with-the-government.jpg"]
-thumbnail: "images/three-things-to-watch-amid-anthropics-latest-feud-with-the-government.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/three-things-to-watch-amid-anthropics-latest-feud-with-the-government.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/three-things-to-watch-amid-anthropics-latest-feud-with-the-government.webp"
 description: "Anthropic's AI model feud with US government and its implications"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Anthropic", "US Government", "Cybersecurity"]

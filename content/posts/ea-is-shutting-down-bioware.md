@@ -2,8 +2,8 @@
 title: "EA Shuts Down BioWare, Cancels Next Mass Effect"
 date: 2026-10-24T01:01:02.297300+05:30
 draft: false
-images: ["images/ea-is-shutting-down-bioware.jpg"]
-thumbnail: "images/ea-is-shutting-down-bioware.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ea-is-shutting-down-bioware.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ea-is-shutting-down-bioware.webp"
 description: "EA’s decision to shut down BioWare and cancel the next Mass Effect game sends shockwaves through the RPG community and the gaming industry today."
 categories: ["Gaming"]
 tags: ["EA", "BioWare", "Mass Effect"]

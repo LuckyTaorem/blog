@@ -2,8 +2,8 @@
 title: "HP OmniBook Ultra 14 Review"
 date: 2026-07-07T12:32:21.499446+05:30
 draft: false
-images: ["images/hp-omnibook-ultra-14-review-the-best-windows-laptop.jpg"]
-thumbnail: "images/hp-omnibook-ultra-14-review-the-best-windows-laptop.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hp-omnibook-ultra-14-review-the-best-windows-laptop.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hp-omnibook-ultra-14-review-the-best-windows-laptop.webp"
 description: "Discover the HP OmniBook Ultra 14, a powerful Windows laptop with OLED display and long battery life"
 categories: ["Hardware"]
 tags: ["HP OmniBook Ultra 14", "Windows Laptops", "OLED Display"]

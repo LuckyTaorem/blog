@@ -2,8 +2,8 @@
 title: "Apple App Store Commission Declines 18% in 2026"
 date: 2026-08-23T21:21:48.660031+05:30
 draft: false
-images: ["images/apples-us-app-store-commission-revenue-down-18-this-year.jpg"]
-thumbnail: "images/apples-us-app-store-commission-revenue-down-18-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-us-app-store-commission-revenue-down-18-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-us-app-store-commission-revenue-down-18-this-year.webp"
 description: "Apple’s App Store commission revenue fell 18% in 2026 after regulatory changes, impacting U.S., Brazil, and Japan markets and weighing on Services growth."
 categories: ["Business"]
 tags: ["Apple", "App Store", "Regulation"]

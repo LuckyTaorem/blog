@@ -2,8 +2,8 @@
 title: "One‑Third of Gen Z Rely on AI for Friendship Today"
 date: 2026-11-24T08:03:55.293363+05:30
 draft: false
-images: ["images/over-a-third-of-gen-z-ers-rely-on-ai-for-friendship.jpg"]
-thumbnail: "images/over-a-third-of-gen-z-ers-rely-on-ai-for-friendship.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/over-a-third-of-gen-z-ers-rely-on-ai-for-friendship.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/over-a-third-of-gen-z-ers-rely-on-ai-for-friendship.webp"
 description: "Gallup and Boston Children’s Digital Wellness Lab find 33% of Gen Z turn to AI for companionship, with half of daily AI users relying on bots."
 categories: ["Artificial Intelligence"]
 tags: ["Gen Z", "AI companionship", "digital friendships"]

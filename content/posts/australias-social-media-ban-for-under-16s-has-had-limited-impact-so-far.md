@@ -2,8 +2,8 @@
 title: "Australia’s Under-16 Social Media Ban Shows Limited Impact"
 date: 2026-08-03T22:59:18.108205+05:30
 draft: false
-images: ["images/australias-social-media-ban-for-under-16s-has-had-limited-impact-so-far.jpg"]
-thumbnail: "images/australias-social-media-ban-for-under-16s-has-had-limited-impact-so-far.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/australias-social-media-ban-for-under-16s-has-had-limited-impact-so-far.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/australias-social-media-ban-for-under-16s-has-had-limited-impact-so-far.webp"
 description: "Australia’s social media ban for under-16s has seen minimal impact, with teens using VPNs and parental help to bypass restrictions, per eSafety report."
 categories: ["Software"]
 tags: ["social media", "digital regulation", "child safety", "VPN", "age verification"]

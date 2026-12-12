@@ -2,8 +2,8 @@
 title: "Apple Unveils Next‑Gen Mac mini with M6 & M5 Pro Chips"
 date: 2026-09-01T14:23:03.236996+05:30
 draft: false
-images: ["images/apple-announces-new-mac-mini-with-m6-and-m5-pro-chips-and-more.jpg"]
-thumbnail: "images/apple-announces-new-mac-mini-with-m6-and-m5-pro-chips-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-new-mac-mini-with-m6-and-m5-pro-chips-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-new-mac-mini-with-m6-and-m5-pro-chips-and-more.webp"
 description: "Apple's refreshed Mac mini arrives with M6 and M5 Pro silicon, dual Neural Engines, Wi‑Fi 7, Thunderbolt 5, and up to 40% faster CPU performance."
 categories: ["Hardware"]
 tags: ["Mac mini", "M6 chip", "Apple silicon"]

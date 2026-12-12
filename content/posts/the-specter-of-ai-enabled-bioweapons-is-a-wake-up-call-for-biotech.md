@@ -2,8 +2,8 @@
 title: "AI‑Enabled Bioweapons: A Looming Biosecurity Crisis"
 date: 2026-09-28T15:37:38.009819+05:30
 draft: false
-images: ["images/the-specter-of-ai-enabled-bioweapons-is-a-wake-up-call-for-biotech.jpg"]
-thumbnail: "images/the-specter-of-ai-enabled-bioweapons-is-a-wake-up-call-for-biotech.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-specter-of-ai-enabled-bioweapons-is-a-wake-up-call-for-biotech.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-specter-of-ai-enabled-bioweapons-is-a-wake-up-call-for-biotech.webp"
 description: "Explore how LLMs empower synthetic biology to design lethal agents, the risks to global security, and the urgent safeguards needed for policymakers."
 categories: ["Security"]
 tags: ["AI", "Bioweapons", "Synthetic Biology"]

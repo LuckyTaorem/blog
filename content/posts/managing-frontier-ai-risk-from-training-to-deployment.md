@@ -2,8 +2,8 @@
 title: "OpenAI’s Blueprint for Managing Frontier AI Risk"
 date: 2026-12-03T22:56:17.965266+05:30
 draft: false
-images: ["images/managing-frontier-ai-risk-from-training-to-deployment.jpg"]
-thumbnail: "images/managing-frontier-ai-risk-from-training-to-deployment.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/managing-frontier-ai-risk-from-training-to-deployment.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/managing-frontier-ai-risk-from-training-to-deployment.webp"
 description: "OpenAI outlines its risk framework—model alignment, sandboxing, blocking safeguards, and monitoring—to keep AI safe from training through deployment."
 categories: ["Artificial Intelligence"]
 tags: ["AI safety", "model alignment", "risk management"]

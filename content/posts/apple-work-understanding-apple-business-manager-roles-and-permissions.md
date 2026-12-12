@@ -2,8 +2,8 @@
 title: "Mosyle & Apple Business API: Unified Management"
 date: 2026-08-18T21:29:59.414531+05:30
 draft: false
-images: ["images/apple-work-understanding-apple-business-manager-roles-and-permissions.jpg"]
-thumbnail: "images/apple-work-understanding-apple-business-manager-roles-and-permissions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-understanding-apple-business-manager-roles-and-permissions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-understanding-apple-business-manager-roles-and-permissions.webp"
 description: "Explore how Mosyle’s unified Apple platform and Apple’s expanded Business API reshape enterprise device management, security, and automation."
 categories: ["Business"]
 tags: ["Apple", "Enterprise", "Device Management"]

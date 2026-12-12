@@ -2,8 +2,8 @@
 title: "Samsung Auto Blocker: Shield Against Untrusted Apps"
 date: 2026-10-20T14:21:37.327576+05:30
 draft: false
-images: ["images/this-samsung-galaxy-feature-can-protect-you-from-untrustworthy-apps.jpg"]
-thumbnail: "images/this-samsung-galaxy-feature-can-protect-you-from-untrustworthy-apps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-samsung-galaxy-feature-can-protect-you-from-untrustworthy-apps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-samsung-galaxy-feature-can-protect-you-from-untrustworthy-apps.webp"
 description: "Samsung’s Auto Blocker, on One UI 6.1.1+, blocks sideloaded apps, malicious USB commands and risky images for users, reshaping Android security."
 categories: ["Security"]
 tags: ["Samsung", "Auto Blocker", "One UI", "Android Security"]

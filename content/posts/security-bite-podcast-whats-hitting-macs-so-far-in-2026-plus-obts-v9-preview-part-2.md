@@ -2,8 +2,8 @@
 title: "Mac Security 2026: Threats & OBTS v9 Preview"
 date: 2026-09-16T00:40:18.639429+05:30
 draft: false
-images: ["images/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2.jpg"]
-thumbnail: "images/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/security-bite-podcast-whats-hitting-macs-so-far-in-2026-plus-obts-v9-preview-part-2.webp"
 description: "Explore the latest macOS threats of 2026, insights from Moonlock Lab, and a sneak peek at Objective by the Sea v9 – the biggest Apple security event."
 categories: ["Security"]
 tags: ["macOS", "Threats", "Objective by the Sea"]

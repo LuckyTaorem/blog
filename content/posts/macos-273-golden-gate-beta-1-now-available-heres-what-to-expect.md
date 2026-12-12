@@ -2,8 +2,8 @@
 title: "macOS 27.3 Golden Gate Beta: Siri AI & Safari Highlights"
 date: 2026-11-12T17:13:14.421219+05:30
 draft: false
-images: ["images/macos-273-golden-gate-beta-1-now-available-heres-what-to-expect.jpg"]
-thumbnail: "images/macos-273-golden-gate-beta-1-now-available-heres-what-to-expect.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-273-golden-gate-beta-1-now-available-heres-what-to-expect.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-273-golden-gate-beta-1-now-available-heres-what-to-expect.webp"
 description: "Apple rolls out the first macOS 27.3 Golden Gate beta, adding Siri AI language support, Safari vertical tabs, and new M6‑powered Mac hardware."
 categories: ["Software"]
 tags: ["macOS", "Siri AI", "Safari"]

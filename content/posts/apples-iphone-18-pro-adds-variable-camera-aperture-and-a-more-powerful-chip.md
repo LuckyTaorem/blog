@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro: 2nm A20 Pro Chip & Camera Controls"
 date: 2026-09-13T14:03:34.607239+05:30
 draft: false
-images: ["images/apples-iphone-18-pro-adds-variable-camera-aperture-and-a-more-powerful-chip.jpg"]
-thumbnail: "images/apples-iphone-18-pro-adds-variable-camera-aperture-and-a-more-powerful-chip.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-iphone-18-pro-adds-variable-camera-aperture-and-a-more-powerful-chip.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-iphone-18-pro-adds-variable-camera-aperture-and-a-more-powerful-chip.webp"
 description: "Apple's iPhone 18 Pro brings a 2 nm A20 Pro chip, 6‑core CPU, 7‑core GPU, dual Neural Engine and camera controls that give users creative freedom."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "A20 Pro", "2nm chip"]

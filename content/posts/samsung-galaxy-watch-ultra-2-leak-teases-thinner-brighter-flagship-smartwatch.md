@@ -2,8 +2,8 @@
 title: "Samsung Galaxy Watch Ultra 2 Leak: Thinner, Brighter"
 date: 2026-07-23T11:46:37.249469+05:30
 draft: false
-images: ["images/samsung-galaxy-watch-ultra-2-leak-teases-thinner-brighter-flagship-smartwatch.jpg"]
-thumbnail: "images/samsung-galaxy-watch-ultra-2-leak-teases-thinner-brighter-flagship-smartwatch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-galaxy-watch-ultra-2-leak-teases-thinner-brighter-flagship-smartwatch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-galaxy-watch-ultra-2-leak-teases-thinner-brighter-flagship-smartwatch.webp"
 description: "Samsung is set to unveil the Galaxy Watch Ultra 2, a slimmer, brighter device with IP69K protection, an 800 mAh battery, and Snapdragon Wear Elite."
 categories: ["Hardware"]
 tags: ["Samsung", "Galaxy Watch Ultra 2", "Wearables"]

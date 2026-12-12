@@ -2,8 +2,8 @@
 title: "Blacksmith Hits Unicorn Valuation with $66M Series C"
 date: 2026-10-23T00:52:37.615404+05:30
 draft: false
-images: ["images/blacksmith-hits-unicorn-valuation-after-sequoia-leads-series-c.jpg"]
-thumbnail: "images/blacksmith-hits-unicorn-valuation-after-sequoia-leads-series-c.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blacksmith-hits-unicorn-valuation-after-sequoia-leads-series-c.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blacksmith-hits-unicorn-valuation-after-sequoia-leads-series-c.webp"
 description: "Blacksmith raises $66M Series C led by Sequoia, hits $1B unicorn status, and scales CI for AI‑generated code with 90M+ jobs and 17x ARR growth."
 categories: ["Software"]
 tags: ["CI", "AI-generated code", "Funding"]

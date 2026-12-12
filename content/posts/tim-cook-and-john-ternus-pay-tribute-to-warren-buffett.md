@@ -2,8 +2,8 @@
 title: "Tim Cook & John Ternus Pay Tribute to Warren Buffett"
 date: 2026-12-06T17:58:38.490825+05:30
 draft: false
-images: ["images/tim-cook-and-john-ternus-pay-tribute-to-warren-buffett.jpg"]
-thumbnail: "images/tim-cook-and-john-ternus-pay-tribute-to-warren-buffett.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tim-cook-and-john-ternus-pay-tribute-to-warren-buffett.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tim-cook-and-john-ternus-pay-tribute-to-warren-buffett.webp"
 description: "Apple’s Tim Cook and CEO John Ternus honored Warren Buffett, the investor whose 2016 Apple stake reshaped Berkshire’s portfolio and history."
 categories: ["Business"]
 tags: ["Tim Cook", "Warren Buffett", "Apple"]

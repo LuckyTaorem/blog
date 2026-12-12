@@ -2,8 +2,8 @@
 title: "Apple’s Nimble Push: HomePad, Mini & Watch Updates"
 date: 2026-10-09T02:19:08.313135+05:30
 draft: false
-images: ["images/homepad-launch-nears-apple-watch-readiness-score-ternus-wants-to-make-apple-more-nimble.jpg"]
-thumbnail: "images/homepad-launch-nears-apple-watch-readiness-score-ternus-wants-to-make-apple-more-nimble.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homepad-launch-nears-apple-watch-readiness-score-ternus-wants-to-make-apple-more-nimble.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homepad-launch-nears-apple-watch-readiness-score-ternus-wants-to-make-apple-more-nimble.webp"
 description: "Rumors swirl on Apple’s HomePad smart display, iPad mini and HomePod mini refreshes, a Watch readiness feature, and Ternus’ push for agility."
 categories: ["Hardware"]
 tags: ["Apple", "HomePad", "Apple Watch"]

@@ -2,8 +2,8 @@
 title: "iPad mini Revamped: OLED, A20 Pro Chip, Water‑Resist"
 date: 2026-11-13T03:27:50.391782+05:30
 draft: false
-images: ["images/new-ipad-mini-hands-on-refreshed-design-oled-display-more.jpg"]
-thumbnail: "images/new-ipad-mini-hands-on-refreshed-design-oled-display-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-hands-on-refreshed-design-oled-display-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-hands-on-refreshed-design-oled-display-more.webp"
 description: "Apple’s new iPad mini is thinner, lighter, adds a larger OLED display, water resistance, and the A20 Pro chip, now today available for pre‑order."
 categories: ["Hardware"]
 tags: ["iPad mini", "OLED", "A20 Pro"]

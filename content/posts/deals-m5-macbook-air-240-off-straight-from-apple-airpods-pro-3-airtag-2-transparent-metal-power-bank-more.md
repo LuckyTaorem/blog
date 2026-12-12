@@ -2,8 +2,8 @@
 title: "Apple Refurb Deals: Up to $500 Off M5 Macs & More"
 date: 2026-08-05T22:35:41.309888+05:30
 draft: false
-images: ["images/deals-m5-macbook-air-240-off-straight-from-apple-airpods-pro-3-airtag-2-transparent-metal-power-bank-more.jpg"]
-thumbnail: "images/deals-m5-macbook-air-240-off-straight-from-apple-airpods-pro-3-airtag-2-transparent-metal-power-bank-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-m5-macbook-air-240-off-straight-from-apple-airpods-pro-3-airtag-2-transparent-metal-power-bank-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-m5-macbook-air-240-off-straight-from-apple-airpods-pro-3-airtag-2-transparent-metal-power-bank-more.webp"
 description: "Discover massive savings on Apple’s refurbished M5 MacBook Air and Pro, AirPods, AirTag, plus a $50 Sharge power bank deal and a rare book discount."
 categories: ["Hardware"]
 tags: ["Apple", "Refurbished Deals", "MacBook"]

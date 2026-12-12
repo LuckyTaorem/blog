@@ -2,8 +2,8 @@
 title: "OpenAI Launches Safer ChatGPT for Teens After Lawsuits"
 date: 2026-08-19T21:29:21.600835+05:30
 draft: false
-images: ["images/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it.jpg"]
-thumbnail: "images/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-launches-a-safer-chatgpt-for-teens-years-after-teens-started-using-it.webp"
 description: "OpenAI's ChatGPT for Teens adds strict filters, parental controls and Study Mode to tackle mental‑health lawsuits and school cheating worries."
 categories: ["Education"]
 tags: ["ChatGPT", "Teen Safety", "AI Ethics"]

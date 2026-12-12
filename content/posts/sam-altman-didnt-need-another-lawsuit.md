@@ -2,8 +2,8 @@
 title: "Apple Sues Open AI"
 date: 2026-07-16T11:30:18.344220+05:30
 draft: false
-images: ["images/sam-altman-didnt-need-another-lawsuit.jpg"]
-thumbnail: "images/sam-altman-didnt-need-another-lawsuit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sam-altman-didnt-need-another-lawsuit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sam-altman-didnt-need-another-lawsuit.webp"
 description: "Apple files lawsuit against Open AI for stealing trade secrets"
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "Open AI", "Lawsuit"]

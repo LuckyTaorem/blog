@@ -2,8 +2,8 @@
 title: "Toyohiro Akiyama: The Pioneer Journalist of Space"
 date: 2026-09-05T23:02:56.425437+05:30
 draft: false
-images: ["images/toyohiro-akiyama-first-japanese-citizen-and-journalist-in-space-dies-at-84.jpg"]
-thumbnail: "images/toyohiro-akiyama-first-japanese-citizen-and-journalist-in-space-dies-at-84.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/toyohiro-akiyama-first-japanese-citizen-and-journalist-in-space-dies-at-84.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/toyohiro-akiyama-first-japanese-citizen-and-journalist-in-space-dies-at-84.webp"
 description: "Honoring Toyohiro Akiyama, the first Japanese citizen and journalist to report from space, who passed away at 84 on August 26, 2024."
 categories: ["Space"]
 tags: ["Toyohiro Akiyama", "Soyuz TM-11", "Space Journalism"]

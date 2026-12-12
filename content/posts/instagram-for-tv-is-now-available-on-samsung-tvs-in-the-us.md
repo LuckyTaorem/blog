@@ -2,8 +2,8 @@
 title: "Instagram TV App"
 date: 2026-06-25T09:26:23.768793+05:30
 draft: false
-images: ["images/instagram-for-tv-is-now-available-on-samsung-tvs-in-the-us.jpg"]
-thumbnail: "images/instagram-for-tv-is-now-available-on-samsung-tvs-in-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-for-tv-is-now-available-on-samsung-tvs-in-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-for-tv-is-now-available-on-samsung-tvs-in-the-us.webp"
 description: "Instagram for TV app now available on Samsung TVs in US, watch reels and stories on TV"
 categories: ["Software"]
 tags: ["Instagram", "TV App", "Samsung TVs", "Reels", "Stories"]

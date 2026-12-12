@@ -2,8 +2,8 @@
 title: "Google AI Overviews Lawsuit Dismissed: Publisher Impact"
 date: 2026-10-04T00:20:48.822487+05:30
 draft: false
-images: ["images/judge-dismisses-antitrust-lawsuits-over-googles-ai-overviews.jpg"]
-thumbnail: "images/judge-dismisses-antitrust-lawsuits-over-googles-ai-overviews.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-dismisses-antitrust-lawsuits-over-googles-ai-overviews.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-dismisses-antitrust-lawsuits-over-googles-ai-overviews.webp"
 description: "A federal judge dismisses Chegg and PMC’s antitrust claims against Google’s AI Overviews, sparking debate over AI‑driven search and publisher rights for creators."
 categories: ["Legal/Compliance"]
 tags: ["Google", "AI", "Antitrust"]

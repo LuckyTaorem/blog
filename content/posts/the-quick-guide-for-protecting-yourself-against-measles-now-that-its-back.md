@@ -2,8 +2,8 @@
 title: "Measles Resurgence in the U.S.: 2024 Outbreaks & Risks"
 date: 2026-12-05T04:14:25.297132+05:30
 draft: false
-images: ["images/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back.jpg"]
-thumbnail: "images/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back.webp"
 description: "The U.S. has lost measles elimination status as 43 outbreaks push cases past 6,000, sparking debate on boosters, infant shots, and vaccine gaps."
 categories: ["Healthcare Tech"]
 tags: ["Measles", "Vaccination", "Public Health"]

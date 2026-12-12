@@ -2,8 +2,8 @@
 title: "WhatsApp Tests Offers Folder for Business Messages"
 date: 2026-08-01T14:43:53.067644+05:30
 draft: false
-images: ["images/whatsapp-is-testing-a-new-folder-for-messages-from-large-businesses.jpg"]
-thumbnail: "images/whatsapp-is-testing-a-new-folder-for-messages-from-large-businesses.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-is-testing-a-new-folder-for-messages-from-large-businesses.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-is-testing-a-new-folder-for-messages-from-large-businesses.webp"
 description: "Meta's WhatsApp beta-tests an 'Offers & Updates' folder that auto‑moves large‑business chats, reducing inbox clutter as AI business agents expand."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "Business Messaging", "AI Agents"]

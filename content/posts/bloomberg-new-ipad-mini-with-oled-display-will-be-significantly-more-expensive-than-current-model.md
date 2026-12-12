@@ -2,8 +2,8 @@
 title: "Apple iPad mini 2026: $799 price tag and impact"
 date: 2026-10-17T00:26:43.021123+05:30
 draft: false
-images: ["images/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model.jpg"]
-thumbnail: "images/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bloomberg-new-ipad-mini-with-oled-display-will-be-significantly-more-expensive-than-current-model.webp"
 description: "Bloomberg analyst Mark Gurman says the iPad mini arrives later this month with a starting price near $799, $200 more than the current $599 model."
 categories: ["Hardware"]
 tags: ["iPad mini", "Apple pricing", "Bloomberg report"]

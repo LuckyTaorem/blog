@@ -2,8 +2,8 @@
 title: "Lego’s New $40 Smart Play Activator & $30 Extra Bricks"
 date: 2026-12-05T18:01:04.447001+05:30
 draft: false
-images: ["images/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each.jpg"]
-thumbnail: "images/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each.webp"
 description: "Lego launches a $40 All‑in‑One Smart Play Activator and sells standalone Smart Bricks for $30, reshaping modular play and expanding tech ecosystem."
 categories: ["Education"]
 tags: ["Lego", "Smart Play", "Tech Toys"]

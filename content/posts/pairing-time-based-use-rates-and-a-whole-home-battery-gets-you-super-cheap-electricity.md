@@ -2,8 +2,8 @@
 title: "Smart Home Battery Savings"
 date: 2026-07-08T22:28:17.687187+05:30
 draft: false
-images: ["images/pairing-time-based-use-rates-and-a-whole-home-battery-gets-you-super-cheap-electricity.jpg"]
-thumbnail: "images/pairing-time-based-use-rates-and-a-whole-home-battery-gets-you-super-cheap-electricity.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pairing-time-based-use-rates-and-a-whole-home-battery-gets-you-super-cheap-electricity.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pairing-time-based-use-rates-and-a-whole-home-battery-gets-you-super-cheap-electricity.webp"
 description: "Discover how pairing time-based use rates with a whole home battery can lead to super cheap electricity and reduced power bills"
 categories: ["Hardware"]
 tags: ["Smart Home", "Battery Backup", "Time-of-Use Rates", "Energy Efficiency"]

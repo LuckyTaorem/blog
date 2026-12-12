@@ -2,8 +2,8 @@
 title: "OpenAI Launches ChatGPT Work: AI Agents for Business"
 date: 2026-08-27T09:24:14.523107+05:30
 draft: false
-images: ["images/the-world-seems-to-be-ready-an-interview-with-openai-head-of-product-thibault-sottiaux.jpg"]
-thumbnail: "images/the-world-seems-to-be-ready-an-interview-with-openai-head-of-product-thibault-sottiaux.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-world-seems-to-be-ready-an-interview-with-openai-head-of-product-thibault-sottiaux.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-world-seems-to-be-ready-an-interview-with-openai-head-of-product-thibault-sottiaux.webp"
 description: "OpenAI’s Head of Product Thibault Sottiaux explains ChatGPT Work, autonomous AI agents for white‑collar tasks, pricing, safety and the path to GPT‑5.6."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT Work", "AI agents", "OpenAI"]

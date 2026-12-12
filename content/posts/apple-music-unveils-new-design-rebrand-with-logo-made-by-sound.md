@@ -2,8 +2,8 @@
 title: "Apple Music’s New Sound‑Made Logo: Rebrand Deep Dive"
 date: 2026-10-29T02:00:04.072458+05:30
 draft: false
-images: ["images/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound.jpg"]
-thumbnail: "images/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-music-unveils-new-design-rebrand-with-logo-made-by-sound.webp"
 description: "Explore Apple Music’s latest design overhaul, the sound‑inspired logo, and what this rebrand means for users, the industry, and future Apple services."
 categories: ["Software"]
 tags: ["Apple Music", "Design", "Rebrand"]

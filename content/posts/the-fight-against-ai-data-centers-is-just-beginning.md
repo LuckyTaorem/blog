@@ -2,8 +2,8 @@
 title: "AI Data Centers Fight"
 date: 2026-07-13T12:08:43.575737+05:30
 draft: false
-images: ["images/the-fight-against-ai-data-centers-is-just-beginning.jpg"]
-thumbnail: "images/the-fight-against-ai-data-centers-is-just-beginning.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-fight-against-ai-data-centers-is-just-beginning.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-fight-against-ai-data-centers-is-just-beginning.webp"
 description: "The fight against AI data centers is just beginning, with a small group of protesters setting the stage for battles against AI data centers."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Data Centers", "Protesters"]

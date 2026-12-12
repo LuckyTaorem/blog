@@ -2,8 +2,8 @@
 title: "iOS 27 Brings Apple Mail’s Most Wanted Feature Upgrade"
 date: 2026-08-06T11:41:54.253631+05:30
 draft: false
-images: ["images/ios-27-gives-apple-mail-my-most-wished-for-feature-upgrade.jpg"]
-thumbnail: "images/ios-27-gives-apple-mail-my-most-wished-for-feature-upgrade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-gives-apple-mail-my-most-wished-for-feature-upgrade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-gives-apple-mail-my-most-wished-for-feature-upgrade.webp"
 description: "Apple’s iOS 27 promises a long‑awaited upgrade to Mail, reshaping how iPhone users manage email with deeper integration and performance boosts."
 categories: ["Software"]
 tags: ["iOS 27", "Apple Mail", "Email Productivity"]

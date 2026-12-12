@@ -2,8 +2,8 @@
 title: "WhatsApp Boosts Security: Passkeys, 2‑Step, Call Context"
 date: 2026-09-03T00:25:33.355580+05:30
 draft: false
-images: ["images/whatsapp-tightens-account-security-with-stronger-two-step-verification-and-more.jpg"]
-thumbnail: "images/whatsapp-tightens-account-security-with-stronger-two-step-verification-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-tightens-account-security-with-stronger-two-step-verification-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-tightens-account-security-with-stronger-two-step-verification-and-more.webp"
 description: "Meta’s WhatsApp rolls out stronger two‑step verification, multi‑passkey support, and call‑context alerts to curb phishing and improve user safety."
 categories: ["Security"]
 tags: ["WhatsApp", "Meta", "Security Features"]

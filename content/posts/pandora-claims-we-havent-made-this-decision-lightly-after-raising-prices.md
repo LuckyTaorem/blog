@@ -2,8 +2,8 @@
 title: "Pandora Price Hike: Impact on Users & Industry"
 date: 2026-10-07T16:01:33.627876+05:30
 draft: false
-images: ["images/pandora-claims-we-havent-made-this-decision-lightly-after-raising-prices.jpg"]
-thumbnail: "images/pandora-claims-we-havent-made-this-decision-lightly-after-raising-prices.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pandora-claims-we-havent-made-this-decision-lightly-after-raising-prices.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pandora-claims-we-havent-made-this-decision-lightly-after-raising-prices.webp"
 description: "Pandora, a Sirius XM company, raises Plus and Premium plans by at least $1 to fund recommendations, reliability, and a richer listening experience."
 categories: ["Business"]
 tags: ["Pandora", "Subscription Pricing", "Music Streaming"]

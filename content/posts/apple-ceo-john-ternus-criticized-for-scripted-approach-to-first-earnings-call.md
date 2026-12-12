@@ -2,8 +2,8 @@
 title: "Apple’s Record Earnings Spark Investor Skepticism"
 date: 2026-11-13T16:56:40.967968+05:30
 draft: false
-images: ["images/apple-ceo-john-ternus-criticized-for-scripted-approach-to-first-earnings-call.jpg"]
-thumbnail: "images/apple-ceo-john-ternus-criticized-for-scripted-approach-to-first-earnings-call.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-criticized-for-scripted-approach-to-first-earnings-call.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-criticized-for-scripted-approach-to-first-earnings-call.webp"
 description: "Apple posted record revenue, yet analysts balk at cautious margin guidance and a scripted earnings call by new CEO John Ternus, raising concerns."
 categories: ["Business"]
 tags: ["Apple", "Earnings", "Margins"]

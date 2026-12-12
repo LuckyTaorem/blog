@@ -2,8 +2,8 @@
 title: "OpenAI Unveils Patch"
 date: 2026-06-24T21:11:47.693742+05:30
 draft: false
-images: ["images/openai-launches-full-scale-effort-to-patch-open-source-bugs-as-it-takes-on-anthropics-mythos.jpg"]
-thumbnail: "images/openai-launches-full-scale-effort-to-patch-open-source-bugs-as-it-takes-on-anthropics-mythos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-launches-full-scale-effort-to-patch-open-source-bugs-as-it-takes-on-anthropics-mythos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-launches-full-scale-effort-to-patch-open-source-bugs-as-it-takes-on-anthropics-mythos.webp"
 description: "OpenAI launches effort to patch open-source bugs with AI"
 categories: ["Software"]
 tags: ["OpenAI", "Patch the Planet", "Cybersecurity", "AI"]

@@ -2,8 +2,8 @@
 title: "GM Revamps OnStar with AI Assistant for 2027 EVs"
 date: 2026-10-22T14:24:26.607531+05:30
 draft: false
-images: ["images/gm-is-giving-onstar-an-ai-makeover.jpg"]
-thumbnail: "images/gm-is-giving-onstar-an-ai-makeover.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-is-giving-onstar-an-ai-makeover.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-is-giving-onstar-an-ai-makeover.webp"
 description: "GM rolls out an AI-powered OnStar assistant in the 2027 Cadillac Lyriq, revamping its 30-year subscription service with consent-based data controls."
 categories: ["Artificial Intelligence"]
 tags: ["OnStar", "AI Assistant", "Connected Cars"]

@@ -2,8 +2,8 @@
 title: "How to Disable Google Gemini in Gmail & Docs (2024) Guide"
 date: 2026-08-09T21:31:19.024124+05:30
 draft: false
-images: ["images/how-to-disable-gemini-in-gmail-and-google-docs.jpg"]
-thumbnail: "images/how-to-disable-gemini-in-gmail-and-google-docs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-disable-gemini-in-gmail-and-google-docs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-disable-gemini-in-gmail-and-google-docs.webp"
 description: "Guide to disable Google Gemini AI in Gmail and Docs, with steps for personal vs Workspace accounts and why forced integration raises privacy concerns."
 categories: ["Artificial Intelligence"]
 tags: ["Google Gemini", "Gmail", "Google Docs"]

@@ -2,8 +2,8 @@
 title: "Acer Unveils 8 Cutting‑Edge Monitors at IFA 2026"
 date: 2026-09-10T13:51:20.804535+05:30
 draft: false
-images: ["images/acers-new-monitors-include-a-24-inch-1000hz-screen-for-esports-sickos.jpg"]
-thumbnail: "images/acers-new-monitors-include-a-24-inch-1000hz-screen-for-esports-sickos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-new-monitors-include-a-24-inch-1000hz-screen-for-esports-sickos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-new-monitors-include-a-24-inch-1000hz-screen-for-esports-sickos.webp"
 description: "Acer's IFA 2026 lineup introduces eight monitors featuring up to 1,000 Hz refresh, OLED, Mini‑LED and dynamic rate switching, targeting gamers and creators."
 categories: ["Hardware"]
 tags: ["Acer", "Monitors", "Gaming", "OLED", "Mini‑LED"]

@@ -2,8 +2,8 @@
 title: "Apple Approves OLED Panels"
 date: 2026-07-01T07:09:40.083813+05:30
 draft: false
-images: ["images/apple-approves-production-of-oled-panels-for-foldable-iphone.jpg"]
-thumbnail: "images/apple-approves-production-of-oled-panels-for-foldable-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-approves-production-of-oled-panels-for-foldable-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-approves-production-of-oled-panels-for-foldable-iphone.webp"
 description: "Apple approves Samsung Display's OLED panels for foldable iPhone, with a yield rate of over 80% and a 3-year exclusive agreement"
 categories: ["Hardware"]
 tags: ["Foldable iPhone", "OLED", "Samsung", "Apple"]

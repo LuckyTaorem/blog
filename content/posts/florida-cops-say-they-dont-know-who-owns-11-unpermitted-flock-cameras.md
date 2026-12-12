@@ -2,8 +2,8 @@
 title: "Unpermitted Flock Cameras Spark Florida Police Scrutiny"
 date: 2026-10-06T16:14:00.885914+05:30
 draft: false
-images: ["images/florida-cops-say-they-dont-know-who-owns-11-unpermitted-flock-cameras.jpg"]
-thumbnail: "images/florida-cops-say-they-dont-know-who-owns-11-unpermitted-flock-cameras.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/florida-cops-say-they-dont-know-who-owns-11-unpermitted-flock-cameras.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/florida-cops-say-they-dont-know-who-owns-11-unpermitted-flock-cameras.webp"
 description: "Florida police uncover 14 unpermitted Flock cameras, raising privacy concerns and questions about data ownership and law‑enforcement oversight."
 categories: ["Security"]
 tags: ["Surveillance", "Privacy", "Law Enforcement"]

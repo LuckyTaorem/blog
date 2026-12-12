@@ -2,8 +2,8 @@
 title: "Live: Nancy Grace Roman Telescope Launch Details"
 date: 2026-08-30T14:56:03.401069+05:30
 draft: false
-images: ["images/how-to-watch-the-nancy-grace-roman-space-telescopes-launch.jpg"]
-thumbnail: "images/how-to-watch-the-nancy-grace-roman-space-telescopes-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-the-nancy-grace-roman-space-telescopes-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-the-nancy-grace-roman-space-telescopes-launch.webp"
 description: "Get the full schedule, technical specs, and why the Nancy Grace Roman Space Telescope matters as it lifts off on Aug 30 via SpaceX Falcon Heavy."
 categories: ["Space"]
 tags: ["Nancy Grace Roman", "Falcon Heavy", "Launch"]

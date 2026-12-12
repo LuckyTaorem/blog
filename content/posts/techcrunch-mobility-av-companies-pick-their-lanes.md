@@ -2,8 +2,8 @@
 title: "The AV Pivot: From Lab Testing to Commercial Scale"
 date: 2026-10-02T01:57:48.619940+05:30
 draft: false
-images: ["images/techcrunch-mobility-av-companies-pick-their-lanes.jpg"]
-thumbnail: "images/techcrunch-mobility-av-companies-pick-their-lanes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-av-companies-pick-their-lanes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-av-companies-pick-their-lanes.webp"
 description: "Explore how AV leaders like Waymo and Aurora are shifting from R&D to commercialization through strategic partnerships and geographic focus."
 categories: ["Robotics"]
 tags: ["Autonomous Vehicles", "Robotaxis", "Transportation Tech"]

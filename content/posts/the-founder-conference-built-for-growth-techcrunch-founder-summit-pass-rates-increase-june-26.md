@@ -2,8 +2,8 @@
 title: "Founder Summit 2026: Early Bird Savings & Growth"
 date: 2026-06-24T04:30:12.613878+05:30
 draft: false
-images: ["images/the-founder-conference-built-for-growth-techcrunch-founder-summit-pass-rates-increase-june-26.jpg"]
-thumbnail: "images/the-founder-conference-built-for-growth-techcrunch-founder-summit-pass-rates-increase-june-26.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-founder-conference-built-for-growth-techcrunch-founder-summit-pass-rates-increase-june-26.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-founder-conference-built-for-growth-techcrunch-founder-summit-pass-rates-increase-june-26.webp"
 description: "Discover how TechCrunch’s Founder Summit 2026 accelerates startup growth, offers early‑bird discounts, and connects founders with top investors."
 categories: ["Business"]
 tags: ["Startup Growth", "TechCrunch", "Founder Summit"]

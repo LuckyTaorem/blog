@@ -2,8 +2,8 @@
 title: "Apple Price Hikes May Stall Upgrade Cycle, Survey Shows"
 date: 2026-07-23T22:31:56.458815+05:30
 draft: false
-images: ["images/higher-apple-prices-look-set-to-slow-upgrade-cycles.jpg"]
-thumbnail: "images/higher-apple-prices-look-set-to-slow-upgrade-cycles.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/higher-apple-prices-look-set-to-slow-upgrade-cycles.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/higher-apple-prices-look-set-to-slow-upgrade-cycles.webp"
 description: "A 9to5Mac poll reveals most readers will delay iPhone and Mac upgrades as Apple’s price hikes bite, reshaping buying cycles and market dynamics."
 categories: ["Business"]
 tags: ["Apple pricing", "upgrade cycle", "consumer behavior"]

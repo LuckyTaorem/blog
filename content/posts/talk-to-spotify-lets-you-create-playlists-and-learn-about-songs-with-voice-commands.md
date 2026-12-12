@@ -2,8 +2,8 @@
 title: "Spotify Introduces Talk Feature"
 date: 2026-07-18T22:00:16.725991+05:30
 draft: false
-images: ["images/talk-to-spotify-lets-you-create-playlists-and-learn-about-songs-with-voice-commands.jpg"]
-thumbnail: "images/talk-to-spotify-lets-you-create-playlists-and-learn-about-songs-with-voice-commands.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/talk-to-spotify-lets-you-create-playlists-and-learn-about-songs-with-voice-commands.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/talk-to-spotify-lets-you-create-playlists-and-learn-about-songs-with-voice-commands.webp"
 description: "Spotify launches Talk to Spotify, a new beta feature for controlling the app with voice or text commands."
 categories: ["Software"]
 tags: ["Spotify", "Music Streaming", "Voice Commands"]

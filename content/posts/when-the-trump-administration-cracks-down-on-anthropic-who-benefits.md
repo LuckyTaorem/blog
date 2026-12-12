@@ -2,8 +2,8 @@
 title: "Trump Admin Cracks Down"
 date: 2026-06-21T17:28:55.880340+00:00
 draft: false
-images: ["images/when-the-trump-administration-cracks-down-on-anthropic-who-benefits.jpg"]
-thumbnail: "images/when-the-trump-administration-cracks-down-on-anthropic-who-benefits.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/when-the-trump-administration-cracks-down-on-anthropic-who-benefits.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/when-the-trump-administration-cracks-down-on-anthropic-who-benefits.webp"
 description: "Analyzing the impact of Trump administration's crackdown on Anthropic and its AI models"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Trump Administration", "Anthropic", "Export Control"]

@@ -2,8 +2,8 @@
 title: "Netflix Unveils AI Discover Tab: Smarter Content Search"
 date: 2026-11-04T23:30:34.787949+05:30
 draft: false
-images: ["images/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood.jpg"]
-thumbnail: "images/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood.webp"
 description: "Explore Netflix’s new AI Discover tab, a mood‑based recommendation engine that replaces endless scrolling with personalized, real‑time content curation."
 categories: ["Artificial Intelligence"]
 tags: ["Netflix", "AI", "Streaming"]

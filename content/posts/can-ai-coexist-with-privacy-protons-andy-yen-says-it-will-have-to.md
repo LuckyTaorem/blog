@@ -2,8 +2,8 @@
 title: "Proton’s Lumo Shows AI Can Respect Privacy Future"
 date: 2026-08-21T08:42:14.805762+05:30
 draft: false
-images: ["images/can-ai-coexist-with-privacy-protons-andy-yen-says-it-will-have-to.jpg"]
-thumbnail: "images/can-ai-coexist-with-privacy-protons-andy-yen-says-it-will-have-to.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-ai-coexist-with-privacy-protons-andy-yen-says-it-will-have-to.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-ai-coexist-with-privacy-protons-andy-yen-says-it-will-have-to.webp"
 description: "Proton CEO Andy Yen says AI is inevitable, but Lumo aims to prove privacy‑first AI can work, pushing back against Big Tech’s surveillance model."
 categories: ["Security"]
 tags: ["AI", "Privacy", "Proton"]

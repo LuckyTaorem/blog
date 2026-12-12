@@ -2,8 +2,8 @@
 title: "Portable Power Stations"
 date: 2026-07-11T11:28:21.479239+05:30
 draft: false
-images: ["images/9-best-portable-power-stations-2026-tested-for-capacity-and-size.jpg"]
-thumbnail: "images/9-best-portable-power-stations-2026-tested-for-capacity-and-size.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9-best-portable-power-stations-2026-tested-for-capacity-and-size.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9-best-portable-power-stations-2026-tested-for-capacity-and-size.webp"
 description: "Discover the best portable power stations for various needs and situations, with in-depth reviews and comparisons."
 categories: ["Hardware"]
 tags: ["Portable Power Stations", "Solar Power", "Energy Storage"]

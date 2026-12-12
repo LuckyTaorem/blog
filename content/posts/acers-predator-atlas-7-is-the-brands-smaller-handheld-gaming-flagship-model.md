@@ -2,8 +2,8 @@
 title: "Acer Predator Atlas 7: Compact Powerhouse Unveiled"
 date: 2026-09-07T14:06:20.880846+05:30
 draft: false
-images: ["images/acers-predator-atlas-7-is-the-brands-smaller-handheld-gaming-flagship-model.jpg"]
-thumbnail: "images/acers-predator-atlas-7-is-the-brands-smaller-handheld-gaming-flagship-model.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-predator-atlas-7-is-the-brands-smaller-handheld-gaming-flagship-model.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-predator-atlas-7-is-the-brands-smaller-handheld-gaming-flagship-model.webp"
 description: "Acer's new Predator Atlas 7 redefines handheld gaming with Intel Arc G3 Extreme, 120 Hz FHD display, and dual‑fan cooling, launching Q4 2026."
 categories: ["Gaming"]
 tags: ["Acer", "Predator Atlas 7", "Intel Arc"]

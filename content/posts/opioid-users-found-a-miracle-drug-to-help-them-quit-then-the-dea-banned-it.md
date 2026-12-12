@@ -2,8 +2,8 @@
 title: "SR-17018: A Potential Opioid Exit Banned by DEA"
 date: 2026-11-08T01:03:43.244476+05:30
 draft: false
-images: ["images/opioid-users-found-a-miracle-drug-to-help-them-quit-then-the-dea-banned-it.jpg"]
-thumbnail: "images/opioid-users-found-a-miracle-drug-to-help-them-quit-then-the-dea-banned-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/opioid-users-found-a-miracle-drug-to-help-them-quit-then-the-dea-banned-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/opioid-users-found-a-miracle-drug-to-help-them-quit-then-the-dea-banned-it.webp"
 description: "Explore SR-17018, a promising non-respiratory depressant compound for opioid withdrawal, now a Schedule I substance. Unpack its science, impact, and future."
 categories: ["Healthcare Tech"]
 tags: ["Opioid Crisis", "Drug Discovery", "DEA", "SR-17018", "Pain Management"]

@@ -2,8 +2,8 @@
 title: "ChatGPT App Removes 10‑Minute Limit for Live Dictation"
 date: 2026-11-28T05:11:34.507026+05:30
 draft: false
-images: ["images/chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit.jpg"]
-thumbnail: "images/chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit.webp"
 description: "OpenAI’s ChatGPT app now streams live dictation without a 10‑minute cap, boosting productivity for users who need uninterrupted speech‑to‑text conversion."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "Live Dictation", "AI Productivity"]

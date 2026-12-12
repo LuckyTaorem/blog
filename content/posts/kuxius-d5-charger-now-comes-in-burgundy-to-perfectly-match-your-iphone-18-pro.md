@@ -2,8 +2,8 @@
 title: "Kuxiu’s Burgundy D5 Charger Matches iPhone 18 Pro"
 date: 2026-10-16T13:58:10.344097+05:30
 draft: false
-images: ["images/kuxius-d5-charger-now-comes-in-burgundy-to-perfectly-match-your-iphone-18-pro.jpg"]
-thumbnail: "images/kuxius-d5-charger-now-comes-in-burgundy-to-perfectly-match-your-iphone-18-pro.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/kuxius-d5-charger-now-comes-in-burgundy-to-perfectly-match-your-iphone-18-pro.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/kuxius-d5-charger-now-comes-in-burgundy-to-perfectly-match-your-iphone-18-pro.webp"
 description: "Explore Kuxiu’s new burgundy D5 5‑in‑1 charger, its design harmony with the iPhone 18 Pro, technical specs, market impact, and future trends for tech enthusiasts and accessory designers looking to align aesthetics with performance."
 categories: ["Hardware"]
 tags: ["Kuxiu", "iPhone 18 Pro", "Charging Accessories"]

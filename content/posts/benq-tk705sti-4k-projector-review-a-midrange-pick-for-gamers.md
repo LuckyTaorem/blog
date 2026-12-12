@@ -2,8 +2,8 @@
 title: "BenQ TK705STi 4K Projector Review: Gaming Focus Falls Short"
 date: 2026-07-27T12:21:02.793841+05:30
 draft: false
-images: ["images/benq-tk705sti-4k-projector-review-a-midrange-pick-for-gamers.jpg"]
-thumbnail: "images/benq-tk705sti-4k-projector-review-a-midrange-pick-for-gamers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/benq-tk705sti-4k-projector-review-a-midrange-pick-for-gamers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/benq-tk705sti-4k-projector-review-a-midrange-pick-for-gamers.webp"
 description: "BenQ TK705STi 4K short-throw projector excels for gaming but struggles with brightness, contrast, and auto-keystoning for movies."
 categories: ["Hardware"]
 tags: ["4K Projector", "Gaming Hardware", "Home Theater", "BenQ", "Tech Review"]

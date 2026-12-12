@@ -2,8 +2,8 @@
 title: "Apple Unveils Touchscreen MacBook and M6 Macs"
 date: 2026-07-30T11:40:59.771022+05:30
 draft: false
-images: ["images/new-macs-are-coming-soon-heres-everything-we-know.jpg"]
-thumbnail: "images/new-macs-are-coming-soon-heres-everything-we-know.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-macs-are-coming-soon-heres-everything-we-know.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-macs-are-coming-soon-heres-everything-we-know.webp"
 description: "Apple’s upcoming Mac lineup introduces the first touchscreen MacBook, M6‑powered models, and refreshed designs, reshaping the PC market for pros."
 categories: ["Hardware"]
 tags: ["Apple", "MacBook", "M6"]

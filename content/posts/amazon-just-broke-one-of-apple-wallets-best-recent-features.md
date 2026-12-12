@@ -2,8 +2,8 @@
 title: "Amazon Undermines Apple Wallet’s Latest Feature"
 date: 2026-07-23T22:30:54.744241+05:30
 draft: false
-images: ["images/amazon-just-broke-one-of-apple-wallets-best-recent-features.jpg"]
-thumbnail: "images/amazon-just-broke-one-of-apple-wallets-best-recent-features.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-just-broke-one-of-apple-wallets-best-recent-features.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-just-broke-one-of-apple-wallets-best-recent-features.webp"
 description: "Amazon’s new service disrupts a top Apple Wallet feature, sparking debate over ecosystem control, developer strategy, and user convenience today."
 categories: ["Mobile Development"]
 tags: ["Apple Wallet", "Amazon", "Ecosystem"]

@@ -2,8 +2,8 @@
 title: "Anbernic RG DDS: Dual‑Screen Handheld Nears $300"
 date: 2026-10-20T14:20:20.707453+05:30
 draft: false
-images: ["images/anbernics-rg-dds-is-almost-double-the-price-of-the-original-nintendo-3ds.jpg"]
-thumbnail: "images/anbernics-rg-dds-is-almost-double-the-price-of-the-original-nintendo-3ds.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anbernics-rg-dds-is-almost-double-the-price-of-the-original-nintendo-3ds.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anbernics-rg-dds-is-almost-double-the-price-of-the-original-nintendo-3ds.webp"
 description: "Anbernic's RG DDS launches at $299.99, offering a Snapdragon G2 Gen 2, Android 16, dual 1080p screens and AI button, redefining premium handheld gaming."
 categories: ["Gaming"]
 tags: ["Anbernic", "RG DDS", "handheld gaming"]

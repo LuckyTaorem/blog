@@ -2,8 +2,8 @@
 title: "Hacktron Breaches OpenAI Monorepo Using Claude AI"
 date: 2026-09-21T14:44:57.962925+05:30
 draft: false
-images: ["images/security-researchers-used-claude-to-help-them-hack-into-openai.jpg"]
-thumbnail: "images/security-researchers-used-claude-to-help-them-hack-into-openai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/security-researchers-used-claude-to-help-them-hack-into-openai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/security-researchers-used-claude-to-help-them-hack-into-openai.webp"
 description: "Hacktron’s trio leveraged Claude Opus 4.8 and 5 to hijack OpenAI employee accounts, slip a pull request into the secret Monorepo through Discourse."
 categories: ["Security"]
 tags: ["OpenAI", "Claude AI", "Supply Chain Attack"]

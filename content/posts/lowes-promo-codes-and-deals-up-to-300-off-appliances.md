@@ -2,8 +2,8 @@
 title: "Lowe's Deals Unveiled"
 date: 2026-07-12T11:48:39.405807+05:30
 draft: false
-images: ["images/lowes-promo-codes-and-deals-up-to-300-off-appliances.jpg"]
-thumbnail: "images/lowes-promo-codes-and-deals-up-to-300-off-appliances.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lowes-promo-codes-and-deals-up-to-300-off-appliances.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lowes-promo-codes-and-deals-up-to-300-off-appliances.webp"
 description: "Lowe's offers various deals and promo codes for appliances and home improvement projects, with discounts up to 35% off select major appliances"
 categories: ["Hardware"]
 tags: ["Lowe's", "Home Improvement", "Appliances"]

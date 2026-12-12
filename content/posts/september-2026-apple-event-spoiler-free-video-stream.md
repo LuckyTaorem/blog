@@ -2,8 +2,8 @@
 title: "Apple’s “Surprise and Shine” Spoiler‑Free Stream Guide"
 date: 2026-09-18T13:58:10.716879+05:30
 draft: false
-images: ["images/september-2026-apple-event-spoiler-free-video-stream.jpg"]
-thumbnail: "images/september-2026-apple-event-spoiler-free-video-stream.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/september-2026-apple-event-spoiler-free-video-stream.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/september-2026-apple-event-spoiler-free-video-stream.webp"
 description: "Apple’s “Surprise and Shine” media event launches at 10 am PT, with MacRumors offering a spoiler‑free on‑demand stream link for fans who want to avoid leaks."
 categories: ["Hardware"]
 tags: ["Apple", "MacRumors", "SpoilerFree"]

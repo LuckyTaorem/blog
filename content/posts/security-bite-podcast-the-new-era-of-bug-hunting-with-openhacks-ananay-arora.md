@@ -2,8 +2,8 @@
 title: "OpenHack AI Engineer & Mosyle: Mac Security Revolution"
 date: 2026-10-10T01:49:45.365174+05:30
 draft: false
-images: ["images/security-bite-podcast-the-new-era-of-bug-hunting-with-openhacks-ananay-arora.jpg"]
-thumbnail: "images/security-bite-podcast-the-new-era-of-bug-hunting-with-openhacks-ananay-arora.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/security-bite-podcast-the-new-era-of-bug-hunting-with-openhacks-ananay-arora.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/security-bite-podcast-the-new-era-of-bug-hunting-with-openhacks-ananay-arora.webp"
 description: "Explore how OpenHack’s AI‑driven security engineer and Mosyle’s unified platform are reshaping Mac vulnerability hunting, Apple bounty programs, and enterprise defenses. This article dives deep into the tech, industry impact, and future outlook of these cutting‑edge solutions and what it means for developers, security teams, and Apple users worldwide."
 categories: ["Security"]
 tags: ["OpenHack", "Apple Security", "AI Security"]

@@ -2,8 +2,8 @@
 title: "Apple’s Hidden Siri Popover: How to Enable in macOS 27"
 date: 2026-07-24T22:39:14.479182+05:30
 draft: false
-images: ["images/apples-secret-siri-interface-buried-in-macos-27-beta-how-to-enable.jpg"]
-thumbnail: "images/apples-secret-siri-interface-buried-in-macos-27-beta-how-to-enable.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-secret-siri-interface-buried-in-macos-27-beta-how-to-enable.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-secret-siri-interface-buried-in-macos-27-beta-how-to-enable.webp"
 description: "Discover Apple’s experimental Siri popover in macOS 27 beta, how to enable it, its hidden features, and why it matters for productivity."
 categories: ["Software"]
 tags: ["Apple", "Siri", "macOS"]

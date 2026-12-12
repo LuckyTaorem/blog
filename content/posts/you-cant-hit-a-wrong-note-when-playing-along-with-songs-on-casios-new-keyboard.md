@@ -2,8 +2,8 @@
 title: "Casio CT‑FS1 Keyboard: Master Rhythm Without Wrong Notes"
 date: 2026-11-06T03:04:12.203431+05:30
 draft: false
-images: ["images/you-cant-hit-a-wrong-note-when-playing-along-with-songs-on-casios-new-keyboard.jpg"]
-thumbnail: "images/you-cant-hit-a-wrong-note-when-playing-along-with-songs-on-casios-new-keyboard.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-cant-hit-a-wrong-note-when-playing-along-with-songs-on-casios-new-keyboard.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-cant-hit-a-wrong-note-when-playing-along-with-songs-on-casios-new-keyboard.webp"
 description: "Casio launches the portable Casiotone CT‑FS1, a 61‑key keyboard that teaches rhythm and timing, with Bluetooth, battery power, and a $399.99 price."
 categories: ["Hardware"]
 tags: ["Casio", "Casiotone", "Keyboard"]

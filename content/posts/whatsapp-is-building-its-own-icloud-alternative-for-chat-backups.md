@@ -2,8 +2,8 @@
 title: "WhatsApp's iCloud Alternative"
 date: 2026-07-20T12:03:54.219039+05:30
 draft: false
-images: ["images/whatsapp-is-building-its-own-icloud-alternative-for-chat-backups.jpg"]
-thumbnail: "images/whatsapp-is-building-its-own-icloud-alternative-for-chat-backups.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-is-building-its-own-icloud-alternative-for-chat-backups.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-is-building-its-own-icloud-alternative-for-chat-backups.webp"
 description: "WhatsApp building own iCloud alternative for chat backups, a move to enhance user data management"
 categories: ["Software"]
 tags: ["WhatsApp", "iCloud", "Chat Backups"]

@@ -2,8 +2,8 @@
 title: "The Artificial State: Billionaires Misread Sci‑Fi"
 date: 2026-08-13T13:41:48.135531+05:30
 draft: false
-images: ["images/elon-musk-sam-altman-and-the-misreading-of-science-fiction.jpg"]
-thumbnail: "images/elon-musk-sam-altman-and-the-misreading-of-science-fiction.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/elon-musk-sam-altman-and-the-misreading-of-science-fiction.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/elon-musk-sam-altman-and-the-misreading-of-science-fiction.webp"
 description: "Explore how Musk, Altman and Bezos reinterpret sci‑fi as a roadmap for immortality, space colonization and AI, discarding the works’ moral warnings."
 categories: ["Space"]
 tags: ["Sci-Fi", "Silicon Valley", "Artificial State"]

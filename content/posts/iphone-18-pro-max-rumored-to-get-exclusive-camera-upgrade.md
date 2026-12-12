@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Max Variable Aperture Rumor Explained"
 date: 2026-08-24T09:53:38.253116+05:30
 draft: false
-images: ["images/iphone-18-pro-max-rumored-to-get-exclusive-camera-upgrade.jpg"]
-thumbnail: "images/iphone-18-pro-max-rumored-to-get-exclusive-camera-upgrade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-max-rumored-to-get-exclusive-camera-upgrade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-max-rumored-to-get-exclusive-camera-upgrade.webp"
 description: "Explore the variable‑aperture lens rumored for the iPhone 18 Pro Max, technical implications, industry impact, and what it could mean for future Apple phones."
 categories: ["Hardware"]
 tags: ["iPhone", "Camera", "Apple"]

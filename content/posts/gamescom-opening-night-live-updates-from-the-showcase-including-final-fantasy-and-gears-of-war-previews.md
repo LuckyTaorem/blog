@@ -2,8 +2,8 @@
 title: "Gamescom Opening Night Live: Top Reveals & Impact"
 date: 2026-08-29T15:55:07.046214+05:30
 draft: false
-images: ["images/gamescom-opening-night-live-updates-from-the-showcase-including-final-fantasy-and-gears-of-war-previews.jpg"]
-thumbnail: "images/gamescom-opening-night-live-updates-from-the-showcase-including-final-fantasy-and-gears-of-war-previews.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gamescom-opening-night-live-updates-from-the-showcase-including-final-fantasy-and-gears-of-war-previews.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gamescom-opening-night-live-updates-from-the-showcase-including-final-fantasy-and-gears-of-war-previews.webp"
 description: "Explore Gamescom Opening Night Live’s biggest reveals, from Gears of War: E‑Day to Silent Hill: Townfall, and analyze how these announcements shape the 2024 gaming landscape."
 categories: ["Gaming"]
 tags: ["Gamescom", "Geoff Keighley", "Game Announcements"]

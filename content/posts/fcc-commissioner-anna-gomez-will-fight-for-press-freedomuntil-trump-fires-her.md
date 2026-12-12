@@ -2,8 +2,8 @@
 title: "FCC Commissioner Anna Gomez"
 date: 2026-07-07T12:32:28.565550+05:30
 draft: false
-images: ["images/fcc-commissioner-anna-gomez-will-fight-for-press-freedomuntil-trump-fires-her.jpg"]
-thumbnail: "images/fcc-commissioner-anna-gomez-will-fight-for-press-freedomuntil-trump-fires-her.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fcc-commissioner-anna-gomez-will-fight-for-press-freedomuntil-trump-fires-her.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fcc-commissioner-anna-gomez-will-fight-for-press-freedomuntil-trump-fires-her.webp"
 description: "FCC Commissioner Anna Gomez fights for press freedom against censorship"
 categories: ["Software"]
 tags: ["FCC", "Press Freedom", "Censorship"]

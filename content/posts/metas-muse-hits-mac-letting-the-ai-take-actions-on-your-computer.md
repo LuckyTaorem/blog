@@ -2,8 +2,8 @@
 title: "Meta's Muse: AI Takes Action on Mac, Empowering Users"
 date: 2026-09-20T14:17:08.604223+05:30
 draft: false
-images: ["images/metas-muse-hits-mac-letting-the-ai-take-actions-on-your-computer.jpg"]
-thumbnail: "images/metas-muse-hits-mac-letting-the-ai-take-actions-on-your-computer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-muse-hits-mac-letting-the-ai-take-actions-on-your-computer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-muse-hits-mac-letting-the-ai-take-actions-on-your-computer.webp"
 description: "Meta launches Muse, an AI assistant that can manipulate files, messages, calendars, and more directly on Mac. Explore its tech, privacy, and impact."
 categories: ["Artificial Intelligence"]
 tags: ["Meta", "AI Assistant", "Mac"]

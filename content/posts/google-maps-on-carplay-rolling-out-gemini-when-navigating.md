@@ -2,8 +2,8 @@
 title: "Google Maps Adds Gemini AI to CarPlay Navigation"
 date: 2026-10-29T02:00:17.201252+05:30
 draft: false
-images: ["images/google-maps-on-carplay-rolling-out-gemini-when-navigating.jpg"]
-thumbnail: "images/google-maps-on-carplay-rolling-out-gemini-when-navigating.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-maps-on-carplay-rolling-out-gemini-when-navigating.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-maps-on-carplay-rolling-out-gemini-when-navigating.webp"
 description: "Google Maps adds Gemini AI to Apple CarPlay, offering conversational, context‑aware directions that may reshape the in‑car navigation experience."
 categories: ["Software"]
 tags: ["Google Maps", "Gemini AI", "Apple CarPlay"]

@@ -2,8 +2,8 @@
 title: "Water‑Activated Microplastics Threaten Human Cells"
 date: 2026-10-20T02:11:49.281377+05:30
 draft: false
-images: ["images/microplastics-react-with-water-a-new-study-says-thats-a-problem-for-biology.jpg"]
-thumbnail: "images/microplastics-react-with-water-a-new-study-says-thats-a-problem-for-biology.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microplastics-react-with-water-a-new-study-says-thats-a-problem-for-biology.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microplastics-react-with-water-a-new-study-says-thats-a-problem-for-biology.webp"
 description: "New Nature study shows water can activate microplastic surfaces, generating hydroxyl radicals that damage cells, reshaping plastic safety assumptions."
 categories: ["Healthcare Tech"]
 tags: ["Microplastics", "Reactive Oxygen Species", "Environmental Health"]

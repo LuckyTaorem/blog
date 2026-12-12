@@ -2,8 +2,8 @@
 title: "Falcon 9 Stage Crashes Into Moon, Leaving Crater"
 date: 2026-08-12T10:45:37.773676+05:30
 draft: false
-images: ["images/here-are-the-first-images-of-the-crater-left-on-the-moon-by-spacexs-rocket.jpg"]
-thumbnail: "images/here-are-the-first-images-of-the-crater-left-on-the-moon-by-spacexs-rocket.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/here-are-the-first-images-of-the-crater-left-on-the-moon-by-spacexs-rocket.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/here-are-the-first-images-of-the-crater-left-on-the-moon-by-spacexs-rocket.webp"
 description: "SpaceX’s Falcon 9 second stage hit the Moon, forming a crater. KARI’s Danuri orbiter captured images, while telescopes detected sodium and lithium plumes."
 categories: ["Space"]
 tags: ["SpaceX", "Falcon 9", "Moon Impact"]

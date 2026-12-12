@@ -2,8 +2,8 @@
 title: "Snake‑Shaped Robots: Venezuela’s Rescue Revolution 2026"
 date: 2026-07-28T11:42:15.283321+05:30
 draft: false
-images: ["images/robot-snakes-searched-for-venezuela-earthquake-survivors-in-collapsed-buildings.jpg"]
-thumbnail: "images/robot-snakes-searched-for-venezuela-earthquake-survivors-in-collapsed-buildings.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/robot-snakes-searched-for-venezuela-earthquake-survivors-in-collapsed-buildings.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/robot-snakes-searched-for-venezuela-earthquake-survivors-in-collapsed-buildings.webp"
 description: "Explore how Carnegie Mellon’s snake‑robot technology slithered through Venezuela’s collapsed buildings, extending rescue teams’ vision safely amid disaster."
 categories: ["Robotics"]
 tags: ["Robotics", "Search and Rescue", "Snake Robots"]

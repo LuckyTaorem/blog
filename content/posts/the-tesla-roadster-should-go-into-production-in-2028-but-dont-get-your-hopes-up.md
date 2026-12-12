@@ -2,8 +2,8 @@
 title: "Tesla Roadster 2028: Delays, Thrusters, and What’s Next"
 date: 2026-10-22T01:01:06.995893+05:30
 draft: false
-images: ["images/the-tesla-roadster-should-go-into-production-in-2028-but-dont-get-your-hopes-up.jpg"]
-thumbnail: "images/the-tesla-roadster-should-go-into-production-in-2028-but-dont-get-your-hopes-up.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-tesla-roadster-should-go-into-production-in-2028-but-dont-get-your-hopes-up.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-tesla-roadster-should-go-into-production-in-2028-but-dont-get-your-hopes-up.webp"
 description: "Tesla’s October 15 reveal pushes the Roadster’s production to 2028, showcasing rocket‑boosted stunts while reigniting debate over repeated delays."
 categories: ["Hardware"]
 tags: ["Tesla", "Roadster", "Electric Vehicles"]

@@ -2,8 +2,8 @@
 title: "EU Right to Repair Directive Goes Live July 31"
 date: 2026-08-04T22:43:59.881654+05:30
 draft: false
-images: ["images/the-eus-right-to-repair-directive-kicks-in-today.jpg"]
-thumbnail: "images/the-eus-right-to-repair-directive-kicks-in-today.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-eus-right-to-repair-directive-kicks-in-today.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-eus-right-to-repair-directive-kicks-in-today.webp"
 description: "EU’s Right to Repair directive takes effect July 31, 2026, mandating free repair manuals, reasonable pricing, and extended warranties for household and tech devices."
 categories: ["Legal/Compliance"]
 tags: ["Right to Repair", "EU Directive", "Consumer Rights"]

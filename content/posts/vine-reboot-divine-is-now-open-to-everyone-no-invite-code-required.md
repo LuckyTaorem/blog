@@ -2,8 +2,8 @@
 title: "Divine Revives Vine: 6‑Second Loops Open to All"
 date: 2026-08-21T21:32:50.739518+05:30
 draft: false
-images: ["images/vine-reboot-divine-is-now-open-to-everyone-no-invite-code-required.jpg"]
-thumbnail: "images/vine-reboot-divine-is-now-open-to-everyone-no-invite-code-required.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vine-reboot-divine-is-now-open-to-everyone-no-invite-code-required.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vine-reboot-divine-is-now-open-to-everyone-no-invite-code-required.webp"
 description: "Divine, a Vine‑inspired app, opens to all with 6‑second loops, a 2 M‑video archive, AI‑free verification and a decentralized nostr backend platform."
 categories: ["Software"]
 tags: ["Divine", "Vine", "nostr"]

@@ -2,8 +2,8 @@
 title: "Zoom Zero‑Day Exploit: Remote Takeover of iPhone & Mac"
 date: 2026-08-14T15:34:38.180821+05:30
 draft: false
-images: ["images/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac.jpg"]
-thumbnail: "images/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zoom-flaw-let-an-attacker-take-over-your-device-including-iphone-and-mac.webp"
 description: "A critical Zoom vulnerability lets attackers execute arbitrary code, hijack iOS and macOS devices, and gain full control, raising security concerns."
 categories: ["Security"]
 tags: ["Zoom", "Zero-Day", "iOS"]

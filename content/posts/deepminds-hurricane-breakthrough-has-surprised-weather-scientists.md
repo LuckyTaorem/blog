@@ -2,8 +2,8 @@
 title: "Weather Next AI Predicts Category 5 Hurricane Early"
 date: 2026-08-10T10:40:32.375339+05:30
 draft: false
-images: ["images/deepminds-hurricane-breakthrough-has-surprised-weather-scientists.jpg"]
-thumbnail: "images/deepminds-hurricane-breakthrough-has-surprised-weather-scientists.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deepminds-hurricane-breakthrough-has-surprised-weather-scientists.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deepminds-hurricane-breakthrough-has-surprised-weather-scientists.webp"
 description: "DeepMind and Google Research’s Weather Next AI forecast Hurricane Melissa as a Category 5 storm five days before landfall, giving Jamaica warning."
 categories: ["Artificial Intelligence"]
 tags: ["Weather AI", "DeepMind", "Hurricane Melissa"]

@@ -2,8 +2,8 @@
 title: "Prime Day Deals Under $100"
 date: 2026-07-08T22:28:12.219315+05:30
 draft: false
-images: ["images/the-best-amazon-prime-day-deals-under-100-in-2026.jpg"]
-thumbnail: "images/the-best-amazon-prime-day-deals-under-100-in-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-amazon-prime-day-deals-under-100-in-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-amazon-prime-day-deals-under-100-in-2026.webp"
 description: "Discover the best Amazon Prime Day deals under $100 for budget-friendly shopping"
 categories: ["Hardware"]
 tags: ["Amazon Prime Day", "Budget-Friendly", "Tech Deals"]

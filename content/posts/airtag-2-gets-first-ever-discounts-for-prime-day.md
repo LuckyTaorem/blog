@@ -2,8 +2,8 @@
 title: "Air Tag 2 Prime Day Deals"
 date: 2026-06-23T12:33:16.524433+00:00
 draft: false
-images: ["images/airtag-2-gets-first-ever-discounts-for-prime-day.jpg"]
-thumbnail: "images/airtag-2-gets-first-ever-discounts-for-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airtag-2-gets-first-ever-discounts-for-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airtag-2-gets-first-ever-discounts-for-prime-day.webp"
 description: "Get the latest Air Tag 2 discounts on Prime Day with up to $10 off"
 categories: ["Hardware"]
 tags: ["Air Tag 2", "Prime Day", "Apple Devices"]

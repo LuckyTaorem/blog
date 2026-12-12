@@ -2,8 +2,8 @@
 title: "ASUS ROG Gjallar: The First Gaming Soundbar Unveiled"
 date: 2026-08-30T14:55:51.663721+05:30
 draft: false
-images: ["images/asus-first-gaming-soundbar-is-now-available-in-the-us-for-600.jpg"]
-thumbnail: "images/asus-first-gaming-soundbar-is-now-available-in-the-us-for-600.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/asus-first-gaming-soundbar-is-now-available-in-the-us-for-600.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/asus-first-gaming-soundbar-is-now-available-in-the-us-for-600.webp"
 description: "Explore ASUS ROG Gjallar, the first gaming soundbar with 5.1.2 Dolby Atmos, wireless subwoofer, and headset‑free comms. $600 launch, Best Buy availability."
 categories: ["Gaming"]
 tags: ["ASUS", "Gaming Audio", "Dolby Atmos"]

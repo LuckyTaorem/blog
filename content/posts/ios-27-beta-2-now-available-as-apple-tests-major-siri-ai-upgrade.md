@@ -2,8 +2,8 @@
 title: "Apple News Update"
 date: 2026-06-25T14:05:10.126373+05:30
 draft: false
-images: ["images/ios-27-beta-2-now-available-as-apple-tests-major-siri-ai-upgrade.jpg"]
-thumbnail: "images/ios-27-beta-2-now-available-as-apple-tests-major-siri-ai-upgrade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-beta-2-now-available-as-apple-tests-major-siri-ai-upgrade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-beta-2-now-available-as-apple-tests-major-siri-ai-upgrade.webp"
 description: "Apple releases new updates and features for iPhone and Mac users"
 categories: ["Software"]
 tags: ["Apple", "iPhone", "Mac", "Siri", "AI"]

@@ -2,8 +2,8 @@
 title: "Apple iPad mini 2025: OLED screen, chip, water‑resist"
 date: 2026-09-02T00:15:18.800382+05:30
 draft: false
-images: ["images/new-ipad-mini-with-four-upgrades-expected-to-launch-by-late-october.jpg"]
-thumbnail: "images/new-ipad-mini-with-four-upgrades-expected-to-launch-by-late-october.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-with-four-upgrades-expected-to-launch-by-late-october.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-with-four-upgrades-expected-to-launch-by-late-october.webp"
 description: "Apple will launch an iPad mini by October 2024, featuring an OLED display, upgraded speakers, better water resistance, and a new A‑series chip."
 categories: ["Hardware"]
 tags: ["iPad mini", "OLED", "Apple hardware"]

@@ -2,8 +2,8 @@
 title: "Apple A20 Pro Chip Brings 2 nm Power to iPhone 18 Pro"
 date: 2026-09-18T00:43:30.146320+05:30
 draft: false
-images: ["images/apple-unveils-a20-pro-as-first-2nm-smartphone-chip.jpg"]
-thumbnail: "images/apple-unveils-a20-pro-as-first-2nm-smartphone-chip.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-a20-pro-as-first-2nm-smartphone-chip.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-a20-pro-as-first-2nm-smartphone-chip.webp"
 description: "Apple's A20 Pro, the first 2 nm iPhone chip, adds up to 40 % faster GPU, 20 % quicker CPU cores and doubles AI compute for the iPhone 18 Pro line."
 categories: ["Hardware"]
 tags: ["A20 Pro", "iPhone 18 Pro", "2nm"]

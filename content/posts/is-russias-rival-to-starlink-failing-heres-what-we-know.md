@@ -2,8 +2,8 @@
 title: "Russia's Rassvet Satellite Network: Starlink Rival Falters"
 date: 2026-09-06T13:34:58.644620+05:30
 draft: false
-images: ["images/is-russias-rival-to-starlink-failing-heres-what-we-know.jpg"]
-thumbnail: "images/is-russias-rival-to-starlink-failing-heres-what-we-know.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-russias-rival-to-starlink-failing-heres-what-we-know.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-russias-rival-to-starlink-failing-heres-what-we-know.webp"
 description: "Russia's Rassvet program aims to launch 924 LEO satellites by 2035, but early launches have missed orbit, exposing technical hurdles and risks."
 categories: ["Space"]
 tags: ["Rassvet", "Satellite Internet", "Space Competition"]

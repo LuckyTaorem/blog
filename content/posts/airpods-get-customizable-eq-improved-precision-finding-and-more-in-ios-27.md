@@ -2,8 +2,8 @@
 title: "AirPods Get EQ Upgrade"
 date: 2026-07-01T23:01:33.109291+05:30
 draft: false
-images: ["images/airpods-get-customizable-eq-improved-precision-finding-and-more-in-ios-27.jpg"]
-thumbnail: "images/airpods-get-customizable-eq-improved-precision-finding-and-more-in-ios-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-get-customizable-eq-improved-precision-finding-and-more-in-ios-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-get-customizable-eq-improved-precision-finding-and-more-in-ios-27.webp"
 description: "Apple AirPods to receive customizable EQ and more in iOS 27"
 categories: ["Software"]
 tags: ["AirPods", "iOS 27", "Apple"]

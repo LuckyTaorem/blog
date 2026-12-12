@@ -2,8 +2,8 @@
 title: "NY Attorney General Sues Kalshi for Illegal Gambling"
 date: 2026-08-01T17:09:53.475565+05:30
 draft: false
-images: ["images/new-york-sues-kalshi-for-allegedly-running-an-illegal-gambling-operation.jpg"]
-thumbnail: "images/new-york-sues-kalshi-for-allegedly-running-an-illegal-gambling-operation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-sues-kalshi-for-allegedly-running-an-illegal-gambling-operation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-sues-kalshi-for-allegedly-running-an-illegal-gambling-operation.webp"
 description: "NY AG Letitia James sues Kalshi, alleging the platform runs an illegal gambling operation without a state license, endangering users and minors."
 categories: ["Legal/Compliance"]
 tags: ["Kalshi", "prediction markets", "NY AG lawsuit"]

@@ -2,8 +2,8 @@
 title: "Tech Insights Uncovered"
 date: 2026-06-20T12:25:13.061009+00:00
 draft: false
-images: ["images/toy-story-has-the-right-take-on-tech.jpg"]
-thumbnail: "images/toy-story-has-the-right-take-on-tech.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/toy-story-has-the-right-take-on-tech.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/toy-story-has-the-right-take-on-tech.webp"
 description: "Discover the latest tech trends and innovations in our in-depth analysis"
 categories: ["Software"]
 tags: ["Tech News", "Innovations", "Software Trends"]

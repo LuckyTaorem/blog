@@ -2,8 +2,8 @@
 title: "Leakers Clash Over iPhone 16 Pro’s Third Color Choice"
 date: 2026-09-09T13:50:53.583485+05:30
 draft: false
-images: ["images/leakers-battle-over-whether-third-iphone-18-pro-color-will-be-silver-or-black.jpg"]
-thumbnail: "images/leakers-battle-over-whether-third-iphone-18-pro-color-will-be-silver-or-black.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leakers-battle-over-whether-third-iphone-18-pro-color-will-be-silver-or-black.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leakers-battle-over-whether-third-iphone-18-pro-color-will-be-silver-or-black.webp"
 description: "A heated debate among Apple leakers over whether the iPhone 16 Pro’s third color will be sleek silver or classic black, and why the decision matters."
 categories: ["Hardware"]
 tags: ["iPhone 16 Pro", "color leak", "Apple leakers"]

@@ -2,8 +2,8 @@
 title: "Retrospec Joe Rev 2 Review: Retro Fun, Affordable E‑Bike"
 date: 2026-08-17T09:52:00.175774+05:30
 draft: false
-images: ["images/retrospec-joe-rev-2-review-2026-putting-the-joy-in-joyride.jpg"]
-thumbnail: "images/retrospec-joe-rev-2-review-2026-putting-the-joy-in-joyride.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/retrospec-joe-rev-2-review-2026-putting-the-joy-in-joyride.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/retrospec-joe-rev-2-review-2026-putting-the-joy-in-joyride.webp"
 description: "WIRED’s Kat Merck tests the 2026 Retrospec Joe Rev 2 for four weeks, praising its retro look and 750 W motor while noting the hard seat and cargo."
 categories: ["Hardware"]
 tags: ["eBike","Retrospec","Joe Rev 2"]

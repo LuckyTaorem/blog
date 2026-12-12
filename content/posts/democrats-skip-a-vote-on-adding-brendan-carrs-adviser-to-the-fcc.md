@@ -2,8 +2,8 @@
 title: "Senate Commerce Committee Skips Democrats Over FCC Vote"
 date: 2026-11-21T17:08:31.898227+05:30
 draft: false
-images: ["images/democrats-skip-a-vote-on-adding-brendan-carrs-adviser-to-the-fcc.jpg"]
-thumbnail: "images/democrats-skip-a-vote-on-adding-brendan-carrs-adviser-to-the-fcc.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/democrats-skip-a-vote-on-adding-brendan-carrs-adviser-to-the-fcc.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/democrats-skip-a-vote-on-adding-brendan-carrs-adviser-to-the-fcc.webp"
 description: "Republican senators held a near‑empty hearing as Democrats boycotted the FCC nominee vote, igniting debate over bipartisanship and telecom policy."
 categories: ["Legal/Compliance"]
 tags: ["FCC", "Senate Commerce Committee", "Bipartisanship"]

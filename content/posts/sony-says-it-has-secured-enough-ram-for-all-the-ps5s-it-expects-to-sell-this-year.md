@@ -2,8 +2,8 @@
 title: "Sony Secures RAM Supply to Meet PS5 FY2026 Demand"
 date: 2026-08-05T11:38:54.050477+05:30
 draft: false
-images: ["images/sony-says-it-has-secured-enough-ram-for-all-the-ps5s-it-expects-to-sell-this-year.jpg"]
-thumbnail: "images/sony-says-it-has-secured-enough-ram-for-all-the-ps5s-it-expects-to-sell-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-says-it-has-secured-enough-ram-for-all-the-ps5s-it-expects-to-sell-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-says-it-has-secured-enough-ram-for-all-the-ps5s-it-expects-to-sell-this-year.webp"
 description: "Sony confirms enough GDDR6 RAM for its FY2026 PS5 forecast, easing “Ramageddon” worries as GTA 6’s November launch promises a holiday sales surge."
 categories: ["Gaming"]
 tags: ["PS5", "RAM supply", "GTA 6"]

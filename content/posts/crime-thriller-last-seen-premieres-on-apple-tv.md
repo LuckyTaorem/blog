@@ -2,8 +2,8 @@
 title: "When News Feeds Offer Nothing: Handling Empty Summaries"
 date: 2026-09-17T00:31:16.776916+05:30
 draft: false
-images: ["images/crime-thriller-last-seen-premieres-on-apple-tv.jpg"]
-thumbnail: "images/crime-thriller-last-seen-premieres-on-apple-tv.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crime-thriller-last-seen-premieres-on-apple-tv.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crime-thriller-last-seen-premieres-on-apple-tv.webp"
 description: "Explore why empty news summaries occur, their impact on readers and SEO, and strategies journalists and editors can use to maintain credibility."
 categories: ["Other"]
 tags: ["news", "journalism", "SEO"]

@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro & Pro Max: Pre‑Order & Release Dates"
 date: 2026-09-17T00:32:16.756117+05:30
 draft: false
-images: ["images/iphone-18-pro-pre-orders-and-release-date-announced.jpg"]
-thumbnail: "images/iphone-18-pro-pre-orders-and-release-date-announced.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-pre-orders-and-release-date-announced.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-pre-orders-and-release-date-announced.webp"
 description: "Apple unveils pre‑order and launch windows for the iPhone 18 Pro and Pro Max, plus iOS 27 rollout. Discover dates, regions, and what this means for users."
 categories: ["Hardware"]
 tags: ["iPhone", "Apple", "iOS"]

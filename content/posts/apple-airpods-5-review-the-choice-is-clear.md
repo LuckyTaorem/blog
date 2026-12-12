@@ -2,8 +2,8 @@
 title: "Apple AirPods 5 Review: Why the $149 Model Wins"
 date: 2026-09-24T00:42:05.263846+05:30
 draft: false
-images: ["images/apple-airpods-5-review-the-choice-is-clear.jpg"]
-thumbnail: "images/apple-airpods-5-review-the-choice-is-clear.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-airpods-5-review-the-choice-is-clear.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-airpods-5-review-the-choice-is-clear.webp"
 description: "Engadget’s Billy Steele reviews the AirPods 5, comparing the $129 base earbud to the $149 version and explains why the pricier model still wins."
 categories: ["Hardware"]
 tags: ["Apple", "AirPods 5", "Audio Review"]

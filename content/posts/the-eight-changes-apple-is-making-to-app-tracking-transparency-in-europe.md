@@ -2,8 +2,8 @@
 title: "Apple Concedes to EU's Fairer ATT Rules: 8 Key Changes"
 date: 2026-08-22T21:20:02.298198+05:30
 draft: false
-images: ["images/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe.jpg"]
-thumbnail: "images/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-eight-changes-apple-is-making-to-app-tracking-transparency-in-europe.webp"
 description: "Apple will voluntarily make eight changes to its App Tracking Transparency system in the EU, meeting German antitrust demands for a privacy regime."
 categories: ["Legal/Compliance"]
 tags: ["App Tracking Transparency", "EU privacy", "Apple"]

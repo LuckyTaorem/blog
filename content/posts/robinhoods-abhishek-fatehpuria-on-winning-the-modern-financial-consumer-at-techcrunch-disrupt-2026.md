@@ -2,8 +2,8 @@
 title: "Robinhood’s Path to Winning Modern Financial Consumers"
 date: 2026-09-20T14:19:00.777110+05:30
 draft: false
-images: ["images/robinhoods-abhishek-fatehpuria-on-winning-the-modern-financial-consumer-at-techcrunch-disrupt-2026.jpg"]
-thumbnail: "images/robinhoods-abhishek-fatehpuria-on-winning-the-modern-financial-consumer-at-techcrunch-disrupt-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/robinhoods-abhishek-fatehpuria-on-winning-the-modern-financial-consumer-at-techcrunch-disrupt-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/robinhoods-abhishek-fatehpuria-on-winning-the-modern-financial-consumer-at-techcrunch-disrupt-2026.webp"
 description: "At TechCrunch Disrupt 2026, Robinhood VP Abhishek Fatehpuria outlines how AI, banking, crypto and new ecosystems reshape finance for 28.6 M users."
 categories: ["Finance/FinTech"]
 tags: ["Robinhood", "FinTech", "AI Investing"]

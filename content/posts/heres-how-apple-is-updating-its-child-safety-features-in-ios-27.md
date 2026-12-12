@@ -2,8 +2,8 @@
 title: "Apple Updates Child Safety Features"
 date: 2026-07-12T21:59:05.735544+05:30
 draft: false
-images: ["images/heres-how-apple-is-updating-its-child-safety-features-in-ios-27.jpg"]
-thumbnail: "images/heres-how-apple-is-updating-its-child-safety-features-in-ios-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-apple-is-updating-its-child-safety-features-in-ios-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-apple-is-updating-its-child-safety-features-in-ios-27.webp"
 description: "Apple is updating its child safety features in iOS 27, iPad OS 27, and macOS 27."
 categories: ["Software"]
 tags: ["Apple", "Child Safety", "iOS 27"]

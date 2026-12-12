@@ -2,8 +2,8 @@
 title: "Dyson Savings Guide: Promo Codes, Discounts & Deals 2026"
 date: 2026-06-22T22:03:28.540338+00:00
 draft: false
-images: ["images/dyson-promo-codes-25-off-in-june-2026.jpg"]
-thumbnail: "images/dyson-promo-codes-25-off-in-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dyson-promo-codes-25-off-in-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dyson-promo-codes-25-off-in-june-2026.webp"
 description: "Get the latest Dyson promo codes, newsletter discounts, refurbished deals, and seasonal sales tips to save on vacuums, fans, and hair tools in 2026."
 categories: ["Promo Code"]
 tags: ["Dyson", "Promo Codes", "Home Appliances"]

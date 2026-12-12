@@ -2,8 +2,8 @@
 title: "Apple’s Accidental AirPods Camera Leak Sparks AI Debate"
 date: 2026-08-22T09:39:26.842506+05:30
 draft: false
-images: ["images/apple-appears-to-have-leaked-its-camera-equipped-airpods.jpg"]
-thumbnail: "images/apple-appears-to-have-leaked-its-camera-equipped-airpods.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-appears-to-have-leaked-its-camera-equipped-airpods.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-appears-to-have-leaked-its-camera-equipped-airpods.webp"
 description: "A macOS Tahoe RC video unintentionally exposed camera‑enabled AirPods, letting Siri use visuals via Visual Intelligence to describe what you see."
 categories: ["Hardware"]
 tags: ["AirPods", "Camera", "AI"]

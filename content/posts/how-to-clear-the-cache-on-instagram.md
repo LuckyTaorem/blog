@@ -2,8 +2,8 @@
 title: "How to Clear Instagram Cache on Mobile & Browser Devices"
 date: 2026-12-11T00:17:18.038324+05:30
 draft: false
-images: ["images/how-to-clear-the-cache-on-instagram.jpg"]
-thumbnail: "images/how-to-clear-the-cache-on-instagram.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-clear-the-cache-on-instagram.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-clear-the-cache-on-instagram.webp"
 description: "Step‑by‑step guide to clear Instagram’s cache on Android, iOS, the app’s built‑in browser, and desktop browsers—free storage, boost stability, and improve performance."
 categories: ["Mobile Development"]
 tags: ["Instagram", "Cache", "Android", "iOS", "Browser"]

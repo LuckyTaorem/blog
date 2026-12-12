@@ -2,8 +2,8 @@
 title: "Flock Safety’s Dashcam Plan, Police Coaching & Privacy"
 date: 2026-08-09T21:29:51.611737+05:30
 draft: false
-images: ["images/flocks-plans-for-rideshare-dashcams-and-coaching-police-revealed.jpg"]
-thumbnail: "images/flocks-plans-for-rideshare-dashcams-and-coaching-police-revealed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/flocks-plans-for-rideshare-dashcams-and-coaching-police-revealed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/flocks-plans-for-rideshare-dashcams-and-coaching-police-revealed.webp"
 description: "Explore Flock Safety’s plan to pull rideshare dashcam plates, alleged ICE ties, and a police coaching guide that reshapes city council pitches."
 categories: ["Security"]
 tags: ["surveillance", "privacy", "dashcam"]

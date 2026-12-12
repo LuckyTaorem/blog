@@ -2,8 +2,8 @@
 title: "Heat Surge Boosts Pesticide Danger for US Farmworkers"
 date: 2026-08-21T21:30:08.111529+05:30
 draft: false
-images: ["images/as-temperatures-get-hotter-pesticides-are-more-dangerous-to-farmworkers.jpg"]
-thumbnail: "images/as-temperatures-get-hotter-pesticides-are-more-dangerous-to-farmworkers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/as-temperatures-get-hotter-pesticides-are-more-dangerous-to-farmworkers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/as-temperatures-get-hotter-pesticides-are-more-dangerous-to-farmworkers.webp"
 description: "Rising temperatures from climate change heighten pesticide exposure for 2.4 million U.S. farmworkers, increasing skin, inhalation and toxic‑chemical risks."
 categories: ["Healthcare Tech"]
 tags: ["climate change", "pesticide exposure", "farmworker health"]

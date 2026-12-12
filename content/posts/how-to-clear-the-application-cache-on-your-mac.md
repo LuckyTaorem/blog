@@ -2,8 +2,8 @@
 title: "How to Safely Clear Application Caches on macOS"
 date: 2026-11-18T04:37:33.966714+05:30
 draft: false
-images: ["images/how-to-clear-the-application-cache-on-your-mac.jpg"]
-thumbnail: "images/how-to-clear-the-application-cache-on-your-mac.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-clear-the-application-cache-on-your-mac.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-clear-the-application-cache-on-your-mac.webp"
 description: "Step‑by‑step guide to locate and delete macOS app caches, why it matters, risks, and best practices for Safari, Chrome, Apple Music, and more."
 categories: ["Software"]
 tags: ["macOS", "Cache Management", "Performance"]

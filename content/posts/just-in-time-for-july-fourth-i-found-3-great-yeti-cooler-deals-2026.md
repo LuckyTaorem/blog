@@ -2,8 +2,8 @@
 title: "Yeti Coolers On Sale"
 date: 2026-07-06T13:34:05.562326+05:30
 draft: false
-images: ["images/just-in-time-for-july-fourth-i-found-3-great-yeti-cooler-deals-2026.jpg"]
-thumbnail: "images/just-in-time-for-july-fourth-i-found-3-great-yeti-cooler-deals-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/just-in-time-for-july-fourth-i-found-3-great-yeti-cooler-deals-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/just-in-time-for-july-fourth-i-found-3-great-yeti-cooler-deals-2026.webp"
 description: "Get the best Yeti coolers on sale for summer holidays and outdoor outings"
 categories: ["Hardware"]
 tags: ["Yeti Coolers", "Outdoor Gear", "Summer Sales"]

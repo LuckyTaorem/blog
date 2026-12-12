@@ -2,8 +2,8 @@
 title: "Apple Watch Alerts Saved a Life: Amanda’s Story"
 date: 2026-09-09T13:51:22.857762+05:30
 draft: false
-images: ["images/i-wouldnt-be-talking-to-you-apple-shares-apple-watch-survival-story.jpg"]
-thumbnail: "images/i-wouldnt-be-talking-to-you-apple-shares-apple-watch-survival-story.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-wouldnt-be-talking-to-you-apple-shares-apple-watch-survival-story.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-wouldnt-be-talking-to-you-apple-shares-apple-watch-survival-story.webp"
 description: "A detailed look at how Apple Watch’s heart‑rate monitoring and alerts helped Amanda detect early signs of leukemia, and what it means for health tech."
 categories: ["Healthcare Tech"]
 tags: ["Apple Watch", "Health Monitoring", "Leukemia"]

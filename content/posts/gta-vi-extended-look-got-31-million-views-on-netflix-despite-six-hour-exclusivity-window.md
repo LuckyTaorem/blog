@@ -2,8 +2,8 @@
 title: "GTA VI Extended Look Hits 31M Netflix Views in 6h"
 date: 2026-09-08T00:52:45.297617+05:30
 draft: false
-images: ["images/gta-vi-extended-look-got-31-million-views-on-netflix-despite-six-hour-exclusivity-window.jpg"]
-thumbnail: "images/gta-vi-extended-look-got-31-million-views-on-netflix-despite-six-hour-exclusivity-window.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gta-vi-extended-look-got-31-million-views-on-netflix-despite-six-hour-exclusivity-window.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gta-vi-extended-look-got-31-million-views-on-netflix-despite-six-hour-exclusivity-window.webp"
 description: "The 30‑minute GTA VI teaser racked 31.1 million Netflix views in a six‑hour window, topping charts. Explore the metrics, tech, and industry ripple."
 categories: ["Gaming"]
 tags: ["GTA", "Netflix", "Rockstar", "Streaming", "View Count"]

@@ -2,8 +2,8 @@
 title: "Apple Looks for 6G Modem Engineer to Shape Connectivity"
 date: 2026-10-29T15:55:26.788940+05:30
 draft: false
-images: ["images/apple-is-looking-for-a-cellular-modem-engineer-to-help-shape-its-transition-to-6g.jpg"]
-thumbnail: "images/apple-is-looking-for-a-cellular-modem-engineer-to-help-shape-its-transition-to-6g.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-is-looking-for-a-cellular-modem-engineer-to-help-shape-its-transition-to-6g.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-is-looking-for-a-cellular-modem-engineer-to-help-shape-its-transition-to-6g.webp"
 description: "Apple is recruiting a cellular modem engineer to spearhead its transition toward 6G, signaling a strategic push into next‑gen wireless tech for Apple."
 categories: ["Hardware"]
 tags: ["Apple", "6G", "Modem Engineering"]

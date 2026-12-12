@@ -2,8 +2,8 @@
 title: "Audible Unveils AI Features to Deepen Story Immersion"
 date: 2026-10-03T14:54:04.549201+05:30
 draft: false
-images: ["images/audibles-new-features-let-you-explore-book-worlds-and-use-ai-to-talk-to-characters.jpg"]
-thumbnail: "images/audibles-new-features-let-you-explore-book-worlds-and-use-ai-to-talk-to-characters.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/audibles-new-features-let-you-explore-book-worlds-and-use-ai-to-talk-to-characters.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/audibles-new-features-let-you-explore-book-worlds-and-use-ai-to-talk-to-characters.webp"
 description: "Audible adds three AI-driven tools—character chat, interactive moments, and visual context—turning audiobooks into immersive, exploratory experiences."
 categories: ["Artificial Intelligence"]
 tags: ["Audible", "AI", "Audiobooks"]

@@ -2,8 +2,8 @@
 title: "Sony Xperia 1 VIII Review"
 date: 2026-06-21T21:14:49.210921+00:00
 draft: false
-images: ["images/sonys-xperia-1-viii-is-still-a-phone-for-the-fans.jpg"]
-thumbnail: "images/sonys-xperia-1-viii-is-still-a-phone-for-the-fans.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonys-xperia-1-viii-is-still-a-phone-for-the-fans.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonys-xperia-1-viii-is-still-a-phone-for-the-fans.webp"
 description: "Discover Sony's latest flagship phone, the Xperia 1 VIII, with its revamped camera system and aesthetic overhaul."
 categories: ["Hardware"]
 tags: ["Sony", "Xperia 1 VIII", "Smartphone Review"]

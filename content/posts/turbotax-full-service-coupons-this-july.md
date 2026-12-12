@@ -2,8 +2,8 @@
 title: "TurboTax Discounts Unveiled"
 date: 2026-07-12T11:48:33.823972+05:30
 draft: false
-images: ["images/turbotax-full-service-coupons-this-july.jpg"]
-thumbnail: "images/turbotax-full-service-coupons-this-july.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/turbotax-full-service-coupons-this-july.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/turbotax-full-service-coupons-this-july.webp"
 description: "TurboTax offers discounts and promotions for the 2026 tax season, including 10% off Federal online tax filings and 20% off TurboTax Live Assisted."
 categories: ["Software"]
 tags: ["TurboTax", "Tax Season", "Discounts"]

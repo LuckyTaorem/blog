@@ -2,8 +2,8 @@
 title: "Ring Conn 3 Review: A Disappointing Experience"
 date: 2026-07-14T22:17:20.904311+05:30
 draft: false
-images: ["images/im-de-influencing-you-from-buying-the-ringconn-3-even-though-its-pretty.jpg"]
-thumbnail: "images/im-de-influencing-you-from-buying-the-ringconn-3-even-though-its-pretty.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/im-de-influencing-you-from-buying-the-ringconn-3-even-though-its-pretty.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/im-de-influencing-you-from-buying-the-ringconn-3-even-though-its-pretty.webp"
 description: "Amanda Silberling's experience with the Ring Conn 3 wearable health tracker was disappointing due to its ineffectiveness"
 categories: ["Hardware"]
 tags: ["Ring Conn 3", "Wearable Health Tracker", "Tech Review"]

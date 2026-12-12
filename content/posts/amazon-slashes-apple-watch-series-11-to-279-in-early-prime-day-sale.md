@@ -2,8 +2,8 @@
 title: "Apple Watch Series 11 Drops to $279 in Early Prime Day Sale"
 date: 2026-06-23T21:51:26.610017+05:30
 draft: false
-images: ["images/amazon-slashes-apple-watch-series-11-to-279-in-early-prime-day-sale.jpg"]
-thumbnail: "images/amazon-slashes-apple-watch-series-11-to-279-in-early-prime-day-sale.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-slashes-apple-watch-series-11-to-279-in-early-prime-day-sale.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-slashes-apple-watch-series-11-to-279-in-early-prime-day-sale.webp"
 description: "Amazon slashes Apple Watch Series 11 prices by $200 in early Prime Day deals. Save big on GPS, cellular models, and more."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Prime Day Deals", "Wearable Tech"]

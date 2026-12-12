@@ -2,8 +2,8 @@
 title: "Why U.S. Data Centers Face Growing Community Backlash"
 date: 2026-08-08T10:08:35.552802+05:30
 draft: false
-images: ["images/how-to-fight-a-data-center.jpg"]
-thumbnail: "images/how-to-fight-a-data-center.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-fight-a-data-center.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-fight-a-data-center.webp"
 description: "U.S. data center construction exceeds $50 B, igniting nationwide protests over noise, air and water pollution and prompting new zoning battles."
 categories: ["Cloud Computing"]
 tags: ["data centers", "environmental justice", "community activism"]

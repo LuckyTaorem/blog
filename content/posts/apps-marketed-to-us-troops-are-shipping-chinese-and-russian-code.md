@@ -2,8 +2,8 @@
 title: "Foreign SDKs in Military Apps Threaten U.S. Troop Data"
 date: 2026-07-20T22:28:00.322191+05:30
 draft: false
-images: ["images/apps-marketed-to-us-troops-are-shipping-chinese-and-russian-code.jpg"]
-thumbnail: "images/apps-marketed-to-us-troops-are-shipping-chinese-and-russian-code.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apps-marketed-to-us-troops-are-shipping-chinese-and-russian-code.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apps-marketed-to-us-troops-are-shipping-chinese-and-russian-code.webp"
 description: "A new study reveals over 12% of apps marketed to U.S. service members contain Chinese or Russian code, exposing location data to adversaries."
 categories: ["Security"]
 tags: ["military apps", "foreign SDKs", "data privacy"]

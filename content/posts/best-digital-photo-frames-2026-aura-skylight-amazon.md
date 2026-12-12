@@ -2,8 +2,8 @@
 title: "Best Digital Photo Frames 2026: Aura, Skylight, Amazon"
 date: 2026-11-17T17:50:39.932292+05:30
 draft: false
-images: ["images/best-digital-photo-frames-2026-aura-skylight-amazon.jpg"]
-thumbnail: "images/best-digital-photo-frames-2026-aura-skylight-amazon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-digital-photo-frames-2026-aura-skylight-amazon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-digital-photo-frames-2026-aura-skylight-amazon.webp"
 description: "A hands‑on roundup of 2026’s top digital photo frames from Aura, Skylight and Amazon, with specs, pricing, storage details, and real‑world testing."
 categories: ["Hardware"]
 tags: ["Digital Photo Frames", "Aura", "Skylight", "Amazon"]

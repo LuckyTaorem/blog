@@ -2,8 +2,8 @@
 title: "Apple Could Owe More Than $5.7B After Taction Verdict"
 date: 2026-10-31T15:24:59.307211+05:30
 draft: false
-images: ["images/apple-could-owe-even-more-after-57-billion-patent-verdict.jpg"]
-thumbnail: "images/apple-could-owe-even-more-after-57-billion-patent-verdict.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-could-owe-even-more-after-57-billion-patent-verdict.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-could-owe-even-more-after-57-billion-patent-verdict.webp"
 description: "A deeper look at Taction Technology’s push for extra damages, interest and royalties on iPhone and Apple Watch sales after a $5.7 billion verdict."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "Patent Litigation", "Taptic Engine"]

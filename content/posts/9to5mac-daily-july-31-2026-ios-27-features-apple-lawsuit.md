@@ -2,8 +2,8 @@
 title: "9to5Mac Daily: iOS 27 Features & Apple Lawsuit"
 date: 2026-08-05T11:40:25.884360+05:30
 draft: false
-images: ["images/9to5mac-daily-july-31-2026-ios-27-features-apple-lawsuit.jpg"]
-thumbnail: "images/9to5mac-daily-july-31-2026-ios-27-features-apple-lawsuit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-july-31-2026-ios-27-features-apple-lawsuit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-july-31-2026-ios-27-features-apple-lawsuit.webp"
 description: "Explore the July 31 2026 9to5Mac Daily podcast, dissecting rumored iOS 27 enhancements and Apple’s latest lawsuit, plus Backblaze’s sponsor offer."
 categories: ["Mobile Development"]
 tags: ["iOS 27","Apple lawsuit","9to5Mac Podcast"]

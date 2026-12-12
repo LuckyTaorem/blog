@@ -2,8 +2,8 @@
 title: "Apple TV Adds Free Classic Movies – Full List & Impact"
 date: 2026-10-09T16:21:06.963950+05:30
 draft: false
-images: ["images/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new.jpg"]
-thumbnail: "images/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-just-added-a-bunch-of-free-classic-movies-heres-everything-new.webp"
 description: "Apple TV now streams a curated selection of free classic movies, expanding its library and offering users nostalgic content without extra cost."
 categories: ["Movie"]
 tags: ["Apple TV", "Classic Movies", "Streaming"]

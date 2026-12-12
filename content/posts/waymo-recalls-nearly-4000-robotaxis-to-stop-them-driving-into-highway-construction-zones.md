@@ -2,8 +2,8 @@
 title: "Robotaxis Invade Closed Highways: A Tech Disaster?"
 date: 2026-06-19T04:06:46.354555+00:00
 draft: false
-images: ["images/waymo-recalls-nearly-4000-robotaxis-to-stop-them-driving-into-highway-construction-zones.jpg"]
-thumbnail: "images/waymo-recalls-nearly-4000-robotaxis-to-stop-them-driving-into-highway-construction-zones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-recalls-nearly-4000-robotaxis-to-stop-them-driving-into-highway-construction-zones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-recalls-nearly-4000-robotaxis-to-stop-them-driving-into-highway-construction-zones.webp"
 description: "Waymo's robotaxis drove into closed highways 13 times. Dive into the tech failures, safety risks, and what this means for autonomous vehicles."
 categories: ["Robotics"]
 tags: ["autonomous vehicles", "Waymo", "robotaxis", "AI safety", "self-driving cars"]

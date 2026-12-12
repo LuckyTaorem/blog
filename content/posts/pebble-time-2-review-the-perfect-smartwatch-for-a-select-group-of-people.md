@@ -2,8 +2,8 @@
 title: "Pebble Time 2 Returns: The Smartwatch for Minimalists"
 date: 2026-08-29T15:53:46.511552+05:30
 draft: false
-images: ["images/pebble-time-2-review-the-perfect-smartwatch-for-a-select-group-of-people.jpg"]
-thumbnail: "images/pebble-time-2-review-the-perfect-smartwatch-for-a-select-group-of-people.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pebble-time-2-review-the-perfect-smartwatch-for-a-select-group-of-people.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pebble-time-2-review-the-perfect-smartwatch-for-a-select-group-of-people.webp"
 description: "Pebble revives its iconic e‑paper watch with the Pebble Time 2, a battery‑lasting screen that skips fitness‑tracker hype for pure simplicity."
 categories: ["Hardware"]
 tags: ["Pebble", "Smartwatch", "E-paper"]

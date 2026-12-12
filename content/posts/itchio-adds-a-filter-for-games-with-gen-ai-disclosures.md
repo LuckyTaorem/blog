@@ -2,8 +2,8 @@
 title: "Itch.io’s New AI Filter: What Gamers Need to Know"
 date: 2026-11-09T01:26:32.156460+05:30
 draft: false
-images: ["images/itchio-adds-a-filter-for-games-with-gen-ai-disclosures.jpg"]
-thumbnail: "images/itchio-adds-a-filter-for-games-with-gen-ai-disclosures.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/itchio-adds-a-filter-for-games-with-gen-ai-disclosures.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/itchio-adds-a-filter-for-games-with-gen-ai-disclosures.webp"
 description: "Itch.io introduces a ‘No AI’ filter, slashing visible projects and pushing transparency. Explore how this shift reshapes indie game discovery today."
 categories: ["Gaming"]
 tags: ["Itch.io", "AI", "Gaming"]

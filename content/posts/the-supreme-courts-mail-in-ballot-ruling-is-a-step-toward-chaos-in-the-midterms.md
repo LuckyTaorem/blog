@@ -2,8 +2,8 @@
 title: "Supreme Court Clears Tight Mail‑In Ballot Rules"
 date: 2026-08-27T20:05:34.435296+05:30
 draft: false
-images: ["images/the-supreme-courts-mail-in-ballot-ruling-is-a-step-toward-chaos-in-the-midterms.jpg"]
-thumbnail: "images/the-supreme-courts-mail-in-ballot-ruling-is-a-step-toward-chaos-in-the-midterms.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-supreme-courts-mail-in-ballot-ruling-is-a-step-toward-chaos-in-the-midterms.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-supreme-courts-mail-in-ballot-ruling-is-a-step-toward-chaos-in-the-midterms.webp"
 description: "The court lifted a judge’s block on a Trump‑signed order tightening mail‑in voting, debate over citizenship lists, prosecutions, and USPS rules."
 categories: ["Legal/Compliance"]
 tags: ["Supreme Court", "Mail-in voting", "Election security"]

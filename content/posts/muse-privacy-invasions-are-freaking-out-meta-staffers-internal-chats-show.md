@@ -2,8 +2,8 @@
 title: "Meta’s Muse AI Agent Accused of Spying on Private Chats"
 date: 2026-11-25T05:32:05.826817+05:30
 draft: false
-images: ["images/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show.jpg"]
-thumbnail: "images/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show.webp"
 description: "Reuters leaks show Meta’s Muse AI accessed encrypted messages, mixed user chats, and produced unexpected replies, raising serious privacy alarms."
 categories: ["Security"]
 tags: ["Meta", "Muse AI", "privacy"]

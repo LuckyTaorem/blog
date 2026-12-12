@@ -2,8 +2,8 @@
 title: "Sam Altman Unfazed as Garfield Stars in AI Biopic"
 date: 2026-11-20T04:16:00.391674+05:30
 draft: false
-images: ["images/sam-altman-says-his-life-is-so-weird-that-hes-unfazed-by-andrew-garfield-portraying-him-in-upcoming-movie.jpg"]
-thumbnail: "images/sam-altman-says-his-life-is-so-weird-that-hes-unfazed-by-andrew-garfield-portraying-him-in-upcoming-movie.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sam-altman-says-his-life-is-so-weird-that-hes-unfazed-by-andrew-garfield-portraying-him-in-upcoming-movie.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sam-altman-says-his-life-is-so-weird-that-hes-unfazed-by-andrew-garfield-portraying-him-in-upcoming-movie.webp"
 description: "Sam Altman remains calm as Andrew Garfield stars in the AI biopic 'Artificial', highlighting industry dynamics, security concerns, and future AI trajectories."
 categories: ["Artificial Intelligence"]
 tags: ["Sam Altman", "Artificial Intelligence", "AI Biopic"]

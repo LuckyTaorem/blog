@@ -2,8 +2,8 @@
 title: "Comcast Turns Xfinity Routers Into Free Home Motion Sensors"
 date: 2026-08-20T09:41:05.080655+05:30
 draft: false
-images: ["images/comcast-is-turning-millions-of-its-routers-into-motion-detectors.jpg"]
-thumbnail: "images/comcast-is-turning-millions-of-its-routers-into-motion-detectors.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/comcast-is-turning-millions-of-its-routers-into-motion-detectors.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/comcast-is-turning-millions-of-its-routers-into-motion-detectors.webp"
 description: "Comcast’s Xfinity Shield adds Wi‑Fi Motion to XB7‑plus gateways, letting millions of routers act as free home motion detectors via the Xfinity app, with instant alerts."
 categories: ["Networking"]
 tags: ["Xfinity", "Wi‑Fi Motion", "Smart Home"]

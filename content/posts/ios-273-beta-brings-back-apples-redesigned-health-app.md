@@ -2,8 +2,8 @@
 title: "iOS 27.3 Beta Restores Health App with AI Insights"
 date: 2026-11-15T01:33:04.810903+05:30
 draft: false
-images: ["images/ios-273-beta-brings-back-apples-redesigned-health-app.jpg"]
-thumbnail: "images/ios-273-beta-brings-back-apples-redesigned-health-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-beta-brings-back-apples-redesigned-health-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-beta-brings-back-apples-redesigned-health-app.webp"
 description: "Apple’s iOS 27.3 beta reintroduces the redesigned Health app, adding AI‑driven insights, longevity metrics, and expanded language support."
 categories: ["Healthcare Tech"]
 tags: ["iOS 27.3", "Health App", "Apple Intelligence"]

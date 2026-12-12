@@ -2,8 +2,8 @@
 title: "Apple Unveils New Mac Studio with M5 Max & Ultra"
 date: 2026-08-31T00:16:49.901836+05:30
 draft: false
-images: ["images/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra.jpg"]
-thumbnail: "images/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra.webp"
 description: "Apple unveils a new Mac Studio with M5 Max and M5 Ultra silicon, delivering a fresh performance tier for creators and professional workflows."
 categories: ["Hardware"]
 tags: ["Mac Studio", "M5 Max", "Apple Silicon"]

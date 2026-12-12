@@ -2,8 +2,8 @@
 title: "Oppo Find X10 Pro Max: Triple‑200MP, 3,600‑nit Display"
 date: 2026-10-27T14:47:22.674438+05:30
 draft: false
-images: ["images/oppo-find-x10-pro-max-hands-on-triple-200-megapixel-cameras-but-few-surprises.jpg"]
-thumbnail: "images/oppo-find-x10-pro-max-hands-on-triple-200-megapixel-cameras-but-few-surprises.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/oppo-find-x10-pro-max-hands-on-triple-200-megapixel-cameras-but-few-surprises.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/oppo-find-x10-pro-max-hands-on-triple-200-megapixel-cameras-but-few-surprises.webp"
 description: "Explore Oppo’s flagship Find X10 Pro Max: 200‑MP triple camera, 3,600‑nit screen, 80W charging, and the new Hasselblad‑powered imaging tech for creators and enthusiasts."
 categories: ["Hardware"]
 tags: ["Oppo", "Find X10 Pro Max", "Smartphone"]

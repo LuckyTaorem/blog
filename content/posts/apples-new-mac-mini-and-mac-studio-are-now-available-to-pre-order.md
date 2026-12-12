@@ -2,8 +2,8 @@
 title: "Apple Launches New Mac mini & Mac Studio – Pre‑Orders"
 date: 2026-09-01T02:33:34.182127+05:30
 draft: false
-images: ["images/apples-new-mac-mini-and-mac-studio-are-now-available-to-pre-order.jpg"]
-thumbnail: "images/apples-new-mac-mini-and-mac-studio-are-now-available-to-pre-order.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-mac-mini-and-mac-studio-are-now-available-to-pre-order.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-mac-mini-and-mac-studio-are-now-available-to-pre-order.webp"
 description: "Apple opens pre‑orders for refreshed Mac mini (M6, M5 Pro) and Mac Studio (M5 Max, M5 Ultra) with new pricing, AI‑driven chip cost pressures, and September 22 shipping."
 categories: ["Hardware"]
 tags: ["Mac mini", "Mac Studio", "Apple pre‑order"]

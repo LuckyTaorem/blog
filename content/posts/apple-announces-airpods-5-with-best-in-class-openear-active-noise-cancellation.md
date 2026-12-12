@@ -2,8 +2,8 @@
 title: "Apple Unveils AirPods 5 with Best‑in‑Class Open‑Ear ANC"
 date: 2026-09-12T00:15:01.102249+05:30
 draft: false
-images: ["images/apple-announces-airpods-5-with-best-in-class-openear-active-noise-cancellation.jpg"]
-thumbnail: "images/apple-announces-airpods-5-with-best-in-class-openear-active-noise-cancellation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-airpods-5-with-best-in-class-openear-active-noise-cancellation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-airpods-5-with-best-in-class-openear-active-noise-cancellation.webp"
 description: "Apple's AirPods 5 bring adaptive ANC, a new acoustic design, on‑stem volume swipes and an extra hour of battery, raising the bar for open‑ear earbuds."
 categories: ["Hardware"]
 tags: ["AirPods 5","Active Noise Cancellation","Apple Audio"]

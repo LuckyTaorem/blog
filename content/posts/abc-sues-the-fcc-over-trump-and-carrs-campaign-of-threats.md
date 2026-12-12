@@ -2,8 +2,8 @@
 title: "ABC & Disney Sue FCC Over Retaliatory Campaign"
 date: 2026-08-20T09:41:47.308386+05:30
 draft: false
-images: ["images/abc-sues-the-fcc-over-trump-and-carrs-campaign-of-threats.jpg"]
-thumbnail: "images/abc-sues-the-fcc-over-trump-and-carrs-campaign-of-threats.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/abc-sues-the-fcc-over-trump-and-carrs-campaign-of-threats.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/abc-sues-the-fcc-over-trump-and-carrs-campaign-of-threats.webp"
 description: "ABC and Disney have filed a federal lawsuit accusing the FCC of a retaliatory campaign that threatens broadcast licenses over political content."
 categories: ["Legal/Compliance"]
 tags: ["ABC", "FCC", "Media Law"]

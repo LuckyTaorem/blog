@@ -2,8 +2,8 @@
 title: "Amazon Unveils Kindle Click: $34.99 Page‑Turn Remote"
 date: 2026-10-03T14:56:05.841661+05:30
 draft: false
-images: ["images/amazon-introduces-kindle-click-a-35-remote-for-turning-pages.jpg"]
-thumbnail: "images/amazon-introduces-kindle-click-a-35-remote-for-turning-pages.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-introduces-kindle-click-a-35-remote-for-turning-pages.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-introduces-kindle-click-a-35-remote-for-turning-pages.webp"
 description: "Amazon introduces the Kindle Click, a $34.99 Bluetooth remote that lets readers turn pages hands‑free. Explore its tech, pricing, and market impact."
 categories: ["Hardware"]
 tags: ["Kindle", "Bluetooth Remote", "E‑Reader Accessories"]

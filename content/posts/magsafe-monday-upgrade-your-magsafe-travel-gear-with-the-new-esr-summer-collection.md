@@ -2,8 +2,8 @@
 title: "Upgrade Home Security with HomeKit-Compatible Cameras"
 date: 2026-06-25T09:26:43.677533+05:30
 draft: false
-images: ["images/magsafe-monday-upgrade-your-magsafe-travel-gear-with-the-new-esr-summer-collection.jpg"]
-thumbnail: "images/magsafe-monday-upgrade-your-magsafe-travel-gear-with-the-new-esr-summer-collection.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/magsafe-monday-upgrade-your-magsafe-travel-gear-with-the-new-esr-summer-collection.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/magsafe-monday-upgrade-your-magsafe-travel-gear-with-the-new-esr-summer-collection.webp"
 description: "Discover how HomeKit-compatible cameras like Abode enhance smart home security with seamless integration, encryption, and automation."
 categories: ["Security"]
 tags: ["HomeKit", "Smart Home Security", "Abode", "Wireless Cameras", "Home Automation"]

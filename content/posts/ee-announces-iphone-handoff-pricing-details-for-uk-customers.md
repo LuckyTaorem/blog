@@ -2,8 +2,8 @@
 title: "Power on the Go: Battery Bank & AirPods Pro 2 Deep Dive"
 date: 2026-10-22T01:01:56.434027+05:30
 draft: false
-images: ["images/ee-announces-iphone-handoff-pricing-details-for-uk-customers.jpg"]
-thumbnail: "images/ee-announces-iphone-handoff-pricing-details-for-uk-customers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ee-announces-iphone-handoff-pricing-details-for-uk-customers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ee-announces-iphone-handoff-pricing-details-for-uk-customers.webp"
 description: "Explore the latest 25,000 mAh battery bank with USB‑C, built‑in display, and AirPods Pro 2’s USB‑C, Adaptive Audio, and software updates."
 categories: ["Hardware"]
 tags: ["Battery", "AirPods", "USB-C"]

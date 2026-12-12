@@ -2,8 +2,8 @@
 title: "Apple’s Siri AI Upgrade May Introduce iCloud+ Paywall"
 date: 2026-08-01T11:47:41.236009+05:30
 draft: false
-images: ["images/siri-ai-could-come-with-a-paywall-for-power-users.jpg"]
-thumbnail: "images/siri-ai-could-come-with-a-paywall-for-power-users.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-could-come-with-a-paywall-for-power-users.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-could-come-with-a-paywall-for-power-users.webp"
 description: "Apple hints at a paywall for Siri AI users, using iCloud+ subscriptions while licensing Google’s Gemini model amid AI‑driven hardware cost hikes."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "iCloud+", "AI Paywall"]

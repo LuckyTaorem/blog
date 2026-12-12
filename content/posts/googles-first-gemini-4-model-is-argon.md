@@ -2,8 +2,8 @@
 title: "Google Unveils Gemini 4 Argon: AI’s New Reasoning Powerhouse"
 date: 2026-10-08T16:25:09.484185+05:30
 draft: false
-images: ["images/googles-first-gemini-4-model-is-argon.jpg"]
-thumbnail: "images/googles-first-gemini-4-model-is-argon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-first-gemini-4-model-is-argon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-first-gemini-4-model-is-argon.webp"
 description: "Google’s Gemini 4 Argon arrives ahead of Gemini 3.5 Pro, offering 1 million‑token context, low hallucinations, and autonomous vulnerability patching."
 categories: ["Artificial Intelligence"]
 tags: ["Gemini 4", "AI benchmarking", "Cybersecurity"]

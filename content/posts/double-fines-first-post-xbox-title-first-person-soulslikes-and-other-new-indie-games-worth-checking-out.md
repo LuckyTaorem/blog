@@ -2,8 +2,8 @@
 title: "Indie Game Roundup: Soulslikes, Co‑op & Quirky Sims"
 date: 2026-11-03T04:43:57.153702+05:30
 draft: false
-images: ["images/double-fines-first-post-xbox-title-first-person-soulslikes-and-other-new-indie-games-worth-checking-out.jpg"]
-thumbnail: "images/double-fines-first-post-xbox-title-first-person-soulslikes-and-other-new-indie-games-worth-checking-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/double-fines-first-post-xbox-title-first-person-soulslikes-and-other-new-indie-games-worth-checking-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/double-fines-first-post-xbox-title-first-person-soulslikes-and-other-new-indie-games-worth-checking-out.webp"
 description: "Explore fresh indie releases—from murder‑mystery farming sims and rhythm roguelites to first‑person soulslikes—covering gameplay and price points."
 categories: ["Gaming"]
 tags: ["Indie Games", "Game Roundup", "Upcoming Releases"]

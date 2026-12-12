@@ -2,8 +2,8 @@
 title: "Critical Java Base64 Bug Lets Hackers Hijack Systems"
 date: 2026-11-26T18:32:46.891581+05:30
 draft: false
-images: ["images/ai-found-a-hole-in-java-and-it-starts-with-aaaaaaaa.jpg"]
-thumbnail: "images/ai-found-a-hole-in-java-and-it-starts-with-aaaaaaaa.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-found-a-hole-in-java-and-it-starts-with-aaaaaaaa.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-found-a-hole-in-java-and-it-starts-with-aaaaaaaa.webp"
 description: "A newly discovered Java base64 decoder flaw lets attackers trigger a memory error with a simple 'AAAAAAAA…=' string, risking takeover of services."
 categories: ["Security"]
 tags: ["Java", "Base64", "Vulnerability"]

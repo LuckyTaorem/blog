@@ -2,8 +2,8 @@
 title: "Solid‑State Batteries: The Next EV Revolution 2026"
 date: 2026-11-01T16:15:11.776145+05:30
 draft: false
-images: ["images/solid-state-batteries.jpg"]
-thumbnail: "images/solid-state-batteries.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/solid-state-batteries.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/solid-state-batteries.webp"
 description: "Solid‑state batteries could transform EVs and grid storage with faster charging, higher energy density, and improved safety—yet scaling and cost hurdles remain."
 categories: ["Hardware"]
 tags: ["Solid-State Batteries", "Electric Vehicles", "Energy Storage"]

@@ -2,8 +2,8 @@
 title: "Virginia Data Center Surge: Benefits & Outlook"
 date: 2026-12-11T00:20:37.550084+05:30
 draft: false
-images: ["images/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think.jpg"]
-thumbnail: "images/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think.webp"
 description: "Virginia, especially Loudoun County, hosts ~740 data centers, delivering tax revenue and jobs while sparking backlash over water, noise, and AI."
 categories: ["Business"]
 tags: ["Data Centers", "Virginia", "Tech Policy"]

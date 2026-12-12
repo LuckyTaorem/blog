@@ -2,8 +2,8 @@
 title: "Roundtable Review: AI & Climate Tech Trends for 2027"
 date: 2026-12-07T03:57:38.246725+05:30
 draft: false
-images: ["images/roundtables-whats-working-whats-changing-whats-next-in-2027.jpg"]
-thumbnail: "images/roundtables-whats-working-whats-changing-whats-next-in-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/roundtables-whats-working-whats-changing-whats-next-in-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/roundtables-whats-working-whats-changing-whats-next-in-2027.webp"
 description: "MIT Technology Review hosts a live roundtable where AI and climate tech experts dissect 2026 breakthroughs, assess what works, and forecast 2027 trends."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Climate Tech", "2027 Forecast"]

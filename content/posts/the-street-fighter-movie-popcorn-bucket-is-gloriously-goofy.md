@@ -2,8 +2,8 @@
 title: "Guile’s Goofy Popcorn Bucket Makes Movie Night Fun"
 date: 2026-09-24T00:41:28.818390+05:30
 draft: false
-images: ["images/the-street-fighter-movie-popcorn-bucket-is-gloriously-goofy.jpg"]
-thumbnail: "images/the-street-fighter-movie-popcorn-bucket-is-gloriously-goofy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-street-fighter-movie-popcorn-bucket-is-gloriously-goofy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-street-fighter-movie-popcorn-bucket-is-gloriously-goofy.webp"
 description: "Paramount’s Street Fighter bucket, shaped like Guile’s iconic hair, lets fans wear it as a skull‑cap at AMC, cranking hype for the Oct 16 movie debut."
 categories: ["Movie"]
 tags: ["Street Fighter", "Popcorn Bucket", "Guile", "AMC", "Collectibles"]

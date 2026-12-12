@@ -2,8 +2,8 @@
 title: "Pixel Watch 5 Leaked"
 date: 2026-07-16T11:31:07.930735+05:30
 draft: false
-images: ["images/pixel-watch-5-leak-shows-off-four-different-finishes.jpg"]
-thumbnail: "images/pixel-watch-5-leak-shows-off-four-different-finishes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pixel-watch-5-leak-shows-off-four-different-finishes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pixel-watch-5-leak-shows-off-four-different-finishes.webp"
 description: "Google Pixel Watch 5 leak reveals four case finishes ahead of launch"
 categories: ["Hardware"]
 tags: ["Pixel Watch 5", "Google", "Smartwatches"]

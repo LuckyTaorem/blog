@@ -2,8 +2,8 @@
 title: "Eternal Complement: AI, Genius & Institutional Power"
 date: 2026-10-12T01:10:35.713451+05:30
 draft: false
-images: ["images/the-eternal-complement.jpg"]
-thumbnail: "images/the-eternal-complement.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-eternal-complement.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-eternal-complement.webp"
 description: "How AI may shift the balance between frontier genius and the institutional engines—funding, bureaucracy, and execution—that turn ideas into reality."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "institutional intelligence", "research productivity"]

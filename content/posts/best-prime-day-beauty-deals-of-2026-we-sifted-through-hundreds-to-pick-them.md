@@ -2,8 +2,8 @@
 title: "Prime Day Beauty Deals"
 date: 2026-07-06T13:34:11.042651+05:30
 draft: false
-images: ["images/best-prime-day-beauty-deals-of-2026-we-sifted-through-hundreds-to-pick-them.jpg"]
-thumbnail: "images/best-prime-day-beauty-deals-of-2026-we-sifted-through-hundreds-to-pick-them.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-beauty-deals-of-2026-we-sifted-through-hundreds-to-pick-them.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-beauty-deals-of-2026-we-sifted-through-hundreds-to-pick-them.webp"
 description: "Discover the best Prime Day beauty deals on hair straighteners, diffusers, beard trimmers, and more"
 categories: ["Hardware"]
 tags: ["Prime Day", "Beauty Deals", "Hair Care", "Grooming"]

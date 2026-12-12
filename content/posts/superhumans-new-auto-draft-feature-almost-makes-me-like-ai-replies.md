@@ -2,8 +2,8 @@
 title: "Superhuman's AI Email Replies"
 date: 2026-07-15T11:25:48.754033+05:30
 draft: false
-images: ["images/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies.jpg"]
-thumbnail: "images/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/superhumans-new-auto-draft-feature-almost-makes-me-like-ai-replies.webp"
 description: "Superhuman's new auto-draft feature improves AI-generated email replies with frontier models from Anthropic and Open AI."
 categories: ["Software"]
 tags: ["AI", "Email", "Superhuman"]

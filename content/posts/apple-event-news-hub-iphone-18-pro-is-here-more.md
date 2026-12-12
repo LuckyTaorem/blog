@@ -2,8 +2,8 @@
 title: "Apple “Surprise and Shine” Event: Rumors, Tech & Impact"
 date: 2026-09-15T14:25:24.819524+05:30
 draft: false
-images: ["images/apple-event-news-hub-iphone-18-pro-is-here-more.jpg"]
-thumbnail: "images/apple-event-news-hub-iphone-18-pro-is-here-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-news-hub-iphone-18-pro-is-here-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-news-hub-iphone-18-pro-is-here-more.webp"
 description: "Apple’s “Surprise and Shine” event teases iPhone 18 Pro, foldable iPhone Duo, Watch Series 12, Ultra 4 and AirPods 5, hinting at market impact."
 categories: ["Hardware"]
 tags: ["Apple Event", "iPhone 18 Pro", "Tech Rumors"]

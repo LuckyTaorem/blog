@@ -2,8 +2,8 @@
 title: "Decoding macOS Cloud Icons: iCloud Drive Explained"
 date: 2026-12-11T00:19:24.600284+05:30
 draft: false
-images: ["images/what-the-different-cloud-icons-mean-on-your-mac-files.jpg"]
-thumbnail: "images/what-the-different-cloud-icons-mean-on-your-mac-files.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-the-different-cloud-icons-mean-on-your-mac-files.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-the-different-cloud-icons-mean-on-your-mac-files.webp"
 description: "A deep dive into the seven macOS Finder cloud icons, their sync status, storage implications, and practical steps to troubleshoot iCloud Drive issues."
 categories: ["Cloud Computing"]
 tags: ["iCloud", "macOS", "Finder Icons"]

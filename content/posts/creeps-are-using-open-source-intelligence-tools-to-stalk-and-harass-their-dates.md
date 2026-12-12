@@ -2,8 +2,8 @@
 title: "OSINT Tools: Dating Apps' New Stalker Hazard Online"
 date: 2026-12-04T19:19:06.921340+05:30
 draft: false
-images: ["images/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates.jpg"]
-thumbnail: "images/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates.webp"
 description: "Open‑source intelligence lets anyone scrape public data, but in dating it fuels harassment. We dissect the tech, risks, legal gaps, and defenses."
 categories: ["Security"]
 tags: ["OSINT","Dating Safety","Privacy"]

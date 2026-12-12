@@ -2,8 +2,8 @@
 title: "Shanghai Robot Carnival: Tech, Trends & Public Impact"
 date: 2026-09-02T13:37:12.646450+05:30
 draft: false
-images: ["images/i-spent-a-day-at-a-robot-carnival-in-shanghai-heres-what-i-saw.jpg"]
-thumbnail: "images/i-spent-a-day-at-a-robot-carnival-in-shanghai-heres-what-i-saw.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-spent-a-day-at-a-robot-carnival-in-shanghai-heres-what-i-saw.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-spent-a-day-at-a-robot-carnival-in-shanghai-heres-what-i-saw.webp"
 description: "At Shanghai’s Intelligent Manufacturing & Robotics hub, a robot carnival displayed humanoids, quadrupeds and AI‑driven machines, underscoring China’s embodied AI push."
 categories: ["Robotics"]
 tags: ["robot carnival", "embodied AI", "Shanghai robotics"]

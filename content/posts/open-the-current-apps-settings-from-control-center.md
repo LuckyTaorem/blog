@@ -2,8 +2,8 @@
 title: "Quickly Open the Current iPhone App’s Settings"
 date: 2026-09-09T13:51:29.803060+05:30
 draft: false
-images: ["images/open-the-current-apps-settings-from-control-center.jpg"]
-thumbnail: "images/open-the-current-apps-settings-from-control-center.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/open-the-current-apps-settings-from-control-center.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/open-the-current-apps-settings-from-control-center.webp"
 description: "A new Shortcut by Quinn Nelson lets iPhone users jump straight to the active app’s Settings page, usable from Control Center or the Action button."
 categories: ["Software"]
 tags: ["iOS Shortcuts", "iPhone Settings", "Automation"]

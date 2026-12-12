@@ -2,8 +2,8 @@
 title: "DEA Rookie’s Phone Glitch: Field Tech Lessons"
 date: 2026-10-26T00:02:00.081963+05:30
 draft: false
-images: ["images/she-was-the-deas-premier-crypto-detective-the-clues-led-straight-to-her-own-family.jpg"]
-thumbnail: "images/she-was-the-deas-premier-crypto-detective-the-clues-led-straight-to-her-own-family.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/she-was-the-deas-premier-crypto-detective-the-clues-led-straight-to-her-own-family.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/she-was-the-deas-premier-crypto-detective-the-clues-led-straight-to-her-own-family.webp"
 description: "A rookie DEA agent’s failed Android map app exposes critical gaps in mobile security, device management, and real‑time surveillance tech operations."
 categories: ["Security"]
 tags: ["DEA", "Mobile Security", "Field Surveillance"]

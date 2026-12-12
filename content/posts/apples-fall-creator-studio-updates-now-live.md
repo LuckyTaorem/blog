@@ -2,8 +2,8 @@
 title: "Apple Creator Studio Fall Update Adds AI Tools"
 date: 2026-11-30T03:44:42.968789+05:30
 draft: false
-images: ["images/apples-fall-creator-studio-updates-now-live.jpg"]
-thumbnail: "images/apples-fall-creator-studio-updates-now-live.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-fall-creator-studio-updates-now-live.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-fall-creator-studio-updates-now-live.webp"
 description: "Apple's October Creator Studio rollout adds AI‑enhanced tools to Final Cut Pro, Logic Pro, Pixelmator Pro and more, expanding creators' workflow options."
 categories: ["Creative/Design"]
 tags: ["Apple", "Creator Studio", "AI"]

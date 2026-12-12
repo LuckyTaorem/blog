@@ -2,8 +2,8 @@
 title: "X Algorithm Fix"
 date: 2026-07-16T11:30:14.948862+05:30
 draft: false
-images: ["images/x-admits-its-broken-algorithm-made-the-site-feel-like-a-battleground.jpg"]
-thumbnail: "images/x-admits-its-broken-algorithm-made-the-site-feel-like-a-battleground.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-admits-its-broken-algorithm-made-the-site-feel-like-a-battleground.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-admits-its-broken-algorithm-made-the-site-feel-like-a-battleground.webp"
 description: "X's algorithm was missing data, leading to a battleground feel on the site, and a tweak will boost visibility of posts to mutuals."
 categories: ["Software"]
 tags: ["Algorithm", "Social Media", "X"]

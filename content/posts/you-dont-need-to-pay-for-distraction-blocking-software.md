@@ -2,8 +2,8 @@
 title: "Why You Can Skip The $59 Brick With Free NFC Apps"
 date: 2026-09-29T15:37:23.347682+05:30
 draft: false
-images: ["images/you-dont-need-to-pay-for-distraction-blocking-software.jpg"]
-thumbnail: "images/you-dont-need-to-pay-for-distraction-blocking-software.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-dont-need-to-pay-for-distraction-blocking-software.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-dont-need-to-pay-for-distraction-blocking-software.webp"
 description: "Explore how iOS and Android apps like Foqos, Switchly, and Lock let you replicate the Brick’s NFC barrier for under $2, and why it matters today."
 categories: ["Software"]
 tags: ["NFC", "distraction blocking", "open source"]

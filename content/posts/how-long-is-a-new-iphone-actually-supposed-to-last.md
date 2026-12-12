@@ -2,8 +2,8 @@
 title: "iPhone Longevity: How Long Should a New Model Last?"
 date: 2026-07-25T11:31:34.182179+05:30
 draft: false
-images: ["images/how-long-is-a-new-iphone-actually-supposed-to-last.jpg"]
-thumbnail: "images/how-long-is-a-new-iphone-actually-supposed-to-last.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-long-is-a-new-iphone-actually-supposed-to-last.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-long-is-a-new-iphone-actually-supposed-to-last.webp"
 description: "Apple’s extended software support and battery health metrics mean a 2024 iPhone can stay functional for years, but what truly defines its lifespan?"
 categories: ["Hardware"]
 tags: ["iPhone", "Battery Health", "Software Support"]

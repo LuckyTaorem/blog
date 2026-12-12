@@ -2,8 +2,8 @@
 title: "World Cup Scams Increase"
 date: 2026-06-22T19:29:01.853064+00:00
 draft: false
-images: ["images/world-cup-scams-are-getting-harder-to-spot.jpg"]
-thumbnail: "images/world-cup-scams-are-getting-harder-to-spot.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/world-cup-scams-are-getting-harder-to-spot.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/world-cup-scams-are-getting-harder-to-spot.webp"
 description: "World Cup scams are on the rise with AI-generated phishing campaigns"
 categories: ["Security"]
 tags: ["World Cup", "Scams", "Artificial Intelligence", "Phishing", "Cybersecurity"]

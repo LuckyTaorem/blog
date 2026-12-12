@@ -2,8 +2,8 @@
 title: "OnlyFans Models vs Gov Sites"
 date: 2026-07-11T11:29:39.882828+05:30
 draft: false
-images: ["images/onlyfans-models-are-accidentally-making-hacked-government-websites-disappear.jpg"]
-thumbnail: "images/onlyfans-models-are-accidentally-making-hacked-government-websites-disappear.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/onlyfans-models-are-accidentally-making-hacked-government-websites-disappear.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/onlyfans-models-are-accidentally-making-hacked-government-websites-disappear.webp"
 description: "OnlyFans models accidentally making hacked government websites disappear due to copyright takedown requests, highlighting a significant issue in online content protection"
 categories: ["Security"]
 tags: ["OnlyFans", "Copyright Takedown", "Government Websites", "Online Security"]

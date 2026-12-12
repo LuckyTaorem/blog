@@ -2,8 +2,8 @@
 title: "watchOS 27.3 Introduces Live Rewind & Siri Recap"
 date: 2026-11-14T16:21:57.600406+05:30
 draft: false
-images: ["images/watchos-273-brings-live-rewind-and-siri-recap-to-apple-watch.jpg"]
-thumbnail: "images/watchos-273-brings-live-rewind-and-siri-recap-to-apple-watch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-273-brings-live-rewind-and-siri-recap-to-apple-watch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-273-brings-live-rewind-and-siri-recap-to-apple-watch.webp"
 description: "Apple’s watchOS 27.3 beta adds Audio Intelligence, letting users replay the last 15 seconds of speech and get AI‑generated conversation summaries."
 categories: ["Artificial Intelligence"]
 tags: ["watchOS 27.3", "Audio Intelligence", "Live Rewind", "Siri Recap"]

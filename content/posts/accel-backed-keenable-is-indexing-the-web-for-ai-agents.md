@@ -2,8 +2,8 @@
 title: "Keenable Builds AI-First Web Index for Smarter Agents"
 date: 2026-09-03T00:25:37.296966+05:30
 draft: false
-images: ["images/accel-backed-keenable-is-indexing-the-web-for-ai-agents.jpg"]
-thumbnail: "images/accel-backed-keenable-is-indexing-the-web-for-ai-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/accel-backed-keenable-is-indexing-the-web-for-ai-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/accel-backed-keenable-is-indexing-the-web-for-ai-agents.webp"
 description: "Keenable raises $26M to create a web index tailored for AI agents, addressing gaps left by traditional search engines built for humans."
 categories: ["Artificial Intelligence"]
 tags: ["AI Search", "Web Indexing", "Startup Funding", "Accel", "Yandex"]

@@ -2,8 +2,8 @@
 title: "AI as Radiology’s Silicon Partner: Changing Diagnosis"
 date: 2026-08-28T21:06:19.754854+05:30
 draft: false
-images: ["images/ai-wont-replace-radiologists-but-it-will-dramatically-change-their-jobs.jpg"]
-thumbnail: "images/ai-wont-replace-radiologists-but-it-will-dramatically-change-their-jobs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-wont-replace-radiologists-but-it-will-dramatically-change-their-jobs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-wont-replace-radiologists-but-it-will-dramatically-change-their-jobs.webp"
 description: "Radiology’s AI surge proves computers are collaborators, not replacements—75% of FDA‑cleared AI devices target imaging, reshaping workflows today."
 categories: ["Healthcare Tech"]
 tags: ["AI in radiology", "FDA cleared devices", "Geoffrey Hinton"]

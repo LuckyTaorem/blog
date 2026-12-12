@@ -2,8 +2,8 @@
 title: "Kyoto Fusioneering Builds Key Fusion Power Device"
 date: 2026-08-12T21:57:28.751815+05:30
 draft: false
-images: ["images/kyoto-fusioneering-starts-work-on-key-fusion-power-plant-device.jpg"]
-thumbnail: "images/kyoto-fusioneering-starts-work-on-key-fusion-power-plant-device.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/kyoto-fusioneering-starts-work-on-key-fusion-power-plant-device.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/kyoto-fusioneering-starts-work-on-key-fusion-power-plant-device.webp"
 description: "Kyoto Fusioneering begins Unity-3, a prototype fuel breeding device for fusion plants, in partnership with Oak Ridge National Lab and U.S. DOE."
 categories: ["Hardware"]
 tags: ["Fusion Energy", "Clean Tech", "Nuclear Innovation", "Oak Ridge National Lab", "Kyoto Fusioneering"]

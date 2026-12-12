@@ -2,8 +2,8 @@
 title: "Apple Watch Veterans Day Challenge: Earn Awards Nov 11"
 date: 2026-11-14T03:03:12.622800+05:30
 draft: false
-images: ["images/veterans-day-apple-watch-activity-challenge-launches-november-11.jpg"]
-thumbnail: "images/veterans-day-apple-watch-activity-challenge-launches-november-11.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/veterans-day-apple-watch-activity-challenge-launches-november-11.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/veterans-day-apple-watch-activity-challenge-launches-november-11.webp"
 description: "Apple’s Veterans Day Challenge on Nov 11 rewards Apple Watch users who log an 11‑minute workout with a digital award and exclusive Messages stickers."
 categories: ["Software"]
 tags: ["Apple Watch", "Veterans Day", "Fitness Challenge"]

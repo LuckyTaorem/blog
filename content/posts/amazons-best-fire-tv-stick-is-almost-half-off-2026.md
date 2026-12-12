@@ -2,8 +2,8 @@
 title: "Amazon Fire TV Stick 4K Max"
 date: 2026-07-06T13:34:30.464608+05:30
 draft: false
-images: ["images/amazons-best-fire-tv-stick-is-almost-half-off-2026.jpg"]
-thumbnail: "images/amazons-best-fire-tv-stick-is-almost-half-off-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-best-fire-tv-stick-is-almost-half-off-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-best-fire-tv-stick-is-almost-half-off-2026.webp"
 description: "Get the best streaming experience with Amazon Fire TV Stick 4K Max"
 categories: ["Hardware"]
 tags: ["Amazon Fire TV", "Streaming Devices", "Smart Home"]

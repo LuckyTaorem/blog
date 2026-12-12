@@ -2,8 +2,8 @@
 title: "Apple Boosts Siri AI Limits for iCloud+ Subscribers"
 date: 2026-11-29T17:56:10.288200+05:30
 draft: false
-images: ["images/the-uk-and-some-other-countries-dont-get-more-siri-ai-usage-with-icloud.jpg"]
-thumbnail: "images/the-uk-and-some-other-countries-dont-get-more-siri-ai-usage-with-icloud.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uk-and-some-other-countries-dont-get-more-siri-ai-usage-with-icloud.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uk-and-some-other-countries-dont-get-more-siri-ai-usage-with-icloud.webp"
 description: "Apple expands Siri AI limits for iCloud+ users, doubling usage on 200GB and up to 20× on 12TB plans, while the UK and some regions miss the upgrade. Apple’s AI strategy sparks debate on fairness."
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "Siri", "iCloud+"]

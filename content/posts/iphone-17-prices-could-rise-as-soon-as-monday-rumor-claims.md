@@ -2,8 +2,8 @@
 title: "iPhone 17 Price Hike Rumor: What It Means for Buyers"
 date: 2026-08-11T21:58:57.636064+05:30
 draft: false
-images: ["images/iphone-17-prices-could-rise-as-soon-as-monday-rumor-claims.jpg"]
-thumbnail: "images/iphone-17-prices-could-rise-as-soon-as-monday-rumor-claims.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-17-prices-could-rise-as-soon-as-monday-rumor-claims.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-17-prices-could-rise-as-soon-as-monday-rumor-claims.webp"
 description: "Rumor: Apple may lift iPhone 17 prices on Aug 10, preceding the iPhone 18 Pro launch, as the company cancels a planned production‑capacity boost."
 categories: ["Hardware"]
 tags: ["iPhone 17", "price increase", "Apple rumor"]

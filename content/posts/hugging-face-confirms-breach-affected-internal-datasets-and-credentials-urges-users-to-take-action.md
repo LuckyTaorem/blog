@@ -2,8 +2,8 @@
 title: "Hugging Face Breach: AI Platform's Security Crisis Unpacked"
 date: 2026-07-21T11:46:04.817769+05:30
 draft: false
-images: ["images/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action.jpg"]
-thumbnail: "images/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action.webp"
 description: "Hugging Face's recent breach reveals critical vulnerabilities in AI platforms, urging users to secure credentials amid rising cyber threats."
 categories: ["Security"]
 tags: ["AI Security", "Data Breach", "Cyberattack", "Hugging Face", "Anthropic"]

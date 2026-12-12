@@ -2,8 +2,8 @@
 title: "Apple’s Five Long‑Awaited Fall 2024 Launches Explained"
 date: 2026-08-05T22:35:09.541434+05:30
 draft: false
-images: ["images/apple-has-five-products-launching-this-fall-that-weve-waited-a-long-time-for.jpg"]
-thumbnail: "images/apple-has-five-products-launching-this-fall-that-weve-waited-a-long-time-for.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-has-five-products-launching-this-fall-that-weve-waited-a-long-time-for.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-has-five-products-launching-this-fall-that-weve-waited-a-long-time-for.webp"
 description: "A deep dive into Apple’s five most anticipated fall 2024 products—iPhone 16, Apple Watch Series 10, Ultra 3, iPad Pro M4, and AirPods 4—covering specs, impact, and future outlook."
 categories: ["Hardware"]
 tags: ["Apple", "Fall 2024", "Product Launch"]

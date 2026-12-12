@@ -2,8 +2,8 @@
 title: "Apple’s Safari Gets Vertical Tabs, Dark Mode & Siri AI"
 date: 2026-11-12T03:40:11.463706+05:30
 draft: false
-images: ["images/ios-273-and-macos-273-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari.jpg"]
-thumbnail: "images/ios-273-and-macos-273-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-and-macos-273-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-and-macos-273-add-vertical-tabs-adaptive-dark-mode-and-more-to-safari.webp"
 description: "Apple rolls out iOS, iPadOS, and macOS 27.3 betas, adding Safari vertical tabs, Adaptive Dark Mode, and Siri AI custom actions—changing how we browse."
 categories: ["Software"]
 tags: ["Safari", "iOS 27.3", "AI"]

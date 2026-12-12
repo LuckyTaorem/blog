@@ -2,8 +2,8 @@
 title: "EA Shuts Down BioWare, Cuts 400 Jobs, Shifts Strategy"
 date: 2026-10-27T02:11:35.962215+05:30
 draft: false
-images: ["images/ea-is-shutting-down-bioware-and-cutting-around-400-jobs.jpg"]
-thumbnail: "images/ea-is-shutting-down-bioware-and-cutting-around-400-jobs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ea-is-shutting-down-bioware-and-cutting-around-400-jobs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ea-is-shutting-down-bioware-and-cutting-around-400-jobs.webp"
 description: "EA closes BioWare and its Edmonton studio, cuts 400 jobs, and pivots to fewer, big‑scale action‑adventure projects while reshaping its sports lineup."
 categories: ["Gaming"]
 tags: ["EA", "BioWare", "Game Industry"]

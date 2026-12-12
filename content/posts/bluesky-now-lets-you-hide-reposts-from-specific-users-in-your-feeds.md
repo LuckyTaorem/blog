@@ -2,8 +2,8 @@
 title: "Bluesky Adds Privacy Controls to Hide Repost Spam"
 date: 2026-08-15T14:33:47.860248+05:30
 draft: false
-images: ["images/bluesky-now-lets-you-hide-reposts-from-specific-users-in-your-feeds.jpg"]
-thumbnail: "images/bluesky-now-lets-you-hide-reposts-from-specific-users-in-your-feeds.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bluesky-now-lets-you-hide-reposts-from-specific-users-in-your-feeds.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bluesky-now-lets-you-hide-reposts-from-specific-users-in-your-feeds.webp"
 description: "Bluesky introduces granular privacy controls to hide reposts from specific users, reducing spam and improving feed customization."
 categories: ["Software"]
 tags: ["Bluesky", "Social Media", "Privacy Controls"]

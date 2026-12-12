@@ -2,8 +2,8 @@
 title: "Apple Announces M6 & M5 Ultra: 2nm, Dual Neural Engines"
 date: 2026-08-27T20:01:47.280924+05:30
 draft: false
-images: ["images/apples-new-m6-chip-gets-more-cores-and-more-ai-compute.jpg"]
-thumbnail: "images/apples-new-m6-chip-gets-more-cores-and-more-ai-compute.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-m6-chip-gets-more-cores-and-more-ai-compute.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-m6-chip-gets-more-cores-and-more-ai-compute.webp"
 description: "Apple’s new silicon brings a 2nm M6 with a 12‑core CPU and dual 16‑core Neural Engine, plus the M5 Ultra targeting 3D rendering and frontier AI."
 categories: ["Hardware"]
 tags: ["Apple Silicon", "M6 Chip", "AI Compute"]

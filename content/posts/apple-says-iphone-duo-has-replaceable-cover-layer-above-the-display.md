@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo Features Replaceable Nano‑Texture Cover"
 date: 2026-10-10T15:35:43.379083+05:30
 draft: false
-images: ["images/apple-says-iphone-duo-has-replaceable-cover-layer-above-the-display.jpg"]
-thumbnail: "images/apple-says-iphone-duo-has-replaceable-cover-layer-above-the-display.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-iphone-duo-has-replaceable-cover-layer-above-the-display.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-iphone-duo-has-replaceable-cover-layer-above-the-display.webp"
 description: "Apple’s iPhone Duo adds a replaceable nano‑texture layer over its inner foldable display, hiding the crease and costing $19 with AppleCare+ coverage."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Foldable Tech", "Replaceable Cover"]

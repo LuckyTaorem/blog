@@ -2,8 +2,8 @@
 title: "Prime Day Kindle Deals"
 date: 2026-07-08T11:45:10.157711+05:30
 draft: false
-images: ["images/get-up-to-36-off-with-the-best-prime-day-kindle-deals-2026-paperwhite-colorsoft-kids.jpg"]
-thumbnail: "images/get-up-to-36-off-with-the-best-prime-day-kindle-deals-2026-paperwhite-colorsoft-kids.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/get-up-to-36-off-with-the-best-prime-day-kindle-deals-2026-paperwhite-colorsoft-kids.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/get-up-to-36-off-with-the-best-prime-day-kindle-deals-2026-paperwhite-colorsoft-kids.webp"
 description: "Get up to 36% off with the best Prime Day Kindle deals on Paperwhite, Colorsoft, and Kids editions"
 categories: ["Hardware"]
 tags: ["Kindle", "Prime Day", "E-readers", "Amazon Deals"]

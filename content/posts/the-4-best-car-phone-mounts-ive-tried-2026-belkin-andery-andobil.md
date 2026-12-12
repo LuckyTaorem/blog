@@ -2,8 +2,8 @@
 title: "The 4 Best Car Phone Mounts Tested in Scorching Heat"
 date: 2026-09-03T13:47:04.295579+05:30
 draft: false
-images: ["images/the-4-best-car-phone-mounts-ive-tried-2026-belkin-andery-andobil.jpg"]
-thumbnail: "images/the-4-best-car-phone-mounts-ive-tried-2026-belkin-andery-andobil.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-4-best-car-phone-mounts-ive-tried-2026-belkin-andery-andobil.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-4-best-car-phone-mounts-ive-tried-2026-belkin-andery-andobil.webp"
 description: "After weeks of road testing on highways, potholes, and 90°F heat, we rank car phone mounts that stay secure, cut vibration, and keep your view clear."
 categories: ["Hardware"]
 tags: ["car accessories", "phone mounts", "road test"]

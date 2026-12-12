@@ -2,8 +2,8 @@
 title: "Dual Monitor Setup Upgrade"
 date: 2026-07-18T21:58:25.204698+05:30
 draft: false
-images: ["images/if-youre-still-on-a-single-monitor-this-is-the-best-workflow-upgrade-you-can-make.jpg"]
-thumbnail: "images/if-youre-still-on-a-single-monitor-this-is-the-best-workflow-upgrade-you-can-make.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-youre-still-on-a-single-monitor-this-is-the-best-workflow-upgrade-you-can-make.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-youre-still-on-a-single-monitor-this-is-the-best-workflow-upgrade-you-can-make.webp"
 description: "Discover the benefits of a dual monitor setup for enhanced productivity and workflow"
 categories: ["Hardware"]
 tags: ["Monitors", "Productivity", "Workflow"]

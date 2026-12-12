@@ -2,8 +2,8 @@
 title: "Apple Unveils Mac Studio M5 Max & Ultra: Pure Power"
 date: 2026-09-01T02:34:50.887714+05:30
 draft: false
-images: ["images/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra-chips.jpg"]
-thumbnail: "images/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra-chips.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra-chips.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-new-mac-studio-with-m5-max-and-m5-ultra-chips.webp"
 description: "Apple's new Mac Studio models, powered by M5 Max and the record‑breaking M5 Ultra, bring PCIe Gen 6 SSDs, Thunderbolt 5, Wi‑Fi 7, and AI‑centric performance."
 categories: ["Hardware"]
 tags: ["Mac Studio", "M5 Ultra", "Apple Silicon"]

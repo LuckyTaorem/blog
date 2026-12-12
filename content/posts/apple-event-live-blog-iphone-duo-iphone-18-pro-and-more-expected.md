@@ -2,8 +2,8 @@
 title: "Apple & Shine Event: Duo, iPhone 18 Pro, Watch 12"
 date: 2026-09-18T13:57:30.120203+05:30
 draft: false
-images: ["images/apple-event-live-blog-iphone-duo-iphone-18-pro-and-more-expected.jpg"]
-thumbnail: "images/apple-event-live-blog-iphone-duo-iphone-18-pro-and-more-expected.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-live-blog-iphone-duo-iphone-18-pro-and-more-expected.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-live-blog-iphone-duo-iphone-18-pro-and-more-expected.webp"
 description: "Apple’s Surprise & Shine livestream teases the iPhone Duo foldable, iPhone 18 Pro/Pro Max, Watch Series 12, Ultra 4, and AirPods 5, signaling a new era."
 categories: ["Hardware"]
 tags: ["Apple Event", "iPhone Duo", "Wearables"]

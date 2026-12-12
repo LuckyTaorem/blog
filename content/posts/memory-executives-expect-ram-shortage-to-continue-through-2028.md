@@ -2,8 +2,8 @@
 title: "Memory Shortage Persists as AI & Server Demand Rises"
 date: 2026-10-06T16:13:03.929113+05:30
 draft: false
-images: ["images/memory-executives-expect-ram-shortage-to-continue-through-2028.jpg"]
-thumbnail: "images/memory-executives-expect-ram-shortage-to-continue-through-2028.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/memory-executives-expect-ram-shortage-to-continue-through-2028.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/memory-executives-expect-ram-shortage-to-continue-through-2028.webp"
 description: "Micron CEO Sanjay Mehrotra warns the memory shortage will last years, AI‑driven HBM and server DRAM dominate production, squeezing consumer RAM."
 categories: ["Hardware"]
 tags: ["Memory Shortage", "AI", "DRAM"]

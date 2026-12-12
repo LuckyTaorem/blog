@@ -2,8 +2,8 @@
 title: "2026’s Best 3‑in‑1 Apple Travel Chargers Reviewed"
 date: 2026-11-18T04:35:21.507272+05:30
 draft: false
-images: ["images/best-apple-3-in-1-travel-chargers-2026-anker-esr-satechi.jpg"]
-thumbnail: "images/best-apple-3-in-1-travel-chargers-2026-anker-esr-satechi.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-apple-3-in-1-travel-chargers-2026-anker-esr-satechi.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-apple-3-in-1-travel-chargers-2026-anker-esr-satechi.webp"
 description: "A deep dive into the top 3‑in‑1 wireless chargers for iPhone, Apple Watch and AirPods, covering design, power, price, and travel‑ready features."
 categories: ["Hardware"]
 tags: ["Apple", "Travel Chargers", "Wireless Charging"]

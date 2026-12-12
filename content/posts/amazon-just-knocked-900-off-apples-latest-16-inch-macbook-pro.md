@@ -2,8 +2,8 @@
 title: "Amazon Cuts $900 on Apple’s 2026 16‑Inch MacBook Pro"
 date: 2026-10-02T01:56:52.745523+05:30
 draft: false
-images: ["images/amazon-just-knocked-900-off-apples-latest-16-inch-macbook-pro.jpg"]
-thumbnail: "images/amazon-just-knocked-900-off-apples-latest-16-inch-macbook-pro.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-just-knocked-900-off-apples-latest-16-inch-macbook-pro.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-just-knocked-900-off-apples-latest-16-inch-macbook-pro.webp"
 description: "Amazon slashes $900 off the 2026 16‑inch MacBook Pro with M5 Max, 32‑Core GPU, 36 GB RAM and 2 TB SSD, the deepest discount since summer price hikes."
 categories: ["Hardware"]
 tags: ["Amazon", "MacBook Pro", "Discount"]

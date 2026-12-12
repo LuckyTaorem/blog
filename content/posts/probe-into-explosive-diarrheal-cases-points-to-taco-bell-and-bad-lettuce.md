@@ -2,8 +2,8 @@
 title: "Diarrheal Parasite Outbreak Surges"
 date: 2026-07-18T11:15:51.441983+05:30
 draft: false
-images: ["images/probe-into-explosive-diarrheal-cases-points-to-taco-bell-and-bad-lettuce.jpg"]
-thumbnail: "images/probe-into-explosive-diarrheal-cases-points-to-taco-bell-and-bad-lettuce.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/probe-into-explosive-diarrheal-cases-points-to-taco-bell-and-bad-lettuce.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/probe-into-explosive-diarrheal-cases-points-to-taco-bell-and-bad-lettuce.webp"
 description: "Cyclospora outbreak linked to lettuce and salad greens, hospitalizing 44 people"
 categories: ["Healthcare Tech"]
 tags: ["Cyclospora", "Parasite Outbreak", "Food Safety"]

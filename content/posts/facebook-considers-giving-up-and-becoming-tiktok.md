@@ -2,8 +2,8 @@
 title: "Meta Tests Full‑Screen Video to Keep Users Engaged"
 date: 2026-07-26T22:03:32.104070+05:30
 draft: false
-images: ["images/facebook-considers-giving-up-and-becoming-tiktok.jpg"]
-thumbnail: "images/facebook-considers-giving-up-and-becoming-tiktok.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-considers-giving-up-and-becoming-tiktok.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-considers-giving-up-and-becoming-tiktok.webp"
 description: "Meta’s head of Facebook, Tom Alison, unveils a “reimagined experience” that opens a full‑screen video on app launch, aiming to keep users from TikTok."
 categories: ["Mobile Development"]
 tags: ["Meta", "Full-screen video", "User retention"]

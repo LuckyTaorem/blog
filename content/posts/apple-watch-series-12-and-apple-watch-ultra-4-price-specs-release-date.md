@@ -2,8 +2,8 @@
 title: "Apple Watch Series 12 & Ultra 4: Features, Impact"
 date: 2026-09-12T23:18:33.058333+05:30
 draft: false
-images: ["images/apple-watch-series-12-and-apple-watch-ultra-4-price-specs-release-date.jpg"]
-thumbnail: "images/apple-watch-series-12-and-apple-watch-ultra-4-price-specs-release-date.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-and-apple-watch-ultra-4-price-specs-release-date.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-and-apple-watch-ultra-4-price-specs-release-date.webp"
 description: "Apple launches Watch Series 12 and Ultra 4 with a faster chip, 5‑second heart‑rate data, wellness LEDs, and watchOS 27 featuring AI‑enhanced Siri."
 categories: ["Hardware"]
 tags: ["Apple Watch", "watchOS 27", "Wearable Tech"]

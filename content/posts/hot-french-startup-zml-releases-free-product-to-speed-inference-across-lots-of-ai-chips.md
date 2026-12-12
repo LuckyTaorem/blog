@@ -2,8 +2,8 @@
 title: "ZML Unveils Free AI Inference Server"
 date: 2026-07-09T22:59:45.899565+05:30
 draft: false
-images: ["images/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips.jpg"]
-thumbnail: "images/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips.webp"
 description: "ZML releases free AI inference server to speed up AI chip performance"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Machine Learning", "ZML"]

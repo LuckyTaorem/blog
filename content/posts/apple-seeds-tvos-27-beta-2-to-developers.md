@@ -2,8 +2,8 @@
 title: "Apple Seeds tvOS 27 Beta"
 date: 2026-06-26T00:57:03.428734+05:30
 draft: false
-images: ["images/apple-seeds-tvos-27-beta-2-to-developers.jpg"]
-thumbnail: "images/apple-seeds-tvos-27-beta-2-to-developers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeds-tvos-27-beta-2-to-developers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeds-tvos-27-beta-2-to-developers.webp"
 description: "Apple Seeds tvOS 27 Beta 2 to Developers for Testing Purposes"
 categories: ["Software"]
 tags: ["Apple", "tvOS", "Beta", "Developers"]

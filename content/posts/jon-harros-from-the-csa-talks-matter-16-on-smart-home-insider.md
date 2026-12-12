@@ -2,8 +2,8 @@
 title: "Matter Standard Update"
 date: 2026-07-01T23:02:11.132968+05:30
 draft: false
-images: ["images/jon-harros-from-the-csa-talks-matter-16-on-smart-home-insider.jpg"]
-thumbnail: "images/jon-harros-from-the-csa-talks-matter-16-on-smart-home-insider.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jon-harros-from-the-csa-talks-matter-16-on-smart-home-insider.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jon-harros-from-the-csa-talks-matter-16-on-smart-home-insider.webp"
 description: "Jon Harros from CSA discusses Matter standard on Smart Home Insider podcast"
 categories: ["Hardware"]
 tags: ["Smart Home", "Matter Standard", "Home Automation"]

@@ -2,8 +2,8 @@
 title: "Apple Launches 8 New Products: Macs, iPhones, Watches"
 date: 2026-09-10T00:19:56.234457+05:30
 draft: false
-images: ["images/apple-launching-eight-new-products-this-month.jpg"]
-thumbnail: "images/apple-launching-eight-new-products-this-month.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launching-eight-new-products-this-month.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launching-eight-new-products-this-month.webp"
 description: "Apple’s September event brings the Mac mini M6, Mac Studio M5, iPhone 18 Pro/Pro Max, iPhone Ultra, Watch Series 12, Ultra 4, and AirPods 5."
 categories: ["Hardware"]
 tags: ["Apple", "Mac", "iPhone"]

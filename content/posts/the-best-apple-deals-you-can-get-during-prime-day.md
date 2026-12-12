@@ -2,8 +2,8 @@
 title: "Prime Day Apple Deals"
 date: 2026-07-05T12:25:26.612177+05:30
 draft: false
-images: ["images/the-best-apple-deals-you-can-get-during-prime-day.jpg"]
-thumbnail: "images/the-best-apple-deals-you-can-get-during-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-apple-deals-you-can-get-during-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-apple-deals-you-can-get-during-prime-day.webp"
 description: "Discover the best Apple deals during Prime Day, including discounts on AirPods, Apple Watch, and more."
 categories: ["Hardware"]
 tags: ["Apple", "Prime Day", "Deals", "Discounts", "Tech"]

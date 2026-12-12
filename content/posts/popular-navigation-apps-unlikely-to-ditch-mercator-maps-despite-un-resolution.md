@@ -2,8 +2,8 @@
 title: "UN Pushes Accurate Maps: Equal Earth vs Mercator"
 date: 2026-09-13T23:48:45.126859+05:30
 draft: false
-images: ["images/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution.jpg"]
-thumbnail: "images/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/popular-navigation-apps-unlikely-to-ditch-mercator-maps-despite-un-resolution.webp"
 description: "UN urges use of equal‑area projections like Equal Earth, challenging Mercator’s dominance and sparking debate over map accuracy in education and tech."
 categories: ["Education"]
 tags: ["UN resolution", "map projections", "Equal Earth"]

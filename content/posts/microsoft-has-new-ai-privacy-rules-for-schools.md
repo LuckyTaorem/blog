@@ -2,8 +2,8 @@
 title: "Microsoft Commits Ten AI Safety Principles for Schools"
 date: 2026-09-12T13:35:45.426647+05:30
 draft: false
-images: ["images/microsoft-has-new-ai-privacy-rules-for-schools.jpg"]
-thumbnail: "images/microsoft-has-new-ai-privacy-rules-for-schools.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-has-new-ai-privacy-rules-for-schools.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-has-new-ai-privacy-rules-for-schools.webp"
 description: "Microsoft agreed with the AFT and UFT to enforce ten AI safety rules in K‑12 classrooms, banning data training and demanding clear disclosures."
 categories: ["Education"]
 tags: ["Microsoft", "AI privacy", "K-12 education"]

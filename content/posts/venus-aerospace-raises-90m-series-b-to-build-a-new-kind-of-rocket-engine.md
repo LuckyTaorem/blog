@@ -2,8 +2,8 @@
 title: "Venus Aerospace's $90M RDRE: A Rocket Engine Revolution"
 date: 2026-07-09T12:33:30.878637+05:30
 draft: false
-images: ["images/venus-aerospace-raises-90m-series-b-to-build-a-new-kind-of-rocket-engine.jpg"]
-thumbnail: "images/venus-aerospace-raises-90m-series-b-to-build-a-new-kind-of-rocket-engine.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/venus-aerospace-raises-90m-series-b-to-build-a-new-kind-of-rocket-engine.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/venus-aerospace-raises-90m-series-b-to-build-a-new-kind-of-rocket-engine.webp"
 description: "Venus Aerospace secures $90M to develop RDRE, a revolutionary rocket engine promising efficiency, reusability, and defense applications."
 categories: ["Space"]
 tags: ["Rocket Engine", "Space Tech", "Propulsion", "Aerospace", "Funding"]

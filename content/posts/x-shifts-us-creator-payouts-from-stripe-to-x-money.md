@@ -2,8 +2,8 @@
 title: "X Shifts U.S. Creator Payouts From Stripe to X Money"
 date: 2026-09-04T00:20:56.171112+05:30
 draft: false
-images: ["images/x-shifts-us-creator-payouts-from-stripe-to-x-money.jpg"]
-thumbnail: "images/x-shifts-us-creator-payouts-from-stripe-to-x-money.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-shifts-us-creator-payouts-from-stripe-to-x-money.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-shifts-us-creator-payouts-from-stripe-to-x-money.webp"
 description: "X (formerly Twitter) moves all U.S. creator payouts to its in‑house X Money service, ending Stripe ties and offering instant, fee‑free payments."
 categories: ["Finance/FinTech"]
 tags: ["X Money", "Creator payouts", "FinTech"]

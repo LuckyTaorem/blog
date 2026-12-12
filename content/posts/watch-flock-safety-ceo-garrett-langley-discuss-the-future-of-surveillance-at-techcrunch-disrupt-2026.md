@@ -2,8 +2,8 @@
 title: "Flock Safety CEO on Surveillance Future at Disrupt 2026"
 date: 2026-07-21T11:45:00.230043+05:30
 draft: false
-images: ["images/watch-flock-safety-ceo-garrett-langley-discuss-the-future-of-surveillance-at-techcrunch-disrupt-2026.jpg"]
-thumbnail: "images/watch-flock-safety-ceo-garrett-langley-discuss-the-future-of-surveillance-at-techcrunch-disrupt-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watch-flock-safety-ceo-garrett-langley-discuss-the-future-of-surveillance-at-techcrunch-disrupt-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watch-flock-safety-ceo-garrett-langley-discuss-the-future-of-surveillance-at-techcrunch-disrupt-2026.webp"
 description: "Garrett Langley of Flock Safety will discuss AI‑driven license‑plate and drone surveillance at TechCrunch Disrupt 2026, highlighting funding, partnerships, and privacy debates."
 categories: ["Security"]
 tags: ["Flock Safety", "TechCrunch Disrupt", "Surveillance", "License Plate Recognition"]

@@ -2,8 +2,8 @@
 title: "Apple Creator Studio Adds MotionVFX and Pixelmator Pro"
 date: 2026-11-28T17:42:15.762526+05:30
 draft: false
-images: ["images/apple-creator-studio-adds-motionvfx-for-final-cut-pro-new-pixelmator-pro-features-more.jpg"]
-thumbnail: "images/apple-creator-studio-adds-motionvfx-for-final-cut-pro-new-pixelmator-pro-features-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-creator-studio-adds-motionvfx-for-final-cut-pro-new-pixelmator-pro-features-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-creator-studio-adds-motionvfx-for-final-cut-pro-new-pixelmator-pro-features-more.webp"
 description: "Apple’s Creator Studio adds MotionVFX for Final Cut Pro and Pixelmator Pro tools, signaling a push into professional‑grade creative workflows."
 categories: ["Creative/Design"]
 tags: ["Apple", "Creator Studio", "MotionVFX"]

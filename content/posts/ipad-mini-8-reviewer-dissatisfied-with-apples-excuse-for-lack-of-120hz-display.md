@@ -2,8 +2,8 @@
 title: "iPad mini 8 OLED Review: Why 60 Hz Still Disappoints"
 date: 2026-11-15T01:33:27.395813+05:30
 draft: false
-images: ["images/ipad-mini-8-reviewer-dissatisfied-with-apples-excuse-for-lack-of-120hz-display.jpg"]
-thumbnail: "images/ipad-mini-8-reviewer-dissatisfied-with-apples-excuse-for-lack-of-120hz-display.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-mini-8-reviewer-dissatisfied-with-apples-excuse-for-lack-of-120hz-display.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-mini-8-reviewer-dissatisfied-with-apples-excuse-for-lack-of-120hz-display.webp"
 description: "Apple’s iPad mini 8 finally adopts OLED with brighter, deeper blacks, yet retains a 60 Hz panel. We break down why the missing Pro Motion still matters for gamers, creators, and everyday users."
 categories: ["Hardware"]
 tags: ["iPad mini", "OLED", "Refresh Rate"]

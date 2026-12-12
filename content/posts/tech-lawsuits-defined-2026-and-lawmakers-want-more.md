@@ -2,8 +2,8 @@
 title: "Senate Pushes New Online Harm Laws Targeting Roblox"
 date: 2026-11-22T02:31:40.648608+05:30
 draft: false
-images: ["images/tech-lawsuits-defined-2026-and-lawmakers-want-more.jpg"]
-thumbnail: "images/tech-lawsuits-defined-2026-and-lawmakers-want-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tech-lawsuits-defined-2026-and-lawmakers-want-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tech-lawsuits-defined-2026-and-lawmakers-want-more.webp"
 description: "Lawmakers demand ending forced arbitration for online harms, spotlighting Roblox’s clause that shields the platform from child‑grooming lawsuits."
 categories: ["Legal/Compliance"]
 tags: ["online harms", "forced arbitration", "Roblox"]

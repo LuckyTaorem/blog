@@ -2,8 +2,8 @@
 title: "WhatsApp Adds First‑Party Cloud Backup for iPhone Beta"
 date: 2026-11-30T19:47:33.262373+05:30
 draft: false
-images: ["images/whatsapps-icloud-backup-alternative-rolls-out-to-beta-users-on-iphone.jpg"]
-thumbnail: "images/whatsapps-icloud-backup-alternative-rolls-out-to-beta-users-on-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapps-icloud-backup-alternative-rolls-out-to-beta-users-on-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapps-icloud-backup-alternative-rolls-out-to-beta-users-on-iphone.webp"
 description: "WhatsApp’s iOS beta adds a native, end‑to‑end encrypted cloud backup with 2 GB free, challenging iCloud and expanding Meta’s storage options."
 categories: ["Cloud Computing"]
 tags: ["WhatsApp", "iOS", "Cloud Backup"]

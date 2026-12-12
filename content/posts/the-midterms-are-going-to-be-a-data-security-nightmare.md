@@ -2,8 +2,8 @@
 title: "MidtermElection Data Security Crisis"
 date: 2026-06-19T12:49:16.670402+00:00
 draft: false
-images: ["images/the-midterms-are-going-to-be-a-data-security-nightmare.jpg"]
-thumbnail: "images/the-midterms-are-going-to-be-a-data-security-nightmare.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-midterms-are-going-to-be-a-data-security-nightmare.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-midterms-are-going-to-be-a-data-security-nightmare.webp"
 description: "A lax DHS database endangers millions of voters, sparking privacy alarms as the 2026 midterms near, risking disenfranchisement and intimidation."
 categories: ["Security"]
 tags: ["election security","data breach","privacy","DHS","voter registration"]

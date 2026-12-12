@@ -2,8 +2,8 @@
 title: "OpenAI Rolls Out ChatGPT for Teens: Safety First"
 date: 2026-08-22T09:37:46.923740+05:30
 draft: false
-images: ["images/chatgpts-stricter-teen-mode-starts-rolling-out-today.jpg"]
-thumbnail: "images/chatgpts-stricter-teen-mode-starts-rolling-out-today.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpts-stricter-teen-mode-starts-rolling-out-today.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpts-stricter-teen-mode-starts-rolling-out-today.webp"
 description: "OpenAI introduces a default teen‑mode for ChatGPT, automatically restricting users under 18. New Study Mode, visual aids, break reminders, and stricter relational limits protect young learners."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "Teen Safety", "OpenAI"]

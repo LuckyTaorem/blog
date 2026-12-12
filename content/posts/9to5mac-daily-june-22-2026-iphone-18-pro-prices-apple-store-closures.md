@@ -2,8 +2,8 @@
 title: "Tech News Recap Daily"
 date: 2026-07-03T22:26:25.336497+05:30
 draft: false
-images: ["images/9to5mac-daily-june-22-2026-iphone-18-pro-prices-apple-store-closures.jpg"]
-thumbnail: "images/9to5mac-daily-june-22-2026-iphone-18-pro-prices-apple-store-closures.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-june-22-2026-iphone-18-pro-prices-apple-store-closures.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-june-22-2026-iphone-18-pro-prices-apple-store-closures.webp"
 description: "Daily tech news recap from 9to5Mac, featuring top stories and discounts"
 categories: ["Software"]
 tags: ["9to5Mac", "Tech News", "Podcasts"]

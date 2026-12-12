@@ -2,8 +2,8 @@
 title: "iOS 27 Redesign Makes Apple Pay Its Best Upgrade Yet"
 date: 2026-09-08T13:48:35.977935+05:30
 draft: false
-images: ["images/ios-27-gives-apple-pay-its-best-upgrade-in-years-with-redesign.jpg"]
-thumbnail: "images/ios-27-gives-apple-pay-its-best-upgrade-in-years-with-redesign.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-gives-apple-pay-its-best-upgrade-in-years-with-redesign.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-gives-apple-pay-its-best-upgrade-in-years-with-redesign.webp"
 description: "iOS 27 delivers a sweeping Apple Pay redesign that sharpens checkout flow, expands security layers, and deepens integration with Apple’s ecosystem."
 categories: ["Mobile Development"]
 tags: ["Apple Pay", "iOS 27", "Mobile Payments"]

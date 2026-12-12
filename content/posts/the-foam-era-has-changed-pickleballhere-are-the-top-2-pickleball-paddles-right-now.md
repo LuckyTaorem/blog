@@ -2,8 +2,8 @@
 title: "Pickleball Paddles Evolve"
 date: 2026-07-10T22:52:15.223014+05:30
 draft: false
-images: ["images/the-foam-era-has-changed-pickleballhere-are-the-top-2-pickleball-paddles-right-now.jpg"]
-thumbnail: "images/the-foam-era-has-changed-pickleballhere-are-the-top-2-pickleball-paddles-right-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-foam-era-has-changed-pickleballhere-are-the-top-2-pickleball-paddles-right-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-foam-era-has-changed-pickleballhere-are-the-top-2-pickleball-paddles-right-now.webp"
 description: "Discover the latest advancements in pickleball paddles with foam cores"
 categories: ["Hardware"]
 tags: ["Pickleball", "Paddles", "Foam Cores"]

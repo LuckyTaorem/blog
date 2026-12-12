@@ -2,8 +2,8 @@
 title: "Smartphone Hotspot: Pros, Cons & Technical Deep‑Dive"
 date: 2026-11-18T17:37:36.284721+05:30
 draft: false
-images: ["images/the-pros-and-cons-of-using-your-phone-as-a-mobile-hotspot.jpg"]
-thumbnail: "images/the-pros-and-cons-of-using-your-phone-as-a-mobile-hotspot.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pros-and-cons-of-using-your-phone-as-a-mobile-hotspot.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pros-and-cons-of-using-your-phone-as-a-mobile-hotspot.webp"
 description: "Explore the convenience, security, battery impact, and data limits of turning your iPhone or Android into a mobile hotspot, plus best‑practice tips."
 categories: ["Networking"]
 tags: ["mobile hotspot", "iPhone", "Android"]

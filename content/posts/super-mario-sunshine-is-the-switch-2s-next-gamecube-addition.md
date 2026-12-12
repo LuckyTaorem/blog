@@ -2,8 +2,8 @@
 title: "Super Mario Sunshine Arrives on Switch 2 NSO GameCube"
 date: 2026-08-04T13:25:50.533251+05:30
 draft: false
-images: ["images/super-mario-sunshine-is-the-switch-2s-next-gamecube-addition.jpg"]
-thumbnail: "images/super-mario-sunshine-is-the-switch-2s-next-gamecube-addition.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/super-mario-sunshine-is-the-switch-2s-next-gamecube-addition.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/super-mario-sunshine-is-the-switch-2s-next-gamecube-addition.webp"
 description: "Nintendo adds the 2002 classic Super Mario Sunshine to the Switch 2 NSO GameCube library, bringing the water‑powered Mario adventure back for fans."
 categories: ["Gaming"]
 tags: ["Super Mario Sunshine", "Nintendo Switch Online", "GameCube Emulation"]

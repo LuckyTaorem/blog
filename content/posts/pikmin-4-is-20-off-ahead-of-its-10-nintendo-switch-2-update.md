@@ -2,8 +2,8 @@
 title: "Pikmin 4 Discount & Switch 2 Upgrade: Key Player Info"
 date: 2026-10-18T23:45:36.821499+05:30
 draft: false
-images: ["images/pikmin-4-is-20-off-ahead-of-its-10-nintendo-switch-2-update.jpg"]
-thumbnail: "images/pikmin-4-is-20-off-ahead-of-its-10-nintendo-switch-2-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pikmin-4-is-20-off-ahead-of-its-10-nintendo-switch-2-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pikmin-4-is-20-off-ahead-of-its-10-nintendo-switch-2-update.webp"
 description: "Walmart offers Pikmin 4 digital for $39.88, $20 off, while Nintendo announces a $69.99 Switch 2 edition launching Nov 12, 2026 with new features."
 categories: ["Gaming"]
 tags: ["Pikmin 4", "Nintendo Switch", "Switch 2"]

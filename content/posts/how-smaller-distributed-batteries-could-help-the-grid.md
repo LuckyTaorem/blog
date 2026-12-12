@@ -2,8 +2,8 @@
 title: "Distributed Batteries Power Urban Grids, Cut Costs"
 date: 2026-10-11T15:48:47.614510+05:30
 draft: false
-images: ["images/how-smaller-distributed-batteries-could-help-the-grid.jpg"]
-thumbnail: "images/how-smaller-distributed-batteries-could-help-the-grid.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-smaller-distributed-batteries-could-help-the-grid.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-smaller-distributed-batteries-could-help-the-grid.webp"
 description: "Small, plug‑in batteries in e‑bikes, stoves and carts are creating a distributed grid that saves money, reduces emissions and adds backup power."
 categories: ["Business"]
 tags: ["distributed energy", "battery storage", "grid resilience"]

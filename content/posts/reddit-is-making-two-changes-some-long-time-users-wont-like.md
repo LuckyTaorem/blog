@@ -2,8 +2,8 @@
 title: "Reddit’s Unannounced Shifts: What the Silence Means"
 date: 2026-10-10T01:47:45.306671+05:30
 draft: false
-images: ["images/reddit-is-making-two-changes-some-long-time-users-wont-like.jpg"]
-thumbnail: "images/reddit-is-making-two-changes-some-long-time-users-wont-like.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-is-making-two-changes-some-long-time-users-wont-like.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-is-making-two-changes-some-long-time-users-wont-like.webp"
 description: "Exploring why the missing Reddit change details matter, the ripple effects on platforms, technical considerations, and what to expect next soon."
 categories: ["Software"]
 tags: ["Reddit", "Platform Changes", "Tech Analysis"]

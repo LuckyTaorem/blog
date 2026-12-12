@@ -2,8 +2,8 @@
 title: "Pangram’s AI Detection Trust Layer: Why It Matters"
 date: 2026-09-03T13:48:31.528626+05:30
 draft: false
-images: ["images/pangrams-max-spero-on-why-ai-detection-is-harder-than-real-or-fake.jpg"]
-thumbnail: "images/pangrams-max-spero-on-why-ai-detection-is-harder-than-real-or-fake.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pangrams-max-spero-on-why-ai-detection-is-harder-than-real-or-fake.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pangrams-max-spero-on-why-ai-detection-is-harder-than-real-or-fake.webp"
 description: "Pangram raises $9M to embed AI‑text and image detection, partnering with Substack to flag AI‑generated newsletters and restore trust online."
 categories: ["Security"]
 tags: ["AI detection", "Trust layer", "Pangram"]

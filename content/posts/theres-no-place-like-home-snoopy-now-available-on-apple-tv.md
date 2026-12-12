@@ -2,8 +2,8 @@
 title: "Apple TV+ Debuts Snoopy’s ‘There’s No Place Like Home’"
 date: 2026-08-07T05:53:30.369838+05:30
 draft: false
-images: ["images/theres-no-place-like-home-snoopy-now-available-on-apple-tv.jpg"]
-thumbnail: "images/theres-no-place-like-home-snoopy-now-available-on-apple-tv.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/theres-no-place-like-home-snoopy-now-available-on-apple-tv.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/theres-no-place-like-home-snoopy-now-available-on-apple-tv.webp"
 description: "Apple TV+ adds the Snoopy special ‘There’s No Place Like Home’, enriching its catalog and underscoring Apple’s push to stream classic animation."
 categories: ["Movie"]
 tags: ["Apple TV+", "Snoopy", "Streaming"]

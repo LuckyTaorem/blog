@@ -2,8 +2,8 @@
 title: "OpenAI Names Jill Hazelbaker Corporate Affairs Lead"
 date: 2026-11-16T17:28:15.895870+05:30
 draft: false
-images: ["images/openai-appoints-jill-hazelbaker-as-chief-corporate-affairs-officer.jpg"]
-thumbnail: "images/openai-appoints-jill-hazelbaker-as-chief-corporate-affairs-officer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-appoints-jill-hazelbaker-as-chief-corporate-affairs-officer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-appoints-jill-hazelbaker-as-chief-corporate-affairs-officer.webp"
 description: "OpenAI hires veteran communications exec Jill Hazelbaker to steer global messaging, policy, and corporate positioning amid rising AI scrutiny."
 categories: ["Business"]
 tags: ["OpenAI", "Jill Hazelbaker", "Corporate Affairs"]

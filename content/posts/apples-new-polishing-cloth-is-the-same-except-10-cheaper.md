@@ -2,8 +2,8 @@
 title: "Apple Cuts Polishing Cloth Price to $9, Same Quality"
 date: 2026-08-27T14:20:13.852187+05:30
 draft: false
-images: ["images/apples-new-polishing-cloth-is-the-same-except-10-cheaper.jpg"]
-thumbnail: "images/apples-new-polishing-cloth-is-the-same-except-10-cheaper.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-polishing-cloth-is-the-same-except-10-cheaper.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-polishing-cloth-is-the-same-except-10-cheaper.webp"
 description: "Apple cuts polishing cloth price from $19 to $9, retaining the soft, non‑abrasive material that safely cleans any Apple display, even nano‑texture."
 categories: ["Hardware"]
 tags: ["Apple", "Polishing Cloth", "Price Cut"]

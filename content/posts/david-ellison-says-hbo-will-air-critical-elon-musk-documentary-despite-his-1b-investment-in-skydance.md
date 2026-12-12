@@ -2,8 +2,8 @@
 title: "HBO Airs Elon Musk Doc Despite $1B Skydance Investment"
 date: 2026-11-20T17:33:56.183908+05:30
 draft: false
-images: ["images/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-his-1b-investment-in-skydance.jpg"]
-thumbnail: "images/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-his-1b-investment-in-skydance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-his-1b-investment-in-skydance.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-his-1b-investment-in-skydance.webp"
 description: "HBO will air Alex Gibney’s documentary critiquing Elon Musk, even though Musk invested $1 billion in Skydance, the new parent of the network."
 categories: ["Business"]
 tags: ["HBO", "Elon Musk", "Skydance"]

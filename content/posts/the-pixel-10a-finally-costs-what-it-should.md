@@ -2,8 +2,8 @@
 title: "Google Pixel 10A Review"
 date: 2026-07-04T22:03:46.003897+05:30
 draft: false
-images: ["images/the-pixel-10a-finally-costs-what-it-should.jpg"]
-thumbnail: "images/the-pixel-10a-finally-costs-what-it-should.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pixel-10a-finally-costs-what-it-should.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pixel-10a-finally-costs-what-it-should.webp"
 description: "Google Pixel 10A features and specifications review"
 categories: ["Hardware"]
 tags: ["Google Pixel", "Pixel 10A", "Smartphone Review"]

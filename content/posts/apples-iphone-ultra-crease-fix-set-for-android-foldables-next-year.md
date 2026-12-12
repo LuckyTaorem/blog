@@ -2,8 +2,8 @@
 title: "Apple’s Dual‑UTG Foldable Design Sets New Standard"
 date: 2026-09-10T00:19:10.493114+05:30
 draft: false
-images: ["images/apples-iphone-ultra-crease-fix-set-for-android-foldables-next-year.jpg"]
-thumbnail: "images/apples-iphone-ultra-crease-fix-set-for-android-foldables-next-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-iphone-ultra-crease-fix-set-for-android-foldables-next-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-iphone-ultra-crease-fix-set-for-android-foldables-next-year.webp"
 description: "Apple’s iPhone Ultra introduces a dual ultra‑thin glass stack to curb creasing, prompting Google, Oppo and Vivo to follow and Samsung to produce UTG."
 categories: ["Hardware"]
 tags: ["iPhone Ultra", "UTG", "Foldable Phones"]

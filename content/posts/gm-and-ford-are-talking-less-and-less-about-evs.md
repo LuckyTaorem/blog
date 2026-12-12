@@ -2,8 +2,8 @@
 title: "GM & Ford Quiet on EVs: Why the Shift Matters"
 date: 2026-08-01T11:48:07.526654+05:30
 draft: false
-images: ["images/gm-and-ford-are-talking-less-and-less-about-evs.jpg"]
-thumbnail: "images/gm-and-ford-are-talking-less-and-less-about-evs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-and-ford-are-talking-less-and-less-about-evs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-and-ford-are-talking-less-and-less-about-evs.webp"
 description: "Analysis shows GM and Ford are mentioning EVs far less in earnings calls, signaling a strategic retreat amid policy shifts and market pressure."
 categories: ["Business"]
 tags: ["EV", "GM", "Ford"]

@@ -2,8 +2,8 @@
 title: "SEC Probes AI Hedge Fund After Billion‑Dollar Collapse"
 date: 2026-08-27T09:26:53.343281+05:30
 draft: false
-images: ["images/situational-awareness-star-ai-hedge-fund-that-nearly-imploded-now-being-probed-by-the-sec.jpg"]
-thumbnail: "images/situational-awareness-star-ai-hedge-fund-that-nearly-imploded-now-being-probed-by-the-sec.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/situational-awareness-star-ai-hedge-fund-that-nearly-imploded-now-being-probed-by-the-sec.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/situational-awareness-star-ai-hedge-fund-that-nearly-imploded-now-being-probed-by-the-sec.webp"
 description: "A deep dive into the SEC’s subpoena of banks tied to Situational Awareness, the AI‑focused hedge fund that lost billions as AI stocks tumbled."
 categories: ["Finance/FinTech"]
 tags: ["AI Hedge Fund", "SEC Investigation", "AI Market Crash"]

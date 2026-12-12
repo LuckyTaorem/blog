@@ -2,8 +2,8 @@
 title: "Arctis Nova Pro Omni Review: Battery‑Swap Powerhouse"
 date: 2026-08-02T11:52:09.761787+05:30
 draft: false
-images: ["images/steelseries-arctis-nova-pro-omni-review-for-multisystem-gamers.jpg"]
-thumbnail: "images/steelseries-arctis-nova-pro-omni-review-for-multisystem-gamers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steelseries-arctis-nova-pro-omni-review-for-multisystem-gamers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steelseries-arctis-nova-pro-omni-review-for-multisystem-gamers.webp"
 description: "Review of SteelSeries’ Arctis Nova Pro Omni, the mid‑range headset that merges Nova Pro build with Elite ANC, swappable batteries and a four‑input USB hub."
 categories: ["Gaming"]
 tags: ["SteelSeries", "Arctis Nova Pro Omni", "Headset Review"]

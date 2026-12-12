@@ -2,8 +2,8 @@
 title: "Merino Wool 2026: Technical Guide & Top Picks for Outdoor"
 date: 2026-08-21T09:35:24.209954+05:30
 draft: false
-images: ["images/best-merino-wool-clothing-2026-base-layers-hoodies-jackets.jpg"]
-thumbnail: "images/best-merino-wool-clothing-2026-base-layers-hoodies-jackets.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-merino-wool-clothing-2026-base-layers-hoodies-jackets.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-merino-wool-clothing-2026-base-layers-hoodies-jackets.webp"
 description: "Explore 2026's best merino wool base layers, technical specs, sustainability, care tips, and expert picks from Ibex, Smartwool, Unbound, Ridge, Minus33, and Paka today."
 categories: ["Other"]
 tags: ["Merino Wool", "Base Layers", "Sustainability"]

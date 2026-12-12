@@ -2,8 +2,8 @@
 title: "Steve Jobs' 8th‑Grade Science Fair Project Hits Auction"
 date: 2026-08-22T21:20:34.047352+05:30
 draft: false
-images: ["images/steve-jobs-8th-grade-science-fair-project-goes-up-for-auction.jpg"]
-thumbnail: "images/steve-jobs-8th-grade-science-fair-project-goes-up-for-auction.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steve-jobs-8th-grade-science-fair-project-goes-up-for-auction.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steve-jobs-8th-grade-science-fair-project-goes-up-for-auction.webp"
 description: "Steve Jobs' 8th‑grade science fair project, complete with two demo circuits and a personal warning note, is part of Apple’s 50th‑anniversary auction."
 categories: ["Hardware"]
 tags: ["Steve Jobs", "Apple Auction", "Tech History"]

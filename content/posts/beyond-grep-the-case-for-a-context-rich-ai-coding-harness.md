@@ -2,8 +2,8 @@
 title: "Claude Code Signals Shift to AI‑Model Management"
 date: 2026-07-22T11:44:41.221907+05:30
 draft: false
-images: ["images/beyond-grep-the-case-for-a-context-rich-ai-coding-harness.jpg"]
-thumbnail: "images/beyond-grep-the-case-for-a-context-rich-ai-coding-harness.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/beyond-grep-the-case-for-a-context-rich-ai-coding-harness.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/beyond-grep-the-case-for-a-context-rich-ai-coding-harness.webp"
 description: "Anthropic’s Claude Code marks a new era where AI‑assisted development tools focus on orchestrating models, reshaping software workflows and security."
 categories: ["Artificial Intelligence"]
 tags: ["Claude Code", "AI model management", "Anthropic"]

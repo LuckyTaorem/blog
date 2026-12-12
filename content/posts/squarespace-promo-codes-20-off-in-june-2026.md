@@ -2,8 +2,8 @@
 title: "Squarespace Promo Codes"
 date: 2026-06-22T22:07:38.403209+00:00
 draft: false
-images: ["images/squarespace-promo-codes-20-off-in-june-2026.jpg"]
-thumbnail: "images/squarespace-promo-codes-20-off-in-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/squarespace-promo-codes-20-off-in-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/squarespace-promo-codes-20-off-in-june-2026.webp"
 description: "Get Squarespace promo codes and discounts to build your website"
 categories: ["Software"]
 tags: ["Squarespace", "Promo Codes", "Web Development"]

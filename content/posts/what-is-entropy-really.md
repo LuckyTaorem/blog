@@ -2,8 +2,8 @@
 title: "Entropy Explained: From Physics to AI and Everyday Life"
 date: 2026-07-27T12:21:43.224703+05:30
 draft: false
-images: ["images/what-is-entropy-really.jpg"]
-thumbnail: "images/what-is-entropy-really.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-is-entropy-really.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-is-entropy-really.webp"
 description: "Explore entropy’s origins in thermodynamics, its bridge to information theory and AI, and why mastering disorder is crucial for tech and the cosmos."
 categories: ["Data Science"]
 tags: ["entropy", "thermodynamics", "information theory"]

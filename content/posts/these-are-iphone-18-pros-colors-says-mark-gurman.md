@@ -2,8 +2,8 @@
 title: "Apple’s iPhone Duo Leak & iPhone 18 Pro Colors Unveiled"
 date: 2026-09-15T14:26:47.911599+05:30
 draft: false
-images: ["images/these-are-iphone-18-pros-colors-says-mark-gurman.jpg"]
-thumbnail: "images/these-are-iphone-18-pros-colors-says-mark-gurman.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-iphone-18-pros-colors-says-mark-gurman.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-iphone-18-pros-colors-says-mark-gurman.webp"
 description: "Mark Gurman’s Bloomberg leak names Apple’s upcoming iPhone Duo and predicts the iPhone 18 Pro/Pro Max color lineup ahead of the Surprise & Shine event."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "iPhone Duo", "Apple Event"]

@@ -2,8 +2,8 @@
 title: "Google Ad‑Tech Remedy: Judge Bans Self‑Preferencing"
 date: 2026-09-05T13:22:05.925096+05:30
 draft: false
-images: ["images/google-dodges-another-breakup-attempt.jpg"]
-thumbnail: "images/google-dodges-another-breakup-attempt.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-dodges-another-breakup-attempt.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-dodges-another-breakup-attempt.webp"
 description: "U.S. Judge Leonie Brinkema rejects Google’s breakup request, instead imposing a self‑preferencing ban on its ad‑tech arm to restore competition."
 categories: ["Legal/Compliance"]
 tags: ["Google", "AdTech", "Antitrust"]

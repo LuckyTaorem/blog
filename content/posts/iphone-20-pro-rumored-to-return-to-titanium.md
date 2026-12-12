@@ -2,8 +2,8 @@
 title: "iPhone 20 Pro Rumors: Titanium Frame & Curved Glass"
 date: 2026-11-30T03:45:44.524635+05:30
 draft: false
-images: ["images/iphone-20-pro-rumored-to-return-to-titanium.jpg"]
-thumbnail: "images/iphone-20-pro-rumored-to-return-to-titanium.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-20-pro-rumored-to-return-to-titanium.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-20-pro-rumored-to-return-to-titanium.webp"
 description: "Leaked specs suggest the iPhone 20 Pro could revive titanium frames, feature four‑sided curved glass, a 2nm A21 Pro chip, and a new camera sensor."
 categories: ["Hardware"]
 tags: ["iPhone 20 Pro", "Titanium", "Curved Glass"]

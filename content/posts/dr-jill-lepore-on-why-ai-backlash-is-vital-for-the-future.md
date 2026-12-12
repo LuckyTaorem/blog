@@ -2,8 +2,8 @@
 title: "Artificial State: AI, Democracy and Governance"
 date: 2026-07-21T22:26:44.681025+05:30
 draft: false
-images: ["images/dr-jill-lepore-on-why-ai-backlash-is-vital-for-the-future.jpg"]
-thumbnail: "images/dr-jill-lepore-on-why-ai-backlash-is-vital-for-the-future.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dr-jill-lepore-on-why-ai-backlash-is-vital-for-the-future.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dr-jill-lepore-on-why-ai-backlash-is-vital-for-the-future.webp"
 description: "Jill Lepore’s book examines how AI‑driven measurement reshapes politics—from Gallup polls to micro‑targeting—warning of an artificial state."
 categories: ["Artificial Intelligence"]
 tags: ["Artificial State", "AI Politics", "Microtargeting"]

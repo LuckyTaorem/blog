@@ -2,8 +2,8 @@
 title: "OpenAI Frontier Models Join Google Cloud Model Garden"
 date: 2026-11-02T17:07:33.948398+05:30
 draft: false
-images: ["images/openai-models-are-coming-to-google-cloud.jpg"]
-thumbnail: "images/openai-models-are-coming-to-google-cloud.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-models-are-coming-to-google-cloud.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-models-are-coming-to-google-cloud.webp"
 description: "OpenAI’s frontier models and Codex agentic workflows will be on Google Cloud’s Model Garden, giving enterprises governance and flexible pricing."
 categories: ["Cloud Computing"]
 tags: ["OpenAI","Google Cloud","Model Garden","AI Models","Enterprise AI"]

@@ -2,8 +2,8 @@
 title: "Beyond Notes: 10 Hidden Power‑Ups in iPhone’s Notes App"
 date: 2026-11-18T17:39:21.867562+05:30
 draft: false
-images: ["images/10-things-your-iphones-notes-app-can-do-other-than-taking-notes.jpg"]
-thumbnail: "images/10-things-your-iphones-notes-app-can-do-other-than-taking-notes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/10-things-your-iphones-notes-app-can-do-other-than-taking-notes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/10-things-your-iphones-notes-app-can-do-other-than-taking-notes.webp"
 description: "Discover how Apple’s Notes app transforms from simple note‑taking to a full‑featured productivity hub with scanning, AI art, collaboration, and more."
 categories: ["Mobile Development"]
 tags: ["iPhone", "Notes App", "Productivity"]

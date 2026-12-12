@@ -2,8 +2,8 @@
 title: "Google Secures $10M Spirit Data Deal, Union Objects"
 date: 2026-08-28T17:48:23.421014+05:30
 draft: false
-images: ["images/spirit-airlines-wants-to-sell-its-data-to-google-former-flight-attendants-are-freaked-out.jpg"]
-thumbnail: "images/spirit-airlines-wants-to-sell-its-data-to-google-former-flight-attendants-are-freaked-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spirit-airlines-wants-to-sell-its-data-to-google-former-flight-attendants-are-freaked-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spirit-airlines-wants-to-sell-its-data-to-google-former-flight-attendants-are-freaked-out.webp"
 description: "Google's $10 million purchase of Spirit Airlines employee data sparks a legal fight with the AFA over privacy, AI training, and labor rights."
 categories: ["Legal/Compliance"]
 tags: ["AI data", "privacy", "labor unions"]

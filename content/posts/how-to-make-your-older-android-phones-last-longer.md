@@ -2,8 +2,8 @@
 title: "Extend the Life of Your Android Phone: Proven Tips"
 date: 2026-11-09T17:29:57.029352+05:30
 draft: false
-images: ["images/how-to-make-your-older-android-phones-last-longer.jpg"]
-thumbnail: "images/how-to-make-your-older-android-phones-last-longer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-make-your-older-android-phones-last-longer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-make-your-older-android-phones-last-longer.webp"
 description: "Discover cost‑effective ways to boost battery health, performance, and durability of older Android smartphones, saving you from pricey upgrades."
 categories: ["Hardware"]
 tags: ["Android", "Battery Care", "Phone Longevity"]

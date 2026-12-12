@@ -2,8 +2,8 @@
 title: "Apple Teams With ROSÉ to Spotlight iPhone 18 Pro Cameras"
 date: 2026-09-27T00:11:47.556127+05:30
 draft: false
-images: ["images/apple-teams-up-with-rose-for-iphone-18-pro-camera-ad.jpg"]
-thumbnail: "images/apple-teams-up-with-rose-for-iphone-18-pro-camera-ad.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-teams-up-with-rose-for-iphone-18-pro-camera-ad.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-teams-up-with-rose-for-iphone-18-pro-camera-ad.webp"
 description: "Apple partners with Blackpink’s ROSÉ to launch the iPhone 18 Pro in a Shot‑on‑iPhone ad, highlighting a 48‑MP camera, variable aperture, and rig tech."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone", "ROSÉ"]

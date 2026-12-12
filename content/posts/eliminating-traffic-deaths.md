@@ -2,8 +2,8 @@
 title: "Road Safety Revolution: Vision Zero’s Global Impact"
 date: 2026-11-01T16:15:31.848926+05:30
 draft: false
-images: ["images/eliminating-traffic-deaths.jpg"]
-thumbnail: "images/eliminating-traffic-deaths.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eliminating-traffic-deaths.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eliminating-traffic-deaths.webp"
 description: "Explore how Vision Zero’s traffic‑calming tactics in Hoboken and Edmonton cut fatalities, the science behind the measures, and road safety trends."
 categories: ["Other"]
 tags: ["Traffic Safety", "Vision Zero", "Urban Planning"]

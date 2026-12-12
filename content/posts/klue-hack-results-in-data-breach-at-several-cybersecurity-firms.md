@@ -2,8 +2,8 @@
 title: "Klue Hack Data Breach"
 date: 2026-06-22T13:41:24.791952+00:00
 draft: false
-images: ["images/klue-hack-results-in-data-breach-at-several-cybersecurity-firms.jpg"]
-thumbnail: "images/klue-hack-results-in-data-breach-at-several-cybersecurity-firms.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/klue-hack-results-in-data-breach-at-several-cybersecurity-firms.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/klue-hack-results-in-data-breach-at-several-cybersecurity-firms.webp"
 description: "Klue hack results in data breach at several cybersecurity firms, exposing business contact information"
 categories: ["Security"]
 tags: ["Klue", "Cybersecurity", "Data Breach"]

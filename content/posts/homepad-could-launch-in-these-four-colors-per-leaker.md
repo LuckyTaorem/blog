@@ -2,8 +2,8 @@
 title: "HomePad Color Leak Fuels Apple Device Rumors About New"
 date: 2026-10-09T16:22:13.578376+05:30
 draft: false
-images: ["images/homepad-could-launch-in-these-four-colors-per-leaker.jpg"]
-thumbnail: "images/homepad-could-launch-in-these-four-colors-per-leaker.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homepad-could-launch-in-these-four-colors-per-leaker.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homepad-could-launch-in-these-four-colors-per-leaker.webp"
 description: "A deep dive into the HomePad color leak, examining why it matters, possible specs, industry impact, and what Apple fans can anticipate soon."
 categories: ["Hardware"]
 tags: ["HomePad", "Apple leak", "color options"]

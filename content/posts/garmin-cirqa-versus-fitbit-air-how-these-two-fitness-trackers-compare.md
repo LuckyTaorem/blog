@@ -2,8 +2,8 @@
 title: "Garmin Cirqa vs Fitbit Air: Is $100 More Worth It?"
 date: 2026-08-14T06:24:30.832862+05:30
 draft: false
-images: ["images/garmin-cirqa-versus-fitbit-air-how-these-two-fitness-trackers-compare.jpg"]
-thumbnail: "images/garmin-cirqa-versus-fitbit-air-how-these-two-fitness-trackers-compare.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/garmin-cirqa-versus-fitbit-air-how-these-two-fitness-trackers-compare.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/garmin-cirqa-versus-fitbit-air-how-these-two-fitness-trackers-compare.webp"
 description: "A technical comparison of Garmin’s $200 Cirqa and Google’s $100 Fitbit Air, reviewing specs, subscriptions, long‑term cost and ideal user profiles."
 categories: ["Hardware"]
 tags: ["Garmin Cirqa", "Fitbit Air", "screenless fitness tracker"]

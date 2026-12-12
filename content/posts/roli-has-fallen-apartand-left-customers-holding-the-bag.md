@@ -2,8 +2,8 @@
 title: "Roli’s Collapse Leaves Musicians Without Support"
 date: 2026-11-07T02:30:29.427719+05:30
 draft: false
-images: ["images/roli-has-fallen-apartand-left-customers-holding-the-bag.jpg"]
-thumbnail: "images/roli-has-fallen-apartand-left-customers-holding-the-bag.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/roli-has-fallen-apartand-left-customers-holding-the-bag.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/roli-has-fallen-apartand-left-customers-holding-the-bag.webp"
 description: "Roli, the pioneer of expressive touch‑sensitive keyboards, has entered administration for the second time, leaving customers stranded and the music tech industry in turmoil."
 categories: ["Business"]
 tags: ["Roli", "Music Tech", "Insolvency"]

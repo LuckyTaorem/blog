@@ -2,8 +2,8 @@
 title: "Apple Releases iOS 27.3 & iPadOS 27.3 Betas: What’s New"
 date: 2026-11-15T16:54:23.572175+05:30
 draft: false
-images: ["images/apple-seeds-first-ios-273-beta.jpg"]
-thumbnail: "images/apple-seeds-first-ios-273-beta.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeds-first-ios-273-beta.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeds-first-ios-273-beta.webp"
 description: "Apple releases iOS 27.3 and iPadOS 27.3 betas, featuring Health app insights, iPhone Duo, Safari password fixes, and Telstra RCS support China."
 categories: ["Software"]
 tags: ["iOS 27.3", "iPadOS 27.3", "Apple Intelligence"]

@@ -2,8 +2,8 @@
 title: "Apple i Phone Duo vs Surface Duo: Naming Clash"
 date: 2026-10-01T01:46:38.157609+05:30
 draft: false
-images: ["images/iphone-duo-vs-microsoft-surface-duo-one-name-two-very-different-devices.jpg"]
-thumbnail: "images/iphone-duo-vs-microsoft-surface-duo-one-name-two-very-different-devices.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-vs-microsoft-surface-duo-one-name-two-very-different-devices.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-vs-microsoft-surface-duo-one-name-two-very-different-devices.webp"
 description: "Apple’s i Phone Duo launch sparks a naming feud with Microsoft’s Surface Duo, reviving a classic rivalry and signaling a new era for foldable smartphones."
 categories: ["Hardware"]
 tags: ["Apple", "Microsoft", "Foldable Smartphones"]

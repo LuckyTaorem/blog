@@ -2,8 +2,8 @@
 title: "iOS 27.2 RC Hands‑On: HomePod Sound Glow & TV Profiles"
 date: 2026-10-28T15:31:24.702501+05:30
 draft: false
-images: ["images/ios-decoded-ios-272-rc-hands-on-w-homepod-sound-glow-tv-profiles-apple-tv-home-theater-assets-more-video.jpg"]
-thumbnail: "images/ios-decoded-ios-272-rc-hands-on-w-homepod-sound-glow-tv-profiles-apple-tv-home-theater-assets-more-video.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-decoded-ios-272-rc-hands-on-w-homepod-sound-glow-tv-profiles-apple-tv-home-theater-assets-more-video.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-decoded-ios-272-rc-hands-on-w-homepod-sound-glow-tv-profiles-apple-tv-home-theater-assets-more-video.webp"
 description: "Explore iOS 27.2 RC’s fresh HomePod Sound Glow visual, lock controls, TV app profiles, Messages actions, and Apple TV home‑theater audio upgrades."
 categories: ["Hardware"]
 tags: ["iOS", "HomePod", "Apple TV"]

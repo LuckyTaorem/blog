@@ -2,8 +2,8 @@
 title: "Razer Raiju V3 Pro Signature: Premium PS5 Controller"
 date: 2026-11-09T17:29:45.043176+05:30
 draft: false
-images: ["images/razer-unveils-the-raiju-v3-pro-signature-edition-ps5-controller.jpg"]
-thumbnail: "images/razer-unveils-the-raiju-v3-pro-signature-edition-ps5-controller.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/razer-unveils-the-raiju-v3-pro-signature-edition-ps5-controller.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/razer-unveils-the-raiju-v3-pro-signature-edition-ps5-controller.webp"
 description: "Explore Razer’s limited‑edition Raiju V3 Pro, a lightweight, feature‑rich PS5 controller with TMR thumbsticks, 2,000Hz polling, and premium build."
 categories: ["Gaming"]
 tags: ["Razer", "PS5", "Controller"]

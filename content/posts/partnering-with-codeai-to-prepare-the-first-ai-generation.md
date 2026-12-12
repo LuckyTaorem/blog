@@ -2,8 +2,8 @@
 title: "OpenAI & CodeAI Join to Ready the First AI Generation"
 date: 2026-08-24T21:36:23.546868+05:30
 draft: false
-images: ["images/partnering-with-codeai-to-prepare-the-first-ai-generation.jpg"]
-thumbnail: "images/partnering-with-codeai-to-prepare-the-first-ai-generation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/partnering-with-codeai-to-prepare-the-first-ai-generation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/partnering-with-codeai-to-prepare-the-first-ai-generation.webp"
 description: "OpenAI and CodeAI unveil a year‑long partnership delivering ChatGPT for Teens, teacher tools, and curriculum to teach critical AI literacy in schools."
 categories: ["Education"]
 tags: ["AI education", "OpenAI", "CodeAI"]

@@ -2,8 +2,8 @@
 title: "iOS 27.3: Siri AI Gets Major App Expansion Across Apple"
 date: 2026-11-11T16:53:24.221962+05:30
 draft: false
-images: ["images/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps.jpg"]
-thumbnail: "images/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-expands-siri-ai-with-many-new-capabilities-across-apple-apps.webp"
 description: "Explore how iOS 27.3 expands Siri AI across Music, Messages, Photos, Calendar, and more, unlocking productivity and new developer possibilities for."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "iOS 27.3", "Apple AI"]

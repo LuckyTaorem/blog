@@ -2,8 +2,8 @@
 title: "Headphones While Driving: State Laws & Safer Options"
 date: 2026-08-13T21:58:58.480798+05:30
 draft: false
-images: ["images/can-you-wear-your-headphones-while-driving-it-depends-on-the-state.jpg"]
-thumbnail: "images/can-you-wear-your-headphones-while-driving-it-depends-on-the-state.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-you-wear-your-headphones-while-driving-it-depends-on-the-state.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-you-wear-your-headphones-while-driving-it-depends-on-the-state.webp"
 description: "Explore how U.S. states regulate headphone use behind the wheel, the legal risks of distracted driving, and tech‑savvy alternatives for in‑car audio."
 categories: ["Legal/Compliance"]
 tags: ["headphones", "distracted driving", "state laws"]

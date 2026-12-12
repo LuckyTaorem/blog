@@ -2,8 +2,8 @@
 title: "Orion’s $2,195 AI Mattress Pad: Sleep Tech Review"
 date: 2026-09-20T14:18:00.572559+05:30
 draft: false
-images: ["images/im-so-mad-that-i-love-orions-2195-ai-mattress-pad.jpg"]
-thumbnail: "images/im-so-mad-that-i-love-orions-2195-ai-mattress-pad.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/im-so-mad-that-i-love-orions-2195-ai-mattress-pad.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/im-so-mad-that-i-love-orions-2195-ai-mattress-pad.webp"
 description: "TechCrunch senior writer tests Orion’s $2,195 AI mattress pad, covering its cooling algorithm, app control, learning, and if the price is justified."
 categories: ["Hardware"]
 tags: ["AI mattress", "sleep technology", "Orion"]

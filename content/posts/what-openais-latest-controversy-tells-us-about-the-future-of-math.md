@@ -2,8 +2,8 @@
 title: "OpenAI’s Navier‑Stokes Solution Ignites AI Ethics Debate"
 date: 2026-09-19T13:45:16.115242+05:30
 draft: false
-images: ["images/what-openais-latest-controversy-tells-us-about-the-future-of-math.jpg"]
-thumbnail: "images/what-openais-latest-controversy-tells-us-about-the-future-of-math.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-openais-latest-controversy-tells-us-about-the-future-of-math.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-openais-latest-controversy-tells-us-about-the-future-of-math.webp"
 description: "OpenAI claims AI agents solved the Navier‑Stokes Millennium problem, but credit disputes and ethical concerns spark debate over AI‑driven mathematics."
 categories: ["Artificial Intelligence"]
 tags: ["Navier-Stokes", "AI Ethics", "OpenAI"]

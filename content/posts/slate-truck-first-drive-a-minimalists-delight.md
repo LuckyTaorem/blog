@@ -2,8 +2,8 @@
 title: "Slate Truck First Drive: Minimalist EV Utility Reviewed"
 date: 2026-08-04T22:44:33.635541+05:30
 draft: false
-images: ["images/slate-truck-first-drive-a-minimalists-delight.jpg"]
-thumbnail: "images/slate-truck-first-drive-a-minimalists-delight.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/slate-truck-first-drive-a-minimalists-delight.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/slate-truck-first-drive-a-minimalists-delight.webp"
 description: "Tim Stevens tests the Slate Truck, a stripped‑down electric workhorse that emphasizes DIY customization, modest performance, and a $24,950 price tag."
 categories: ["Hardware"]
 tags: ["electric vehicle", "minimalist design", "DIY customization"]

@@ -2,8 +2,8 @@
 title: "Demis Hassabis Calls for AI Watchdog"
 date: 2026-07-16T11:33:00.216163+05:30
 draft: false
-images: ["images/googles-demis-hassabis-says-its-time-for-a-global-ai-watchdog-led-by-the-us.jpg"]
-thumbnail: "images/googles-demis-hassabis-says-its-time-for-a-global-ai-watchdog-led-by-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-demis-hassabis-says-its-time-for-a-global-ai-watchdog-led-by-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-demis-hassabis-says-its-time-for-a-global-ai-watchdog-led-by-the-us.webp"
 description: "Demis Hassabis suggests a global AI watchdog led by the US to regulate AI development"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Regulation", "Google DeepMind"]

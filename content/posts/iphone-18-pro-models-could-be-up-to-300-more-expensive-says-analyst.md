@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Price Hike: $250‑$300 Rise Explained"
 date: 2026-08-07T10:49:08.611439+05:30
 draft: false
-images: ["images/iphone-18-pro-models-could-be-up-to-300-more-expensive-says-analyst.jpg"]
-thumbnail: "images/iphone-18-pro-models-could-be-up-to-300-more-expensive-says-analyst.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-models-could-be-up-to-300-more-expensive-says-analyst.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-models-could-be-up-to-300-more-expensive-says-analyst.webp"
 description: "Analyst Jeff Pu predicts a $250‑$300 price hike for iPhone 18 Pro/Pro Max, blaming 2nm silicon and memory cost spikes, and warns of demand uncertainty."
 categories: ["Business"]
 tags: ["iPhone 18", "price hike", "Apple"]

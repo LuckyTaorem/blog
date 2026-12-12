@@ -2,8 +2,8 @@
 title: "BOE Targets iPad Air OLED Supply Split for 2027"
 date: 2026-08-15T14:33:08.675559+05:30
 draft: false
-images: ["images/ipad-air-oled-panel-orders-could-be-split-with-boe-in-2027.jpg"]
-thumbnail: "images/ipad-air-oled-panel-orders-could-be-split-with-boe-in-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-air-oled-panel-orders-could-be-split-with-boe-in-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-air-oled-panel-orders-could-be-split-with-boe-in-2027.webp"
 description: "BOE aims to be a secondary OLED supplier for Apple’s 2027 iPad Air, sharing the market with Samsung and reshaping the tablet panel supply chain."
 categories: ["Hardware"]
 tags: ["BOE", "OLED", "iPad Air", "Apple Supply Chain"]

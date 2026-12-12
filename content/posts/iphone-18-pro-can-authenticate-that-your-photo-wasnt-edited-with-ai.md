@@ -2,8 +2,8 @@
 title: "Apple’s Reference Image: Authenticating iPhone 18 Pro Photos"
 date: 2026-09-15T01:26:40.095661+05:30
 draft: false
-images: ["images/iphone-18-pro-can-authenticate-that-your-photo-wasnt-edited-with-ai.jpg"]
-thumbnail: "images/iphone-18-pro-can-authenticate-that-your-photo-wasnt-edited-with-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-can-authenticate-that-your-photo-wasnt-edited-with-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-can-authenticate-that-your-photo-wasnt-edited-with-ai.webp"
 description: "Apple introduces a Reference Image feature on the iPhone 18 Pro that digitally verifies a photo’s original state, showing an unedited “digital negative” alongside any edits."
 categories: ["Security"]
 tags: ["iPhone 18 Pro", "Reference Image", "AI authenticity"]

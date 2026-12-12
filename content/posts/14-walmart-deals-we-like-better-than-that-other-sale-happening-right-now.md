@@ -2,8 +2,8 @@
 title: "Walmart Deals Outshine Prime Day"
 date: 2026-07-06T23:28:13.073216+05:30
 draft: false
-images: ["images/14-walmart-deals-we-like-better-than-that-other-sale-happening-right-now.jpg"]
-thumbnail: "images/14-walmart-deals-we-like-better-than-that-other-sale-happening-right-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/14-walmart-deals-we-like-better-than-that-other-sale-happening-right-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/14-walmart-deals-we-like-better-than-that-other-sale-happening-right-now.webp"
 description: "Walmart's Deals for Prime Day Rivals with discounts on tech and more"
 categories: ["Hardware"]
 tags: ["Walmart Deals", "Prime Day", "Tech Discounts"]

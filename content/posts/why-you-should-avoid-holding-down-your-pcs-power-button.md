@@ -2,8 +2,8 @@
 title: "Why Holding Down the Power Button Can Destroy Your PC"
 date: 2026-09-30T15:29:58.274300+05:30
 draft: false
-images: ["images/why-you-should-avoid-holding-down-your-pcs-power-button.jpg"]
-thumbnail: "images/why-you-should-avoid-holding-down-your-pcs-power-button.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-you-should-avoid-holding-down-your-pcs-power-button.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-you-should-avoid-holding-down-your-pcs-power-button.webp"
 description: "Learn the hidden dangers of forced shutdowns, how they corrupt data and OS files, and step‑by‑step how to customize Windows 11 power‑button actions."
 categories: ["Software"]
 tags: ["Windows 11", "Power Management", "Data Integrity"]

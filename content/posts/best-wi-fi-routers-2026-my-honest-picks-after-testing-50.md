@@ -2,8 +2,8 @@
 title: "Wi‑Fi 7 Routers 2026: Best Picks & Industry Impact"
 date: 2026-10-05T16:19:17.667079+05:30
 draft: false
-images: ["images/best-wi-fi-routers-2026-my-honest-picks-after-testing-50.jpg"]
-thumbnail: "images/best-wi-fi-routers-2026-my-honest-picks-after-testing-50.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-wi-fi-routers-2026-my-honest-picks-after-testing-50.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-wi-fi-routers-2026-my-honest-picks-after-testing-50.webp"
 description: "Explore the top Wi‑Fi 7 routers of 2026, from budget to mesh, and how regulatory bans, security, and tech trends shape home networking today."
 categories: ["Networking"]
 tags: ["Wi‑Fi 7", "Routers", "Home Networking"]

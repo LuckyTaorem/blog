@@ -2,8 +2,8 @@
 title: "SpaceX Starship 13th Test Flight"
 date: 2026-07-18T11:16:45.069199+05:30
 draft: false
-images: ["images/spacex-is-gearing-up-for-starships-13th-test-flight-later-this-week.jpg"]
-thumbnail: "images/spacex-is-gearing-up-for-starships-13th-test-flight-later-this-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-is-gearing-up-for-starships-13th-test-flight-later-this-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-is-gearing-up-for-starships-13th-test-flight-later-this-week.webp"
 description: "SpaceX is gearing up for Starship's 13th test flight, scheduled later this week."
 categories: ["Space"]
 tags: ["SpaceX", "Starship", "Test Flight"]

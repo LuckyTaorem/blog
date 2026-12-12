@@ -2,8 +2,8 @@
 title: "Cyberpunk 2077 2.5 Update Adds Mods & Edgerunners Gear"
 date: 2026-10-23T14:17:24.948209+05:30
 draft: false
-images: ["images/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox.jpg"]
-thumbnail: "images/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cyberpunk-2077s-update-for-edgerunners-2-brings-mods-to-ps5-switch-2-and-xbox.webp"
 description: "CD Projekt Red’s 2.5 patch for Cyberpunk 2077 adds console cross‑platform mod support, new Edgerunners‑inspired quests, gear, and a dual‑wield perk."
 categories: ["Gaming"]
 tags: ["Cyberpunk 2077", "Console Mods", "Edgerunners"]

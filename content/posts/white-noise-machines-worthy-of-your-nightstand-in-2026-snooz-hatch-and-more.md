@@ -2,8 +2,8 @@
 title: "White Noise Machines 2026: Tech, Health & Buying Guide"
 date: 2026-11-07T16:09:07.161828+05:30
 draft: false
-images: ["images/white-noise-machines-worthy-of-your-nightstand-in-2026-snooz-hatch-and-more.jpg"]
-thumbnail: "images/white-noise-machines-worthy-of-your-nightstand-in-2026-snooz-hatch-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/white-noise-machines-worthy-of-your-nightstand-in-2026-snooz-hatch-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/white-noise-machines-worthy-of-your-nightstand-in-2026-snooz-hatch-and-more.webp"
 description: "Discover how white‑noise machines combine sound science, sunrise lighting, smart controls, and sleep tracking to boost rest for adults and kids alike."
 categories: ["Hardware"]
 tags: ["white noise", "sleep tech", "smart home"]

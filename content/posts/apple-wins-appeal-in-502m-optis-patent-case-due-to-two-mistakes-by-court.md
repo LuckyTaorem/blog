@@ -2,8 +2,8 @@
 title: "UK Supreme Court Reverses $502M Apple‑Optis Patent Case"
 date: 2026-12-06T03:58:33.677668+05:30
 draft: false
-images: ["images/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court.jpg"]
-thumbnail: "images/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court.webp"
 description: "The UK Supreme Court quashed a £502 million Apple‑Optis patent award, citing two lower‑court errors and reshaping UK patent enforcement for Apple."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "Patent Law", "UK Supreme Court"]

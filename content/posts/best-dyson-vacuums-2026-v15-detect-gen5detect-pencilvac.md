@@ -2,8 +2,8 @@
 title: "Dyson Gen5Detect Tops 2026 Vacuum Test – Review"
 date: 2026-08-02T21:59:35.611525+05:30
 draft: false
-images: ["images/best-dyson-vacuums-2026-v15-detect-gen5detect-pencilvac.jpg"]
-thumbnail: "images/best-dyson-vacuums-2026-v15-detect-gen5detect-pencilvac.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-dyson-vacuums-2026-v15-detect-gen5detect-pencilvac.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-dyson-vacuums-2026-v15-detect-gen5detect-pencilvac.webp"
 description: "2026 Dyson vacuum showdown: Gen5Detect leads, V16 Piston Animal follows, and V10 Konical delivers affordable power. Full technical breakdown for homes."
 categories: ["Hardware"]
 tags: ["Dyson", "Vacuum", "2026 Review"]

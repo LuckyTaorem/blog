@@ -2,8 +2,8 @@
 title: "Apple Wallet Adds Driver’s Licenses in Two States"
 date: 2026-07-30T11:40:27.033019+05:30
 draft: false
-images: ["images/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report.jpg"]
-thumbnail: "images/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-drivers-licenses-coming-to-two-more-states-soon-report.webp"
 description: "Apple Wallet now supports driver’s licenses in two more states, boosting digital ID adoption and sparking fresh security, privacy, and regulatory debates."
 categories: ["Security"]
 tags: ["Apple Wallet", "Digital ID", "Driver's License"]

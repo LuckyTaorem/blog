@@ -2,8 +2,8 @@
 title: "Apple Rolls Out New Siri Remote Firmware Update"
 date: 2026-11-30T03:46:39.290163+05:30
 draft: false
-images: ["images/apple-releases-siri-remote-firmware-update.jpg"]
-thumbnail: "images/apple-releases-siri-remote-firmware-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-siri-remote-firmware-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-siri-remote-firmware-update.webp"
 description: "Apple's new firmware (0001.0061.0000.0000) for the 4th‑gen Siri Remote installs when charged near an Apple TV, fixing bugs and improving performance."
 categories: ["Software"]
 tags: ["Siri Remote", "Firmware Update", "Apple TV"]

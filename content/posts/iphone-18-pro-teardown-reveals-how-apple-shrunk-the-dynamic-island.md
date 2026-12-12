@@ -2,8 +2,8 @@
 title: "Apple Shrinks Dynamic Island on iPhone 18 Pro"
 date: 2026-09-27T14:59:40.702940+05:30
 draft: false
-images: ["images/iphone-18-pro-teardown-reveals-how-apple-shrunk-the-dynamic-island.jpg"]
-thumbnail: "images/iphone-18-pro-teardown-reveals-how-apple-shrunk-the-dynamic-island.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-teardown-reveals-how-apple-shrunk-the-dynamic-island.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-teardown-reveals-how-apple-shrunk-the-dynamic-island.webp"
 description: "REWA Technology’s teardown shows Apple’s hardware tweaks to shrink the Dynamic Island on the iPhone 18 Pro, including an under‑display camera and modem."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Dynamic Island", "Hardware Teardown"]

@@ -2,8 +2,8 @@
 title: "GTA VI Launch Fuels Global PTO Frenzy, Economic Debate"
 date: 2026-11-22T17:23:55.141387+05:30
 draft: false
-images: ["images/the-gta-6-work-blackout-is-here.jpg"]
-thumbnail: "images/the-gta-6-work-blackout-is-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-gta-6-work-blackout-is-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-gta-6-work-blackout-is-here.webp"
 description: "GTA VI drops on Nov 19 for PS5 and Xbox, sparking a worldwide PTO surge, corporate perks, and debate over its $1 billion productivity impact."
 categories: ["Gaming"]
 tags: ["GTA VI", "PTO", "Corporate Culture"]

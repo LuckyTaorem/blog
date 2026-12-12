@@ -2,8 +2,8 @@
 title: "ACLU Toolkit Exposes Hidden Police Surveillance Tech Use"
 date: 2026-07-20T16:26:55.707538+05:30
 draft: false
-images: ["images/the-aclu-is-arming-lawyers-to-expose-state-surveillance-secrets.jpg"]
-thumbnail: "images/the-aclu-is-arming-lawyers-to-expose-state-surveillance-secrets.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-aclu-is-arming-lawyers-to-expose-state-surveillance-secrets.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-aclu-is-arming-lawyers-to-expose-state-surveillance-secrets.webp"
 description: "The ACLU of Massachusetts launched a free toolkit for defense attorneys to uncover secret police surveillance tech like Flock, Shot Spotter, and AI reports."
 categories: ["Legal/Compliance"]
 tags: ["Surveillance", "ACLU", "Criminal Defense", "Privacy"]

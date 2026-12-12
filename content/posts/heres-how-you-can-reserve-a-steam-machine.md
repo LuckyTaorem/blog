@@ -2,8 +2,8 @@
 title: "Steam Machine Reservations"
 date: 2026-06-24T10:28:14.323647+05:30
 draft: false
-images: ["images/heres-how-you-can-reserve-a-steam-machine.jpg"]
-thumbnail: "images/heres-how-you-can-reserve-a-steam-machine.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-you-can-reserve-a-steam-machine.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-you-can-reserve-a-steam-machine.webp"
 description: "Reserve your Steam Machine today with our step-by-step guide and learn more about its features and pricing."
 categories: ["Gaming"]
 tags: ["Steam Machine", "Valve", "Gaming Console", "Reservations"]

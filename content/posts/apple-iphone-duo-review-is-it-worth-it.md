@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo: Folding Phone Review & Verdict"
 date: 2026-10-24T23:51:41.174635+05:30
 draft: false
-images: ["images/apple-iphone-duo-review-is-it-worth-it.jpg"]
-thumbnail: "images/apple-iphone-duo-review-is-it-worth-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-iphone-duo-review-is-it-worth-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-iphone-duo-review-is-it-worth-it.webp"
 description: "Explore Apple’s first folding phone, the iPhone Duo, with a detailed look at its hardware, software, camera, battery life, and what it means for the future of mobile."
 categories: ["Hardware"]
 tags: ["Foldable Phones", "Apple", "Tech Review"]

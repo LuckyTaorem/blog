@@ -2,8 +2,8 @@
 title: "Pinwheel Home Phone Launch"
 date: 2026-07-15T11:27:40.019538+05:30
 draft: false
-images: ["images/pinwheel-launches-a-retro-inspired-landline-phone-for-kids.jpg"]
-thumbnail: "images/pinwheel-launches-a-retro-inspired-landline-phone-for-kids.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pinwheel-launches-a-retro-inspired-landline-phone-for-kids.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pinwheel-launches-a-retro-inspired-landline-phone-for-kids.webp"
 description: "Pinwheel launches retro-inspired landline phone for kids with safety features"
 categories: ["Hardware"]
 tags: ["Pinwheel", "Landline Phone", "Kids Safety"]

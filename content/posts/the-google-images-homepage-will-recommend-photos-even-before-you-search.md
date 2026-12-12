@@ -2,8 +2,8 @@
 title: "Google Images Turns 25"
 date: 2026-07-15T22:24:09.699349+05:30
 draft: false
-images: ["images/the-google-images-homepage-will-recommend-photos-even-before-you-search.jpg"]
-thumbnail: "images/the-google-images-homepage-will-recommend-photos-even-before-you-search.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-google-images-homepage-will-recommend-photos-even-before-you-search.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-google-images-homepage-will-recommend-photos-even-before-you-search.webp"
 description: "Google Images announces a significant change to its homepage in honor of its 25th anniversary with a new browseable feature"
 categories: ["Software"]
 tags: ["Google Images", "Browseable Homepage", "25th Anniversary"]

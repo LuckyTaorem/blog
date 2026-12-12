@@ -2,8 +2,8 @@
 title: "Apple Launches M5 Ultra & M6: Quad‑Die + 2nm Power"
 date: 2026-08-30T00:17:39.752739+05:30
 draft: false
-images: ["images/apples-m5-ultra-with-an-80-core-gpu-will-power-through-your-ai-models-and-8k-video.jpg"]
-thumbnail: "images/apples-m5-ultra-with-an-80-core-gpu-will-power-through-your-ai-models-and-8k-video.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-m5-ultra-with-an-80-core-gpu-will-power-through-your-ai-models-and-8k-video.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-m5-ultra-with-an-80-core-gpu-will-power-through-your-ai-models-and-8k-video.webp"
 description: "Apple's new M5 Ultra and M6 chips debut in Mac Studio and Mac mini, featuring a quad‑die M5 Ultra architecture and the industry's first 2nm silicon."
 categories: ["Hardware"]
 tags: ["Apple Silicon","M5 Ultra","M6","2nm Process","Quad-Die Architecture"]

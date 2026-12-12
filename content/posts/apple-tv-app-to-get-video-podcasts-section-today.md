@@ -2,8 +2,8 @@
 title: "Apple TV App Adds Video Podcasts Section, Expands Reach"
 date: 2026-11-19T04:12:06.586453+05:30
 draft: false
-images: ["images/apple-tv-app-to-get-video-podcasts-section-today.jpg"]
-thumbnail: "images/apple-tv-app-to-get-video-podcasts-section-today.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-app-to-get-video-podcasts-section-today.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-app-to-get-video-podcasts-section-today.webp"
 description: "Apple adds a video podcasts hub to the Apple TV app, initially for developer testing, reaching over a billion devices and enhancing creator discovery."
 categories: ["Software"]
 tags: ["Apple TV", "Video Podcasts", "App Updates"]

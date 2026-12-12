@@ -2,8 +2,8 @@
 title: "GuliKit Switch 2 Dock: Compact, Cheap Travel Companion"
 date: 2026-09-03T13:45:11.545540+05:30
 draft: false
-images: ["images/gulikits-switch-2-tv-dock-gives-me-one-feature-ive-missed-when-traveling.jpg"]
-thumbnail: "images/gulikits-switch-2-tv-dock-gives-me-one-feature-ive-missed-when-traveling.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gulikits-switch-2-tv-dock-gives-me-one-feature-ive-missed-when-traveling.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gulikits-switch-2-tv-dock-gives-me-one-feature-ive-missed-when-traveling.webp"
 description: "Explore the GuliKit Switch 2 dock—compact, affordable, and travel‑ready. Compare it to Nintendo’s official dock, Genki’s covert model, and more."
 categories: ["Gaming"]
 tags: ["Switch", "Dock", "Gaming Accessories"]

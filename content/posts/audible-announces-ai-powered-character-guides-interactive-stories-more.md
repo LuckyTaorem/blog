@@ -2,8 +2,8 @@
 title: "Why Audible’s AI Silence Signals Industry Shift"
 date: 2026-10-09T02:18:38.670259+05:30
 draft: false
-images: ["images/audible-announces-ai-powered-character-guides-interactive-stories-more.jpg"]
-thumbnail: "images/audible-announces-ai-powered-character-guides-interactive-stories-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/audible-announces-ai-powered-character-guides-interactive-stories-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/audible-announces-ai-powered-character-guides-interactive-stories-more.webp"
 description: "A dive into why Audible’s silence on AI‑driven character guides and interactive stories matters, its ripple effect on media, and what could follow."
 categories: ["Artificial Intelligence"]
 tags: ["Audible", "AI", "Media Industry"]

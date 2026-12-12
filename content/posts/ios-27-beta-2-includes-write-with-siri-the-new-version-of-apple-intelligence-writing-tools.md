@@ -2,8 +2,8 @@
 title: "Apple Siri Tech Insights"
 date: 2026-06-25T09:26:28.761076+05:30
 draft: false
-images: ["images/ios-27-beta-2-includes-write-with-siri-the-new-version-of-apple-intelligence-writing-tools.jpg"]
-thumbnail: "images/ios-27-beta-2-includes-write-with-siri-the-new-version-of-apple-intelligence-writing-tools.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-beta-2-includes-write-with-siri-the-new-version-of-apple-intelligence-writing-tools.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-beta-2-includes-write-with-siri-the-new-version-of-apple-intelligence-writing-tools.webp"
 description: "Explore Apple's Siri technology and its impact on smart home devices"
 categories: ["Software"]
 tags: ["Siri", "Apple", "Smart Home"]

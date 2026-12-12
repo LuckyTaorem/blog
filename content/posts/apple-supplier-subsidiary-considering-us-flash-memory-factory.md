@@ -2,8 +2,8 @@
 title: "Solidigm Considers US NAND Plant to Cut China Reliance"
 date: 2026-09-27T14:59:02.990595+05:30
 draft: false
-images: ["images/apple-supplier-subsidiary-considering-us-flash-memory-factory.jpg"]
-thumbnail: "images/apple-supplier-subsidiary-considering-us-flash-memory-factory.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-supplier-subsidiary-considering-us-flash-memory-factory.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-supplier-subsidiary-considering-us-flash-memory-factory.webp"
 description: "Solidigm, SK Hynix’s subsidiary, is eyeing a US NAND flash plant—upstate New York—to cut dependence on its China factory and partner with Intel."
 categories: ["Hardware"]
 tags: ["NAND", "Solidigm", "US Manufacturing"]

@@ -2,8 +2,8 @@
 title: "Warner Bros. Discovery’s Coyote vs. Acme Shelving Saga"
 date: 2026-08-20T09:40:53.884155+05:30
 draft: false
-images: ["images/coyote-vs-acme-is-even-funnier-because-warner-bros-discovery-tried-to-kill-it.jpg"]
-thumbnail: "images/coyote-vs-acme-is-even-funnier-because-warner-bros-discovery-tried-to-kill-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/coyote-vs-acme-is-even-funnier-because-warner-bros-discovery-tried-to-kill-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/coyote-vs-acme-is-even-funnier-because-warner-bros-discovery-tried-to-kill-it.webp"
 description: "Explore why Warner Bros. Discovery’s attempt to shelve the Looney Tunes film Coyote vs. Acme matters, the studio’s tax‑write‑off strategy, and future implications."
 categories: ["Movie"]
 tags: ["Looney Tunes", "Warner Bros. Discovery", "Coyote vs Acme"]

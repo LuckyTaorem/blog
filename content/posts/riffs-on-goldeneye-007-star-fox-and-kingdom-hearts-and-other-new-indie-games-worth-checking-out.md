@@ -2,8 +2,8 @@
 title: "Indie Game Boom: Meccha Chameleon & More Hit 20M Sales"
 date: 2026-08-18T09:41:57.459523+05:30
 draft: false
-images: ["images/riffs-on-goldeneye-007-star-fox-and-kingdom-hearts-and-other-new-indie-games-worth-checking-out.jpg"]
-thumbnail: "images/riffs-on-goldeneye-007-star-fox-and-kingdom-hearts-and-other-new-indie-games-worth-checking-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/riffs-on-goldeneye-007-star-fox-and-kingdom-hearts-and-other-new-indie-games-worth-checking-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/riffs-on-goldeneye-007-star-fox-and-kingdom-hearts-and-other-new-indie-games-worth-checking-out.webp"
 description: "Explore how indie hits like Meccha Chameleon, Machine Party, and Big Walk are reshaping sales, tech, and culture after industry layoffs today. Now."
 categories: ["Gaming"]
 tags: ["indie", "sales", "game development"]

@@ -2,8 +2,8 @@
 title: "CloudNC Raises $20M B‑Round to Boost AI CAM Assist"
 date: 2026-09-11T13:47:26.273879+05:30
 draft: false
-images: ["images/cloudnc-raises-20m-to-automate-manufacturings-most-pressing-bottlenecks.jpg"]
-thumbnail: "images/cloudnc-raises-20m-to-automate-manufacturings-most-pressing-bottlenecks.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cloudnc-raises-20m-to-automate-manufacturings-most-pressing-bottlenecks.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cloudnc-raises-20m-to-automate-manufacturings-most-pressing-bottlenecks.webp"
 description: "UK AI-driven CAM startup CloudNC secures $20 million B‑round to scale CAM Assist and launch Quote Agent, speeding up manufacturing quoting processes."
 categories: ["Software"]
 tags: ["AI", "CAM", "Manufacturing", "Funding"]

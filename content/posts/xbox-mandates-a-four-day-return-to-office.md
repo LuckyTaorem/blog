@@ -2,8 +2,8 @@
 title: "Xbox Requires Four-Day Office Return From 2027"
 date: 2026-10-23T14:17:38.190466+05:30
 draft: false
-images: ["images/xbox-mandates-a-four-day-return-to-office.jpg"]
-thumbnail: "images/xbox-mandates-a-four-day-return-to-office.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xbox-mandates-a-four-day-return-to-office.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xbox-mandates-a-four-day-return-to-office.webp"
 description: "Xbox will require staff within 50 miles of Studio D to work in‑office four days a week starting Feb 1 2027, tightening Microsoft’s hybrid policy."
 categories: ["Gaming"]
 tags: ["Xbox", "Return to Office", "Hybrid Work"]

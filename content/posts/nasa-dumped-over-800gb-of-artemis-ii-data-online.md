@@ -2,8 +2,8 @@
 title: "NASA Releases 800GB of Artemis II Data Archive"
 date: 2026-10-13T04:04:45.263979+05:30
 draft: false
-images: ["images/nasa-dumped-over-800gb-of-artemis-ii-data-online.jpg"]
-thumbnail: "images/nasa-dumped-over-800gb-of-artemis-ii-data-online.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-dumped-over-800gb-of-artemis-ii-data-online.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-dumped-over-800gb-of-artemis-ii-data-online.webp"
 description: "NASA has made 800 GB of Artemis II science data, images, and audio public, offering unprecedented insight into lunar surface impacts and crew observations."
 categories: ["Space"]
 tags: ["NASA", "Artemis II", "Data Archive"]

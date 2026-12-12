@@ -2,8 +2,8 @@
 title: "AI‑Generated ‘Slop’ Melodramas Flood X, Creators Earn"
 date: 2026-08-02T11:50:11.372093+05:30
 draft: false
-images: ["images/ai-slop-melodramas-are-taking-over-xand-their-creators-are-cashing-in.jpg"]
-thumbnail: "images/ai-slop-melodramas-are-taking-over-xand-their-creators-are-cashing-in.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-slop-melodramas-are-taking-over-xand-their-creators-are-cashing-in.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-slop-melodramas-are-taking-over-xand-their-creators-are-cashing-in.webp"
 description: "AI‑generated ‘slop’ stories on X use rage‑bait to earn thousands via Creative Revenue Sharing, igniting policy and ethical debates across the platform."
 categories: ["Artificial Intelligence"]
 tags: ["AI slop", "X platform", "Creative Revenue Sharing"]

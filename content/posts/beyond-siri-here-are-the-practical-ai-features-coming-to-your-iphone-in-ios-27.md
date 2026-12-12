@@ -2,8 +2,8 @@
 title: "iOS 27 AI Features"
 date: 2026-06-21T17:29:17.504465+00:00
 draft: false
-images: ["images/beyond-siri-here-are-the-practical-ai-features-coming-to-your-iphone-in-ios-27.jpg"]
-thumbnail: "images/beyond-siri-here-are-the-practical-ai-features-coming-to-your-iphone-in-ios-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/beyond-siri-here-are-the-practical-ai-features-coming-to-your-iphone-in-ios-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/beyond-siri-here-are-the-practical-ai-features-coming-to-your-iphone-in-ios-27.webp"
 description: "Discover the new AI features in iOS 27, from bill splitting to password security"
 categories: ["Software"]
 tags: ["iOS 27", "Artificial Intelligence", "Apple"]

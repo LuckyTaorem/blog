@@ -2,8 +2,8 @@
 title: "SJY Zeph Open‑Back Planar Magnetic Headphones Deep Dive"
 date: 2026-08-02T22:01:44.564409+05:30
 draft: false
-images: ["images/sjy-zeph-open-back-headphones-review-music-through-magnets.jpg"]
-thumbnail: "images/sjy-zeph-open-back-headphones-review-music-through-magnets.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sjy-zeph-open-back-headphones-review-music-through-magnets.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sjy-zeph-open-back-headphones-review-music-through-magnets.webp"
 description: "An in‑depth review of SJY’s Zeph open‑back planar magnetic headphones, covering design, flippable earpads, sound performance, amp needs, and market impact."
 categories: ["Hardware"]
 tags: ["SJY Zeph", "planar magnetic", "headphone review"]

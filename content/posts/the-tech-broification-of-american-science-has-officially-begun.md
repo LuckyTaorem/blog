@@ -2,8 +2,8 @@
 title: "Trump’s $5B Genesis Mission: AI‑Driven Science Surge"
 date: 2026-07-26T11:55:12.006118+05:30
 draft: false
-images: ["images/the-tech-broification-of-american-science-has-officially-begun.jpg"]
-thumbnail: "images/the-tech-broification-of-american-science-has-officially-begun.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-tech-broification-of-american-science-has-officially-begun.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-tech-broification-of-american-science-has-officially-begun.webp"
 description: "Trump’s $5 billion Genesis Mission funds AI‑driven projects; Kratsios declares a ‘New Golden Age’ centered on AI, robotics and nuclear power."
 categories: ["Artificial Intelligence"]
 tags: ["AI Funding", "Genesis Mission", "US Science Policy"]

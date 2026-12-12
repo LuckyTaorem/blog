@@ -2,8 +2,8 @@
 title: "How to Clean Solar Panels Efficiently and Save Energy"
 date: 2026-10-16T00:53:09.104058+05:30
 draft: false
-images: ["images/how-to-properly-clean-your-solar-panels-and-why-its-important.jpg"]
-thumbnail: "images/how-to-properly-clean-your-solar-panels-and-why-its-important.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-properly-clean-your-solar-panels-and-why-its-important.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-properly-clean-your-solar-panels-and-why-its-important.webp"
 description: "Discover why solar panel soiling matters, how to assess cleaning needs, safe DIY methods, professional costs, and emerging automated solutions."
 categories: ["Hardware"]
 tags: ["Solar Cleaning", "Energy Efficiency", "Renewable Tech"]

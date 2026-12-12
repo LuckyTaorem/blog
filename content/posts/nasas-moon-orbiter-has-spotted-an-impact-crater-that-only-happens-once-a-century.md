@@ -2,8 +2,8 @@
 title: "NASA Discovers Largest Modern Lunar Crater in 132 Years"
 date: 2026-09-24T14:14:09.274775+05:30
 draft: false
-images: ["images/nasas-moon-orbiter-has-spotted-an-impact-crater-that-only-happens-once-a-century.jpg"]
-thumbnail: "images/nasas-moon-orbiter-has-spotted-an-impact-crater-that-only-happens-once-a-century.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasas-moon-orbiter-has-spotted-an-impact-crater-that-only-happens-once-a-century.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasas-moon-orbiter-has-spotted-an-impact-crater-that-only-happens-once-a-century.webp"
 description: "NASA’s Lunar Reconnaissance Orbiter spots a 728‑foot crater, the largest modern impact on the Moon, revealing new science on regolith cooling and rover design."
 categories: ["Space"]
 tags: ["NASA", "Lunar Reconnaissance Orbiter", "Moon Impact"]

@@ -2,8 +2,8 @@
 title: "The Rise of Trackflation in Youth Athletics"
 date: 2026-07-20T16:24:49.617765+05:30
 draft: false
-images: ["images/elite-young-runners-are-becoming-freakishly-fast-welcome-to-trackflation.jpg"]
-thumbnail: "images/elite-young-runners-are-becoming-freakishly-fast-welcome-to-trackflation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/elite-young-runners-are-becoming-freakishly-fast-welcome-to-trackflation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/elite-young-runners-are-becoming-freakishly-fast-welcome-to-trackflation.webp"
 description: "An in-depth look at 'trackflation'—the phenomenon of hyper-fast youth runners driven by super shoes, advanced training, and AI integration."
 categories: ["Other"]
 tags: ["Track and Field", "Sports Tech", "Athletics", "Youth Sports"]

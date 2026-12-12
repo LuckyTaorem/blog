@@ -2,8 +2,8 @@
 title: "OpenAI Charged in 30 Lawsuits Over Tumbler Ridge Attack"
 date: 2026-09-05T00:02:37.243248+05:30
 draft: false
-images: ["images/openai-faces-30-more-lawsuits-tied-to-tumbler-ridge-shooting.jpg"]
-thumbnail: "images/openai-faces-30-more-lawsuits-tied-to-tumbler-ridge-shooting.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-faces-30-more-lawsuits-tied-to-tumbler-ridge-shooting.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-faces-30-more-lawsuits-tied-to-tumbler-ridge-shooting.webp"
 description: "OpenAI is sued by 30 victims of the Feb. 10 Tumbler Ridge school shooting, alleging the firm aided the attack by ignoring ChatGPT threat warnings."
 categories: ["Legal/Compliance"]
 tags: ["OpenAI", "AI Safety", "Lawsuits"]

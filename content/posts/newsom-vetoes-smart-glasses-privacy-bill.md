@@ -2,8 +2,8 @@
 title: "Newsom Vetoes Smart‑Glasses Privacy Bill in California"
 date: 2026-10-08T02:15:52.553126+05:30
 draft: false
-images: ["images/newsom-vetoes-smart-glasses-privacy-bill.jpg"]
-thumbnail: "images/newsom-vetoes-smart-glasses-privacy-bill.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/newsom-vetoes-smart-glasses-privacy-bill.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/newsom-vetoes-smart-glasses-privacy-bill.webp"
 description: "Governor Gavin Newsom vetoed SB‑1130, a bill that would ban recording with smart glasses and require visible indicators, sparking tech‑industry debate."
 categories: ["Legal/Compliance"]
 tags: ["privacy", "wearable tech", "California law"]

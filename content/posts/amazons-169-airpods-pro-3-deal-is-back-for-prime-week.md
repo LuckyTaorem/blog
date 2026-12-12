@@ -2,8 +2,8 @@
 title: "Amazon AirPods Pro 3 $169 Deal Returns for Prime"
 date: 2026-06-23T21:52:24.914390+05:30
 draft: false
-images: ["images/amazons-169-airpods-pro-3-deal-is-back-for-prime-week.jpg"]
-thumbnail: "images/amazons-169-airpods-pro-3-deal-is-back-for-prime-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-169-airpods-pro-3-deal-is-back-for-prime-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-169-airpods-pro-3-deal-is-back-for-prime-week.webp"
 description: "Amazon restocked AirPods Pro 3 at $169 ahead of Prime Day. Grab the $80 off now before the next stockout and enjoy premium audio for less today."
 categories: ["Hardware"]
 tags: ["Amazon", "AirPods Pro 3", "Prime Day"]

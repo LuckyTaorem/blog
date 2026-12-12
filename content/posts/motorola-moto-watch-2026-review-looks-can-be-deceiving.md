@@ -2,8 +2,8 @@
 title: "Motorola Moto Watch 2026: Premium Look, Fake Wear OS"
 date: 2026-08-14T06:25:34.354545+05:30
 draft: false
-images: ["images/motorola-moto-watch-2026-review-looks-can-be-deceiving.jpg"]
-thumbnail: "images/motorola-moto-watch-2026-review-looks-can-be-deceiving.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/motorola-moto-watch-2026-review-looks-can-be-deceiving.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/motorola-moto-watch-2026-review-looks-can-be-deceiving.webp"
 description: "Motorola's Moto Watch 2026 looks premium and lasts 13 days, but its RTOS replaces Wear OS, stripping away third‑party apps and fitness tracking."
 categories: ["Hardware"]
 tags: ["Motorola", "Smartwatch", "Wear OS"]

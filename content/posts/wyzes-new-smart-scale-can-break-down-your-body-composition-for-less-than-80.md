@@ -2,8 +2,8 @@
 title: "Wyze Smart Scale Unveiled"
 date: 2026-06-22T13:41:43.790992+00:00
 draft: false
-images: ["images/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80.jpg"]
-thumbnail: "images/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wyzes-new-smart-scale-can-break-down-your-body-composition-for-less-than-80.webp"
 description: "Wyze introduces a cheaper smart scale alternative with Bluetooth connectivity"
 categories: ["Hardware"]
 tags: ["Wyze", "Smart Scale", "Health Metrics"]

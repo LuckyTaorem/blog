@@ -2,8 +2,8 @@
 title: "Zohran Mamdani’s Digital‑First Governance: One Year In"
 date: 2026-11-07T16:07:11.591036+05:30
 draft: false
-images: ["images/our-risk-their-reward-zohran-mamdani-on-ai-and-data-centers.jpg"]
-thumbnail: "images/our-risk-their-reward-zohran-mamdani-on-ai-and-data-centers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/our-risk-their-reward-zohran-mamdani-on-ai-and-data-centers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/our-risk-their-reward-zohran-mamdani-on-ai-and-data-centers.webp"
 description: "Mayor Zohran Mamdani reflects on his first year, using WhatsApp, social media, and creators to reshape NYC governance for working‑class New Yorkers."
 categories: ["Business"]
 tags: ["digital governance", "social media", "NYC politics"]

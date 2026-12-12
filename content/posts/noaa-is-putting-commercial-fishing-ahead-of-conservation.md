@@ -2,8 +2,8 @@
 title: "NOAA’s New Priorities Endanger Marine Life and Fisheries"
 date: 2026-09-13T23:51:49.905781+05:30
 draft: false
-images: ["images/noaa-is-putting-commercial-fishing-ahead-of-conservation.jpg"]
-thumbnail: "images/noaa-is-putting-commercial-fishing-ahead-of-conservation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/noaa-is-putting-commercial-fishing-ahead-of-conservation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/noaa-is-putting-commercial-fishing-ahead-of-conservation.webp"
 description: "NOAA’s new agenda, rolled out under Trump’s “Restoring American Seafood Competitiveness” order, risks weakening safeguards for leatherbacks, sea lions, whales and U.S. fish stocks."
 categories: ["Business"]
 tags: ["NOAA", "Marine Conservation", "Trump Administration"]

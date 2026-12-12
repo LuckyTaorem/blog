@@ -2,8 +2,8 @@
 title: "Alienware 15 Review: Budget Gaming Power at $1,200"
 date: 2026-08-01T11:45:30.637852+05:30
 draft: false
-images: ["images/alienware-15-review-perfect-timing-for-a-budget-gaming-laptop.jpg"]
-thumbnail: "images/alienware-15-review-perfect-timing-for-a-budget-gaming-laptop.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/alienware-15-review-perfect-timing-for-a-budget-gaming-laptop.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/alienware-15-review-perfect-timing-for-a-budget-gaming-laptop.webp"
 description: "Dell's Alienware 15 finally brings a true budget gaming laptop to market, balancing RTX 5050 performance with a modest design and price for gamers."
 categories: ["Gaming"]
 tags: ["Alienware 15", "budget gaming laptop", "RTX 5050"]

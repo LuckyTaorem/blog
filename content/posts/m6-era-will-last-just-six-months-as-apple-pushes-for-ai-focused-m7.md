@@ -2,8 +2,8 @@
 title: "Apple's M6 Era Shortlived"
 date: 2026-07-14T19:20:51.377398+05:30
 draft: false
-images: ["images/m6-era-will-last-just-six-months-as-apple-pushes-for-ai-focused-m7.jpg"]
-thumbnail: "images/m6-era-will-last-just-six-months-as-apple-pushes-for-ai-focused-m7.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m6-era-will-last-just-six-months-as-apple-pushes-for-ai-focused-m7.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m6-era-will-last-just-six-months-as-apple-pushes-for-ai-focused-m7.webp"
 description: "Apple's M6 processor era expected to last only six months as company pushes for AI-focused M7"
 categories: ["Hardware"]
 tags: ["Apple", "M6", "M7", "AI-focused Chips"]

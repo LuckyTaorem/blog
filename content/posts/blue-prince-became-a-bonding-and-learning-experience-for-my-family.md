@@ -2,8 +2,8 @@
 title: "Gaming Bonds Families"
 date: 2026-07-13T23:02:44.542516+05:30
 draft: false
-images: ["images/blue-prince-became-a-bonding-and-learning-experience-for-my-family.jpg"]
-thumbnail: "images/blue-prince-became-a-bonding-and-learning-experience-for-my-family.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blue-prince-became-a-bonding-and-learning-experience-for-my-family.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blue-prince-became-a-bonding-and-learning-experience-for-my-family.webp"
 description: "Discover how gaming can bring families closer together and create lasting memories."
 categories: ["Gaming"]
 tags: ["Family Gaming", "Bonding Experience", "Learning Through Gaming"]

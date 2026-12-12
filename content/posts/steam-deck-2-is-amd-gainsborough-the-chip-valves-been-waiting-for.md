@@ -2,8 +2,8 @@
 title: "Steam Deck 2 Leak: AMD Gainsborough Chip for Handheld"
 date: 2026-10-04T00:19:37.139457+05:30
 draft: false
-images: ["images/steam-deck-2-is-amd-gainsborough-the-chip-valves-been-waiting-for.jpg"]
-thumbnail: "images/steam-deck-2-is-amd-gainsborough-the-chip-valves-been-waiting-for.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steam-deck-2-is-amd-gainsborough-the-chip-valves-been-waiting-for.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steam-deck-2-is-amd-gainsborough-the-chip-valves-been-waiting-for.webp"
 description: "New AMD Gainsborough APU, spotted in a driver leak, may finally give Valve the generational performance jump needed for a Steam Deck 2 handheld."
 categories: ["Gaming"]
 tags: ["Steam Deck","AMD","Gainsborough","Handheld Gaming"]

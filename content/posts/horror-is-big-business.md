@@ -2,8 +2,8 @@
 title: "Resident Evil Requiem: Horror’s New Tech Frontier"
 date: 2026-10-13T16:28:21.744794+05:30
 draft: false
-images: ["images/horror-is-big-business.jpg"]
-thumbnail: "images/horror-is-big-business.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/horror-is-big-business.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/horror-is-big-business.webp"
 description: "Explore how Resident Evil Requiem’s 8 million sales underscore horror’s surge in tech, its industry impact, and future trends in gaming and media."
 categories: ["Gaming"]
 tags: ["Resident Evil", "Horror", "Capcom"]

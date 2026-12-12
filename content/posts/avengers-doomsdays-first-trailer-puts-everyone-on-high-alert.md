@@ -2,8 +2,8 @@
 title: "Avengers Doomsday: RDJ Returns as Doctor Doom"
 date: 2026-07-21T22:33:29.576429+05:30
 draft: false
-images: ["images/avengers-doomsdays-first-trailer-puts-everyone-on-high-alert.jpg"]
-thumbnail: "images/avengers-doomsdays-first-trailer-puts-everyone-on-high-alert.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/avengers-doomsdays-first-trailer-puts-everyone-on-high-alert.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/avengers-doomsdays-first-trailer-puts-everyone-on-high-alert.webp"
 description: "Marvel reveals Avengers Doomsday featuring Robert Downey Jr. as Doctor Doom in a chaotic clash between the X-Men, Fantastic Four, and Avengers."
 categories: ["Movie"]
 tags: ["Marvel", "MCU", "Robert Downey Jr"]

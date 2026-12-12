@@ -2,8 +2,8 @@
 title: "Marvel Announces New X‑Men MCU Cast for 2028 Film"
 date: 2026-08-16T21:19:38.895462+05:30
 draft: false
-images: ["images/marvel-reveals-the-new-x-men-cast-including-inde-navarrette-and-adam-driver.jpg"]
-thumbnail: "images/marvel-reveals-the-new-x-men-cast-including-inde-navarrette-and-adam-driver.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/marvel-reveals-the-new-x-men-cast-including-inde-navarrette-and-adam-driver.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/marvel-reveals-the-new-x-men-cast-including-inde-navarrette-and-adam-driver.webp"
 description: "Marvel's D‑23 reveal confirms the X‑Men will join the MCU in 2028, unveiling a star‑studded cast led by Sadie Sink, Kit Connor and Christopher Abbott."
 categories: ["Movie"]
 tags: ["Marvel", "X-Men", "MCU"]

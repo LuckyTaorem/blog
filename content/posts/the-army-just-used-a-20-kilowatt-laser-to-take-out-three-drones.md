@@ -2,8 +2,8 @@
 title: "Army Deploys 20‑kW Laser to Shoot Down Drones"
 date: 2026-09-05T23:04:13.660733+05:30
 draft: false
-images: ["images/the-army-just-used-a-20-kilowatt-laser-to-take-out-three-drones.jpg"]
-thumbnail: "images/the-army-just-used-a-20-kilowatt-laser-to-take-out-three-drones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-army-just-used-a-20-kilowatt-laser-to-take-out-three-drones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-army-just-used-a-20-kilowatt-laser-to-take-out-three-drones.webp"
 description: "The U.S. Army used a 20‑kW laser to down three drones threatening border security, with AeroVironment’s Locust system and the AMP‑HEL program’s progress."
 categories: ["Security"]
 tags: ["Laser Weapon", "Border Security", "AeroVironment"]

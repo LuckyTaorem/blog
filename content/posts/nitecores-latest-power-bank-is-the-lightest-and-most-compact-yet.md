@@ -2,8 +2,8 @@
 title: "Nitecore NB10000 Gen 4: Lightest 10k mAh Power Bank"
 date: 2026-08-08T21:30:58.089722+05:30
 draft: false
-images: ["images/nitecores-latest-power-bank-is-the-lightest-and-most-compact-yet.jpg"]
-thumbnail: "images/nitecores-latest-power-bank-is-the-lightest-and-most-compact-yet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nitecores-latest-power-bank-is-the-lightest-and-most-compact-yet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nitecores-latest-power-bank-is-the-lightest-and-most-compact-yet.webp"
 description: "Nitecore’s NB10000 Gen 4 packs 10,000 mAh into a 146‑gram, 1.45 × 11.6 × 4.68 cm case, setting a new benchmark for the lightest 10k mAh power bank."
 categories: ["Hardware"]
 tags: ["Power Bank","Nitecore","Ultralight Gear"]

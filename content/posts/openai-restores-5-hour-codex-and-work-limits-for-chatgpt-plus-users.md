@@ -2,8 +2,8 @@
 title: "OpenAI Restores 5‑Hour Codex Limit, Tweaks ChatGPT Plus"
 date: 2026-08-31T15:35:07.638431+05:30
 draft: false
-images: ["images/openai-restores-5-hour-codex-and-work-limits-for-chatgpt-plus-users.jpg"]
-thumbnail: "images/openai-restores-5-hour-codex-and-work-limits-for-chatgpt-plus-users.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-restores-5-hour-codex-and-work-limits-for-chatgpt-plus-users.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-restores-5-hour-codex-and-work-limits-for-chatgpt-plus-users.webp"
 description: "OpenAI reinstates a five‑hour daily cap for Codex and revises work limits for ChatGPT Plus, signaling a shift in resource allocation for developers."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "ChatGPT Plus", "Codex"]

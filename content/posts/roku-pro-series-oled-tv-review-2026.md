@@ -2,8 +2,8 @@
 title: "Roku Pro Series OLED TV Review: Budget Luxury at $1,000"
 date: 2026-10-24T23:49:20.303621+05:30
 draft: false
-images: ["images/roku-pro-series-oled-tv-review-2026.jpg"]
-thumbnail: "images/roku-pro-series-oled-tv-review-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/roku-pro-series-oled-tv-review-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/roku-pro-series-oled-tv-review-2026.webp"
 description: "Roku’s first OLED TV, the Pro Series, delivers deep blacks, vivid colors and Roku’s easy UI at a $1,000 entry price, disrupting the budget TV segment."
 categories: ["Hardware"]
 tags: ["Roku", "OLED TV", "Budget TV"]

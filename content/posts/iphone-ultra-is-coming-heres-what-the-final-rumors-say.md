@@ -2,8 +2,8 @@
 title: "Missing Details Undermine Foldable Phone Coverage"
 date: 2026-09-16T14:20:34.316411+05:30
 draft: false
-images: ["images/iphone-ultra-is-coming-heres-what-the-final-rumors-say.jpg"]
-thumbnail: "images/iphone-ultra-is-coming-heres-what-the-final-rumors-say.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-ultra-is-coming-heres-what-the-final-rumors-say.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-ultra-is-coming-heres-what-the-final-rumors-say.webp"
 description: "Explore how sparse reporting on foldable smartphones—especially Apple’s rumored iPhone Duo—creates consumer confusion, hampers market growth, and challenges journalists."
 categories: ["Hardware"]
 tags: ["Foldable Phones", "Apple iPhone Duo", "Tech Journalism"]

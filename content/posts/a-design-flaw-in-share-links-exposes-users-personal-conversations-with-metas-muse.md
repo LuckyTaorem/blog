@@ -2,8 +2,8 @@
 title: "Meta Muse Share Links Leak Private Data Security Alert"
 date: 2026-10-24T23:50:30.171391+05:30
 draft: false
-images: ["images/a-design-flaw-in-share-links-exposes-users-personal-conversations-with-metas-muse.jpg"]
-thumbnail: "images/a-design-flaw-in-share-links-exposes-users-personal-conversations-with-metas-muse.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-design-flaw-in-share-links-exposes-users-personal-conversations-with-metas-muse.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-design-flaw-in-share-links-exposes-users-personal-conversations-with-metas-muse.webp"
 description: "Researchers discovered that Meta’s Muse AI sharing URLs expose private conversations via predictable subdomains, prompting a temporary feature pause."
 categories: ["Security"]
 tags: ["Meta", "Muse", "URL vulnerability"]

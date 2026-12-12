@@ -2,8 +2,8 @@
 title: "Apple's Grip"
 date: 2026-06-18T22:56:30.326040+00:00
 draft: false
-images: ["images/apple-opens-up-app-store-to-new-competition-in-brazil.jpg"]
-thumbnail: "images/apple-opens-up-app-store-to-new-competition-in-brazil.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-opens-up-app-store-to-new-competition-in-brazil.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-opens-up-app-store-to-new-competition-in-brazil.webp"
 description: "Apple's control over iPhone apps in Brazil is loosening, what does this mean for developers and users?"
 categories: ["Mobile Development"]
 tags: ["Apple", "iPhone", "App Store", "Brazil"]

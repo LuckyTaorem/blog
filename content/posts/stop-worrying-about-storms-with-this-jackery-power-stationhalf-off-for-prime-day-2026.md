@@ -2,8 +2,8 @@
 title: "Jackery Power Station"
 date: 2026-07-06T23:28:36.260314+05:30
 draft: false
-images: ["images/stop-worrying-about-storms-with-this-jackery-power-stationhalf-off-for-prime-day-2026.jpg"]
-thumbnail: "images/stop-worrying-about-storms-with-this-jackery-power-stationhalf-off-for-prime-day-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/stop-worrying-about-storms-with-this-jackery-power-stationhalf-off-for-prime-day-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/stop-worrying-about-storms-with-this-jackery-power-stationhalf-off-for-prime-day-2026.webp"
 description: "Get ready for summer storms with Jackery Power Station deals on Prime Day"
 categories: ["Hardware"]
 tags: ["Jackery", "Power Station", "Prime Day"]

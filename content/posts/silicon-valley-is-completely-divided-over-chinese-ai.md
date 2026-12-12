@@ -2,8 +2,8 @@
 title: "Silicon Valley Split Over Chinese Open‑Weight AI Models"
 date: 2026-07-27T12:19:58.617311+05:30
 draft: false
-images: ["images/silicon-valley-is-completely-divided-over-chinese-ai.jpg"]
-thumbnail: "images/silicon-valley-is-completely-divided-over-chinese-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/silicon-valley-is-completely-divided-over-chinese-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/silicon-valley-is-completely-divided-over-chinese-ai.webp"
 description: "A rift emerges as frontier AI labs push regulation of Chinese‑made open‑weight models, while startups and VCs warn bans will choke innovation."
 categories: ["Artificial Intelligence"]
 tags: ["Open-Weight AI", "Regulation", "Silicon Valley"]

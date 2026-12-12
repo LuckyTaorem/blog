@@ -2,8 +2,8 @@
 title: "Voyager 2 Gets 2026 ‘Big Bang’ Update, Extending Life"
 date: 2026-08-14T10:46:06.899326+05:30
 draft: false
-images: ["images/nasa-updates-voyager-2-to-extend-the-1977-probes-lifespan-yet-again.jpg"]
-thumbnail: "images/nasa-updates-voyager-2-to-extend-the-1977-probes-lifespan-yet-again.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-updates-voyager-2-to-extend-the-1977-probes-lifespan-yet-again.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-updates-voyager-2-to-extend-the-1977-probes-lifespan-yet-again.webp"
 description: "NASA’s latest software patch, dubbed ‘Big Bang’, turns off high‑power systems on Voyager 2, swapping them for low‑power alternatives to keep the probe alive for another year."
 categories: ["Space"]
 tags: ["Voyager", "NASA", "RTG", "Spacecraft Software"]

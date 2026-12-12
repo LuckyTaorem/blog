@@ -2,8 +2,8 @@
 title: "Back-to-School Apple Savings at Best Buy & Amazon"
 date: 2026-08-08T21:27:38.869825+05:30
 draft: false
-images: ["images/best-back-to-school-apple-bargains-macbook-pro-airpods-apple-watch-and-airtag-2.jpg"]
-thumbnail: "images/best-back-to-school-apple-bargains-macbook-pro-airpods-apple-watch-and-airtag-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-back-to-school-apple-bargains-macbook-pro-airpods-apple-watch-and-airtag-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-back-to-school-apple-bargains-macbook-pro-airpods-apple-watch-and-airtag-2.webp"
 description: "Best Buy and Amazon roll out deep back‑to‑school discounts on Apple’s latest MacBook Pros, AirPods Max 2, iPhone Air, Watch Series 11 and AirTag 2."
 categories: ["Hardware"]
 tags: ["Apple", "Back-to-School", "Deals"]

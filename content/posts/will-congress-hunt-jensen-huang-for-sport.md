@@ -2,8 +2,8 @@
 title: "Congress May Probe Nvidia CEO Jensen Huang’s Conduct"
 date: 2026-12-04T19:18:40.979386+05:30
 draft: false
-images: ["images/will-congress-hunt-jensen-huang-for-sport.jpg"]
-thumbnail: "images/will-congress-hunt-jensen-huang-for-sport.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/will-congress-hunt-jensen-huang-for-sport.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/will-congress-hunt-jensen-huang-for-sport.webp"
 description: "Congress may probe Nvidia CEO Jensen Huang over alleged multiple affairs, igniting debate on executive accountability and corporate governance."
 categories: ["Legal/Compliance"]
 tags: ["Jensen Huang", "Nvidia", "Congress investigation"]

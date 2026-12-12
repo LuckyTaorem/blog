@@ -2,8 +2,8 @@
 title: "Instinct AI Assistant Gets Its Own Email Address"
 date: 2026-09-11T00:08:42.491691+05:30
 draft: false
-images: ["images/viral-ai-assistant-instinct-now-has-its-own-email-address.jpg"]
-thumbnail: "images/viral-ai-assistant-instinct-now-has-its-own-email-address.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/viral-ai-assistant-instinct-now-has-its-own-email-address.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/viral-ai-assistant-instinct-now-has-its-own-email-address.webp"
 description: "Instinct, a $2.5 billion AI assistant, now owns an email address, enabling autonomous account creation, secure logins via 1Password, and Stripe‑powered payments."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Email", "Security"]

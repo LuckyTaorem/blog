@@ -2,8 +2,8 @@
 title: "OpenAI Jalapeño Chip Sets Benchmark for AI Inference"
 date: 2026-09-02T13:39:06.306385+05:30
 draft: false
-images: ["images/jalapenos-first-results-show-industry-leading-speed-and-efficiency-in-ai-inference.jpg"]
-thumbnail: "images/jalapenos-first-results-show-industry-leading-speed-and-efficiency-in-ai-inference.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jalapenos-first-results-show-industry-leading-speed-and-efficiency-in-ai-inference.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jalapenos-first-results-show-industry-leading-speed-and-efficiency-in-ai-inference.webp"
 description: "OpenAI’s Jalapeño inference chip delivers a Pareto‑optimal mix of throughput, power efficiency and latency, beating NVIDIA‑based systems on benchmarks."
 categories: ["Hardware"]
 tags: ["AI inference","OpenAI","Jalapeño chip"]

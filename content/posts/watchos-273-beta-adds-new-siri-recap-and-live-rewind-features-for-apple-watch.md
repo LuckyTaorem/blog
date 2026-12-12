@@ -2,8 +2,8 @@
 title: "watchOS 273 Beta: Siri Recap & Live Rewind Unveiled"
 date: 2026-11-11T16:55:39.825712+05:30
 draft: false
-images: ["images/watchos-273-beta-adds-new-siri-recap-and-live-rewind-features-for-apple-watch.jpg"]
-thumbnail: "images/watchos-273-beta-adds-new-siri-recap-and-live-rewind-features-for-apple-watch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-273-beta-adds-new-siri-recap-and-live-rewind-features-for-apple-watch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-273-beta-adds-new-siri-recap-and-live-rewind-features-for-apple-watch.webp"
 description: "Apple's watchOS 273 beta introduces Siri Recap and Live Rewind, boosting AI interaction and playback on the Apple Watch for richer user experiences."
 categories: ["Software"]
 tags: ["watchOS", "Siri", "AI"]

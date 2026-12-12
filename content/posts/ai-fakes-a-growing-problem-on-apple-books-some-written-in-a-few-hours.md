@@ -2,8 +2,8 @@
 title: "AI‑Generated Fake Books Flood Apple Books Store"
 date: 2026-07-24T11:40:24.917721+05:30
 draft: false
-images: ["images/ai-fakes-a-growing-problem-on-apple-books-some-written-in-a-few-hours.jpg"]
-thumbnail: "images/ai-fakes-a-growing-problem-on-apple-books-some-written-in-a-few-hours.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-fakes-a-growing-problem-on-apple-books-some-written-in-a-few-hours.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-fakes-a-growing-problem-on-apple-books-some-written-in-a-few-hours.webp"
 description: "AI‑generated counterfeit books are flooding Apple Books, with fake titles appearing within hours, exposing platform security gaps and exploitation."
 categories: ["Artificial Intelligence"]
 tags: ["AI-generated content", "Apple Books", "digital publishing"]

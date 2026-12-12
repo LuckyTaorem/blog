@@ -2,8 +2,8 @@
 title: "Reflection AI Inks $1B Deal"
 date: 2026-07-14T22:18:08.485898+05:30
 draft: false
-images: ["images/reflection-inks-1b-compute-deal-with-nebius.jpg"]
-thumbnail: "images/reflection-inks-1b-compute-deal-with-nebius.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reflection-inks-1b-compute-deal-with-nebius.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reflection-inks-1b-compute-deal-with-nebius.webp"
 description: "Reflection AI signs $1B compute deal with Nebius for AI infrastructure"
 categories: ["Artificial Intelligence"]
 tags: ["Reflection AI", "Nebius", "AI Compute"]

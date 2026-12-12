@@ -2,8 +2,8 @@
 title: "Claude Code 2.1.224 Adds Cross‑Session Messaging"
 date: 2026-08-11T21:58:02.605253+05:30
 draft: false
-images: ["images/claude-code-adds-cross-session-messaging-on-macos.jpg"]
-thumbnail: "images/claude-code-adds-cross-session-messaging-on-macos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/claude-code-adds-cross-session-messaging-on-macos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/claude-code-adds-cross-session-messaging-on-macos.webp"
 description: "Anthropic’s Claude Code 2.1.224 now lets separate coding sessions talk on macOS and Linux, streamlining developer workflows and boosting productivity."
 categories: ["Software"]
 tags: ["Claude Code", "Anthropic", "AI Development"]

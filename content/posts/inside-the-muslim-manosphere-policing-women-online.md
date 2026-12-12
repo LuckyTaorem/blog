@@ -2,8 +2,8 @@
 title: "Inside the Muslim Manosphere: Algorithmic Gender Policing"
 date: 2026-10-14T02:18:46.182695+05:30
 draft: false
-images: ["images/inside-the-muslim-manosphere-policing-women-online.jpg"]
-thumbnail: "images/inside-the-muslim-manosphere-policing-women-online.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-the-muslim-manosphere-policing-women-online.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-the-muslim-manosphere-policing-women-online.webp"
 description: "Explore how the Muslim manosphere weaponizes Red Pill misogyny via algorithms, turning online hate into real‑world gender policing."
 categories: ["Security"]
 tags: ["Manosphere", "Online Harassment", "Algorithmic Bias"]

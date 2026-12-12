@@ -2,8 +2,8 @@
 title: "Apple's Hardware Ecosystem: Chips, OS, Connectivity"
 date: 2026-09-15T01:26:17.797355+05:30
 draft: false
-images: ["images/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more.jpg"]
-thumbnail: "images/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-airpods-5-with-upgraded-noise-cancellation-more.webp"
 description: "Explore how Apple's A20 Pro chip, visionOS 27, and USB‑C integration shape the future of mobile performance, AR experiences, and connectivity for developers."
 categories: ["Hardware"]
 tags: ["Apple", "A20 Pro", "visionOS", "USB-C", "Mobile Tech"]

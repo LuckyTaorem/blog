@@ -2,8 +2,8 @@
 title: "Turn Any TV Into a Smart TV: The Easy, Affordable Guide"
 date: 2026-11-10T17:07:37.205157+05:30
 draft: false
-images: ["images/the-easiest-way-to-turn-your-regular-tv-into-a-smart-tv.jpg"]
-thumbnail: "images/the-easiest-way-to-turn-your-regular-tv-into-a-smart-tv.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-easiest-way-to-turn-your-regular-tv-into-a-smart-tv.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-easiest-way-to-turn-your-regular-tv-into-a-smart-tv.webp"
 description: "Learn how to upgrade any TV to a smart TV with inexpensive streaming sticks and adapters—step‑by‑step instructions, pricing, and accessibility insights."
 categories: ["Hardware"]
 tags: ["Smart TV", "Streaming Sticks", "Accessibility"]

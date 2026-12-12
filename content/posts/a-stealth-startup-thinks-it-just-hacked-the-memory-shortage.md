@@ -2,8 +2,8 @@
 title: "Kepler Computing Unveils Memory Chip Architecture"
 date: 2026-09-12T23:20:08.817725+05:30
 draft: false
-images: ["images/a-stealth-startup-thinks-it-just-hacked-the-memory-shortage.jpg"]
-thumbnail: "images/a-stealth-startup-thinks-it-just-hacked-the-memory-shortage.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-stealth-startup-thinks-it-just-hacked-the-memory-shortage.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-stealth-startup-thinks-it-just-hacked-the-memory-shortage.webp"
 description: "Kepler Computing uses 3D stacking and ferroelectric materials to deliver high‑bandwidth memory and SRAM without EUV, easing the global chip shortage."
 categories: ["Hardware"]
 tags: ["Memory", "Semiconductor", "Startup"]

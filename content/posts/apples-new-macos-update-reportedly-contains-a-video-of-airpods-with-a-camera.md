@@ -2,8 +2,8 @@
 title: "Apple’s Camera AirPods Usher In Wearable Vision Era"
 date: 2026-08-19T21:30:12.439125+05:30
 draft: false
-images: ["images/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera.jpg"]
-thumbnail: "images/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-macos-update-reportedly-contains-a-video-of-airpods-with-a-camera.webp"
 description: "Leaked macOS 26.7 RC footage shows Apple’s upcoming AirPods with a built‑in camera, using Visual Intelligence and Siri for a fresh wearable experience."
 categories: ["Hardware"]
 tags: ["Apple", "AirPods", "Wearable Tech"]

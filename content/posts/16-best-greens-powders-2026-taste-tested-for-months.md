@@ -2,8 +2,8 @@
 title: "The Ultimate 2026 Green Powder Showdown: Taste, Science & Trust"
 date: 2026-06-20T13:37:56.103232+00:00
 draft: false
-images: ["images/16-best-greens-powders-2026-taste-tested-for-months.jpg"]
-thumbnail: "images/16-best-greens-powders-2026-taste-tested-for-months.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/16-best-greens-powders-2026-taste-tested-for-months.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/16-best-greens-powders-2026-taste-tested-for-months.webp"
 description: "Deep dive into 2026’s top green powders—taste tests, ingredient transparency, science, and expert verdicts. Find the best fit for you."
 categories: ["Healthcare Tech"]
 tags: ["greens powder", "nutrition", "supplements", "health tech", "dietary supplements"]

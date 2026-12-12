@@ -2,8 +2,8 @@
 title: "Supernatural VR Fitness Relaunch: Pricing, Content & Future"
 date: 2026-08-10T21:57:15.951782+05:30
 draft: false
-images: ["images/supernaturals-head-of-fitness-on-rebooting-the-vr-exercise-app-after-leaving-meta.jpg"]
-thumbnail: "images/supernaturals-head-of-fitness-on-rebooting-the-vr-exercise-app-after-leaving-meta.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/supernaturals-head-of-fitness-on-rebooting-the-vr-exercise-app-after-leaving-meta.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/supernaturals-head-of-fitness-on-rebooting-the-vr-exercise-app-after-leaving-meta.webp"
 description: "Supernatural, the VR workout app, leaves Meta, restores its 3,000‑plus workout library, returns to original pricing and eyes non‑VR fitness expansion."
 categories: ["Software"]
 tags: ["VR Fitness", "Supernatural", "Meta"]

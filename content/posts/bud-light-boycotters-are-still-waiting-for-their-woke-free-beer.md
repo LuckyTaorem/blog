@@ -2,8 +2,8 @@
 title: "Ultra Right Beer: Woke‑Free Brew in Bud Light Boycott"
 date: 2026-10-25T14:12:03.597342+05:30
 draft: false
-images: ["images/bud-light-boycotters-are-still-waiting-for-their-woke-free-beer.jpg"]
-thumbnail: "images/bud-light-boycotters-are-still-waiting-for-their-woke-free-beer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bud-light-boycotters-are-still-waiting-for-their-woke-free-beer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bud-light-boycotters-are-still-waiting-for-their-woke-free-beer.webp"
 description: "Conservative consultant Seth Weathers launches Ultra Right Beer, a ‘woke‑free’ brew targeting MAGA voters, sparking fresh debate on brand politics."
 categories: ["Business"]
 tags: ["beer", "political marketing", "boycott"]

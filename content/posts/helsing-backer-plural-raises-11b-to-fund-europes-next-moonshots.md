@@ -2,8 +2,8 @@
 title: "Plural Raises €1B to Fuel Europe’s Next Tech Moonshots"
 date: 2026-11-17T05:18:54.022509+05:30
 draft: false
-images: ["images/helsing-backer-plural-raises-11b-to-fund-europes-next-moonshots.jpg"]
-thumbnail: "images/helsing-backer-plural-raises-11b-to-fund-europes-next-moonshots.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/helsing-backer-plural-raises-11b-to-fund-europes-next-moonshots.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/helsing-backer-plural-raises-11b-to-fund-europes-next-moonshots.webp"
 description: "Operator-led VC Plural secures €1 billion to back capital-intensive European AI, energy, defense, health and space startups, targeting true moonshots."
 categories: ["Business"]
 tags: ["Venture Capital", "European Tech", "Moonshots"]

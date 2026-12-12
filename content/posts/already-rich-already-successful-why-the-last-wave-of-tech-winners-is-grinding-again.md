@@ -2,8 +2,8 @@
 title: "Tech Winners Grinding Again"
 date: 2026-07-15T22:22:13.375411+05:30
 draft: false
-images: ["images/already-rich-already-successful-why-the-last-wave-of-tech-winners-is-grinding-again.jpg"]
-thumbnail: "images/already-rich-already-successful-why-the-last-wave-of-tech-winners-is-grinding-again.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/already-rich-already-successful-why-the-last-wave-of-tech-winners-is-grinding-again.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/already-rich-already-successful-why-the-last-wave-of-tech-winners-is-grinding-again.webp"
 description: "Exploring the trend of successful tech individuals returning to work on AI projects"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Tech Trends", "Innovation"]

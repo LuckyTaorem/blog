@@ -2,8 +2,8 @@
 title: "Hospitals Revamp Measles Protocols Amid 2026 Surge"
 date: 2026-10-05T16:17:31.511387+05:30
 draft: false
-images: ["images/measles-is-forcing-hospitals-to-adapt-to-a-new-normal.jpg"]
-thumbnail: "images/measles-is-forcing-hospitals-to-adapt-to-a-new-normal.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/measles-is-forcing-hospitals-to-adapt-to-a-new-normal.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/measles-is-forcing-hospitals-to-adapt-to-a-new-normal.webp"
 description: "U.S. hospitals deploy revamped screening, isolation and telehealth workflows to combat a record measles outbreak, protecting vulnerable patients."
 categories: ["Healthcare Tech"]
 tags: ["Measles", "Hospital Protocols", "Public Health"]

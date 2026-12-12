@@ -2,8 +2,8 @@
 title: "Apple’s $9 Polishing Cloth: Design, Pricing, and Impact"
 date: 2026-08-31T00:14:40.775569+05:30
 draft: false
-images: ["images/apple-releases-new-polishing-cloth-for-9.jpg"]
-thumbnail: "images/apple-releases-new-polishing-cloth-for-9.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-polishing-cloth-for-9.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-polishing-cloth-for-9.webp"
 description: "Apple launches a $9 microfiber polishing cloth, a cheap accessory that sparks debate on pricing, sustainability, and Apple’s accessory strategy."
 categories: ["Hardware"]
 tags: ["Apple", "Accessories", "Pricing"]

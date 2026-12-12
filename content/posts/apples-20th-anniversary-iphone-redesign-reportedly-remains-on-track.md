@@ -2,8 +2,8 @@
 title: "Apple's 20th-Anniversary iPhone Redesign Still on Track"
 date: 2026-08-14T21:56:40.194582+05:30
 draft: false
-images: ["images/apples-20th-anniversary-iphone-redesign-reportedly-remains-on-track.jpg"]
-thumbnail: "images/apples-20th-anniversary-iphone-redesign-reportedly-remains-on-track.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-20th-anniversary-iphone-redesign-reportedly-remains-on-track.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-20th-anniversary-iphone-redesign-reportedly-remains-on-track.webp"
 description: "Apple’s rumored all-glass iPhone redesign for its 20th anniversary is reportedly delayed but still planned for 2025 Pro models. Here’s what it means."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone", "Smartphone Design", "Mobile Technology", "Product Development"]

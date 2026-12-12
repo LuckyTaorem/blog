@@ -2,8 +2,8 @@
 title: "Census Proposal to Drop Race, LGBTQ+ & Immigrant Data"
 date: 2026-08-09T10:18:03.755162+05:30
 draft: false
-images: ["images/census-proposal-would-stop-counting-undocumented-immigrantsand-ignore-race-and-sexual-orientation.jpg"]
-thumbnail: "images/census-proposal-would-stop-counting-undocumented-immigrantsand-ignore-race-and-sexual-orientation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/census-proposal-would-stop-counting-undocumented-immigrantsand-ignore-race-and-sexual-orientation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/census-proposal-would-stop-counting-undocumented-immigrantsand-ignore-race-and-sexual-orientation.webp"
 description: "A Commerce Dept. proposal would strip race and LGBTQ+ questions and omit undocumented residents from the 2030 Census, sparking legal controversy."
 categories: ["Legal/Compliance"]
 tags: ["Census", "Data Privacy", "Immigration Policy"]

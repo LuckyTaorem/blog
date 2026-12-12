@@ -2,8 +2,8 @@
 title: "OpenAI Breach via Anthropic Tool Reveals Security Gaps"
 date: 2026-09-24T00:40:15.831747+05:30
 draft: false
-images: ["images/researchers-used-claude-to-hack-openai.jpg"]
-thumbnail: "images/researchers-used-claude-to-hack-openai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-used-claude-to-hack-openai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-used-claude-to-hack-openai.webp"
 description: "A small security group exploited Anthropic’s testing tool to access an OpenAI employee’s ChatGPT account, exposing critical AI system vulnerabilities."
 categories: ["Security"]
 tags: ["OpenAI", "Anthropic", "AI Security"]

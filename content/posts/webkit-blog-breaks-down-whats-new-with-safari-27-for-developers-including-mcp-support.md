@@ -2,8 +2,8 @@
 title: "Safari 27 Unveiled: WebKit’s MCP Support Explained"
 date: 2026-09-26T01:00:10.667498+05:30
 draft: false
-images: ["images/webkit-blog-breaks-down-whats-new-with-safari-27-for-developers-including-mcp-support.jpg"]
-thumbnail: "images/webkit-blog-breaks-down-whats-new-with-safari-27-for-developers-including-mcp-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/webkit-blog-breaks-down-whats-new-with-safari-27-for-developers-including-mcp-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/webkit-blog-breaks-down-whats-new-with-safari-27-for-developers-including-mcp-support.webp"
 description: "Explore Apple’s latest WebKit update in Safari 27, featuring MCP support. Learn what it means for developers, performance, and future web standards."
 categories: ["Software"]
 tags: ["WebKit", "Safari", "MCP"]

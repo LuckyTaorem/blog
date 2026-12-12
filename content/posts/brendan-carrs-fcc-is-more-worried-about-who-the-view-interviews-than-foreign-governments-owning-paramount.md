@@ -2,8 +2,8 @@
 title: "FCC Waives Foreign Ownership Rule for Paramount‑Warner"
 date: 2026-09-21T14:45:45.998357+05:30
 draft: false
-images: ["images/brendan-carrs-fcc-is-more-worried-about-who-the-view-interviews-than-foreign-governments-owning-paramount.jpg"]
-thumbnail: "images/brendan-carrs-fcc-is-more-worried-about-who-the-view-interviews-than-foreign-governments-owning-paramount.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/brendan-carrs-fcc-is-more-worried-about-who-the-view-interviews-than-foreign-governments-owning-paramount.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/brendan-carrs-fcc-is-more-worried-about-who-the-view-interviews-than-foreign-governments-owning-paramount.webp"
 description: "The FCC grants a 49.5% equity waiver to Saudi, Qatari and Abu Dhabi funds in the Paramount‑Warner merger, raising regulatory and geopolitical concerns."
 categories: ["Business"]
 tags: ["FCC", "ParamountWarner", "SovereignWealth"]

@@ -2,8 +2,8 @@
 title: "Secure Your Home Wi‑Fi: ASUS Router Hardening Guide"
 date: 2026-09-30T15:29:40.697783+05:30
 draft: false
-images: ["images/how-to-improve-your-routers-security-in-10-minutes.jpg"]
-thumbnail: "images/how-to-improve-your-routers-security-in-10-minutes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-improve-your-routers-security-in-10-minutes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-improve-your-routers-security-in-10-minutes.webp"
 description: "Step‑by‑step hardening of ASUS home routers—change admin credentials, disable WPS, enable WPA3, set guest networks, and keep firmware up‑to‑date."
 categories: ["Security"]
 tags: ["router security", "ASUS", "home network"]

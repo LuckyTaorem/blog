@@ -2,8 +2,8 @@
 title: "Robotaxi Scorecard"
 date: 2026-06-21T17:28:50.450053+00:00
 draft: false
-images: ["images/techcrunch-mobility-a-new-robotaxi-scorecard-shows-chinas-dominance.jpg"]
-thumbnail: "images/techcrunch-mobility-a-new-robotaxi-scorecard-shows-chinas-dominance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-a-new-robotaxi-scorecard-shows-chinas-dominance.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-a-new-robotaxi-scorecard-shows-chinas-dominance.webp"
 description: "China dominates robotaxi scorecard with Baidu Apollo Go"
 categories: ["Artificial Intelligence"]
 tags: ["Robotaxi", "Autonomous Vehicles", "China", "Baidu Apollo Go"]

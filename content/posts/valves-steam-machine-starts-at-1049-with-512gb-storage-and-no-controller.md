@@ -2,8 +2,8 @@
 title: "Valve's Steam Machine: Price, Specs & Lottery Explained"
 date: 2026-06-25T03:24:26.553036+05:30
 draft: false
-images: ["images/valves-steam-machine-starts-at-1049-with-512gb-storage-and-no-controller.jpg"]
-thumbnail: "images/valves-steam-machine-starts-at-1049-with-512gb-storage-and-no-controller.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valves-steam-machine-starts-at-1049-with-512gb-storage-and-no-controller.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valves-steam-machine-starts-at-1049-with-512gb-storage-and-no-controller.webp"
 description: "Valve's $1,049 Steam Machine launches via lottery. Learn specs, pricing, controller delays, and how the reservation system works."
 categories: ["Gaming"]
 tags: ["Valve", "Steam Machine", "Gaming Hardware"]

@@ -2,8 +2,8 @@
 title: "Vision OS 27 Beta Unveiled: Siri AI, Spatial Worlds, and Curved Realities"
 date: 2026-06-26T00:57:07.681199+05:30
 draft: false
-images: ["images/apple-seeds-second-visionos-27-beta-to-developers.jpg"]
-thumbnail: "images/apple-seeds-second-visionos-27-beta-to-developers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeds-second-visionos-27-beta-to-developers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeds-second-visionos-27-beta-to-developers.webp"
 description: "Apple's Vision OS 27 beta introduces Siri AI, immersive spatial environments, and redesigned UI elements. Developers can test the update via Settings. This preview highlights key features shaping Apple's spatial computing future."
 categories: ["Software"]
 tags: ["Vision OS", "Siri AI", "Spatial Computing", "Apple Development", "Beta Testing"]

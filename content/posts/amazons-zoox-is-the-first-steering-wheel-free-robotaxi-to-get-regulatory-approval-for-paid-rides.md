@@ -2,8 +2,8 @@
 title: "Zoox Gets First NHTSA Approval for Robotaxi Rides"
 date: 2026-08-05T11:37:35.819904+05:30
 draft: false
-images: ["images/amazons-zoox-is-the-first-steering-wheel-free-robotaxi-to-get-regulatory-approval-for-paid-rides.jpg"]
-thumbnail: "images/amazons-zoox-is-the-first-steering-wheel-free-robotaxi-to-get-regulatory-approval-for-paid-rides.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-zoox-is-the-first-steering-wheel-free-robotaxi-to-get-regulatory-approval-for-paid-rides.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-zoox-is-the-first-steering-wheel-free-robotaxi-to-get-regulatory-approval-for-paid-rides.webp"
 description: "Amazon’s Zoox becomes the first steering‑wheel‑free robotaxi to receive NHTSA approval for paid rides, launching in Las Vegas next month."
 categories: ["Robotics"]
 tags: ["Amazon", "Zoox", "NHTSA", "AV", "Robotaxi"]

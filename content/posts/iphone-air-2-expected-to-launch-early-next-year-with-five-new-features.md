@@ -2,8 +2,8 @@
 title: "iPhone Air 2 Expected Early 2027 with Five New Upgrades"
 date: 2026-08-07T10:46:28.111884+05:30
 draft: false
-images: ["images/iphone-air-2-expected-to-launch-early-next-year-with-five-new-features.jpg"]
-thumbnail: "images/iphone-air-2-expected-to-launch-early-next-year-with-five-new-features.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-air-2-expected-to-launch-early-next-year-with-five-new-features.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-air-2-expected-to-launch-early-next-year-with-five-new-features.webp"
 description: "Apple’s iPhone Air 2 will debut Q1 2027 with a second 48 MP camera, smaller Dynamic Island, A20 Pro 2 nm chip, upgraded N2 Wi‑Fi/BT and C2 5G modem."
 categories: ["Hardware"]
 tags: ["iPhone Air 2", "Apple", "A20 Pro"]

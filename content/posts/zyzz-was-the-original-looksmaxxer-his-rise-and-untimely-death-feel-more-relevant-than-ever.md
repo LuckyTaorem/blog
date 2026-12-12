@@ -2,8 +2,8 @@
 title: "Zyzz: The Rise, Tragedy, and Legacy of a Fitness Icon"
 date: 2026-08-17T21:23:53.421165+05:30
 draft: false
-images: ["images/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever.jpg"]
-thumbnail: "images/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zyzz-was-the-original-looksmaxxer-his-rise-and-untimely-death-feel-more-relevant-than-ever.webp"
 description: "Explore Zyzz’s meteoric rise, the dark side of looksmaxxing, his fatal Thailand trip, and the documentary that reexamines his lasting impact!"
 categories: ["Movie"]
 tags: ["Zyzz", "looksmaxxing", "fitness influencer"]

@@ -2,8 +2,8 @@
 title: "2026 Smart Bird Feeders: Detailed Review & Rankings"
 date: 2026-11-17T17:52:34.055338+05:30
 draft: false
-images: ["images/the-best-smart-bird-feeders-for-backyard-birding-2026.jpg"]
-thumbnail: "images/the-best-smart-bird-feeders-for-backyard-birding-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-smart-bird-feeders-for-backyard-birding-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-smart-bird-feeders-for-backyard-birding-2026.webp"
 description: "After two years of field testing, we rank the best 2026 smart bird feeders, analyzing camera quality, AI ID, durability, app design, and value."
 categories: ["Hardware"]
 tags: ["smart bird feeders", "AI identification", "outdoor tech"]

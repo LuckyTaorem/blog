@@ -2,8 +2,8 @@
 title: "Unstable Interstellar Medium: New 3D Map Challenges Models"
 date: 2026-12-09T06:56:06.502250+05:30
 draft: false
-images: ["images/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed.jpg"]
-thumbnail: "images/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed.webp"
 description: "NASA’s New Horizons data merged with Gaia and UV maps reveals 41% of the interstellar medium is unstable, upending long‑standing star‑formation theories."
 categories: ["Space"]
 tags: ["Interstellar Medium", "NASA", "Astrophysics"]

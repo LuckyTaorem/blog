@@ -2,8 +2,8 @@
 title: "Reliance Jio Turns Old PCs Into AI‑Ready Cloud Machines"
 date: 2026-09-04T00:23:36.329038+05:30
 draft: false
-images: ["images/indias-richest-man-now-wants-to-turn-aging-computers-into-ai-ready-pcs.jpg"]
-thumbnail: "images/indias-richest-man-now-wants-to-turn-aging-computers-into-ai-ready-pcs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indias-richest-man-now-wants-to-turn-aging-computers-into-ai-ready-pcs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indias-richest-man-now-wants-to-turn-aging-computers-into-ai-ready-pcs.webp"
 description: "Jio expands its cloud PC service to Indian internet users, letting devices up to eight years old run AI‑ready workloads via streamed virtual machines."
 categories: ["Cloud Computing"]
 tags: ["Jio PC", "Cloud Gaming", "AI-ready PCs"]

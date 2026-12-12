@@ -2,8 +2,8 @@
 title: "Apple TV October Lineup: New Shows, Tech, and Trends"
 date: 2026-10-09T16:22:56.638765+05:30
 draft: false
-images: ["images/heres-everything-new-apple-tv-has-coming-in-october.jpg"]
-thumbnail: "images/heres-everything-new-apple-tv-has-coming-in-october.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-everything-new-apple-tv-has-coming-in-october.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-everything-new-apple-tv-has-coming-in-october.webp"
 description: "Explore Apple TV’s fresh October releases, from hit series to new comedy, plus the tech behind streaming and what it means for viewers today!"
 categories: ["Movie"]
 tags: ["Apple TV", "October releases", "Streaming tech"]

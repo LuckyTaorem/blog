@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Gets Four Fresh Colors and Refined Finish"
 date: 2026-09-18T00:44:27.694034+05:30
 draft: false
-images: ["images/apple-reveals-iphone-18-pro-models-will-be-available-in-four-new-colors.jpg"]
-thumbnail: "images/apple-reveals-iphone-18-pro-models-will-be-available-in-four-new-colors.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reveals-iphone-18-pro-models-will-be-available-in-four-new-colors.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reveals-iphone-18-pro-models-will-be-available-in-four-new-colors.webp"
 description: "Apple's 2026 event unveils iPhone 18 Pro and Pro Max in Deep Black, Silver, Glacier Blue, and Burgundy, with a more color‑matched rear design."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro","Color Options","Apple Event"]

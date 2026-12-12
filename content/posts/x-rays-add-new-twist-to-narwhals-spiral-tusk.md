@@ -2,8 +2,8 @@
 title: "Narwhal Tusks Reveal Hidden Dual Spiral Mystery"
 date: 2026-08-21T09:37:53.012946+05:30
 draft: false
-images: ["images/x-rays-add-new-twist-to-narwhals-spiral-tusk.jpg"]
-thumbnail: "images/x-rays-add-new-twist-to-narwhals-spiral-tusk.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-rays-add-new-twist-to-narwhals-spiral-tusk.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-rays-add-new-twist-to-narwhals-spiral-tusk.webp"
 description: "Nature Communications reveals a hidden opposite‑direction spiral in narwhal tusks, reshaping anatomy theories, mythic lore, and biomimetic prospects."
 categories: ["Other"]
 tags: ["Narwhal", "Marine Biology", "CT Scan"]

@@ -2,8 +2,8 @@
 title: "USB Trident Decoded: Identify Port Speed & Features"
 date: 2026-08-18T09:03:47.738468+05:30
 draft: false
-images: ["images/whats-the-usb-trident-symbol-for-how-to-know-what-kind-of-port-you-have.jpg"]
-thumbnail: "images/whats-the-usb-trident-symbol-for-how-to-know-what-kind-of-port-you-have.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-usb-trident-symbol-for-how-to-know-what-kind-of-port-you-have.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-usb-trident-symbol-for-how-to-know-what-kind-of-port-you-have.webp"
 description: "Learn the USB trident logo meaning, how colors and symbols reveal port speed, power delivery, Thunderbolt and DisplayPort Alt Mode, and why it matters"
 categories: ["Hardware"]
 tags: ["USB", "Port Identification", "Thunderbolt"]

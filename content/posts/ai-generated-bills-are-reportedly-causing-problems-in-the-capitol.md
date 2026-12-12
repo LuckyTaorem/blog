@@ -2,8 +2,8 @@
 title: "AI‑Drafted Bills Swamp Capitol, Lawyers Scramble"
 date: 2026-08-22T07:50:38.223072+05:30
 draft: false
-images: ["images/ai-generated-bills-are-reportedly-causing-problems-in-the-capitol.jpg"]
-thumbnail: "images/ai-generated-bills-are-reportedly-causing-problems-in-the-capitol.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-generated-bills-are-reportedly-causing-problems-in-the-capitol.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-generated-bills-are-reportedly-causing-problems-in-the-capitol.webp"
 description: "Congressional lawyers are overwhelmed by AI‑generated bills riddled with wrong terms, bad citations, and missing nuances, forcing costly rewrites."
 categories: ["Legal/Compliance"]
 tags: ["AI legislation", "Congress", "Legislative drafting"]

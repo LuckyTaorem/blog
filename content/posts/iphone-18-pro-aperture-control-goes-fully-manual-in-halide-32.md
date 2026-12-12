@@ -2,8 +2,8 @@
 title: "Halide 3.2 Adds Full Aperture Control for iPhone 18 Pro"
 date: 2026-10-11T00:58:19.067815+05:30
 draft: false
-images: ["images/iphone-18-pro-aperture-control-goes-fully-manual-in-halide-32.jpg"]
-thumbnail: "images/iphone-18-pro-aperture-control-goes-fully-manual-in-halide-32.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-aperture-control-goes-fully-manual-in-halide-32.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-aperture-control-goes-fully-manual-in-halide-32.webp"
 description: "Halide 3.2 removes Apple’s four‑stop limit, giving iPhone 18 Pro users unrestricted f‑stop selection, manual ISO, new film sims and a 16:9 mode."
 categories: ["Software"]
 tags: ["Halide", "iPhone 18 Pro", "Variable Aperture"]

@@ -2,8 +2,8 @@
 title: "How Google Maps AI Is Redefining Traffic Forecasting"
 date: 2026-12-09T22:46:08.503273+05:30
 draft: false
-images: ["images/how-google-maps-uses-ai-to-forecast-traffic.jpg"]
-thumbnail: "images/how-google-maps-uses-ai-to-forecast-traffic.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-google-maps-uses-ai-to-forecast-traffic.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-google-maps-uses-ai-to-forecast-traffic.webp"
 description: "Google Maps uses DeepMind‑powered AI, historic data and real‑time reports to sharpen route accuracy, ease congestion and give planners insight."
 categories: ["Artificial Intelligence"]
 tags: ["Google Maps", "AI traffic forecasting", "DeepMind"]

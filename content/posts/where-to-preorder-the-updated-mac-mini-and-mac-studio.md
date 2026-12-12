@@ -2,8 +2,8 @@
 title: "Apple Unveils M6 Mac Mini & M5 Ultra Mac Studio"
 date: 2026-08-27T14:22:02.235342+05:30
 draft: false
-images: ["images/where-to-preorder-the-updated-mac-mini-and-mac-studio.jpg"]
-thumbnail: "images/where-to-preorder-the-updated-mac-mini-and-mac-studio.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/where-to-preorder-the-updated-mac-mini-and-mac-studio.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/where-to-preorder-the-updated-mac-mini-and-mac-studio.webp"
 description: "Apple refreshes Mac Mini and Mac Studio with M6 and M5 Ultra chips, delivering AI gains, Wi‑Fi 7, Bluetooth 6, and shipping from Sep 22, 2026."
 categories: ["Hardware"]
 tags: ["Mac Mini", "Mac Studio", "M6 Chip"]

@@ -2,8 +2,8 @@
 title: "Apple TV August Lineup: Ted Lasso, Dark Matter & More"
 date: 2026-07-30T11:38:36.736893+05:30
 draft: false
-images: ["images/heres-everything-new-apple-tv-has-coming-in-august.jpg"]
-thumbnail: "images/heres-everything-new-apple-tv-has-coming-in-august.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-everything-new-apple-tv-has-coming-in-august.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-everything-new-apple-tv-has-coming-in-august.webp"
 description: "Apple TV's August slate drops the long‑awaited Ted Lasso return, a fresh Dark Matter season, new Silo episodes, and several fan‑favorite series."
 categories: ["Movie"]
 tags: ["Apple TV", "Ted Lasso", "Streaming"]

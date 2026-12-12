@@ -2,8 +2,8 @@
 title: "Apple Pay Set to Launch in India This October Soon"
 date: 2026-08-15T09:38:11.164253+05:30
 draft: false
-images: ["images/apple-pay-to-launch-in-india-by-october.jpg"]
-thumbnail: "images/apple-pay-to-launch-in-india-by-october.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-pay-to-launch-in-india-by-october.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-pay-to-launch-in-india-by-october.webp"
 description: "Apple Pay will debut in India this October, supporting Visa and Mastercard while UPI integration awaits NPCI clearance and bank partnerships."
 categories: ["Finance/FinTech"]
 tags: ["Apple Pay", "India", "Mobile Payments"]

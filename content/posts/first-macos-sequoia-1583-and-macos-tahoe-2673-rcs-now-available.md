@@ -2,8 +2,8 @@
 title: "Apple Rolls Out macOS Sequoia & Tahoe RCs + 27.3 Beta"
 date: 2026-11-12T03:40:44.202863+05:30
 draft: false
-images: ["images/first-macos-sequoia-1583-and-macos-tahoe-2673-rcs-now-available.jpg"]
-thumbnail: "images/first-macos-sequoia-1583-and-macos-tahoe-2673-rcs-now-available.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/first-macos-sequoia-1583-and-macos-tahoe-2673-rcs-now-available.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/first-macos-sequoia-1583-and-macos-tahoe-2673-rcs-now-available.webp"
 description: "Apple ships macOS Sequoia 15.8.3 and Tahoe 26.7.3 RCs, plus macOS 27.3 beta 1 with Safari vertical tabs, adaptive dark mode and Siri AI actions."
 categories: ["Software"]
 tags: ["macOS", "Release Candidate", "Safari"]

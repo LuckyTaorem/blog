@@ -2,8 +2,8 @@
 title: "NVIDIA GTC Berlin 2026: AI, Robotics & Industry Shift"
 date: 2026-11-02T17:06:23.858246+05:30
 draft: false
-images: ["images/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote.jpg"]
-thumbnail: "images/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gtc-berlin-2026-live-updates-from-nvidia-ceo-jensen-huangs-keynote.webp"
 description: "Jensen Huang’s GTC Berlin keynote unveils NVIDIA’s DSX POD, Open Shell AI agents, open models, and a robotics push, reshaping Europe’s AI landscape."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "GTC Berlin 2026", "AI Infrastructure"]

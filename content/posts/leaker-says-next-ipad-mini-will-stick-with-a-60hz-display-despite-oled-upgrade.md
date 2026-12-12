@@ -2,8 +2,8 @@
 title: "9to5Mac News Summary"
 date: 2026-07-19T21:58:48.239314+05:30
 draft: false
-images: ["images/leaker-says-next-ipad-mini-will-stick-with-a-60hz-display-despite-oled-upgrade.jpg"]
-thumbnail: "images/leaker-says-next-ipad-mini-will-stick-with-a-60hz-display-despite-oled-upgrade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaker-says-next-ipad-mini-will-stick-with-a-60hz-display-despite-oled-upgrade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaker-says-next-ipad-mini-will-stick-with-a-60hz-display-despite-oled-upgrade.webp"
 description: "9to5Mac news summary and Apple related updates"
 categories: ["Software"]
 tags: ["Apple", "9to5Mac", "Tech News"]

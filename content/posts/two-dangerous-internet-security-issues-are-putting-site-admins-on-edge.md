@@ -2,8 +2,8 @@
 title: "Critical TLS and PHP Flaws Put Web at Risk for admins"
 date: 2026-10-28T01:43:21.002795+05:30
 draft: false
-images: ["images/two-dangerous-internet-security-issues-are-putting-site-admins-on-edge.jpg"]
-thumbnail: "images/two-dangerous-internet-security-issues-are-putting-site-admins-on-edge.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/two-dangerous-internet-security-issues-are-putting-site-admins-on-edge.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/two-dangerous-internet-security-issues-are-putting-site-admins-on-edge.webp"
 description: "Two new internet flaws—weak TLS certificates and critical PHP bugs—allow credential forgery and remote code execution, prompting a massive cleanup."
 categories: ["Security"]
 tags: ["TLS", "PHP", "vulnerability", "cybersecurity"]

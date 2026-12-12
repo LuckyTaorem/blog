@@ -2,8 +2,8 @@
 title: "Apple i Phone Duo Launch Triggers Foldable Market Shift"
 date: 2026-09-30T15:27:31.527834+05:30
 draft: false
-images: ["images/why-the-iphone-duo-could-be-beneficial-for-samsungs-galaxy-z-fold-8.jpg"]
-thumbnail: "images/why-the-iphone-duo-could-be-beneficial-for-samsungs-galaxy-z-fold-8.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-the-iphone-duo-could-be-beneficial-for-samsungs-galaxy-z-fold-8.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-the-iphone-duo-could-be-beneficial-for-samsungs-galaxy-z-fold-8.webp"
 description: "Apple's i Phone Duo debut shakes the foldable arena, boosting Samsung's Galaxy Z Fold 8 sales and reshaping pricing, design, and ecosystem dynamics."
 categories: ["Hardware"]
 tags: ["Apple", "Foldable Phones", "Samsung"]

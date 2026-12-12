@@ -2,8 +2,8 @@
 title: "WhatsApp Upgrades 2FA with Alphanumeric Passwords"
 date: 2026-08-30T00:18:56.184170+05:30
 draft: false
-images: ["images/whatsapp-is-upgrading-its-2fa-settings.jpg"]
-thumbnail: "images/whatsapp-is-upgrading-its-2fa-settings.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-is-upgrading-its-2fa-settings.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-is-upgrading-its-2fa-settings.webp"
 description: "WhatsApp now replaces the six‑digit PIN with an alphanumeric 2FA password, adds passkey support and shows caller‑ID context for unknown numbers."
 categories: ["Security"]
 tags: ["WhatsApp", "2FA", "Passkeys"]

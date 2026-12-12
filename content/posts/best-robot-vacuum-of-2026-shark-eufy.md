@@ -2,8 +2,8 @@
 title: "2026’s Top Robot Vacuums: AI Stain Detection & More"
 date: 2026-08-02T11:49:04.256340+05:30
 draft: false
-images: ["images/best-robot-vacuum-of-2026-shark-eufy.jpg"]
-thumbnail: "images/best-robot-vacuum-of-2026-shark-eufy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-robot-vacuum-of-2026-shark-eufy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-robot-vacuum-of-2026-shark-eufy.webp"
 description: "In-depth testing of 2026’s best robot vacuums reveals AI stain detection, mopping power, and obstacle avoidance across a busy three‑story home."
 categories: ["Robotics"]
 tags: ["robot vacuums", "AI cleaning", "home automation"]

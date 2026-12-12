@@ -2,8 +2,8 @@
 title: "Planet A Raises €200 M Fund, Expands Beyond Climate Tech"
 date: 2026-12-03T22:58:26.963683+05:30
 draft: false
-images: ["images/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund.jpg"]
-thumbnail: "images/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund.webp"
 description: "Planet A raises €200 M second fund, expanding beyond climate tech to back foundational European tech that fuels societal impact and strengthens the economy."
 categories: ["Business"]
 tags: ["Venture Capital", "European Tech", "Foundational Technologies"]

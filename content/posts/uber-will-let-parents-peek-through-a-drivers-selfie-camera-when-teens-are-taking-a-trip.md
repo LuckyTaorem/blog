@@ -2,8 +2,8 @@
 title: "Uber Adds Live Video Feed for Teen Rides, Parents Watch"
 date: 2026-08-30T00:16:56.503425+05:30
 draft: false
-images: ["images/uber-will-let-parents-peek-through-a-drivers-selfie-camera-when-teens-are-taking-a-trip.jpg"]
-thumbnail: "images/uber-will-let-parents-peek-through-a-drivers-selfie-camera-when-teens-are-taking-a-trip.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-will-let-parents-peek-through-a-drivers-selfie-camera-when-teens-are-taking-a-trip.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-will-let-parents-peek-through-a-drivers-selfie-camera-when-teens-are-taking-a-trip.webp"
 description: "Uber pilots a feature that streams live video from a driver’s selfie camera during teen trips, with privacy safeguards and a U.S. rollout soon."
 categories: ["Security"]
 tags: ["Uber", "Parental Controls", "Live Video"]

@@ -2,8 +2,8 @@
 title: "AI super PACs Spend $1M on South Dakota Senate Race"
 date: 2026-09-22T01:38:13.693137+05:30
 draft: false
-images: ["images/ai-pacs-have-dumped-nearly-1-million-into-an-obscure-senate-race.jpg"]
-thumbnail: "images/ai-pacs-have-dumped-nearly-1-million-into-an-obscure-senate-race.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-pacs-have-dumped-nearly-1-million-into-an-obscure-senate-race.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-pacs-have-dumped-nearly-1-million-into-an-obscure-senate-race.webp"
 description: "AI super PACs backed by OpenAI, Andreessen Horowitz and tech labs have poured nearly $1 million into Sen. Mike Rounds’ race as data‑center rules tighten."
 categories: ["Artificial Intelligence"]
 tags: ["AI politics", "Super PACs", "Data centers"]

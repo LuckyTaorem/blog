@@ -2,8 +2,8 @@
 title: "Hainbach: The Maestro of Experimental Music & Tech Alchemy"
 date: 2026-06-20T15:48:09.228028+00:00
 draft: false
-images: ["images/musician-and-youtuber-hainbach-on-breath-of-the-wild-and-swiss-army-knives.jpg"]
-thumbnail: "images/musician-and-youtuber-hainbach-on-breath-of-the-wild-and-swiss-army-knives.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/musician-and-youtuber-hainbach-on-breath-of-the-wild-and-swiss-army-knives.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/musician-and-youtuber-hainbach-on-breath-of-the-wild-and-swiss-army-knives.webp"
 description: "Explore how experimental composer Hainbach blends lab gear, vintage synths, and plugins to create groundbreaking music. Dive into his workflow, tools, and philosophy."
 categories: ["Creative/Design"]
 tags: ["experimental music", "music production", "vintage gear", "DAW plugins", "Hainbach"]

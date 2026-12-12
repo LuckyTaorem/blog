@@ -2,8 +2,8 @@
 title: "Rivian Sues US Gov for Full Refund of Trump Tariffs"
 date: 2026-07-25T11:34:45.096950+05:30
 draft: false
-images: ["images/rivian-sues-the-us-government-for-full-refund-of-trump-tariffs.jpg"]
-thumbnail: "images/rivian-sues-the-us-government-for-full-refund-of-trump-tariffs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rivian-sues-the-us-government-for-full-refund-of-trump-tariffs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rivian-sues-the-us-government-for-full-refund-of-trump-tariffs.webp"
 description: "Rivian files lawsuit to reclaim tens of millions in tariffs paid under Trump’s unconstitutional IEEPA taxes, citing financial strain amid EV market challenges."
 categories: ["Business"]
 tags: ["Rivian", "EV Industry", "Trade Policy", "Legal Battle", "US Government"]

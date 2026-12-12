@@ -2,8 +2,8 @@
 title: "LG Promo Codes June"
 date: 2026-06-22T22:03:23.178384+00:00
 draft: false
-images: ["images/lg-promo-codes-and-coupons-for-june-2026.jpg"]
-thumbnail: "images/lg-promo-codes-and-coupons-for-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lg-promo-codes-and-coupons-for-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lg-promo-codes-and-coupons-for-june-2026.webp"
 description: "Discover the latest LG promo codes and coupons for June 2026 and save on TVs, appliances, and more."
 categories: ["Hardware"]
 tags: ["LG", "Promo Codes", "Coupons", "TVs", "Appliances"]

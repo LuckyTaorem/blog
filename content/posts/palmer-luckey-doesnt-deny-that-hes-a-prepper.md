@@ -2,8 +2,8 @@
 title: "Palmer Luckey's Cyber-War Warning & Prepper Stance"
 date: 2026-11-19T17:33:06.570489+05:30
 draft: false
-images: ["images/palmer-luckey-doesnt-deny-that-hes-a-prepper.jpg"]
-thumbnail: "images/palmer-luckey-doesnt-deny-that-hes-a-prepper.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-doesnt-deny-that-hes-a-prepper.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-doesnt-deny-that-hes-a-prepper.webp"
 description: "Palmer Luckey, Anduril founder, warns of impending cyber-war and confirms his 'prepper' status at Dealbook Summit, sparking debate on national security."
 categories: ["Security"]
 tags: ["Palmer Luckey", "Anduril", "Cyber-war", "Prepper", "Dealbook Summit", "National Security", "Defense Tech"]

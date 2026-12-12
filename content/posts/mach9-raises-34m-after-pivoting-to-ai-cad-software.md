@@ -2,8 +2,8 @@
 title: "Mach9 Secures $34M Series A, Shifts to AI CAD"
 date: 2026-10-23T00:56:10.260838+05:30
 draft: false
-images: ["images/mach9-raises-34m-after-pivoting-to-ai-cad-software.jpg"]
-thumbnail: "images/mach9-raises-34m-after-pivoting-to-ai-cad-software.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mach9-raises-34m-after-pivoting-to-ai-cad-software.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mach9-raises-34m-after-pivoting-to-ai-cad-software.webp"
 description: "Mach9 pivots from robotics to AI-powered CAD, raising $34M Series A led by First Round and Bessemer. The move promises faster, cheaper survey plans."
 categories: ["Software"]
 tags: ["AI", "CAD", "Construction"]

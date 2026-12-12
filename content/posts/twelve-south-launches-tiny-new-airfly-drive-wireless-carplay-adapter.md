@@ -2,8 +2,8 @@
 title: "Twelve South Airfly Drive: Wireless CarPlay Adapter"
 date: 2026-10-09T15:13:54.540531+05:30
 draft: false
-images: ["images/twelve-south-launches-tiny-new-airfly-drive-wireless-carplay-adapter.jpg"]
-thumbnail: "images/twelve-south-launches-tiny-new-airfly-drive-wireless-carplay-adapter.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/twelve-south-launches-tiny-new-airfly-drive-wireless-carplay-adapter.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/twelve-south-launches-tiny-new-airfly-drive-wireless-carplay-adapter.webp"
 description: "Apple’s CarPlay gets a wireless boost with Twelve South’s Airfly Drive, a tiny adapter that converts wired heads‑units to seamless Wi‑Fi connectivity."
 categories: ["Hardware"]
 tags: ["CarPlay", "Wireless Adapter", "Twelve South"]

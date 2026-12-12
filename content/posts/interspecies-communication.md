@@ -2,8 +2,8 @@
 title: "AI, Biologgers & the Quest to Decode Animal Speech for Humans"
 date: 2026-11-01T01:01:27.494904+05:30
 draft: false
-images: ["images/interspecies-communication.jpg"]
-thumbnail: "images/interspecies-communication.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/interspecies-communication.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/interspecies-communication.webp"
 description: "AI, hydrophones and biologgers are cracking animal sentience—from prairie‑dog alarm calls to whale songs—bringing us closer to two‑way communication."
 categories: ["Artificial Intelligence"]
 tags: ["Animal Communication", "AI Research", "Biologgers"]

@@ -2,8 +2,8 @@
 title: "Apple Insider News"
 date: 2026-06-23T09:40:14.464161+00:00
 draft: false
-images: ["images/three-reasons-to-suspect-the-apple-price-increases-could-be-imminent.jpg"]
-thumbnail: "images/three-reasons-to-suspect-the-apple-price-increases-could-be-imminent.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/three-reasons-to-suspect-the-apple-price-increases-could-be-imminent.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/three-reasons-to-suspect-the-apple-price-increases-could-be-imminent.webp"
 description: "Get the latest Apple news and updates from 9to5Mac"
 categories: ["Software"]
 tags: ["Apple", "9to5Mac", "Tech News"]

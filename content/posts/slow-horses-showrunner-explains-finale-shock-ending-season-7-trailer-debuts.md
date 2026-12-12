@@ -2,8 +2,8 @@
 title: "Inside 9to5Mac’s UI: Navigation, SEO & Journalist Insight"
 date: 2026-10-28T15:30:09.117869+05:30
 draft: false
-images: ["images/slow-horses-showrunner-explains-finale-shock-ending-season-7-trailer-debuts.jpg"]
-thumbnail: "images/slow-horses-showrunner-explains-finale-shock-ending-season-7-trailer-debuts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/slow-horses-showrunner-explains-finale-shock-ending-season-7-trailer-debuts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/slow-horses-showrunner-explains-finale-shock-ending-season-7-trailer-debuts.webp"
 description: "A deep dive into 9to5Mac’s extensive navigation, dark‑mode toggles, product categories, SEO impact, and how journalist Ryan’s background shapes Apple coverage for iPad"
 categories: ["Hardware"]
 tags: ["9to5Mac", "Apple SEO", "Tech Journalism"]

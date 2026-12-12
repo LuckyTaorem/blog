@@ -2,8 +2,8 @@
 title: "Halo Braid Revolution"
 date: 2026-07-04T12:06:32.109257+05:30
 draft: false
-images: ["images/halobraid-raises-7m-from-seven-seven-six-to-end-the-six-hour-hair-salon-appointment.jpg"]
-thumbnail: "images/halobraid-raises-7m-from-seven-seven-six-to-end-the-six-hour-hair-salon-appointment.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/halobraid-raises-7m-from-seven-seven-six-to-end-the-six-hour-hair-salon-appointment.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/halobraid-raises-7m-from-seven-seven-six-to-end-the-six-hour-hair-salon-appointment.webp"
 description: "Halo Braid raises $7M to revolutionize hair braiding with robotics"
 categories: ["Robotics"]
 tags: ["Halo Braid", "Robotics", "Hair Braiding", "Seven Seven Six"]

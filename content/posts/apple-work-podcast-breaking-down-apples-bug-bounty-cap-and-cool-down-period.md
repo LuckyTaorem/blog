@@ -2,8 +2,8 @@
 title: "Apple Bug Bounty Cool‑Down Explained & Mosyle Impact"
 date: 2026-08-31T15:31:33.909939+05:30
 draft: false
-images: ["images/apple-work-podcast-breaking-down-apples-bug-bounty-cap-and-cool-down-period.jpg"]
-thumbnail: "images/apple-work-podcast-breaking-down-apples-bug-bounty-cap-and-cool-down-period.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-breaking-down-apples-bug-bounty-cap-and-cool-down-period.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-breaking-down-apples-bug-bounty-cap-and-cool-down-period.webp"
 description: "Apple @ Work podcast reveals bug‑bounty cool‑down periods. We dissect the rationale, security impact, and Mosyle’s unified device‑management platform."
 categories: ["Security"]
 tags: ["Apple", "Bug Bounty", "Device Management"]

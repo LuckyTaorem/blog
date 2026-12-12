@@ -2,8 +2,8 @@
 title: "Pairwise’s CRISPR Revolution: Faster, Designer Crops"
 date: 2026-08-13T13:42:47.799100+05:30
 draft: false
-images: ["images/seedless-blackberries-and-cherries-that-grow-on-bushes-vie-to-be-the-future-of-food.jpg"]
-thumbnail: "images/seedless-blackberries-and-cherries-that-grow-on-bushes-vie-to-be-the-future-of-food.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/seedless-blackberries-and-cherries-that-grow-on-bushes-vie-to-be-the-future-of-food.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/seedless-blackberries-and-cherries-that-grow-on-bushes-vie-to-be-the-future-of-food.webp"
 description: "Explore how Pairwise’s CRISPR tech speeds crop breeding, creating seedless, thornless, high‑yield varieties to boost food security for farmers worldwide."
 categories: ["Business"]
 tags: ["CRISPR", "Agriculture", "Gene Editing"]

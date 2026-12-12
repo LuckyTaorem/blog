@@ -2,8 +2,8 @@
 title: "Molten Industries Targets US Battery Graphite Monopoly"
 date: 2026-11-21T17:08:24.224806+05:30
 draft: false
-images: ["images/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly.jpg"]
-thumbnail: "images/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly.webp"
 description: "Molten Industries launches a US demo plant to produce battery‑grade graphite, challenging China’s 75% market share and unlocking hydrogen by‑product revenue."
 categories: ["Business"]
 tags: ["Battery Graphite", "Molten Industries", "EV Supply Chain"]

@@ -2,8 +2,8 @@
 title: "Kids Online Safety Act"
 date: 2026-07-16T22:20:07.632551+05:30
 draft: false
-images: ["images/lets-build-a-childrens-public-internet.jpg"]
-thumbnail: "images/lets-build-a-childrens-public-internet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lets-build-a-childrens-public-internet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lets-build-a-childrens-public-internet.webp"
 description: "US House passes Kids Internet and Digital Safety Act to protect minors online"
 categories: ["Security"]
 tags: ["Kids Online Safety", "Digital Safety", "US Legislation"]

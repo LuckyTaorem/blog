@@ -2,8 +2,8 @@
 title: "Zoom Annotation Flaw Patched After AI‑Prompt Exploit"
 date: 2026-08-13T10:49:06.437661+05:30
 draft: false
-images: ["images/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts.jpg"]
-thumbnail: "images/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zoomsday-hack-uncovered-using-fewer-than-20-ai-prompts.webp"
 description: "Zoom patched a critical annotation‑feature bug that let attackers run code on meeting participants, discovered by A Security with under 20 AI prompts."
 categories: ["Security"]
 tags: ["Zoom", "Annotation Vulnerability", "AI Prompt Exploit"]

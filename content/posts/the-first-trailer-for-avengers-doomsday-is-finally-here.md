@@ -2,8 +2,8 @@
 title: "Marvel unveils the trailer for Avengers: Doomsday at San Diego Comic‑Con, marking penultimate Phase Six film and climax of the MCU Multiverse Saga"
 date: 2026-07-22T11:42:47.524224+05:30
 draft: false
-images: ["images/the-first-trailer-for-avengers-doomsday-is-finally-here.jpg"]
-thumbnail: "images/the-first-trailer-for-avengers-doomsday-is-finally-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-trailer-for-avengers-doomsday-is-finally-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-trailer-for-avengers-doomsday-is-finally-here.webp"
 description: "Marvel unveils the trailer for Avengers: Doomsday at San Diego Comic‑Con, marking penultimate Phase Six film and climax of the MCU Multiverse Saga."
 categories: ["Movie"]
 tags: ["Avengers", "Marvel", "Trailer"]

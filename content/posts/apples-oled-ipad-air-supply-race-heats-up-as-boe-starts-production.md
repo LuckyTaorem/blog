@@ -2,8 +2,8 @@
 title: "Apple’s OLED iPad Air Supply Race Picks Up as BOE Starts"
 date: 2026-12-06T17:57:21.050177+05:30
 draft: false
-images: ["images/apples-oled-ipad-air-supply-race-heats-up-as-boe-starts-production.jpg"]
-thumbnail: "images/apples-oled-ipad-air-supply-race-heats-up-as-boe-starts-production.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-oled-ipad-air-supply-race-heats-up-as-boe-starts-production.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-oled-ipad-air-supply-race-heats-up-as-boe-starts-production.webp"
 description: "Apple plans an OLED iPad Air, with Samsung and LG as primary sources, while BOE has already begun risk‑panel production to clinch the deal soon."
 categories: ["Hardware"]
 tags: ["Apple", "OLED", "Supply Chain"]

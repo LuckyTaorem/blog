@@ -2,8 +2,8 @@
 title: "Google Gemini Chat Arrives on Maps via CarPlay"
 date: 2026-10-27T14:47:39.062632+05:30
 draft: false
-images: ["images/now-you-can-chat-with-gemini-while-using-google-maps-through-carplay.jpg"]
-thumbnail: "images/now-you-can-chat-with-gemini-while-using-google-maps-through-carplay.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/now-you-can-chat-with-gemini-while-using-google-maps-through-carplay.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/now-you-can-chat-with-gemini-while-using-google-maps-through-carplay.webp"
 description: "Google rolls out Gemini conversational AI in Maps for CarPlay, letting iOS drivers chat for stops, traffic updates, and personalized info on the road."
 categories: ["Artificial Intelligence"]
 tags: ["Google Maps", "Gemini AI", "CarPlay"]

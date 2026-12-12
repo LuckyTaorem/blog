@@ -2,8 +2,8 @@
 title: "How to Diagnose a Slow Ethernet Cable in 7 Steps"
 date: 2026-10-21T14:22:07.445431+05:30
 draft: false
-images: ["images/how-to-check-your-ethernet-cables-speed.jpg"]
-thumbnail: "images/how-to-check-your-ethernet-cables-speed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-check-your-ethernet-cables-speed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-check-your-ethernet-cables-speed.webp"
 description: "Learn to pinpoint if a sluggish Ethernet link stems from a bad cable, mismatched hardware, or settings, using Windows, macOS and iPerf3 checks."
 categories: ["Networking"]
 tags: ["Ethernet", "Cable Testing", "Network Troubleshooting"]

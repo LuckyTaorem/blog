@@ -2,8 +2,8 @@
 title: "MacOS Chroma Key"
 date: 2026-07-03T22:26:40.667253+05:30
 draft: false
-images: ["images/how-to-make-obs-chroma-key-smarter-by-using-background-replacement-in-macos.jpg"]
-thumbnail: "images/how-to-make-obs-chroma-key-smarter-by-using-background-replacement-in-macos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-make-obs-chroma-key-smarter-by-using-background-replacement-in-macos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-make-obs-chroma-key-smarter-by-using-background-replacement-in-macos.webp"
 description: "Use chroma key effect without green screen in mac OS for streaming and video conferencing"
 categories: ["Software"]
 tags: ["macOS", "Chroma Key", "Streaming", "Video Conferencing"]

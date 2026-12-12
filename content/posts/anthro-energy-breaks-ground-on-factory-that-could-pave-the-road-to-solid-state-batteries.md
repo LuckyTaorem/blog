@@ -2,8 +2,8 @@
 title: "Anthro Energy's Kentucky Plant: US Solid‑State Battery"
 date: 2026-08-19T09:41:29.577005+05:30
 draft: false
-images: ["images/anthro-energy-breaks-ground-on-factory-that-could-pave-the-road-to-solid-state-batteries.jpg"]
-thumbnail: "images/anthro-energy-breaks-ground-on-factory-that-could-pave-the-road-to-solid-state-batteries.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthro-energy-breaks-ground-on-factory-that-could-pave-the-road-to-solid-state-batteries.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthro-energy-breaks-ground-on-factory-that-could-pave-the-road-to-solid-state-batteries.webp"
 description: "Explore how Anthro Energy’s new Louisville factory will supply 25 GWh of electrolytes, boost domestic solid‑state battery production, and create 110 jobs."
 categories: ["Hardware"]
 tags: ["Battery Manufacturing", "Solid-State Batteries", "EV Supply Chain"]

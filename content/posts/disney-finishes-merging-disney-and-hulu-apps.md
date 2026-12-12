@@ -2,8 +2,8 @@
 title: "Disney Merges Hulu Live TV & Add‑Ons into Disney+"
 date: 2026-12-06T17:59:40.881245+05:30
 draft: false
-images: ["images/disney-finishes-merging-disney-and-hulu-apps.jpg"]
-thumbnail: "images/disney-finishes-merging-disney-and-hulu-apps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/disney-finishes-merging-disney-and-hulu-apps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/disney-finishes-merging-disney-and-hulu-apps.webp"
 description: "Disney adds Hulu + Live TV and premium add‑ons to Disney+, boosting live channels, DVR features, and upcoming Starz and Paramount+ options for users."
 categories: ["Business"]
 tags: ["Disney", "Hulu", "Streaming"]

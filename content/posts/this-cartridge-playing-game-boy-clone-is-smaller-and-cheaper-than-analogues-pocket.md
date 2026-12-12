@@ -2,8 +2,8 @@
 title: "Funny Playing FPGB Mini Challenges Analogue Pocket Pricing"
 date: 2026-09-21T14:47:43.022765+05:30
 draft: false
-images: ["images/this-cartridge-playing-game-boy-clone-is-smaller-and-cheaper-than-analogues-pocket.jpg"]
-thumbnail: "images/this-cartridge-playing-game-boy-clone-is-smaller-and-cheaper-than-analogues-pocket.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-cartridge-playing-game-boy-clone-is-smaller-and-cheaper-than-analogues-pocket.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-cartridge-playing-game-boy-clone-is-smaller-and-cheaper-than-analogues-pocket.webp"
 description: "Chinese hardware specialist Funny Playing launches the $69 FPGB Mini, a ultra‑compact Game Boy and Game Boy Color cartridge player that directly challenges the $239 Analogue Pocket’s multi‑system capabilities. It offers a minimalist design, lower price point, and targets retro enthusiasts who prioritize portability over broad cartridge support. The launch also raises questions about market segmentation, Chinese manufacturing influence, and the future of handheld retro gaming in 2026."
 categories: ["Gaming"]
 tags: ["FPGB Mini", "Analogue Pocket", "Retro Gaming"]

@@ -2,8 +2,8 @@
 title: "Firefox Smart Window: AI‑Powered Browsing Redefined"
 date: 2026-08-20T21:32:17.163085+05:30
 draft: false
-images: ["images/firefoxs-smart-window-promises-a-better-ai-browser.jpg"]
-thumbnail: "images/firefoxs-smart-window-promises-a-better-ai-browser.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/firefoxs-smart-window-promises-a-better-ai-browser.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/firefoxs-smart-window-promises-a-better-ai-browser.webp"
 description: "Firefox introduces Smart Window, an AI‑driven feature that merges real‑time web data, natural‑language history search, and automatic tab grouping."
 categories: ["Artificial Intelligence"]
 tags: ["Firefox", "AI", "Browser"]

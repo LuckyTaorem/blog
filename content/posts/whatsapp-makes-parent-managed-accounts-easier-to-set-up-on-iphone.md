@@ -2,8 +2,8 @@
 title: "WhatsApp Makes Parent‑Managed iPhone Accounts Easy"
 date: 2026-08-11T10:22:24.053080+05:30
 draft: false
-images: ["images/whatsapp-makes-parent-managed-accounts-easier-to-set-up-on-iphone.jpg"]
-thumbnail: "images/whatsapp-makes-parent-managed-accounts-easier-to-set-up-on-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-makes-parent-managed-accounts-easier-to-set-up-on-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-makes-parent-managed-accounts-easier-to-set-up-on-iphone.webp"
 description: "WhatsApp’s iOS update streamlines parent‑managed accounts, offering a quicker setup and stronger family safety tools within Apple’s ecosystem."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "iOS", "Parental Controls"]

@@ -2,8 +2,8 @@
 title: "EPA Rule May Mute Public Voice on Data Center Emissions"
 date: 2026-07-28T11:41:33.030536+05:30
 draft: false
-images: ["images/ai-firms-want-more-data-centers-trumps-epa-may-give-neighbors-less-say.jpg"]
-thumbnail: "images/ai-firms-want-more-data-centers-trumps-epa-may-give-neighbors-less-say.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-firms-want-more-data-centers-trumps-epa-may-give-neighbors-less-say.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-firms-want-more-data-centers-trumps-epa-may-give-neighbors-less-say.webp"
 description: "The EPA’s proposed rule shift could hand permitting power to states, letting gas plants and data‑center generators bypass public notice and comment."
 categories: ["Legal/Compliance"]
 tags: ["EPA", "Data Centers", "Air Pollution", "Permitting", "Public Participation"]

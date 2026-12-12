@@ -2,8 +2,8 @@
 title: "NVIDIA’s Physical AI: Robots, Chips & a $600B U.S. Buildout"
 date: 2026-12-07T03:57:47.907164+05:30
 draft: false
-images: ["images/nvidias-rev-lebaredian-americas-factory-comeback-pairs-humans-with-machines.jpg"]
-thumbnail: "images/nvidias-rev-lebaredian-americas-factory-comeback-pairs-humans-with-machines.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidias-rev-lebaredian-americas-factory-comeback-pairs-humans-with-machines.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidias-rev-lebaredian-americas-factory-comeback-pairs-humans-with-machines.webp"
 description: "At GTC DC, NVIDIA unveiled open humanoid models, a TÜV‑certified robot chip, and a 2027 research humanoid, outlining a $600B U.S. physical AI buildout."
 categories: ["Robotics"]
 tags: ["NVIDIA", "Physical AI", "Robotics"]

@@ -2,8 +2,8 @@
 title: "Google Search AI Gets Incognito‑Style Temporary Threads"
 date: 2026-11-20T17:33:41.567539+05:30
 draft: false
-images: ["images/googles-ai-feature-in-search-gets-its-own-incognito-mode.jpg"]
-thumbnail: "images/googles-ai-feature-in-search-gets-its-own-incognito-mode.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-ai-feature-in-search-gets-its-own-incognito-mode.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-ai-feature-in-search-gets-its-own-incognito-mode.webp"
 description: "Google introduces Temporary Threads in AI Mode, an incognito‑like option that isolates chat sessions from your account and search history and privacy"
 categories: ["Artificial Intelligence"]
 tags: ["Google Search", "AI Mode", "Temporary Threads"]

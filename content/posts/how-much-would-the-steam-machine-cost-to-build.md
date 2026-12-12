@@ -2,8 +2,8 @@
 title: "Steam Machine Cost Analysis"
 date: 2026-07-05T22:06:21.773403+05:30
 draft: false
-images: ["images/how-much-would-the-steam-machine-cost-to-build.jpg"]
-thumbnail: "images/how-much-would-the-steam-machine-cost-to-build.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-much-would-the-steam-machine-cost-to-build.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-much-would-the-steam-machine-cost-to-build.webp"
 description: "Breakdown of Steam Machine's cost and building a similar PC"
 categories: ["Gaming"]
 tags: ["Steam Machine", "PC Gaming", "Valve"]

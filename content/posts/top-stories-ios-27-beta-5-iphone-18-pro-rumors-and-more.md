@@ -2,8 +2,8 @@
 title: "iOS 27 Beta 5, iPhone 18 Pro & Apple Watch Rethink"
 date: 2026-08-18T21:33:32.393223+05:30
 draft: false
-images: ["images/top-stories-ios-27-beta-5-iphone-18-pro-rumors-and-more.jpg"]
-thumbnail: "images/top-stories-ios-27-beta-5-iphone-18-pro-rumors-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-stories-ios-27-beta-5-iphone-18-pro-rumors-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-stories-ios-27-beta-5-iphone-18-pro-rumors-and-more.webp"
 description: "Apple rolls out iOS 27 beta 5, reveals iPhone 18 Pro battery upgrades, teases foldable iPhone Ultra, and hints at radical Apple Watch redesigns."
 categories: ["Hardware"]
 tags: ["iOS 27", "iPhone 18 Pro", "Apple Watch"]

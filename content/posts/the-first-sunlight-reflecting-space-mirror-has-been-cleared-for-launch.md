@@ -2,8 +2,8 @@
 title: "Space Mirror Launch Cleared"
 date: 2026-07-16T22:20:04.348347+05:30
 draft: false
-images: ["images/the-first-sunlight-reflecting-space-mirror-has-been-cleared-for-launch.jpg"]
-thumbnail: "images/the-first-sunlight-reflecting-space-mirror-has-been-cleared-for-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-sunlight-reflecting-space-mirror-has-been-cleared-for-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-first-sunlight-reflecting-space-mirror-has-been-cleared-for-launch.webp"
 description: "US FCC clears launch of Eärendil-1, a sunlight reflecting space mirror, amid concerns over optical astronomy impact"
 categories: ["Space"]
 tags: ["Space Mirror", "Eärendil-1", "FCC"]

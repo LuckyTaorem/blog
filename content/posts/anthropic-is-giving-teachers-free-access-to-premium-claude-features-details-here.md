@@ -2,8 +2,8 @@
 title: "Anthropic Gives Free Access"
 date: 2026-07-19T21:59:43.197114+05:30
 draft: false
-images: ["images/anthropic-is-giving-teachers-free-access-to-premium-claude-features-details-here.jpg"]
-thumbnail: "images/anthropic-is-giving-teachers-free-access-to-premium-claude-features-details-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-is-giving-teachers-free-access-to-premium-claude-features-details-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-is-giving-teachers-free-access-to-premium-claude-features-details-here.webp"
 description: "Anthropic gives teachers free access to premium Claude features for education purposes, details here"
 categories: ["Artificial Intelligence"]
 tags: ["Anthropic", "Claude", "AI Education"]

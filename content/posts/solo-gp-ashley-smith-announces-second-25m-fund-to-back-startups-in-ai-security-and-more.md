@@ -2,8 +2,8 @@
 title: "Vermilion Cliffs Ventures Fund II"
 date: 2026-07-09T12:32:56.119368+05:30
 draft: false
-images: ["images/solo-gp-ashley-smith-announces-second-25m-fund-to-back-startups-in-ai-security-and-more.jpg"]
-thumbnail: "images/solo-gp-ashley-smith-announces-second-25m-fund-to-back-startups-in-ai-security-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/solo-gp-ashley-smith-announces-second-25m-fund-to-back-startups-in-ai-security-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/solo-gp-ashley-smith-announces-second-25m-fund-to-back-startups-in-ai-security-and-more.webp"
 description: "Ashley Smith announces $25m Fund II for Vermilion Cliffs Ventures to back AI and security startups"
 categories: ["Software"]
 tags: ["Vermilion Cliffs Ventures", "Ashley Smith", "Fund II", "AI", "Security"]

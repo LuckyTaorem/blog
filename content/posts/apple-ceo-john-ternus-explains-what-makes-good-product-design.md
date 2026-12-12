@@ -2,8 +2,8 @@
 title: "Apple CEO Ternus on Design, AI, and iPhone Duo"
 date: 2026-10-31T01:33:38.576304+05:30
 draft: false
-images: ["images/apple-ceo-john-ternus-explains-what-makes-good-product-design.jpg"]
-thumbnail: "images/apple-ceo-john-ternus-explains-what-makes-good-product-design.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-explains-what-makes-good-product-design.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-explains-what-makes-good-product-design.webp"
 description: "Explore how Apple’s new CEO John Ternus is reshaping product design, AI integration, and the iPhone Duo’s playful features to enhance user experience."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone Duo", "AI"]

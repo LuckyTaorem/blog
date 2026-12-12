@@ -2,8 +2,8 @@
 title: "Best $25 Gifts for Every Recipient, 2026 Update"
 date: 2026-12-03T22:57:49.080330+05:30
 draft: false
-images: ["images/the-best-gifts-under-25-for-everyone-on-your-list-2026.jpg"]
-thumbnail: "images/the-best-gifts-under-25-for-everyone-on-your-list-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-gifts-under-25-for-everyone-on-your-list-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-gifts-under-25-for-everyone-on-your-list-2026.webp"
 description: "Explore WIRED’s top gifts under $25, updated Nov 2026, from notebooks to smart bulbs—tech‑savvy and eco‑friendly picks for every budget and thoughtful gifting."
 categories: ["Hardware"]
 tags: ["Gifts", "Tech", "WIRED"]

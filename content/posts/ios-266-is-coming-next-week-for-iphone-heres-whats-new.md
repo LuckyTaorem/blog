@@ -2,8 +2,8 @@
 title: "iOS 26.6 Arrives Next Week – Details for iPhone Users"
 date: 2026-07-29T22:22:39.001030+05:30
 draft: false
-images: ["images/ios-266-is-coming-next-week-for-iphone-heres-whats-new.jpg"]
-thumbnail: "images/ios-266-is-coming-next-week-for-iphone-heres-whats-new.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-266-is-coming-next-week-for-iphone-heres-whats-new.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-266-is-coming-next-week-for-iphone-heres-whats-new.webp"
 description: "Apple's iOS 26.6 rolls out next week for iPhone, delivering performance tweaks, security patches, and UI refinements. See the impact and expectations."
 categories: ["Mobile Development"]
 tags: ["iOS 26.6", "iPhone", "Apple updates"]

@@ -2,8 +2,8 @@
 title: "How Consumers Will Buy the Next iPhone: Trends & Insights"
 date: 2026-08-06T11:41:46.942977+05:30
 draft: false
-images: ["images/how-do-you-plan-on-buying-your-next-iphone-poll.jpg"]
-thumbnail: "images/how-do-you-plan-on-buying-your-next-iphone-poll.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-do-you-plan-on-buying-your-next-iphone-poll.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-do-you-plan-on-buying-your-next-iphone-poll.webp"
 description: "A deep dive into the latest iPhone purchase poll, examining consumer preferences, Apple’s ecosystem, market forces, and what the next buying cycle means for tech."
 categories: ["Mobile Development"]
 tags: ["iPhone", "Apple", "Consumer Poll"]

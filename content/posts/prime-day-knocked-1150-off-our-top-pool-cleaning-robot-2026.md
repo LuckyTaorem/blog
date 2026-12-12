@@ -2,8 +2,8 @@
 title: "Pool Cleaning Robots"
 date: 2026-07-07T12:33:52.809475+05:30
 draft: false
-images: ["images/prime-day-knocked-1150-off-our-top-pool-cleaning-robot-2026.jpg"]
-thumbnail: "images/prime-day-knocked-1150-off-our-top-pool-cleaning-robot-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-day-knocked-1150-off-our-top-pool-cleaning-robot-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-day-knocked-1150-off-our-top-pool-cleaning-robot-2026.webp"
 description: "Discover the best pool cleaning robots for a sparkling clean pool with minimal effort and maximum efficiency."
 categories: ["Robotics"]
 tags: ["Pool Cleaning", "Robots", "Automation"]

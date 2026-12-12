@@ -2,8 +2,8 @@
 title: "Google Dreambeans Arrives in India with AI Storytelling"
 date: 2026-11-05T16:55:17.865844+05:30
 draft: false
-images: ["images/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses.jpg"]
-thumbnail: "images/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses.webp"
 description: "Google launches Dreambeans in India, an AI app that creates visual stories from user data, supporting 13 Indian languages and keeps data under control."
 categories: ["Artificial Intelligence"]
 tags: ["Google", "Dreambeans", "AI storytelling"]

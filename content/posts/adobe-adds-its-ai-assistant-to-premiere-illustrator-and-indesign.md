@@ -2,8 +2,8 @@
 title: "AI Boost"
 date: 2026-06-19T04:05:46.423321+00:00
 draft: false
-images: ["images/adobe-adds-its-ai-assistant-to-premiere-illustrator-and-indesign.jpg"]
-thumbnail: "images/adobe-adds-its-ai-assistant-to-premiere-illustrator-and-indesign.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-adds-its-ai-assistant-to-premiere-illustrator-and-indesign.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-adds-its-ai-assistant-to-premiere-illustrator-and-indesign.webp"
 description: "Adobe updates Firefly AI, adds it to Premiere, Illustrator, InDesign, and Frame.io for enhanced creativity"
 categories: ["Software"]
 tags: ["Adobe", "AI", "Firefly"]

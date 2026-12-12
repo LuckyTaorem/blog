@@ -2,8 +2,8 @@
 title: "Heatwave Surge: El Niño, Fires, and Climate Crisis"
 date: 2026-08-03T12:15:16.038799+05:30
 draft: false
-images: ["images/the-world-is-too-hot-el-nino-is-partly-to-blame.jpg"]
-thumbnail: "images/the-world-is-too-hot-el-nino-is-partly-to-blame.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-world-is-too-hot-el-nino-is-partly-to-blame.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-world-is-too-hot-el-nino-is-partly-to-blame.webp"
 description: "Record‑breaking heat across Europe, the U.S., and Asia fuels wildfires and stresses infrastructure. Explore the science, impacts, and future risks."
 categories: ["Business"]
 tags: ["Climate Change", "Wildfires", "Heatwave"]

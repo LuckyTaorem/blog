@@ -2,8 +2,8 @@
 title: "Engadget Summer Review Recap: Google’s Latest Devices"
 date: 2026-08-18T09:42:31.470137+05:30
 draft: false
-images: ["images/engadget-review-recap-samsung-galaxy-z-fold-8-ultra-dell-xps-13-and-more.jpg"]
-thumbnail: "images/engadget-review-recap-samsung-galaxy-z-fold-8-ultra-dell-xps-13-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/engadget-review-recap-samsung-galaxy-z-fold-8-ultra-dell-xps-13-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/engadget-review-recap-samsung-galaxy-z-fold-8-ultra-dell-xps-13-and-more.webp"
 description: "Engadget’s summer review roundup examines flagship launches—from Samsung foldables to Google’s newest Pixel—highlighting performance, design, impact."
 categories: ["Hardware"]
 tags: ["Engadget", "Product Reviews", "Google Devices"]

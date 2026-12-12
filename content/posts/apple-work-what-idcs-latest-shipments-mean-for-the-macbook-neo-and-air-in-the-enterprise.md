@@ -2,8 +2,8 @@
 title: "Apple Surges Amid Global PC Decline: What It Means"
 date: 2026-08-11T10:21:32.579575+05:30
 draft: false
-images: ["images/apple-work-what-idcs-latest-shipments-mean-for-the-macbook-neo-and-air-in-the-enterprise.jpg"]
-thumbnail: "images/apple-work-what-idcs-latest-shipments-mean-for-the-macbook-neo-and-air-in-the-enterprise.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-what-idcs-latest-shipments-mean-for-the-macbook-neo-and-air-in-the-enterprise.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-what-idcs-latest-shipments-mean-for-the-macbook-neo-and-air-in-the-enterprise.webp"
 description: "IDC data shows global PC shipments down 5%, yet Apple grows. Explore the enterprise buying cycle, component shortages, and Mosyle’s unified platform."
 categories: ["Hardware"]
 tags: ["Apple", "IDC", "Enterprise IT"]

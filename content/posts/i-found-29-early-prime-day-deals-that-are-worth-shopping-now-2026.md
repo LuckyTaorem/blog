@@ -2,8 +2,8 @@
 title: "Amazon Prime Day 2026: Top Early Deals on Tech You Can't Miss"
 date: 2026-06-20T13:36:46.578678+00:00
 draft: false
-images: ["images/i-found-29-early-prime-day-deals-that-are-worth-shopping-now-2026.jpg"]
-thumbnail: "images/i-found-29-early-prime-day-deals-that-are-worth-shopping-now-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-29-early-prime-day-deals-that-are-worth-shopping-now-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-29-early-prime-day-deals-that-are-worth-shopping-now-2026.webp"
 description: "Discover the best early Amazon Prime Day 2026 deals on laptops, earbuds, and smart home tech. Shop now before prices rise!"
 categories: ["Hardware"]
 tags: ["Amazon Prime Day", "Tech Deals", "Laptops", "Earbuds", "Smart Home"]

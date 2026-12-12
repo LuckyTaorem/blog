@@ -2,8 +2,8 @@
 title: "Fi's Starlink Pet Tracker"
 date: 2026-07-10T12:33:37.778326+05:30
 draft: false
-images: ["images/fis-starlink-enabled-pet-tracker-found-my-dog-when-lte-couldnt.jpg"]
-thumbnail: "images/fis-starlink-enabled-pet-tracker-found-my-dog-when-lte-couldnt.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fis-starlink-enabled-pet-tracker-found-my-dog-when-lte-couldnt.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fis-starlink-enabled-pet-tracker-found-my-dog-when-lte-couldnt.webp"
 description: "Fi's Starlink-enabled pet tracker locates dogs with no LTE coverage"
 categories: ["Hardware"]
 tags: ["Pet Tracker", "Starlink", "Fi Ultra"]

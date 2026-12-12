@@ -2,8 +2,8 @@
 title: "Enable Live Activities on iPhone & CarPlay: Quick Guide"
 date: 2026-10-16T13:56:56.175692+05:30
 draft: false
-images: ["images/how-to-enable-live-activities-on-iphone-and-carplay.jpg"]
-thumbnail: "images/how-to-enable-live-activities-on-iphone-and-carplay.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-enable-live-activities-on-iphone-and-carplay.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-enable-live-activities-on-iphone-and-carplay.webp"
 description: "Learn how to enable Live Activities on iPhone and CarPlay, adjust settings, and see why this real‑time UI matters for developers and drivers."
 categories: ["Mobile Development"]
 tags: ["Live Activities", "iOS", "CarPlay"]

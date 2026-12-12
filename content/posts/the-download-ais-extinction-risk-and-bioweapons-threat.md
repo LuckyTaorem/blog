@@ -2,8 +2,8 @@
 title: "AI Extinction, Bioweapon Threats & Space’s New Frontier"
 date: 2026-09-28T15:36:34.466031+05:30
 draft: false
-images: ["images/the-download-ais-extinction-risk-and-bioweapons-threat.jpg"]
-thumbnail: "images/the-download-ais-extinction-risk-and-bioweapons-threat.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ais-extinction-risk-and-bioweapons-threat.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ais-extinction-risk-and-bioweapons-threat.webp"
 description: "MIT Technology Review’s roundtable tackled AI extinction, AI‑crafted bioweapon risks, and the Vera C. Rubin Observatory’s 3‑day sky‑mapping mission."
 categories: ["Artificial Intelligence"]
 tags: ["AI safety", "bioweapon risk", "space observatory"]

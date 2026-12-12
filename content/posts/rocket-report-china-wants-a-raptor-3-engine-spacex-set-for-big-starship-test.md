@@ -2,8 +2,8 @@
 title: "ULA’s Decline, Avio’s Surge, and Rocket Futures"
 date: 2026-09-24T00:40:26.870209+05:30
 draft: false
-images: ["images/rocket-report-china-wants-a-raptor-3-engine-spacex-set-for-big-starship-test.jpg"]
-thumbnail: "images/rocket-report-china-wants-a-raptor-3-engine-spacex-set-for-big-starship-test.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rocket-report-china-wants-a-raptor-3-engine-spacex-set-for-big-starship-test.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rocket-report-china-wants-a-raptor-3-engine-spacex-set-for-big-starship-test.webp"
 description: "Stephen Clark examines ULA’s waning relevance, Avio’s new customer influx, and what lies ahead for expendable launch providers in a shifting market."
 categories: ["Space"]
 tags: ["ULA", "Avio", "SpaceX"]

@@ -2,8 +2,8 @@
 title: "TechCrunch Battlefield Australia: Judges & Prizes Revealed"
 date: 2026-07-26T11:52:02.307240+05:30
 draft: false
-images: ["images/meet-the-judges-who-will-crown-australias-next-breakout-startup.jpg"]
-thumbnail: "images/meet-the-judges-who-will-crown-australias-next-breakout-startup.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meet-the-judges-who-will-crown-australias-next-breakout-startup.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meet-the-judges-who-will-crown-australias-next-breakout-startup.webp"
 description: "TechCrunch Startup Battlefield Australia 2026 unveils judges, prizes, and a grand prize ticket to Disrupt SF for Australia’s next breakout startup."
 categories: ["Business"]
 tags: ["TechCrunch", "Startups", "Fintech"]

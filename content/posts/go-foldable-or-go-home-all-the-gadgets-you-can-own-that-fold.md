@@ -2,8 +2,8 @@
 title: "Foldable Tech Landscape: Laptops, Phones, and More"
 date: 2026-11-10T05:24:11.376647+05:30
 draft: false
-images: ["images/go-foldable-or-go-home-all-the-gadgets-you-can-own-that-fold.jpg"]
-thumbnail: "images/go-foldable-or-go-home-all-the-gadgets-you-can-own-that-fold.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/go-foldable-or-go-home-all-the-gadgets-you-can-own-that-fold.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/go-foldable-or-go-home-all-the-gadgets-you-can-own-that-fold.webp"
 description: "Explore foldable gadgets—from dual‑screen laptops and rollable monitors to smartphones and portable accessories—design, impact, and future outlook."
 categories: ["Hardware"]
 tags: ["Foldable", "Gadgets", "Tech Trends"]

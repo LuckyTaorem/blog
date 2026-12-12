@@ -2,8 +2,8 @@
 title: "Why Google Street View Blurs Locations Permanently"
 date: 2026-10-20T14:22:42.271451+05:30
 draft: false
-images: ["images/why-are-some-locations-blurred-out-on-google-maps.jpg"]
-thumbnail: "images/why-are-some-locations-blurred-out-on-google-maps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-are-some-locations-blurred-out-on-google-maps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-are-some-locations-blurred-out-on-google-maps.webp"
 description: "Google Maps now permanently blurs requested sites, a privacy‑driven step that reshapes security, property visibility, and mapping‑service policies."
 categories: ["Security"]
 tags: ["Google Maps", "Privacy", "Street View"]

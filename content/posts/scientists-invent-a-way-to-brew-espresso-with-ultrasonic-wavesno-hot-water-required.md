@@ -2,8 +2,8 @@
 title: "Ultrasonic Espresso: Brewing Coffee Without Hot Water"
 date: 2026-06-20T16:19:09.494387+00:00
 draft: false
-images: ["images/scientists-invent-a-way-to-brew-espresso-with-ultrasonic-wavesno-hot-water-required.jpg"]
-thumbnail: "images/scientists-invent-a-way-to-brew-espresso-with-ultrasonic-wavesno-hot-water-required.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/scientists-invent-a-way-to-brew-espresso-with-ultrasonic-wavesno-hot-water-required.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/scientists-invent-a-way-to-brew-espresso-with-ultrasonic-wavesno-hot-water-required.webp"
 description: "Scientists use ultrasonic waves to brew espresso without hot water, cutting energy use by 75% while matching taste and quality."
 categories: ["Hardware"]
 tags: ["Coffee Technology", "Ultrasonic Innovation", "Sustainable Brewing"]

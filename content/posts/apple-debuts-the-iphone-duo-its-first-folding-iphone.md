@@ -2,8 +2,8 @@
 title: "Apple’s iPhone Duo: The First Folding iPhone Launch"
 date: 2026-09-12T13:38:10.847078+05:30
 draft: false
-images: ["images/apple-debuts-the-iphone-duo-its-first-folding-iphone.jpg"]
-thumbnail: "images/apple-debuts-the-iphone-duo-its-first-folding-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-debuts-the-iphone-duo-its-first-folding-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-debuts-the-iphone-duo-its-first-folding-iphone.webp"
 description: "Apple unveils the iPhone Duo, its first folding smartphone, promising a book‑like design and media‑optimized experience amid a declining foldable market."
 categories: ["Hardware"]
 tags: ["Apple", "Foldable", "iPhone Duo"]

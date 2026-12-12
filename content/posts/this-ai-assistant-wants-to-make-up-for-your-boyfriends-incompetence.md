@@ -2,8 +2,8 @@
 title: "Orchid AI: Fighting Weaponized Incompetence in Dating"
 date: 2026-08-08T10:07:16.694533+05:30
 draft: false
-images: ["images/this-ai-assistant-wants-to-make-up-for-your-boyfriends-incompetence.jpg"]
-thumbnail: "images/this-ai-assistant-wants-to-make-up-for-your-boyfriends-incompetence.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-ai-assistant-wants-to-make-up-for-your-boyfriends-incompetence.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-ai-assistant-wants-to-make-up-for-your-boyfriends-incompetence.webp"
 description: "Orchid AI markets itself as a relationship assistant, yet therapists warn it may enable ‘weaponized incompetence’ and erode genuine communication."
 categories: ["Artificial Intelligence"]
 tags: ["Orchid AI", "weaponized incompetence", "relationship technology"]

@@ -2,8 +2,8 @@
 title: "iOS 27 Beta 5 Reveals Six Unreleased iPhone 18 Models"
 date: 2026-08-15T09:38:18.335346+05:30
 draft: false
-images: ["images/latest-ios-27-beta-references-six-unreleased-iphone-models.jpg"]
-thumbnail: "images/latest-ios-27-beta-references-six-unreleased-iphone-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/latest-ios-27-beta-references-six-unreleased-iphone-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/latest-ios-27-beta-references-six-unreleased-iphone-models.webp"
 description: "iOS 27 beta 5’s system files expose hidden IDs for six upcoming iPhone 18 models, suggesting a split‑launch and new battery‑intelligence code."
 categories: ["Hardware"]
 tags: ["iOS 27", "iPhone 18", "Beta Leak"]

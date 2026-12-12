@@ -2,8 +2,8 @@
 title: "Which Old Cables Deserve a Spot in Your Tech Drawer?"
 date: 2026-07-28T22:30:45.537333+05:30
 draft: false
-images: ["images/which-of-your-old-cables-are-actually-worth-keeping.jpg"]
-thumbnail: "images/which-of-your-old-cables-are-actually-worth-keeping.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/which-of-your-old-cables-are-actually-worth-keeping.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/which-of-your-old-cables-are-actually-worth-keeping.webp"
 description: "A deep dive into which legacy cables you should keep, sell, or recycle, with technical reasons, industry impact, and future‑proof tips for decluttering."
 categories: ["Hardware"]
 tags: ["cables", "decluttering", "tech"]

@@ -2,8 +2,8 @@
 title: "iPhone Duo’s Hidden Front Camera: Trash Photos, Video"
 date: 2026-10-30T01:59:21.279831+05:30
 draft: false
-images: ["images/iphone-duos-hidden-facetime-camera-takes-trash-photos.jpg"]
-thumbnail: "images/iphone-duos-hidden-facetime-camera-takes-trash-photos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duos-hidden-facetime-camera-takes-trash-photos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duos-hidden-facetime-camera-takes-trash-photos.webp"
 description: "Apple’s iPhone Duo adds an under‑display front camera, but reviewers call its photos low‑res and washed‑out, sparking doubts about the tech’s practicality."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "under-display camera", "mobile photography"]

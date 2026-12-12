@@ -2,8 +2,8 @@
 title: "Mini RGB TVs Evolution"
 date: 2026-07-17T11:30:41.436241+05:30
 draft: false
-images: ["images/best-rgb-tvs-2026-my-picks-after-testing-the-hottest-tvs.jpg"]
-thumbnail: "images/best-rgb-tvs-2026-my-picks-after-testing-the-hottest-tvs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-rgb-tvs-2026-my-picks-after-testing-the-hottest-tvs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-rgb-tvs-2026-my-picks-after-testing-the-hottest-tvs.webp"
 description: "Mini RGB technology improves TV colors, contrast, and brightness with LCD panels"
 categories: ["Hardware"]
 tags: ["TVs", "Mini RGB", "LCD Panels"]

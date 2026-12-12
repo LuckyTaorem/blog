@@ -2,8 +2,8 @@
 title: "Elder Scrolls VI: Sentinel Announced – Why It Matters"
 date: 2026-11-10T05:20:29.453411+05:30
 draft: false
-images: ["images/the-next-elder-scrolls-game-is-officially-called-sentinel.jpg"]
-thumbnail: "images/the-next-elder-scrolls-game-is-officially-called-sentinel.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-next-elder-scrolls-game-is-officially-called-sentinel.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-next-elder-scrolls-game-is-officially-called-sentinel.webp"
 description: "Bethesda officially names the next Elder Scrolls game Sentinel, set in Hammerfell’s city, and hints at exploring the scrolls’ ancient origins."
 categories: ["Gaming"]
 tags: ["Elder Scrolls", "Sentinel", "Bethesda"]

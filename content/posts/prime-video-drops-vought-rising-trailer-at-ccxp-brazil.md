@@ -2,8 +2,8 @@
 title: "Prime Video Debuts Vought Rising Trailer at CCXP Brazil"
 date: 2026-12-09T06:57:11.906192+05:30
 draft: false
-images: ["images/prime-video-drops-vought-rising-trailer-at-ccxp-brazil.jpg"]
-thumbnail: "images/prime-video-drops-vought-rising-trailer-at-ccxp-brazil.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-video-drops-vought-rising-trailer-at-ccxp-brazil.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-video-drops-vought-rising-trailer-at-ccxp-brazil.webp"
 description: "Prime Video premiered the full Vought Rising trailer at CCXP Brazil, revealing the military-to-corporate origins of the supes and teasing seasons."
 categories: ["Movie"]
 tags: ["Vought Rising", "Prime Video", "The Boys"]

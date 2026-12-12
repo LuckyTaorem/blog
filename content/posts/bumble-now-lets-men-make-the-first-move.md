@@ -2,8 +2,8 @@
 title: "Bumble Lets Anyone Message First, Extends Reply Window"
 date: 2026-08-13T10:51:44.995405+05:30
 draft: false
-images: ["images/bumble-now-lets-men-make-the-first-move.jpg"]
-thumbnail: "images/bumble-now-lets-men-make-the-first-move.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bumble-now-lets-men-make-the-first-move.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bumble-now-lets-men-make-the-first-move.webp"
 description: "Bumble drops its women‑first rule for heterosexual matches, allowing any user to start a chat and expanding the response time to 72 hours globally."
 categories: ["Business"]
 tags: ["Bumble", "Dating Apps", "User Experience"]

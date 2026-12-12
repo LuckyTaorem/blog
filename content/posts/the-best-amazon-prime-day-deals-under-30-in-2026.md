@@ -2,8 +2,8 @@
 title: "Prime Day Deals Under $30"
 date: 2026-07-08T11:44:28.965896+05:30
 draft: false
-images: ["images/the-best-amazon-prime-day-deals-under-30-in-2026.jpg"]
-thumbnail: "images/the-best-amazon-prime-day-deals-under-30-in-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-amazon-prime-day-deals-under-30-in-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-amazon-prime-day-deals-under-30-in-2026.webp"
 description: "Discover the best Amazon Prime Day deals under $30, featuring discounts on tech, home, and outdoor products."
 categories: ["Hardware"]
 tags: ["Amazon Prime Day", "Deals", "Discounts", "Tech", "Home", "Outdoor"]

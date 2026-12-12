@@ -2,8 +2,8 @@
 title: "Washington Backs OpenAI in Fair Use AI Training Fight"
 date: 2026-09-04T00:21:03.709467+05:30
 draft: false
-images: ["images/us-government-sides-with-openai-on-issue-of-training-llms-on-copyrighted-material.jpg"]
-thumbnail: "images/us-government-sides-with-openai-on-issue-of-training-llms-on-copyrighted-material.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/us-government-sides-with-openai-on-issue-of-training-llms-on-copyrighted-material.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/us-government-sides-with-openai-on-issue-of-training-llms-on-copyrighted-material.webp"
 description: "The Trump administration files a brief supporting OpenAI, arguing fair‑use rights for AI training data and warning that limits hurt U.S. innovation."
 categories: ["Legal/Compliance"]
 tags: ["AI", "Fair Use", "OpenAI"]

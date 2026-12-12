@@ -2,8 +2,8 @@
 title: "Pokémon Go to the Polls: Ten Years of Meme Politics"
 date: 2026-11-04T16:57:56.348495+05:30
 draft: false
-images: ["images/ten-years-later-pokemon-go-to-the-polls-still-haunts-the-internet.jpg"]
-thumbnail: "images/ten-years-later-pokemon-go-to-the-polls-still-haunts-the-internet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ten-years-later-pokemon-go-to-the-polls-still-haunts-the-internet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ten-years-later-pokemon-go-to-the-polls-still-haunts-the-internet.webp"
 description: "Explore how the viral ‘Pokémon Go to the polls’ meme sparked a ten‑year evolution in AI‑generated apps, meme‑centric political strategy, and the shifting landscape of digital culture."
 categories: ["Artificial Intelligence"]
 tags: ["political memes", "AI-generated apps", "digital culture"]

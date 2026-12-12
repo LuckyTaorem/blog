@@ -2,8 +2,8 @@
 title: "Prime Day Laptop Deals"
 date: 2026-07-08T11:45:50.761729+05:30
 draft: false
-images: ["images/i-found-the-very-best-prime-day-laptop-deals-onmacbooks-and-more-2026.jpg"]
-thumbnail: "images/i-found-the-very-best-prime-day-laptop-deals-onmacbooks-and-more-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-the-very-best-prime-day-laptop-deals-onmacbooks-and-more-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-the-very-best-prime-day-laptop-deals-onmacbooks-and-more-2026.webp"
 description: "Discover the best Prime Day laptop deals on MacBooks, Surface Laptops, and more in 2026 with expert reviews and recommendations."
 categories: ["Hardware"]
 tags: ["Laptops", "Prime Day Deals", "MacBooks", "Surface Laptops"]

@@ -2,8 +2,8 @@
 title: "14 Elite Coffee Gifts Every Connoisseur Will Love"
 date: 2026-11-23T02:43:20.477935+05:30
 draft: false
-images: ["images/14-elite-coffee-gifts-for-caffeinated-connoisseurs.jpg"]
-thumbnail: "images/14-elite-coffee-gifts-for-caffeinated-connoisseurs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/14-elite-coffee-gifts-for-caffeinated-connoisseurs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/14-elite-coffee-gifts-for-caffeinated-connoisseurs.webp"
 description: "Discover 14 premium coffee tools—from travel mugs to manual espresso makers—covering specs, performance, and why they matter to serious brew lovers."
 categories: ["Hardware"]
 tags: ["Coffee", "Gear", "Gifts"]

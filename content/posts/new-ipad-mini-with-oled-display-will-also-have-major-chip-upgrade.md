@@ -2,8 +2,8 @@
 title: "iPad mini 2024: OLED, A20 Pro Chip & Major Leap"
 date: 2026-07-24T22:38:39.882199+05:30
 draft: false
-images: ["images/new-ipad-mini-with-oled-display-will-also-have-major-chip-upgrade.jpg"]
-thumbnail: "images/new-ipad-mini-with-oled-display-will-also-have-major-chip-upgrade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-with-oled-display-will-also-have-major-chip-upgrade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-with-oled-display-will-also-have-major-chip-upgrade.webp"
 description: "Apple’s next iPad mini, expected in October, may bring an OLED display, vibration speaker, water resistance and a jump to the A20 Pro processor."
 categories: ["Hardware"]
 tags: ["iPad mini", "OLED", "A20 Pro"]

@@ -2,8 +2,8 @@
 title: "Can a 1kW Home Wind Turbine Power Your House?"
 date: 2026-10-28T15:28:31.416520+05:30
 draft: false
-images: ["images/how-much-power-can-a-1kw-wind-turbine-produce-for-your-home.jpg"]
-thumbnail: "images/how-much-power-can-a-1kw-wind-turbine-produce-for-your-home.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-much-power-can-a-1kw-wind-turbine-produce-for-your-home.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-much-power-can-a-1kw-wind-turbine-produce-for-your-home.webp"
 description: "A deep dive into the real output, costs, and practicality of 1kW residential wind turbines versus solar, with installation tips and future outlook."
 categories: ["Hardware"]
 tags: ["Wind Power", "Residential Energy", "Renewable Tech"]

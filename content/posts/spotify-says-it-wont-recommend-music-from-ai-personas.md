@@ -2,8 +2,8 @@
 title: "Spotify Flags AI-Generated Artists with New Badge Policy"
 date: 2026-08-13T12:03:16.248860+05:30
 draft: false
-images: ["images/spotify-says-it-wont-recommend-music-from-ai-personas.jpg"]
-thumbnail: "images/spotify-says-it-wont-recommend-music-from-ai-personas.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-says-it-wont-recommend-music-from-ai-personas.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-says-it-wont-recommend-music-from-ai-personas.webp"
 description: "Spotify will tag non‑human creators with an “AI Persona” badge and remove their tracks from recommendation feeds starting mid‑September, boosting transparency for listeners"
 categories: ["Artificial Intelligence"]
 tags: ["Spotify", "AI Personas", "Music Recommendation"]

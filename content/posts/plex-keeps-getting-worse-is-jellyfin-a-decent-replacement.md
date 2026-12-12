@@ -2,8 +2,8 @@
 title: "Plex vs Jellyfin: Media Centers"
 date: 2026-07-16T22:21:55.717584+05:30
 draft: false
-images: ["images/plex-keeps-getting-worse-is-jellyfin-a-decent-replacement.jpg"]
-thumbnail: "images/plex-keeps-getting-worse-is-jellyfin-a-decent-replacement.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/plex-keeps-getting-worse-is-jellyfin-a-decent-replacement.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/plex-keeps-getting-worse-is-jellyfin-a-decent-replacement.webp"
 description: "Plex's recent design choices prioritize ad-supported streaming, leaving users seeking alternatives like Jellyfin for personal media collection and DVR functionality."
 categories: ["Software"]
 tags: ["Plex", "Jellyfin", "Media Centers"]

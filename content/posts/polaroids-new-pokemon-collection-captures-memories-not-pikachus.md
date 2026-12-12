@@ -2,8 +2,8 @@
 title: "Polaroid’s Pokémon Collection: Instant Nostalgia Meets Tech"
 date: 2024-08-20T21:30:36.784853+05:30
 draft: false
-images: ["images/polaroids-new-pokemon-collection-captures-memories-not-pikachus.jpg"]
-thumbnail: "images/polaroids-new-pokemon-collection-captures-memories-not-pikachus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/polaroids-new-pokemon-collection-captures-memories-not-pikachus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/polaroids-new-pokemon-collection-captures-memories-not-pikachus.webp"
 description: "Polaroid’s new Pokémon-themed cameras and film merge retro instant photography with gaming nostalgia, launching October 5 after August 25 pre-orders."
 categories: ["Hardware"]
 tags: ["Polaroid", "Pokémon", "Instant Photography", "Limited Edition", "Gaming Merchandise"]

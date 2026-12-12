@@ -2,8 +2,8 @@
 title: "Local AI Takes the Stage: Why On‑Device Models Matter"
 date: 2026-12-05T04:12:42.106189+05:30
 draft: false
-images: ["images/ai-has-so-many-problems-local-ai-might-solve-them-all.jpg"]
-thumbnail: "images/ai-has-so-many-problems-local-ai-might-solve-them-all.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-has-so-many-problems-local-ai-might-solve-them-all.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-has-so-many-problems-local-ai-might-solve-them-all.webp"
 description: "A deep dive into the surge of local AI, exploring security risks of cloud models, key open‑source tools, industry players, and the roadmap ahead."
 categories: ["Artificial Intelligence"]
 tags: ["Local AI","Open Source","Privacy"]

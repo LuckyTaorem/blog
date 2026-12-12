@@ -2,8 +2,8 @@
 title: "Samsung Displays iPhone Fold"
 date: 2026-07-01T23:00:47.332189+05:30
 draft: false
-images: ["images/samsung-display-milestone-moves-the-iphone-fold-beyond-rumor-territory.jpg"]
-thumbnail: "images/samsung-display-milestone-moves-the-iphone-fold-beyond-rumor-territory.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-display-milestone-moves-the-iphone-fold-beyond-rumor-territory.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-display-milestone-moves-the-iphone-fold-beyond-rumor-territory.webp"
 description: "Samsung wins Apple's approval for foldable displays, moving iPhone Fold closer to launch"
 categories: ["Hardware"]
 tags: ["Apple", "Samsung", "Foldable Displays"]

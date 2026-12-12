@@ -2,8 +2,8 @@
 title: "iPhone Fold Release News"
 date: 2026-07-02T12:25:26.168326+05:30
 draft: false
-images: ["images/new-supply-chain-source-is-sure-iphone-fold-will-launch-in-september-2026.jpg"]
-thumbnail: "images/new-supply-chain-source-is-sure-iphone-fold-will-launch-in-september-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-supply-chain-source-is-sure-iphone-fold-will-launch-in-september-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-supply-chain-source-is-sure-iphone-fold-will-launch-in-september-2026.webp"
 description: "iPhone Fold release date rumors and news about Apple's foldable phone"
 categories: ["Mobile Development"]
 tags: ["iPhone", "Foldable Phone", "Apple"]

@@ -2,8 +2,8 @@
 title: "AI Bio Design: Engineering Life Beyond Nature"
 date: 2026-09-22T14:19:18.041367+05:30
 draft: false
-images: ["images/he-won-the-nobel-prize-for-protein-design-now-he-uses-ai-to-create-molecules-not-found-in-nature.jpg"]
-thumbnail: "images/he-won-the-nobel-prize-for-protein-design-now-he-uses-ai-to-create-molecules-not-found-in-nature.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/he-won-the-nobel-prize-for-protein-design-now-he-uses-ai-to-create-molecules-not-found-in-nature.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/he-won-the-nobel-prize-for-protein-design-now-he-uses-ai-to-create-molecules-not-found-in-nature.webp"
 description: "Nobel laureate David Baker leads AI Bio Design, merging AI with lab work to create synthetic molecules for medicine, environment, and industry."
 categories: ["Healthcare Tech"]
 tags: ["AI", "Synthetic Biology", "David Baker"]

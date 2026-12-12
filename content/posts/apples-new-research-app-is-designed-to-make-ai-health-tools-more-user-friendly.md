@@ -2,8 +2,8 @@
 title: "Apple Launches Health AI Usage Study App for Users"
 date: 2026-11-18T04:37:11.077059+05:30
 draft: false
-images: ["images/apples-new-research-app-is-designed-to-make-ai-health-tools-more-user-friendly.jpg"]
-thumbnail: "images/apples-new-research-app-is-designed-to-make-ai-health-tools-more-user-friendly.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-research-app-is-designed-to-make-ai-health-tools-more-user-friendly.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-research-app-is-designed-to-make-ai-health-tools-more-user-friendly.webp"
 description: "Apple’s new free app gathers real‑world data on AI health tools, offering text‑based answers backed by peer‑reviewed sources while safeguarding privacy."
 categories: ["Healthcare Tech"]
 tags: ["Apple Health", "AI research", "Medical data"]

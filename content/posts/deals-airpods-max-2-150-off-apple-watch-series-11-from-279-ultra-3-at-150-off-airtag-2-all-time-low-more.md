@@ -2,8 +2,8 @@
 title: "Prime Day Deals Live"
 date: 2026-06-25T17:31:09.831321+05:30
 draft: false
-images: ["images/deals-airpods-max-2-150-off-apple-watch-series-11-from-279-ultra-3-at-150-off-airtag-2-all-time-low-more.jpg"]
-thumbnail: "images/deals-airpods-max-2-150-off-apple-watch-series-11-from-279-ultra-3-at-150-off-airtag-2-all-time-low-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-airpods-max-2-150-off-apple-watch-series-11-from-279-ultra-3-at-150-off-airtag-2-all-time-low-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-airpods-max-2-150-off-apple-watch-series-11-from-279-ultra-3-at-150-off-airtag-2-all-time-low-more.webp"
 description: "Prime Day deals on AirPods Max 2, Apple Watch Series 11, and more"
 categories: ["Hardware"]
 tags: ["Prime Day", "Apple Deals", "Tech Discounts"]

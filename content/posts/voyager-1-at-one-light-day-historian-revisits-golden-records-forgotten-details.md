@@ -2,8 +2,8 @@
 title: "Voyager 1’s Golden Record: Secrets After One Light‑Day"
 date: 2026-11-25T18:55:00.581616+05:30
 draft: false
-images: ["images/voyager-1-at-one-light-day-historian-revisits-golden-records-forgotten-details.jpg"]
-thumbnail: "images/voyager-1-at-one-light-day-historian-revisits-golden-records-forgotten-details.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/voyager-1-at-one-light-day-historian-revisits-golden-records-forgotten-details.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/voyager-1-at-one-light-day-historian-revisits-golden-records-forgotten-details.webp"
 description: "Historian Glen Swanson uncovers operating instructions and rare duplicate Golden Records, shedding new light on Voyager 1’s interstellar message."
 categories: ["Space"]
 tags: ["Voyager 1", "Golden Record", "Glen Swanson"]

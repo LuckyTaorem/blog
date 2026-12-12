@@ -2,8 +2,8 @@
 title: "YouTube’s AI Music Demonetization: What It Means"
 date: 2026-12-08T10:03:56.345643+05:30
 draft: false
-images: ["images/youtube-is-demonetizing-ai-music.jpg"]
-thumbnail: "images/youtube-is-demonetizing-ai-music.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youtube-is-demonetizing-ai-music.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youtube-is-demonetizing-ai-music.webp"
 description: "YouTube’s new policy cuts AI‑generated music from subscription payouts, sparking debate over creators, royalties, and AI detection tools."
 categories: ["Artificial Intelligence"]
 tags: ["YouTube", "AI Music", "Monetization"]

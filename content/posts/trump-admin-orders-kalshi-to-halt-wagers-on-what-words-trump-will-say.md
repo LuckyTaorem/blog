@@ -2,8 +2,8 @@
 title: "CFTC Orders Kalshi to Halt Trump Word Betting Contracts"
 date: 2026-11-25T05:32:17.260494+05:30
 draft: false
-images: ["images/trump-admin-orders-kalshi-to-halt-wagers-on-what-words-trump-will-say.jpg"]
-thumbnail: "images/trump-admin-orders-kalshi-to-halt-wagers-on-what-words-trump-will-say.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-admin-orders-kalshi-to-halt-wagers-on-what-words-trump-will-say.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-admin-orders-kalshi-to-halt-wagers-on-what-words-trump-will-say.webp"
 description: "The CFTC has ordered prediction market Kalshi to pause contracts that wager on specific words Donald Trump might use, sparking regulatory debate."
 categories: ["Legal/Compliance"]
 tags: ["CFTC", "Kalshi", "Prediction Markets"]

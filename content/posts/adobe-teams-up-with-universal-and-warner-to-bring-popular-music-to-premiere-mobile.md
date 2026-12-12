@@ -2,8 +2,8 @@
 title: "Adobe Adds Universal & Warner Music to Premiere Mobile"
 date: 2026-11-13T03:24:28.954374+05:30
 draft: false
-images: ["images/adobe-teams-up-with-universal-and-warner-to-bring-popular-music-to-premiere-mobile.jpg"]
-thumbnail: "images/adobe-teams-up-with-universal-and-warner-to-bring-popular-music-to-premiere-mobile.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-teams-up-with-universal-and-warner-to-bring-popular-music-to-premiere-mobile.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-teams-up-with-universal-and-warner-to-bring-popular-music-to-premiere-mobile.webp"
 description: "Adobe teams with Universal and Warner Music to add tracks to its Premiere mobile app, giving creators access to popular songs for personal videos."
 categories: ["Creative/Design"]
 tags: ["Adobe Premiere", "Music Licensing", "Mobile Video Editing"]

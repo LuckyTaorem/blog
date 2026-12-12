@@ -2,8 +2,8 @@
 title: "Apple Opens Siri AI to All Apps in iOS 27.3 Preview"
 date: 2026-11-06T03:03:25.082687+05:30
 draft: false
-images: ["images/apple-starts-giving-siri-ai-access-to-third-party-apps.jpg"]
-thumbnail: "images/apple-starts-giving-siri-ai-access-to-third-party-apps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-starts-giving-siri-ai-access-to-third-party-apps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-starts-giving-siri-ai-access-to-third-party-apps.webp"
 description: "Apple’s iOS 27.3 Developer Preview lets Siri AI act across any third‑party app, using personal context, natural language and on‑screen awareness."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "iOS 27.3", "App Skills"]

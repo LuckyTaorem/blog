@@ -2,8 +2,8 @@
 title: "Apple’s App Store Pushes Premium Games: Why It Matters"
 date: 2026-10-31T15:24:42.906329+05:30
 draft: false
-images: ["images/apples-app-store-chief-explains-its-push-for-premium-games.jpg"]
-thumbnail: "images/apples-app-store-chief-explains-its-push-for-premium-games.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-app-store-chief-explains-its-push-for-premium-games.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-app-store-chief-explains-its-push-for-premium-games.webp"
 description: "Apple’s App Store reports a surge in premium games, as indie hits and console ports benefit from new dev tools, Creative Assets and flexible pricing."
 categories: ["Gaming"]
 tags: ["App Store", "Premium Games", "Indie Games"]

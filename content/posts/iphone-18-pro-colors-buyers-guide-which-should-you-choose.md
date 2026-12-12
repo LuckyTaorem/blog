@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Color Guide: Pick the Perfect Finish"
 date: 2026-10-10T15:38:09.300250+05:30
 draft: false
-images: ["images/iphone-18-pro-colors-buyers-guide-which-should-you-choose.jpg"]
-thumbnail: "images/iphone-18-pro-colors-buyers-guide-which-should-you-choose.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-colors-buyers-guide-which-should-you-choose.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-colors-buyers-guide-which-should-you-choose.webp"
 description: "Explore iPhone 18 Pro & Pro Max colors—Burgundy, Glacier, Silver, Black—covering look, style, case fit, durability, and buying advice today."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Color Guide", "Apple"]

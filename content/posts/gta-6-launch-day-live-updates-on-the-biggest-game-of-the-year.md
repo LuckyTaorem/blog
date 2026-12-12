@@ -2,8 +2,8 @@
 title: "GTA 6 Launch Day Live Updates: Technical Deep Dive & Impact"
 date: 2026-11-26T18:31:54.821734+05:30
 draft: false
-images: ["images/gta-6-launch-day-live-updates-on-the-biggest-game-of-the-year.jpg"]
-thumbnail: "images/gta-6-launch-day-live-updates-on-the-biggest-game-of-the-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gta-6-launch-day-live-updates-on-the-biggest-game-of-the-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gta-6-launch-day-live-updates-on-the-biggest-game-of-the-year.webp"
 description: "Live coverage of GTA 6’s midnight launch, detailing the 212 GB download, required PS5 firmware, new dual‑protagonist mechanics, record‑breaking streams and broader industry impact."
 categories: ["Gaming"]
 tags: ["GTA 6", "Rockstar", "Launch Day"]

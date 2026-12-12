@@ -2,8 +2,8 @@
 title: "Nimble SharePower Review: Split‑Mode 10 000 mAh Pack"
 date: 2026-08-22T07:49:57.211271+05:30
 draft: false
-images: ["images/nimble-sharepower-review-two-battery-packs-for-the-price-of-one.jpg"]
-thumbnail: "images/nimble-sharepower-review-two-battery-packs-for-the-price-of-one.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nimble-sharepower-review-two-battery-packs-for-the-price-of-one.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nimble-sharepower-review-two-battery-packs-for-the-price-of-one.webp"
 description: "Engadget’s 8.6‑score review breaks down Nimble’s SharePower, a 10 000 mAh battery that splits into two 5 000 mAh packs for travel‑ready charging."
 categories: ["Hardware"]
 tags: ["Power Bank", "Nimble", "USB‑C"]

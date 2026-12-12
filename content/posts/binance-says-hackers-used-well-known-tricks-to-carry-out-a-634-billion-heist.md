@@ -2,8 +2,8 @@
 title: "Hackers Steal $6.34B from Binance in 20‑Minute Heist"
 date: 2026-11-06T16:55:56.682786+05:30
 draft: false
-images: ["images/binance-says-hackers-used-well-known-tricks-to-carry-out-a-634-billion-heist.jpg"]
-thumbnail: "images/binance-says-hackers-used-well-known-tricks-to-carry-out-a-634-billion-heist.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/binance-says-hackers-used-well-known-tricks-to-carry-out-a-634-billion-heist.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/binance-says-hackers-used-well-known-tricks-to-carry-out-a-634-billion-heist.webp"
 description: "North Korean-linked hackers breached Binance’s internal tools, siphoning $6.34 billion in 20 minutes, exposing critical social‑engineering flaws across chains."
 categories: ["Security"]
 tags: ["Binance", "North Korea", "Crypto Heist"]

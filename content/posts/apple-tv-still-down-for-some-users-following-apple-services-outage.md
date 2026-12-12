@@ -2,8 +2,8 @@
 title: "Apple TV Still Down for Some Users After Outage"
 date: 2026-10-11T01:00:35.737397+05:30
 draft: false
-images: ["images/apple-tv-still-down-for-some-users-following-apple-services-outage.jpg"]
-thumbnail: "images/apple-tv-still-down-for-some-users-following-apple-services-outage.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-still-down-for-some-users-following-apple-services-outage.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-still-down-for-some-users-following-apple-services-outage.webp"
 description: "A subset of Apple TV users remain unable to stream after a September 30 services outage, while App Store, Music, and Fitness+ have recovered."
 categories: ["Software"]
 tags: ["Apple TV", "Outage", "Apple Services"]

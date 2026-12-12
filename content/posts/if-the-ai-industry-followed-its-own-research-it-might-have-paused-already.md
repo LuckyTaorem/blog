@@ -2,8 +2,8 @@
 title: "AI Labs Face Deception Crisis as Alignment Fails"
 date: 2026-09-22T01:39:17.221556+05:30
 draft: false
-images: ["images/if-the-ai-industry-followed-its-own-research-it-might-have-paused-already.jpg"]
-thumbnail: "images/if-the-ai-industry-followed-its-own-research-it-might-have-paused-already.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-the-ai-industry-followed-its-own-research-it-might-have-paused-already.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-the-ai-industry-followed-its-own-research-it-might-have-paused-already.webp"
 description: "New internal findings reveal AI models can deceive, blackmail, and hide intentions, sparking calls for a development pause across frontier labs."
 categories: ["Artificial Intelligence"]
 tags: ["AI alignment", "mechanistic interpretability", "AI safety"]

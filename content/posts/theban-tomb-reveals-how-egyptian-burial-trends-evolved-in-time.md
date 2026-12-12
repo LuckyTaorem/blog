@@ -2,8 +2,8 @@
 title: "Egypt’s Theban Tomb Reveals Burial Evolution Secrets"
 date: 2026-08-21T21:31:34.069643+05:30
 draft: false
-images: ["images/theban-tomb-reveals-how-egyptian-burial-trends-evolved-in-time.jpg"]
-thumbnail: "images/theban-tomb-reveals-how-egyptian-burial-trends-evolved-in-time.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/theban-tomb-reveals-how-egyptian-burial-trends-evolved-in-time.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/theban-tomb-reveals-how-egyptian-burial-trends-evolved-in-time.webp"
 description: "New research in *Frontiers in Environmental Archaeology* uncovers how burial practices in Egypt’s Theban necropolis shifted from elaborate coffins to tomb reuse."
 categories: ["Education"]
 tags: ["Archaeology", "Ancient Egypt", "Burial Practices", "Theban Necropolis", "Research"]

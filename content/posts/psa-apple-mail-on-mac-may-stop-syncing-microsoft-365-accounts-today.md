@@ -2,8 +2,8 @@
 title: "Microsoft Disables EWS, Apple Mail on Mac Breaks"
 date: 2026-10-11T15:46:06.551997+05:30
 draft: false
-images: ["images/psa-apple-mail-on-mac-may-stop-syncing-microsoft-365-accounts-today.jpg"]
-thumbnail: "images/psa-apple-mail-on-mac-may-stop-syncing-microsoft-365-accounts-today.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-apple-mail-on-mac-may-stop-syncing-microsoft-365-accounts-today.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-apple-mail-on-mac-may-stop-syncing-microsoft-365-accounts-today.webp"
 description: "Microsoft disables Exchange Web Services by default in Exchange Online, causing Apple Mail and Calendar on macOS to lose sync. See impact and fixes."
 categories: ["Software"]
 tags: ["Microsoft", "Apple", "Exchange Web Services", "macOS", "Microsoft Graph"]

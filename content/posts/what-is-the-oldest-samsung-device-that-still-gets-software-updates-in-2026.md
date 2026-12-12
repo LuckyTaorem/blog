@@ -2,8 +2,8 @@
 title: "Samsung Devices Still Receiving Updates in 2026"
 date: 2026-10-16T00:50:32.113378+05:30
 draft: false
-images: ["images/what-is-the-oldest-samsung-device-that-still-gets-software-updates-in-2026.jpg"]
-thumbnail: "images/what-is-the-oldest-samsung-device-that-still-gets-software-updates-in-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-is-the-oldest-samsung-device-that-still-gets-software-updates-in-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-is-the-oldest-samsung-device-that-still-gets-software-updates-in-2026.webp"
 description: "Explore Samsung's 2026 software support map, which devices still receive Android 17/One UI 9, the security stakes, and what this means for buyers."
 categories: ["Mobile Development"]
 tags: ["Samsung", "Software Updates", "Android 17"]

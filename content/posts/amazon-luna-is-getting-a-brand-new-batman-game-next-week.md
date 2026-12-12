@@ -2,8 +2,8 @@
 title: "Amazon Luna Drops New Batman: Caped Crusader Game"
 date: 2026-07-28T22:32:06.418638+05:30
 draft: false
-images: ["images/amazon-luna-is-getting-a-brand-new-batman-game-next-week.jpg"]
-thumbnail: "images/amazon-luna-is-getting-a-brand-new-batman-game-next-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-luna-is-getting-a-brand-new-batman-game-next-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-luna-is-getting-a-brand-new-batman-game-next-week.webp"
 description: "Amazon Luna launches Batman: Caped Crusader – Chronicles next week, aligning with Prime Video’s second season. Dive into tech, industry impact, and future."
 categories: ["Gaming"]
 tags: ["Amazon Luna", "Batman", "Prime Video"]

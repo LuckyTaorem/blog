@@ -2,8 +2,8 @@
 title: "Ninja Slushi: 2026 Prime Day Deal & Deep Dive"
 date: 2026-06-24T18:04:56.481104+05:30
 draft: false
-images: ["images/the-ninja-slushi-is-only-200-early-amazon-prime-day-deal-2026.jpg"]
-thumbnail: "images/the-ninja-slushi-is-only-200-early-amazon-prime-day-deal-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-ninja-slushi-is-only-200-early-amazon-prime-day-deal-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-ninja-slushi-is-only-200-early-amazon-prime-day-deal-2026.webp"
 description: "Explore the 2026 Prime Day $200 Ninja Slushi deal, compare models, tech specs, pros & cons, and why it remains the best home slushie machine for parties."
 categories: ["Hardware"]
 tags: ["Home Appliances","Kitchen Tech","Prime Day Deals"]

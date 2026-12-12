@@ -2,8 +2,8 @@
 title: "Canada’s Bill C‑22 Threatens Encryption, VPNs React"
 date: 2026-10-19T14:45:45.293669+05:30
 draft: false
-images: ["images/encryption-is-getting-squeezed-from-all-sides.jpg"]
-thumbnail: "images/encryption-is-getting-squeezed-from-all-sides.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/encryption-is-getting-squeezed-from-all-sides.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/encryption-is-getting-squeezed-from-all-sides.webp"
 description: "Bill C‑22 would force backdoors and retention on encrypted services, prompting Signal, NordVPN, DuckDuckGo and others to consider exiting Canada."
 categories: ["Security"]
 tags: ["Encryption", "Bill C-22", "VPN"]

@@ -2,8 +2,8 @@
 title: "Apple Wallet Insights"
 date: 2026-06-25T22:59:43.387315+05:30
 draft: false
-images: ["images/wallet-app-gets-new-insights-feature-in-ios-27-beta-2.jpg"]
-thumbnail: "images/wallet-app-gets-new-insights-feature-in-ios-27-beta-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wallet-app-gets-new-insights-feature-in-ios-27-beta-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wallet-app-gets-new-insights-feature-in-ios-27-beta-2.webp"
 description: "Apple adds new Insights feature to Wallet app in iOS 27 beta 2"
 categories: ["Software"]
 tags: ["Apple", "Wallet App", "iOS 27", "Insights Feature"]

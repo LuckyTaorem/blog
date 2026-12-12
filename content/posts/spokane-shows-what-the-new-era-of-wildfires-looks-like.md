@@ -2,8 +2,8 @@
 title: "Spokane Wildfires: A New Climate‑Driven Era 2026"
 date: 2026-08-10T10:37:11.661642+05:30
 draft: false
-images: ["images/spokane-shows-what-the-new-era-of-wildfires-looks-like.jpg"]
-thumbnail: "images/spokane-shows-what-the-new-era-of-wildfires-looks-like.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spokane-shows-what-the-new-era-of-wildfires-looks-like.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spokane-shows-what-the-new-era-of-wildfires-looks-like.webp"
 description: "Explore how the August 2026 Spokane wildfires illustrate climate change’s impact on fire risk, urban planning, and emergency response Washington."
 categories: ["Other"]
 tags: ["Wildfires", "Climate Change", "Emergency Response"]

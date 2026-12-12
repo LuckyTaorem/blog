@@ -2,8 +2,8 @@
 title: "OpenAI & Getty Images Deal: AI Search Revolution"
 date: 2026-06-23T00:07:07.144087+00:00
 draft: false
-images: ["images/openai-signs-deal-to-show-gettys-images-in-chatgpt-results.jpg"]
-thumbnail: "images/openai-signs-deal-to-show-gettys-images-in-chatgpt-results.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-signs-deal-to-show-gettys-images-in-chatgpt-results.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-signs-deal-to-show-gettys-images-in-chatgpt-results.webp"
 description: "OpenAI partners with Getty Images to integrate licensed visuals into ChatGPT, reshaping AI search ethics and copyright practices."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "Getty Images", "AI Search", "Copyright", "Generative AI"]

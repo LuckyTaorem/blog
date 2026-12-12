@@ -2,8 +2,8 @@
 title: "AI Recruiter Bot‑to‑Bot Interviews: The Endless Loop"
 date: 2026-09-05T19:43:51.273347+05:30
 draft: false
-images: ["images/the-logical-end-point-of-ai-job-interviews-is-two-bots-talking-to-each-other.jpg"]
-thumbnail: "images/the-logical-end-point-of-ai-job-interviews-is-two-bots-talking-to-each-other.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-logical-end-point-of-ai-job-interviews-is-two-bots-talking-to-each-other.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-logical-end-point-of-ai-job-interviews-is-two-bots-talking-to-each-other.webp"
 description: "A job seeker uses ChatGPT Voice to interview an AI recruiter, revealing a bot‑to‑bot loop that creates data but never reaches a human hiring decision."
 categories: ["Artificial Intelligence"]
 tags: ["AI recruiting", "bot interviews", "ChatGPT Voice"]

@@ -2,8 +2,8 @@
 title: "When News Lacks Facts: Crafting Deep Tech Stories"
 date: 2026-10-09T15:13:37.630960+05:30
 draft: false
-images: ["images/spacexai-releases-a-separate-grok-ios-app-for-enterprise-users.jpg"]
-thumbnail: "images/spacexai-releases-a-separate-grok-ios-app-for-enterprise-users.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacexai-releases-a-separate-grok-ios-app-for-enterprise-users.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacexai-releases-a-separate-grok-ios-app-for-enterprise-users.webp"
 description: "Explore strategies for tech journalists to turn fact‑poor briefs into authoritative, SEO‑optimized articles, with real‑world examples and future outlook."
 categories: ["Software"]
 tags: ["tech journalism", "SEO", "content strategy"]

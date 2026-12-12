@@ -2,8 +2,8 @@
 title: "Corvette ZR1X Shatters Pikes Peak"
 date: 2026-06-25T01:47:10.583133+05:30
 draft: false
-images: ["images/1250-hp-hybrid-corvette-shatters-the-pikes-peak-production-record.jpg"]
-thumbnail: "images/1250-hp-hybrid-corvette-shatters-the-pikes-peak-production-record.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/1250-hp-hybrid-corvette-shatters-the-pikes-peak-production-record.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/1250-hp-hybrid-corvette-shatters-the-pikes-peak-production-record.webp"
 description: "Chevrolet's 1250 hp hybrid Corvette ZR1X sets new production car record at Pikes Peak"
 categories: ["Hardware"]
 tags: ["Pikes Peak", "Corvette ZR1X", "Hybrid Cars", "Racing"]

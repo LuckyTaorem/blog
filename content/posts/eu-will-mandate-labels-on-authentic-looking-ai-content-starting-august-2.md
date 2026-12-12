@@ -2,8 +2,8 @@
 title: "EU Mandates AI-Generated Content Labels Starting Aug 2"
 date: 2026-08-03T22:58:16.166673+05:30
 draft: false
-images: ["images/eu-will-mandate-labels-on-authentic-looking-ai-content-starting-august-2.jpg"]
-thumbnail: "images/eu-will-mandate-labels-on-authentic-looking-ai-content-starting-august-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eu-will-mandate-labels-on-authentic-looking-ai-content-starting-august-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eu-will-mandate-labels-on-authentic-looking-ai-content-starting-august-2.webp"
 description: "Starting Aug 2, the EU AI Act requires AI‑generated images, audio and text that look real to carry digital watermarks, with fines up to 3% of revenue."
 categories: ["Legal/Compliance"]
 tags: ["EU AI Act", "AI labeling", "digital watermark"]

@@ -2,8 +2,8 @@
 title: "Optoma GT2400HDR: Budget Golf Sim Projector Review"
 date: 2026-08-28T06:07:48.145930+05:30
 draft: false
-images: ["images/optoma-gt2400hdr-review-ace-projector-for-golf-simulation.jpg"]
-thumbnail: "images/optoma-gt2400hdr-review-ace-projector-for-golf-simulation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/optoma-gt2400hdr-review-ace-projector-for-golf-simulation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/optoma-gt2400hdr-review-ace-projector-for-golf-simulation.webp"
 description: "Explore the Optoma GT2400HDR short‑throw projector—budget‑friendly, high‑brightness, low latency for golf sims, but falls short in cinema and gaming."
 categories: ["Hardware"]
 tags: ["Projector", "Golf Simulation", "Home Cinema"]

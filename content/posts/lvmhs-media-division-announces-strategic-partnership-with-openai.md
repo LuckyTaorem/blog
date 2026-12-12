@@ -2,8 +2,8 @@
 title: "LVMH & OpenAI Partner to Empower AI Journalism"
 date: 2026-11-19T17:31:50.337796+05:30
 draft: false
-images: ["images/lvmhs-media-division-announces-strategic-partnership-with-openai.jpg"]
-thumbnail: "images/lvmhs-media-division-announces-strategic-partnership-with-openai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lvmhs-media-division-announces-strategic-partnership-with-openai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lvmhs-media-division-announces-strategic-partnership-with-openai.webp"
 description: "Explore how LVMH’s Media Division and OpenAI are reshaping journalism with AI, enhancing accessibility via ChatGPT, and the future of media."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Journalism", "OpenAI"]

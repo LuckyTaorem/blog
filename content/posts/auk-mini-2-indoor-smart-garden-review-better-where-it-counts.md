@@ -2,8 +2,8 @@
 title: "Auk Mini 2 Indoor Garden Review: Light, Design & App"
 date: 2026-08-17T21:23:11.893383+05:30
 draft: false
-images: ["images/auk-mini-2-indoor-smart-garden-review-better-where-it-counts.jpg"]
-thumbnail: "images/auk-mini-2-indoor-smart-garden-review-better-where-it-counts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/auk-mini-2-indoor-smart-garden-review-better-where-it-counts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/auk-mini-2-indoor-smart-garden-review-better-where-it-counts.webp"
 description: "We put the Auk Mini 2 indoor smart garden to the test, comparing it to the Mini 1 on design, lighting, app features, and real‑world plant growth."
 categories: ["Hardware"]
 tags: ["Indoor Gardening", "Smart Home", "Auk Mini 2"]

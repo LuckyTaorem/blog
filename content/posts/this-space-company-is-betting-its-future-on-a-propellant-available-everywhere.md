@@ -2,8 +2,8 @@
 title: "Argo Space’s Water Propulsion Changes In‑Space Logistics"
 date: 2026-11-08T16:13:16.738469+05:30
 draft: false
-images: ["images/this-space-company-is-betting-its-future-on-a-propellant-available-everywhere.jpg"]
-thumbnail: "images/this-space-company-is-betting-its-future-on-a-propellant-available-everywhere.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-space-company-is-betting-its-future-on-a-propellant-available-everywhere.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-space-company-is-betting-its-future-on-a-propellant-available-everywhere.webp"
 description: "Ex‑SpaceX engineers debut Argo Space, using lunar‑sourced water propulsion to cut Earth‑fuel dependence and transform orbital infrastructure."
 categories: ["Space"]
 tags: ["Argo Space", "water propulsion", "lunar resources"]

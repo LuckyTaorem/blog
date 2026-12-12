@@ -2,8 +2,8 @@
 title: "Signal Trace: Linking Phones to License Plates"
 date: 2026-08-13T21:56:42.286286+05:30
 draft: false
-images: ["images/new-surveillance-tech-links-your-phone-to-your-license-plate.jpg"]
-thumbnail: "images/new-surveillance-tech-links-your-phone-to-your-license-plate.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-surveillance-tech-links-your-phone-to-your-license-plate.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-surveillance-tech-links-your-phone-to-your-license-plate.webp"
 description: "Leonardo’s Signal Trace merges license‑plate readers with device analytics, letting investigators link people to vehicles when plates are hidden."
 categories: ["Security"]
 tags: ["Signal Trace", "License Plate Readers", "Surveillance Technology"]

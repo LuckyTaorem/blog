@@ -2,8 +2,8 @@
 title: "Tech Layoffs Surge"
 date: 2026-07-02T22:43:05.269359+05:30
 draft: false
-images: ["images/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai.jpg"]
-thumbnail: "images/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai.webp"
 description: "Major tech companies cite AI as reason for layoffs despite record revenues"
 categories: ["Software"]
 tags: ["Tech Layoffs", "AI", "Software Industry"]

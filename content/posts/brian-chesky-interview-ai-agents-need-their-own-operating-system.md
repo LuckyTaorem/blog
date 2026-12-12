@@ -2,8 +2,8 @@
 title: "Airbnb CEO Calls for a Dedicated AI Operating System"
 date: 2026-10-03T01:38:57.203580+05:30
 draft: false
-images: ["images/brian-chesky-interview-ai-agents-need-their-own-operating-system.jpg"]
-thumbnail: "images/brian-chesky-interview-ai-agents-need-their-own-operating-system.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/brian-chesky-interview-ai-agents-need-their-own-operating-system.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/brian-chesky-interview-ai-agents-need-their-own-operating-system.webp"
 description: "Brian Chesky says chat‑bot interfaces won’t cut it for travel e‑commerce and urges a kernel‑level AI OS to enable agent interoperability across apps."
 categories: ["Artificial Intelligence"]
 tags: ["AI operating system", "Airbnb", "consumer agents"]

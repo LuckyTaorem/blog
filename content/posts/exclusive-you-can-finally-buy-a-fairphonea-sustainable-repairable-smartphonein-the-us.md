@@ -2,8 +2,8 @@
 title: "Fairphone Gen 6+ Arrives US: Ethical, Repairable Phone"
 date: 2026-08-21T09:34:28.052628+05:30
 draft: false
-images: ["images/exclusive-you-can-finally-buy-a-fairphonea-sustainable-repairable-smartphonein-the-us.jpg"]
-thumbnail: "images/exclusive-you-can-finally-buy-a-fairphonea-sustainable-repairable-smartphonein-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exclusive-you-can-finally-buy-a-fairphonea-sustainable-repairable-smartphonein-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exclusive-you-can-finally-buy-a-fairphonea-sustainable-repairable-smartphonein-the-us.webp"
 description: "Fairphone’s Gen 6+ finally lands in the US, offering a $650 modular smartphone with 12 GB RAM, 5‑year warranty, and a commitment to ethical sourcing."
 categories: ["Hardware"]
 tags: ["Fairphone", "Repairability", "Sustainable Tech"]

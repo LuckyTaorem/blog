@@ -2,8 +2,8 @@
 title: "Carrie 2026: Flanagan’s Horror Remix on Prime Video"
 date: 2026-10-26T14:49:38.667889+05:30
 draft: false
-images: ["images/review-carrie-is-a-triumphant-remix-with-one-major-flaw.jpg"]
-thumbnail: "images/review-carrie-is-a-triumphant-remix-with-one-major-flaw.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/review-carrie-is-a-triumphant-remix-with-one-major-flaw.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/review-carrie-is-a-triumphant-remix-with-one-major-flaw.webp"
 description: "Mike Flanagan’s eight‑episode Carrie miniseries re‑imagines Stephen King’s classic for Prime Video, blending horror, empathy, and tech‑savvy storytelling."
 categories: ["Movie"]
 tags: ["Horror", "Streaming", "Mike Flanagan"]

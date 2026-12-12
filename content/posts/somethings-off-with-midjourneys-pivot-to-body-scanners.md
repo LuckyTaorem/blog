@@ -2,8 +2,8 @@
 title: "Midjourney's Medical Leap"
 date: 2026-07-05T12:26:32.283603+05:30
 draft: false
-images: ["images/somethings-off-with-midjourneys-pivot-to-body-scanners.jpg"]
-thumbnail: "images/somethings-off-with-midjourneys-pivot-to-body-scanners.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/somethings-off-with-midjourneys-pivot-to-body-scanners.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/somethings-off-with-midjourneys-pivot-to-body-scanners.webp"
 description: "Midjourney's unusual pivot into medical imaging with a futuristic ultrasound scanner"
 categories: ["Hardware"]
 tags: ["Midjourney", "Medical Imaging", "Ultrasound Scanner"]

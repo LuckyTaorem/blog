@@ -2,8 +2,8 @@
 title: "Google Teams With MrBeast for Gemini Survival Challenge"
 date: 2026-09-05T13:20:56.328290+05:30
 draft: false
-images: ["images/google-is-sending-mrbeast-into-the-wilderness-armed-with-ai.jpg"]
-thumbnail: "images/google-is-sending-mrbeast-into-the-wilderness-armed-with-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-is-sending-mrbeast-into-the-wilderness-armed-with-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-is-sending-mrbeast-into-the-wilderness-armed-with-ai.webp"
 description: "Google’s deal with YouTube star Mr Beast launches a Gemini‑powered series, showing AI‑driven survival in extreme jungle, desert and harsh Arctic."
 categories: ["Artificial Intelligence"]
 tags: ["Google Gemini","MrBeast","AI Partnerships"]

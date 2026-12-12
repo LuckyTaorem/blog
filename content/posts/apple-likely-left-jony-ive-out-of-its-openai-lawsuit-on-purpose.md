@@ -2,8 +2,8 @@
 title: "Why Apple Excluded Jony Ive from Its OpenAI Lawsuit"
 date: 2026-07-24T11:42:44.964312+05:30
 draft: false
-images: ["images/apple-likely-left-jony-ive-out-of-its-openai-lawsuit-on-purpose.jpg"]
-thumbnail: "images/apple-likely-left-jony-ive-out-of-its-openai-lawsuit-on-purpose.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-likely-left-jony-ive-out-of-its-openai-lawsuit-on-purpose.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-likely-left-jony-ive-out-of-its-openai-lawsuit-on-purpose.webp"
 description: "Apple left Jony Ive out of its $6.5 billion OpenAI trade‑secret suit, hinting at Laurene Powell Jobs' influence and the company's hardware push."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "OpenAI", "Jony Ive"]

@@ -2,8 +2,8 @@
 title: "Xteink X4 Pro: Tiny Pocket Reader, Big Limitations"
 date: 2026-08-09T21:29:39.251210+05:30
 draft: false
-images: ["images/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited.jpg"]
-thumbnail: "images/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xteink-x4-pro-pocket-e-reader-review-2026-fun-but-limited.webp"
 description: "Explore the Xteink X4 Pro’s ultra‑compact design, touchscreen quirks, dual‑tone lighting, and the BYOB model that keeps it niche in 2026."
 categories: ["Hardware"]
 tags: ["E-Reader", "Xteink", "BYOB"]

@@ -2,8 +2,8 @@
 title: "Apple Unveils M5 Ultra: Quad‑Die Power for Mac Studio"
 date: 2026-09-01T14:22:18.132764+05:30
 draft: false
-images: ["images/apple-debuts-m5-ultra-as-most-powerful-chip-ever.jpg"]
-thumbnail: "images/apple-debuts-m5-ultra-as-most-powerful-chip-ever.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-debuts-m5-ultra-as-most-powerful-chip-ever.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-debuts-m5-ultra-as-most-powerful-chip-ever.webp"
 description: "Apple's M5 Ultra uses quad‑die Ultra Fusion, offering 36 CPU cores, 80‑core GPU, 32‑core Neural Engine and up to 512 GB memory for Mac Studio power."
 categories: ["Hardware"]
 tags: ["Apple", "M5 Ultra", "Mac Studio"]

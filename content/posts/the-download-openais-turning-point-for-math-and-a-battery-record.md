@@ -2,8 +2,8 @@
 title: "OpenAI's Math Breakthrough and Global AI Shifts"
 date: 2026-09-19T00:07:53.751381+05:30
 draft: false
-images: ["images/the-download-openais-turning-point-for-math-and-a-battery-record.jpg"]
-thumbnail: "images/the-download-openais-turning-point-for-math-and-a-battery-record.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-openais-turning-point-for-math-and-a-battery-record.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-openais-turning-point-for-math-and-a-battery-record.webp"
 description: "OpenAI solves the Navier-Stokes equations while the US faces AI theft claims and hits a record battery capacity in Q2 2026. Full analysis here."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "AI Ethics", "Energy Storage", "Cybersecurity"]

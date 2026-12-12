@@ -2,8 +2,8 @@
 title: "Mike Flanagan’s Prime Video Carrie Reboot: What’s New"
 date: 2026-09-13T23:49:33.679344+05:30
 draft: false
-images: ["images/prime-video-releases-full-trailer-for-mike-flanagans-carrie.jpg"]
-thumbnail: "images/prime-video-releases-full-trailer-for-mike-flanagans-carrie.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-video-releases-full-trailer-for-mike-flanagans-carrie.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-video-releases-full-trailer-for-mike-flanagans-carrie.webp"
 description: "Mike Flanagan hints at a surprise‑filled, six‑episode Carrie reboot on Prime Video, promising a fresh direction that diverges from the iconic 1976 film."
 categories: ["Movie"]
 tags: ["Mike Flanagan", "Carrie reboot", "Prime Video"]

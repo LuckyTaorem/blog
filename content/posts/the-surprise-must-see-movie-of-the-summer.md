@@ -2,8 +2,8 @@
 title: "Installer No. 140: The Verge’s Ultimate Tech Guide"
 date: 2026-08-17T09:50:03.216246+05:30
 draft: false
-images: ["images/the-surprise-must-see-movie-of-the-summer.jpg"]
-thumbnail: "images/the-surprise-must-see-movie-of-the-summer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-surprise-must-see-movie-of-the-summer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-surprise-must-see-movie-of-the-summer.webp"
 description: "Explore The Verge’s Installer No. 140 guide—covering AI tools, media trends, and security insights. Dive deep into why this tech roundup matters."
 categories: ["Software"]
 tags: ["Tech Guide", "AI Tools", "The Verge"]

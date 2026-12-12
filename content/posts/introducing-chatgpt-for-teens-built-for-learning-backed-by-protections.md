@@ -2,8 +2,8 @@
 title: "OpenAI Launches ChatGPT for Teens: Safe Learning AI"
 date: 2026-08-25T09:42:10.007777+05:30
 draft: false
-images: ["images/introducing-chatgpt-for-teens-built-for-learning-backed-by-protections.jpg"]
-thumbnail: "images/introducing-chatgpt-for-teens-built-for-learning-backed-by-protections.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/introducing-chatgpt-for-teens-built-for-learning-backed-by-protections.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/introducing-chatgpt-for-teens-built-for-learning-backed-by-protections.webp"
 description: "OpenAI’s ChatGPT for Teens adds learning tools, age‑appropriate safeguards and a Code.org partnership to boost AI literacy for 13‑17 year olds."
 categories: ["Education"]
 tags: ["ChatGPT for Teens", "AI Safety", "EdTech"]

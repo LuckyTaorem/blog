@@ -2,8 +2,8 @@
 title: "Apple Watch Veterans Day Challenge Promotes Fitness"
 date: 2026-11-11T02:55:15.003058+05:30
 draft: false
-images: ["images/apple-watch-challenge-set-for-veterans-day.jpg"]
-thumbnail: "images/apple-watch-challenge-set-for-veterans-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-challenge-set-for-veterans-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-challenge-set-for-veterans-day.webp"
 description: "Apple’s Veterans Day Watch Challenge asks users to log an 11‑minute workout, rewarding them with virtual badges and exclusive iMessage stickers."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Fitness Challenge", "Veterans Day"]

@@ -2,8 +2,8 @@
 title: "PS5 Price Hike: Sony's First Console to Get Costlier"
 date: 2026-10-15T14:06:12.294454+05:30
 draft: false
-images: ["images/heres-how-much-the-playstation-5-cost-in-2020-vs-2026.jpg"]
-thumbnail: "images/heres-how-much-the-playstation-5-cost-in-2020-vs-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-much-the-playstation-5-cost-in-2020-vs-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-much-the-playstation-5-cost-in-2020-vs-2026.webp"
 description: "Sony's PlayStation 5 sees unprecedented price hikes through 2025‑2026, breaking the traditional cost‑down trend and reshaping the console market."
 categories: ["Gaming"]
 tags: ["PlayStation 5", "price hike", "gaming industry"]

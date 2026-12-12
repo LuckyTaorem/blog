@@ -2,8 +2,8 @@
 title: "Ukraine’s Receiver Turns Russian Drone Video Into Intel"
 date: 2026-11-05T16:56:55.403737+05:30
 draft: false
-images: ["images/ukraines-new-pocket-sized-gadget-turns-russian-drones-cameras-against-them.jpg"]
-thumbnail: "images/ukraines-new-pocket-sized-gadget-turns-russian-drones-cameras-against-them.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ukraines-new-pocket-sized-gadget-turns-russian-drones-cameras-against-them.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ukraines-new-pocket-sized-gadget-turns-russian-drones-cameras-against-them.webp"
 description: "Kyiv startup’s 10‑oz D·Vision SDR captures unencrypted video from Russian Molniya drones, giving Ukrainian units real‑time visual intel on enemy UAVs."
 categories: ["Security"]
 tags: ["UAV", "Signal Intelligence", "Ukraine"]

@@ -2,8 +2,8 @@
 title: "Boox Tiles vs Xteink: Tiny E‑Readers for iPhone MagSafe"
 date: 2026-07-26T11:54:29.120661+05:30
 draft: false
-images: ["images/boox-is-taking-on-xteink-with-its-own-tiny-e-reader.jpg"]
-thumbnail: "images/boox-is-taking-on-xteink-with-its-own-tiny-e-reader.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/boox-is-taking-on-xteink-with-its-own-tiny-e-reader.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/boox-is-taking-on-xteink-with-its-own-tiny-e-reader.webp"
 description: "Boox unveils the Picco, a 3.97‑inch MagSafe‑attachable e‑reader, aiming at Xteink’s $99 X4 Pro. We dissect specs, pricing strategy, and market impact."
 categories: ["Hardware"]
 tags: ["Boox", "Xteink", "e-reader"]

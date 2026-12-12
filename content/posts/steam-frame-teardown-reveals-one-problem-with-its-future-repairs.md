@@ -2,8 +2,8 @@
 title: "Steam Frame Teardown Reveals One Major Repair Flaw"
 date: 2026-10-15T01:07:48.683912+05:30
 draft: false
-images: ["images/steam-frame-teardown-reveals-one-problem-with-its-future-repairs.jpg"]
-thumbnail: "images/steam-frame-teardown-reveals-one-problem-with-its-future-repairs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steam-frame-teardown-reveals-one-problem-with-its-future-repairs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steam-frame-teardown-reveals-one-problem-with-its-future-repairs.webp"
 description: "iFixit’s teardown of Valve’s Steam Frame shows solid repair-friendly design, but a buried cooling fan creates a costly obstacle for future fixes."
 categories: ["Hardware"]
 tags: ["Valve", "Steam Frame", "Repairability"]

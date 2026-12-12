@@ -2,8 +2,8 @@
 title: "Zane Lowe Shares Apple Music Radio Numbers and Growth"
 date: 2026-11-27T18:32:05.665414+05:30
 draft: false
-images: ["images/zane-lowe-shares-apple-music-radio-audience-numbers-recalls-crickets-in-the-early-days.jpg"]
-thumbnail: "images/zane-lowe-shares-apple-music-radio-audience-numbers-recalls-crickets-in-the-early-days.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zane-lowe-shares-apple-music-radio-audience-numbers-recalls-crickets-in-the-early-days.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zane-lowe-shares-apple-music-radio-audience-numbers-recalls-crickets-in-the-early-days.webp"
 description: "Explore how Apple Music Radio evolved from silent beginnings to a thriving platform, with insights from Zane Lowe and audience metrics."
 categories: ["Software"]
 tags: ["Apple Music", "Zane Lowe", "Streaming"]

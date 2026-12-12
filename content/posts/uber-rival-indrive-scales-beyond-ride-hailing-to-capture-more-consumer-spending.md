@@ -2,8 +2,8 @@
 title: "inDrive’s Super‑App Push: Ads, Delivery, Finance"
 date: 2026-09-11T00:08:53.895574+05:30
 draft: false
-images: ["images/uber-rival-indrive-scales-beyond-ride-hailing-to-capture-more-consumer-spending.jpg"]
-thumbnail: "images/uber-rival-indrive-scales-beyond-ride-hailing-to-capture-more-consumer-spending.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-rival-indrive-scales-beyond-ride-hailing-to-capture-more-consumer-spending.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-rival-indrive-scales-beyond-ride-hailing-to-capture-more-consumer-spending.webp"
 description: "Explore how inDrive expands beyond rides with advertising, delivery, and micro‑loans, targeting emerging markets for a revenue multiplier for growth."
 categories: ["Business"]
 tags: ["Ride‑hailing", "Advertising", "FinTech"]

@@ -2,8 +2,8 @@
 title: "Apple Intelligence Boosts iPhone Shortcuts with AI"
 date: 2026-10-21T14:19:52.550564+05:30
 draft: false
-images: ["images/how-to-create-iphone-shortcuts-with-apple-intelligence-and-why-you-should.jpg"]
-thumbnail: "images/how-to-create-iphone-shortcuts-with-apple-intelligence-and-why-you-should.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-create-iphone-shortcuts-with-apple-intelligence-and-why-you-should.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-create-iphone-shortcuts-with-apple-intelligence-and-why-you-should.webp"
 description: "Apple Intelligence now powers iPhone Shortcuts, letting users create automations with natural‑language prompts on iOS 27 via Cloud Pro or On‑Device."
 categories: ["Artificial Intelligence"]
 tags: ["Apple Intelligence", "iPhone Shortcuts", "AI Automation"]

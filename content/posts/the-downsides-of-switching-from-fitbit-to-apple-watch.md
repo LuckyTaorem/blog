@@ -2,8 +2,8 @@
 title: "Why Switching From Fitbit to Apple Watch Costs More"
 date: 2026-12-09T22:47:07.838961+05:30
 draft: false
-images: ["images/the-downsides-of-switching-from-fitbit-to-apple-watch.jpg"]
-thumbnail: "images/the-downsides-of-switching-from-fitbit-to-apple-watch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-downsides-of-switching-from-fitbit-to-apple-watch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-downsides-of-switching-from-fitbit-to-apple-watch.webp"
 description: "Explore the trade-offs of swapping Fitbit's long-battery trackers for Apple Watch's health features, higher price, and iPhone-only ecosystem."
 categories: ["Hardware"]
 tags: ["Fitbit", "Apple Watch", "Wearables"]

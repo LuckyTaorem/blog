@@ -2,8 +2,8 @@
 title: "GTA VI: Vice City Reimagined on Billion‑Dollar Budget"
 date: 2026-11-25T18:56:02.755132+05:30
 draft: false
-images: ["images/grand-theft-auto-vi-the-ars-technica-review.jpg"]
-thumbnail: "images/grand-theft-auto-vi-the-ars-technica-review.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/grand-theft-auto-vi-the-ars-technica-review.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/grand-theft-auto-vi-the-ars-technica-review.webp"
 description: "Rockstar’s GTA VI blends high‑octane crime with everyday chores in a revamped Vice City, backed by a billion‑dollar budget and a decade of development."
 categories: ["Gaming"]
 tags: ["Grand Theft Auto VI", "Rockstar", "Vice City"]

@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Announced: Key Changes and Industry Impact"
 date: 2026-09-15T14:25:12.354599+05:30
 draft: false
-images: ["images/iphone-18-pro-officially-announced-heres-whats-new.jpg"]
-thumbnail: "images/iphone-18-pro-officially-announced-heres-whats-new.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-officially-announced-heres-whats-new.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-officially-announced-heres-whats-new.webp"
 description: "Apple’s iPhone 18 Pro launch reveals design tweaks, new chip expectations, and how the upgrade reshapes the premium smartphone market and security."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Apple", "Smartphone"]

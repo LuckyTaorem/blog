@@ -2,8 +2,8 @@
 title: "Apple Unveils iPhone 18 Pro, iPhone Duo & New CEO"
 date: 2026-09-19T00:07:01.467781+05:30
 draft: false
-images: ["images/apple-shares-mysterious-teaser-video-before-iphone-duo-event-today.jpg"]
-thumbnail: "images/apple-shares-mysterious-teaser-video-before-iphone-duo-event-today.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-shares-mysterious-teaser-video-before-iphone-duo-event-today.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-shares-mysterious-teaser-video-before-iphone-duo-event-today.webp"
 description: "Apple's September 9 event reveals the iPhone 18 Pro with a mechanical aperture, the foldable iPhone Duo, and marks John Ternus' debut as CEO."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "iPhone Duo", "Apple Event"]

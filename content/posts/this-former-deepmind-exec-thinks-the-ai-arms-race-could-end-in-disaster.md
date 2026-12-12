@@ -2,8 +2,8 @@
 title: "AI Arms Race Warning"
 date: 2026-07-11T21:57:03.820234+05:30
 draft: false
-images: ["images/this-former-deepmind-exec-thinks-the-ai-arms-race-could-end-in-disaster.jpg"]
-thumbnail: "images/this-former-deepmind-exec-thinks-the-ai-arms-race-could-end-in-disaster.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-former-deepmind-exec-thinks-the-ai-arms-race-could-end-in-disaster.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-former-deepmind-exec-thinks-the-ai-arms-race-could-end-in-disaster.webp"
 description: "Former DeepMind executive warns of AI arms race dangers and advocates for international cooperation"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "DeepMind", "Artificial Intelligence Safety"]

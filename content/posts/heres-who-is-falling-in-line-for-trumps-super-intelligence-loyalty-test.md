@@ -2,8 +2,8 @@
 title: "Trump’s ‘Super Intelligence’ Rebrand: Politics Meets AI"
 date: 2026-11-16T02:02:01.050005+05:30
 draft: false
-images: ["images/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test.jpg"]
-thumbnail: "images/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-who-is-falling-in-line-for-trumps-super-intelligence-loyalty-test.webp"
 description: "President Trump’s executive order renames AI to “Super Intelligence,” sparking a political loyalty test, bureaucratic churn, and industry uncertainty."
 categories: ["Artificial Intelligence"]
 tags: ["Trump", "Super Intelligence", "AI Rebrand"]

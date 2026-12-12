@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro & Pro Max: AI Camera, A20 Pro & Siri AI"
 date: 2026-09-10T13:52:24.493713+05:30
 draft: false
-images: ["images/apple-launches-iphone-18-pro-with-upgraded-camera.jpg"]
-thumbnail: "images/apple-launches-iphone-18-pro-with-upgraded-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-iphone-18-pro-with-upgraded-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-iphone-18-pro-with-upgraded-camera.webp"
 description: "Apple’s fall “Surprise and Shine” event reveals the iPhone 18 Pro and Pro Max, featuring a 48‑MP variable‑aperture camera, A20 Pro chip, vapor‑chamber cooling, and Siri AI on iOS 27."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Siri AI", "A20 Pro"]

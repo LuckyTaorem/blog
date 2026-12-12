@@ -2,8 +2,8 @@
 title: "Bumble Lets Either Match Partner Send First Message"
 date: 2026-08-14T06:26:27.345299+05:30
 draft: false
-images: ["images/bumble-now-lets-either-person-send-the-first-message-after-matching.jpg"]
-thumbnail: "images/bumble-now-lets-either-person-send-the-first-message-after-matching.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bumble-now-lets-either-person-send-the-first-message-after-matching.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bumble-now-lets-either-person-send-the-first-message-after-matching.webp"
 description: "Bumble drops the women‑first rule, letting any match start a chat with a 72‑hour reply window, AI nudges and broader gender options reshaping dating."
 categories: ["Business"]
 tags: ["Bumble", "Dating Apps", "Messaging Rules"]

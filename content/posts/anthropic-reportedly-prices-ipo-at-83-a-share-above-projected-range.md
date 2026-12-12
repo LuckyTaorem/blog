@@ -2,8 +2,8 @@
 title: "Anthropic IPO Priced at $83, Valued at $1.5T – Impact"
 date: 2026-11-19T17:32:36.335322+05:30
 draft: false
-images: ["images/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range.jpg"]
-thumbnail: "images/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range.webp"
 description: "Anthropic's IPO lands at $83 per share, lifting its valuation to $1.5 trillion. We break down pricing, investors, and AI market implications."
 categories: ["Artificial Intelligence"]
 tags: ["Anthropic", "IPO", "AI Market"]

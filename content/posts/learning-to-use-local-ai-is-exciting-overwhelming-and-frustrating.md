@@ -2,8 +2,8 @@
 title: "Local AI on My Desktop: Cost, Speed, and Privacy"
 date: 2026-10-17T23:26:45.438349+05:30
 draft: false
-images: ["images/learning-to-use-local-ai-is-exciting-overwhelming-and-frustrating.jpg"]
-thumbnail: "images/learning-to-use-local-ai-is-exciting-overwhelming-and-frustrating.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/learning-to-use-local-ai-is-exciting-overwhelming-and-frustrating.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/learning-to-use-local-ai-is-exciting-overwhelming-and-frustrating.webp"
 description: "I’m testing whether running powerful AI models locally on a high‑end PC can outweigh the expense of premium RAM, while keeping my data private."
 categories: ["Hardware"]
 tags: ["Local AI", "Edge Computing", "Privacy"]

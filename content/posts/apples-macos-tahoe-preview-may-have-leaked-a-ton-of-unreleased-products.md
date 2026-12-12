@@ -2,8 +2,8 @@
 title: "Apple Leak: iPhone 18, Home Hub, and More Revealed"
 date: 2026-08-22T07:50:59.361675+05:30
 draft: false
-images: ["images/apples-macos-tahoe-preview-may-have-leaked-a-ton-of-unreleased-products.jpg"]
-thumbnail: "images/apples-macos-tahoe-preview-may-have-leaked-a-ton-of-unreleased-products.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-macos-tahoe-preview-may-have-leaked-a-ton-of-unreleased-products.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-macos-tahoe-preview-may-have-leaked-a-ton-of-unreleased-products.webp"
 description: "A macOS Tahoe 27.6 leak reveals code‑named iPhone 18, Home Hub, Beats, Vision Pro 2, and more. What this means for Apple’s September lineup and the industry."
 categories: ["Hardware"]
 tags: ["Apple", "Leak", "Rumors"]

@@ -2,8 +2,8 @@
 title: "How to Use Your Phone to Spot Hidden Cameras in Rentals"
 date: 2026-11-09T17:29:37.117776+05:30
 draft: false
-images: ["images/how-to-use-your-phone-to-find-hidden-cameras.jpg"]
-thumbnail: "images/how-to-use-your-phone-to-find-hidden-cameras.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-your-phone-to-find-hidden-cameras.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-your-phone-to-find-hidden-cameras.webp"
 description: "A step‑by‑step guide to detecting covert cameras in Airbnbs and hotels using flashlight tricks, IR scans, Wi‑Fi/Bluetooth apps, and safety policies."
 categories: ["Security"]
 tags: ["privacy", "hidden cameras", "smartphone detection"]

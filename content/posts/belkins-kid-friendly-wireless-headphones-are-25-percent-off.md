@@ -2,8 +2,8 @@
 title: "Belkin Kids Headphones 25% Off, Sonos Ace Deals"
 date: 2026-09-05T19:42:43.562860+05:30
 draft: false
-images: ["images/belkins-kid-friendly-wireless-headphones-are-25-percent-off.jpg"]
-thumbnail: "images/belkins-kid-friendly-wireless-headphones-are-25-percent-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/belkins-kid-friendly-wireless-headphones-are-25-percent-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/belkins-kid-friendly-wireless-headphones-are-25-percent-off.webp"
 description: "Verge readers can snag Belkin’s kid‑friendly Sound Form Mini 2 at 25% off, while Sonos Ace headphones drop to $299.99 and Kirby Air Riders hit a new low price."
 categories: ["Hardware"]
 tags: ["headphones", "audio deals", "gaming accessories"]

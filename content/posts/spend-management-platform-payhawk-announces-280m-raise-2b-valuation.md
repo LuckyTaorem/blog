@@ -2,8 +2,8 @@
 title: "Payhawk Secures $280M Series C, Hits $2B Valuation"
 date: 2026-11-20T04:17:45.808129+05:30
 draft: false
-images: ["images/spend-management-platform-payhawk-announces-280m-raise-2b-valuation.jpg"]
-thumbnail: "images/spend-management-platform-payhawk-announces-280m-raise-2b-valuation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spend-management-platform-payhawk-announces-280m-raise-2b-valuation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spend-management-platform-payhawk-announces-280m-raise-2b-valuation.webp"
 description: "Payhawk lands $280M Series C led by Goldman Sachs, pushing its valuation to $2B and accelerating AI‑driven spend management expansion in 33 countries."
 categories: ["Finance/FinTech"]
 tags: ["Payhawk", "Series C", "FinTech Funding"]

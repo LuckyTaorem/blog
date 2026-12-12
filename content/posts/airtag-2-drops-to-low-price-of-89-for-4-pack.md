@@ -2,8 +2,8 @@
 title: "Apple AirTag 2 Drops to $89 for 4‑Pack on Amazon"
 date: 2026-08-25T09:41:36.420216+05:30
 draft: false
-images: ["images/airtag-2-drops-to-low-price-of-89-for-4-pack.jpg"]
-thumbnail: "images/airtag-2-drops-to-low-price-of-89-for-4-pack.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airtag-2-drops-to-low-price-of-89-for-4-pack.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airtag-2-drops-to-low-price-of-89-for-4-pack.webp"
 description: "Apple’s second‑generation AirTag 2 is now $89 for a 4‑pack on Amazon, matching its Prime Day low, with a $10 discount and delivery Aug 23 by Amazon."
 categories: ["Hardware"]
 tags: ["Apple", "AirTag", "Deal"]

@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro $1,199 Base, 2 TB Option, Why Prices Jump"
 date: 2026-09-18T00:42:05.784790+05:30
 draft: false
-images: ["images/iphone-18-pro-starts-at-1199-pro-max-at-1299.jpg"]
-thumbnail: "images/iphone-18-pro-starts-at-1199-pro-max-at-1299.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-starts-at-1199-pro-max-at-1299.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-starts-at-1199-pro-max-at-1299.webp"
 description: "Apple unveils iPhone 18 Pro at $1,199 and Pro Max at $1,299, adds a 2 TB storage tier, and cites a $100 price rise amid global memory shortages."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Pricing", "Apple"]

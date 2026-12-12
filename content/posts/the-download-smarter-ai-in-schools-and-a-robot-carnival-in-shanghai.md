@@ -2,8 +2,8 @@
 title: "AI in Schools, Robots, and Global Trade: A Deep Dive"
 date: 2026-09-02T13:35:31.214084+05:30
 draft: false
-images: ["images/the-download-smarter-ai-in-schools-and-a-robot-carnival-in-shanghai.jpg"]
-thumbnail: "images/the-download-smarter-ai-in-schools-and-a-robot-carnival-in-shanghai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-smarter-ai-in-schools-and-a-robot-carnival-in-shanghai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-smarter-ai-in-schools-and-a-robot-carnival-in-shanghai.webp"
 description: "Explore how generative AI reshapes classrooms, the rise of Chinese humanoid robots, and the geopolitical ripple of AI chip smuggling and tech's next wave."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Robotics", "Education"]

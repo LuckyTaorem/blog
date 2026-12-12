@@ -2,8 +2,8 @@
 title: "How to Watch Knicks Parade on NYC Traffic Cams—No Shutdowns!"
 date: 2026-06-20T04:05:44.747277+00:00
 draft: false
-images: ["images/how-to-watch-the-knicks-parade-on-nyc-traffic-surveillance-cameras.jpg"]
-thumbnail: "images/how-to-watch-the-knicks-parade-on-nyc-traffic-surveillance-cameras.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-the-knicks-parade-on-nyc-traffic-surveillance-cameras.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-the-knicks-parade-on-nyc-traffic-surveillance-cameras.webp"
 description: "NYC’s DOT lets artist Morry Kolman livestream the Knicks parade via traffic cams—here’s how it works, the tech behind it, and why this time is different."
 categories: ["Creative/Design"]
 tags: ["NYC traffic cameras", "livestreaming", "public surveillance", "digital art", "urban tech"]

@@ -2,8 +2,8 @@
 title: "Experimental Obesity Drug"
 date: 2026-07-08T22:28:39.800283+05:30
 draft: false
-images: ["images/trump-may-be-mystery-patient-in-odd-case-of-79yo-getting-experimental-obesity-drug.jpg"]
-thumbnail: "images/trump-may-be-mystery-patient-in-odd-case-of-79yo-getting-experimental-obesity-drug.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-may-be-mystery-patient-in-odd-case-of-79yo-getting-experimental-obesity-drug.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-may-be-mystery-patient-in-odd-case-of-79yo-getting-experimental-obesity-drug.webp"
 description: "Eli Lilly's retatrutide granted to 79-year-old patient via FDA compassionate use program"
 categories: ["Healthcare Tech"]
 tags: ["Obesity Drug", "Retatrutide", "Eli Lilly", "FDA"]

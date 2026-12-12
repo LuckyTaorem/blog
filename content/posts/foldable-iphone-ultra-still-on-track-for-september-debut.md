@@ -2,8 +2,8 @@
 title: "Foldable iPhone Ultra On Track"
 date: 2026-07-01T23:00:22.035902+05:30
 draft: false
-images: ["images/foldable-iphone-ultra-still-on-track-for-september-debut.jpg"]
-thumbnail: "images/foldable-iphone-ultra-still-on-track-for-september-debut.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/foldable-iphone-ultra-still-on-track-for-september-debut.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/foldable-iphone-ultra-still-on-track-for-september-debut.webp"
 description: "Apple's foldable iPhone remains on track for a September debut despite rumors of delays and engineering hurdles."
 categories: ["Hardware"]
 tags: ["Foldable iPhone", "Apple", "iPhone Ultra"]

@@ -2,8 +2,8 @@
 title: "Destroy Flock Surveillance Cameras for Cash in GTA V"
 date: 2026-09-12T23:18:44.956061+05:30
 draft: false
-images: ["images/you-can-now-destroy-flock-cameras-for-cash-in-gta-v.jpg"]
-thumbnail: "images/you-can-now-destroy-flock-cameras-for-cash-in-gta-v.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-now-destroy-flock-cameras-for-cash-in-gta-v.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-now-destroy-flock-cameras-for-cash-in-gta-v.webp"
 description: "Artist Morry Kolman's GTALPR mod adds 235 Flock ALPR cameras to GTA V, letting players smash them for $600 each—a satirical jab at real‑world surveillance."
 categories: ["Gaming"]
 tags: ["GTA V", "Surveillance", "Modding"]

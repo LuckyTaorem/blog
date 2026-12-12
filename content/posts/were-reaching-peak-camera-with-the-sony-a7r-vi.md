@@ -2,8 +2,8 @@
 title: "Sony A7R VI: 66.8MP Monster Breaks High‑Res Limits"
 date: 2026-08-16T21:21:27.922209+05:30
 draft: false
-images: ["images/were-reaching-peak-camera-with-the-sony-a7r-vi.jpg"]
-thumbnail: "images/were-reaching-peak-camera-with-the-sony-a7r-vi.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/were-reaching-peak-camera-with-the-sony-a7r-vi.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/were-reaching-peak-camera-with-the-sony-a7r-vi.webp"
 description: "Sony unveils the A7R VI, a 66.8‑MP sensor that redefines high‑resolution photography, offering speed, low noise, and 8K video in one package."
 categories: ["Hardware"]
 tags: ["Sony", "Camera", "Photography"]

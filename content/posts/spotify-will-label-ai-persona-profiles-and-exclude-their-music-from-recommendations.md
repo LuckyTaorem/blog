@@ -2,8 +2,8 @@
 title: "Spotify’s AI Persona Labels: A New Era for Music Authenticity"
 date: 2026-08-12T21:59:43.658588+05:30
 draft: false
-images: ["images/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations.jpg"]
-thumbnail: "images/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-will-label-ai-persona-profiles-and-exclude-their-music-from-recommendations.webp"
 description: "Spotify will label AI-generated artist profiles as 'AI Personas' and exclude their music from recommendations starting September 2026. Here’s what it means."
 categories: ["Artificial Intelligence"]
 tags: ["Spotify", "AI Music", "Digital Authenticity", "Music Streaming", "AI Policy"]

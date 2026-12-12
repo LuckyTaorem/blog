@@ -2,8 +2,8 @@
 title: "Apple Pencil Upgrade"
 date: 2026-07-14T11:24:19.788742+05:30
 draft: false
-images: ["images/apple-developing-new-apple-pencil-models-for-release-next-year-possibly-with-replaceable-batteries.jpg"]
-thumbnail: "images/apple-developing-new-apple-pencil-models-for-release-next-year-possibly-with-replaceable-batteries.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-developing-new-apple-pencil-models-for-release-next-year-possibly-with-replaceable-batteries.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-developing-new-apple-pencil-models-for-release-next-year-possibly-with-replaceable-batteries.webp"
 description: "Apple developing new Apple Pencil models with replaceable batteries"
 categories: ["Hardware"]
 tags: ["Apple", "Apple Pencil", "iPad Pro"]

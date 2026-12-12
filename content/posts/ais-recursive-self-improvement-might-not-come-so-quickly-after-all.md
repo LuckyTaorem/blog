@@ -2,8 +2,8 @@
 title: "Princeton Study Says AI Self‑Improvement Is Far Off"
 date: 2026-08-24T21:35:13.585115+05:30
 draft: false
-images: ["images/ais-recursive-self-improvement-might-not-come-so-quickly-after-all.jpg"]
-thumbnail: "images/ais-recursive-self-improvement-might-not-come-so-quickly-after-all.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ais-recursive-self-improvement-might-not-come-so-quickly-after-all.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ais-recursive-self-improvement-might-not-come-so-quickly-after-all.webp"
 description: "Princeton researchers show AI agents can run experiments but still lack the judgment and creativity required for true recursive self‑improvement."
 categories: ["Artificial Intelligence"]
 tags: ["recursive self-improvement", "research engineering", "Princeton AI study"]

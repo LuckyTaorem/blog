@@ -2,8 +2,8 @@
 title: "Apple Antitrust Ruling: Impact on Users and Industry"
 date: 2026-08-23T09:41:56.592261+05:30
 draft: false
-images: ["images/apple-dojs-latest-challenge-in-antitrust-case-fails-at-every-level.jpg"]
-thumbnail: "images/apple-dojs-latest-challenge-in-antitrust-case-fails-at-every-level.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-dojs-latest-challenge-in-antitrust-case-fails-at-every-level.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-dojs-latest-challenge-in-antitrust-case-fails-at-every-level.webp"
 description: "A deep dive into the latest Apple antitrust decision, exploring legal nuances, industry repercussions, technical implications, and what lies ahead."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "Antitrust", "Regulation"]

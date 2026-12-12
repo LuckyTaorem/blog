@@ -2,8 +2,8 @@
 title: "EPA’s ASPECT Plane Fails: Chemical Detection Stalls"
 date: 2026-11-17T17:51:32.117050+05:30
 draft: false
-images: ["images/the-epas-chemical-detecting-plane-isnt-doing-its-job-anymore.jpg"]
-thumbnail: "images/the-epas-chemical-detecting-plane-isnt-doing-its-job-anymore.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-epas-chemical-detecting-plane-isnt-doing-its-job-anymore.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-epas-chemical-detecting-plane-isnt-doing-its-job-anymore.webp"
 description: "The EPA’s once‑vital ASPECT airborne sensor plane is now crippled by mismanagement and aging tech, leaving the U.S. vulnerable to chemical disasters."
 categories: ["Security"]
 tags: ["ASPECT", "EPA", "Chemical Detection"]

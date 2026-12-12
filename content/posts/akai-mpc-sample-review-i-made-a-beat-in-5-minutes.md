@@ -2,8 +2,8 @@
 title: "Akai MPC Sample Review: Beat in 5 Minutes for Beginners"
 date: 2026-12-09T06:55:54.607839+05:30
 draft: false
-images: ["images/akai-mpc-sample-review-i-made-a-beat-in-5-minutes.jpg"]
-thumbnail: "images/akai-mpc-sample-review-i-made-a-beat-in-5-minutes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/akai-mpc-sample-review-i-made-a-beat-in-5-minutes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/akai-mpc-sample-review-i-made-a-beat-in-5-minutes.webp"
 description: "Explore the Akai MPC Sample’s compact design, tactile workflow, and value‑for‑money performance. Pete Cottell reviews its strengths and minor limits."
 categories: ["Hardware"]
 tags: ["Akai", "MPC", "Sampler"]

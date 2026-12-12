@@ -2,8 +2,8 @@
 title: "Party Speakers 2026: Power, Portability & Gen Z Trends"
 date: 2026-09-29T15:35:05.335521+05:30
 draft: false
-images: ["images/best-party-speakers-2026-jbl-sony-marshall-and-more.jpg"]
-thumbnail: "images/best-party-speakers-2026-jbl-sony-marshall-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-party-speakers-2026-jbl-sony-marshall-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-party-speakers-2026-jbl-sony-marshall-and-more.webp"
 description: "An in‑depth look at 2026’s high‑output Bluetooth party speakers, their tech specs, Gen Z home‑entertainment shift, and market impact for renters."
 categories: ["Hardware"]
 tags: ["Bluetooth speakers", "Gen Z", "Home entertainment"]

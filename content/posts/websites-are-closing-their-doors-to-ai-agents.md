@@ -2,8 +2,8 @@
 title: "Websites Push Back: AI Agents Face New Access Barriers"
 date: 2026-10-18T23:48:00.739179+05:30
 draft: false
-images: ["images/websites-are-closing-their-doors-to-ai-agents.jpg"]
-thumbnail: "images/websites-are-closing-their-doors-to-ai-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/websites-are-closing-their-doors-to-ai-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/websites-are-closing-their-doors-to-ai-agents.webp"
 description: "Yelp and Delta are blocking autonomous AI agents, igniting a clash over data licensing, web automation, and the future of AI‑driven online services."
 categories: ["Artificial Intelligence"]
 tags: ["AI agents", "web automation", "data licensing"]

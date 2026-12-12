@@ -2,8 +2,8 @@
 title: "Google Gemini in Chrome UK"
 date: 2026-07-19T11:45:54.526232+05:30
 draft: false
-images: ["images/google-brings-gemini-in-chrome-to-uk-users.jpg"]
-thumbnail: "images/google-brings-gemini-in-chrome-to-uk-users.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-brings-gemini-in-chrome-to-uk-users.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-brings-gemini-in-chrome-to-uk-users.webp"
 description: "Google rolls out Gemini for Chrome in the UK with AI features and integration"
 categories: ["Software"]
 tags: ["Google", "Gemini", "Chrome", "AI"]

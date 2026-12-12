@@ -2,8 +2,8 @@
 title: "Covering the Void: Writing When No Tech News Exists"
 date: 2026-07-30T22:34:29.182600+05:30
 draft: false
-images: ["images/apple-art-director-shares-early-sketches-and-prototype-of-lil-finder-guy.jpg"]
-thumbnail: "images/apple-art-director-shares-early-sketches-and-prototype-of-lil-finder-guy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-art-director-shares-early-sketches-and-prototype-of-lil-finder-guy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-art-director-shares-early-sketches-and-prototype-of-lil-finder-guy.webp"
 description: "Explore strategies, tools, and SEO tactics for crafting compelling tech articles when source material is scarce or nonexistent, and why it matters."
 categories: ["Business"]
 tags: ["Content Strategy", "SEO", "Tech Journalism"]

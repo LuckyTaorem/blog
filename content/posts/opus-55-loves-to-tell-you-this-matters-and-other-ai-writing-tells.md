@@ -2,8 +2,8 @@
 title: "AI Writing Tells: New Quirks in Frontier Models"
 date: 2026-10-02T15:32:31.430992+05:30
 draft: false
-images: ["images/opus-55-loves-to-tell-you-this-matters-and-other-ai-writing-tells.jpg"]
-thumbnail: "images/opus-55-loves-to-tell-you-this-matters-and-other-ai-writing-tells.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/opus-55-loves-to-tell-you-this-matters-and-other-ai-writing-tells.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/opus-55-loves-to-tell-you-this-matters-and-other-ai-writing-tells.webp"
 description: "Graphite’s study uncovers fresh AI writing tells across Claude, Astra, Gemini and GPT‑6 models, revealing why detection matters for safety and trust."
 categories: ["Artificial Intelligence"]
 tags: ["AI detection", "writing tells", "frontier models"]

@@ -2,8 +2,8 @@
 title: "Tesla Door Handle Issue Could Trigger New Safety Rules"
 date: 2026-07-26T11:52:51.465849+05:30
 draft: false
-images: ["images/teslas-car-door-defect-could-lead-to-tougher-rules-for-everyone.jpg"]
-thumbnail: "images/teslas-car-door-defect-could-lead-to-tougher-rules-for-everyone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/teslas-car-door-defect-could-lead-to-tougher-rules-for-everyone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/teslas-car-door-defect-could-lead-to-tougher-rules-for-everyone.webp"
 description: "NHTSA says Tesla’s door‑release complaints don’t merit a defect probe, but a new rule could force all automakers to add robust door‑egress systems."
 categories: ["Legal/Compliance"]
 tags: ["Tesla", "Door Handles", "NHTSA"]

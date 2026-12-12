@@ -2,8 +2,8 @@
 title: "Heimstaden Uses ChatGPT & Codex to Boost Property Ops"
 date: 2026-11-16T17:27:42.816580+05:30
 draft: false
-images: ["images/heimstaden-is-changing-residential-real-estate-management-with-ai.jpg"]
-thumbnail: "images/heimstaden-is-changing-residential-real-estate-management-with-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heimstaden-is-changing-residential-real-estate-management-with-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heimstaden-is-changing-residential-real-estate-management-with-ai.webp"
 description: "Heimstaden integrates OpenAI’s ChatGPT Enterprise and Codex, slashing costs, automating workflows, and empowering staff in real‑estate management."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT Enterprise", "Codex", "Property Management"]

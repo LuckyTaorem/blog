@@ -2,8 +2,8 @@
 title: "Nagel Says AI Isn’t Conscious—Why It Matters"
 date: 2026-11-23T02:42:27.643797+05:30
 draft: false
-images: ["images/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness.jpg"]
-thumbnail: "images/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness.webp"
 description: "Philosopher Thomas Nagel warns that treating AI as conscious is dangerous, sparking debate on ethics, functionalism, and the future of LLMs and society."
 categories: ["Artificial Intelligence"]
 tags: ["Philosophy", "AI Ethics", "Thomas Nagel"]

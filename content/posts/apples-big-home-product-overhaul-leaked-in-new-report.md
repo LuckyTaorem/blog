@@ -2,8 +2,8 @@
 title: "Apple’s Home Overhaul: What the Leak Reveals In Depth"
 date: 2026-08-25T09:40:16.713239+05:30
 draft: false
-images: ["images/apples-big-home-product-overhaul-leaked-in-new-report.jpg"]
-thumbnail: "images/apples-big-home-product-overhaul-leaked-in-new-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-big-home-product-overhaul-leaked-in-new-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-big-home-product-overhaul-leaked-in-new-report.webp"
 description: "A deep dive into Apple’s rumored Home product overhaul, exploring its technical changes, industry impact, and future implications for smart‑home users."
 categories: ["Hardware"]
 tags: ["Apple HomeKit", "Smart Home", "Home Automation"]

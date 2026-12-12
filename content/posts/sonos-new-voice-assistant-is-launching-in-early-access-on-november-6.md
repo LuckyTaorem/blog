@@ -2,8 +2,8 @@
 title: "Sonos 27voice Early Access: Feature Deep Dive"
 date: 2026-11-09T01:23:50.378447+05:30
 draft: false
-images: ["images/sonos-new-voice-assistant-is-launching-in-early-access-on-november-6.jpg"]
-thumbnail: "images/sonos-new-voice-assistant-is-launching-in-early-access-on-november-6.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonos-new-voice-assistant-is-launching-in-early-access-on-november-6.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonos-new-voice-assistant-is-launching-in-early-access-on-november-6.webp"
 description: "Explore Sonos 27voice’s early‑access launch, natural‑language capabilities, system health tools, and how it positions Sonos against Alexa and Google Assistant."
 categories: ["Software"]
 tags: ["Sonos", "Voice Assistant", "AI"]

@@ -2,8 +2,8 @@
 title: "Prime Day Tech Deals"
 date: 2026-07-07T10:35:11.269473+05:30
 draft: false
-images: ["images/best-prime-day-tech-deals-offer-up-to-280-off-2026-phones-watches-and-more.jpg"]
-thumbnail: "images/best-prime-day-tech-deals-offer-up-to-280-off-2026-phones-watches-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-tech-deals-offer-up-to-280-off-2026-phones-watches-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-tech-deals-offer-up-to-280-off-2026-phones-watches-and-more.webp"
 description: "Discover the best Prime Day tech deals on gadgets and devices with discounts up to 280 off"
 categories: ["Hardware"]
 tags: ["Prime Day", "Tech Deals", "Gadgets"]

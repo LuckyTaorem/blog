@@ -2,8 +2,8 @@
 title: "When Tech News Lacks Substance: Risks & Remedies"
 date: 2026-10-28T15:29:36.050541+05:30
 draft: false
-images: ["images/photographer-tyler-stalman-reviews-iphone-duos-new-cameras.jpg"]
-thumbnail: "images/photographer-tyler-stalman-reviews-iphone-duos-new-cameras.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/photographer-tyler-stalman-reviews-iphone-duos-new-cameras.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/photographer-tyler-stalman-reviews-iphone-duos-new-cameras.webp"
 description: "Explore why thin tech reporting harms credibility, its ripple effects across industry, and how journalists can adopt stricter standards to restore depth."
 categories: ["Business"]
 tags: ["Tech Journalism", "Content Quality", "Media Ethics"]

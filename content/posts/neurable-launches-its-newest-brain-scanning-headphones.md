@@ -2,8 +2,8 @@
 title: "Neurable One: Brain‑Scanning Headphones Debut"
 date: 2026-10-08T16:22:28.029305+05:30
 draft: false
-images: ["images/neurable-launches-its-newest-brain-scanning-headphones.jpg"]
-thumbnail: "images/neurable-launches-its-newest-brain-scanning-headphones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/neurable-launches-its-newest-brain-scanning-headphones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/neurable-launches-its-newest-brain-scanning-headphones.webp"
 description: "Neurable’s new One headphones, the first self‑made brain‑scanning audio gear, detailing specs, tech, market impact, and future prospects."
 categories: ["Hardware"]
 tags: ["Neurotech", "Headphones", "EEG"]

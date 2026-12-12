@@ -2,8 +2,8 @@
 title: "OpenAI’s Full‑Stack Push: Cheaper, Faster GPT‑5.6"
 date: 2026-08-07T21:59:09.131359+05:30
 draft: false
-images: ["images/building-abundant-intelligence.jpg"]
-thumbnail: "images/building-abundant-intelligence.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/building-abundant-intelligence.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/building-abundant-intelligence.webp"
 description: "OpenAI slashes GPT‑5.6 prices, adds efficiency gains, and rolls out a full‑stack plan to make AI more capable, affordable, and usable for businesses."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "GPT-5.6", "AI economics"]

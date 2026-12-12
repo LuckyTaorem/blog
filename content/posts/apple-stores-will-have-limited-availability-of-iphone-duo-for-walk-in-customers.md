@@ -2,8 +2,8 @@
 title: "Apple Store Walk‑In Limits for iPhone Duo Launch"
 date: 2026-10-30T15:54:53.816674+05:30
 draft: false
-images: ["images/apple-stores-will-have-limited-availability-of-iphone-duo-for-walk-in-customers.jpg"]
-thumbnail: "images/apple-stores-will-have-limited-availability-of-iphone-duo-for-walk-in-customers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-will-have-limited-availability-of-iphone-duo-for-walk-in-customers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-will-have-limited-availability-of-iphone-duo-for-walk-in-customers.webp"
 description: "Apple will stock limited iPhone Duo units for walk‑in shoppers in 16 markets on Oct 23, using reservations elsewhere to curb crowds and scalpers."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Apple Store", "Launch Strategy"]

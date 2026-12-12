@@ -2,8 +2,8 @@
 title: "2026’s Top Phones Still Keeping the 3.5mm Jack"
 date: 2026-08-02T22:00:19.230180+05:30
 draft: false
-images: ["images/6-best-phones-with-headphone-jacks-2026-tested-and-reviewed.jpg"]
-thumbnail: "images/6-best-phones-with-headphone-jacks-2026-tested-and-reviewed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/6-best-phones-with-headphone-jacks-2026-tested-and-reviewed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/6-best-phones-with-headphone-jacks-2026-tested-and-reviewed.webp"
 description: "A detailed 2026 guide to smartphones that still offer a 3.5mm headphone jack, covering specs, audio benefits, market trends, and future outlook."
 categories: ["Hardware"]
 tags: ["smartphones", "headphone jack", "2026"]

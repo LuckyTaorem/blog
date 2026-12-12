@@ -2,8 +2,8 @@
 title: "7 Global Flagship Phones You Can’t Buy in the US (2026)"
 date: 2026-11-03T04:44:58.897720+05:30
 draft: false
-images: ["images/7-best-phones-you-cant-buy-in-the-us-2026.jpg"]
-thumbnail: "images/7-best-phones-you-cant-buy-in-the-us-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/7-best-phones-you-cant-buy-in-the-us-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/7-best-phones-you-cant-buy-in-the-us-2026.webp"
 description: "Discover seven premium phones—from Oppo’s 200‑MP Find X10 Pro Max to Nubia’s Redmagic 11S Pro—that aren’t sold in the US, and why their specs matter."
 categories: ["Hardware"]
 tags: ["smartphones", "flagship", "global market"]

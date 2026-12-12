@@ -2,8 +2,8 @@
 title: "Cloud vs Local Storage: Pros, Cons & Best Practices"
 date: 2026-11-18T17:38:24.408002+05:30
 draft: false
-images: ["images/the-pros-and-cons-of-using-cloud-storage-over-local-storage.jpg"]
-thumbnail: "images/the-pros-and-cons-of-using-cloud-storage-over-local-storage.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pros-and-cons-of-using-cloud-storage-over-local-storage.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pros-and-cons-of-using-cloud-storage-over-local-storage.webp"
 description: "Compare iCloud, Google Drive, and external SSDs, weighing cost, security, speed, and why a hybrid backup approach often wins for home and office use."
 categories: ["Cloud Computing"]
 tags: ["cloud storage", "local backup", "data security"]

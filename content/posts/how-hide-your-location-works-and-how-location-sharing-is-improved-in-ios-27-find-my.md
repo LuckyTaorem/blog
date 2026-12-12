@@ -2,8 +2,8 @@
 title: "iOS 27 Find My Updates"
 date: 2026-07-02T12:25:46.802060+05:30
 draft: false
-images: ["images/how-hide-your-location-works-and-how-location-sharing-is-improved-in-ios-27-find-my.jpg"]
-thumbnail: "images/how-hide-your-location-works-and-how-location-sharing-is-improved-in-ios-27-find-my.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-hide-your-location-works-and-how-location-sharing-is-improved-in-ios-27-find-my.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-hide-your-location-works-and-how-location-sharing-is-improved-in-ios-27-find-my.webp"
 description: "Discover the new features and updates in iOS 27's Find My app"
 categories: ["Software"]
 tags: ["iOS 27", "Find My", "Location Sharing"]

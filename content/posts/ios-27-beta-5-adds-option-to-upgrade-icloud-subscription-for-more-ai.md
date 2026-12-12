@@ -2,8 +2,8 @@
 title: "When Tech News Is Empty: How to Fill the Void"
 date: 2026-08-14T15:35:32.475055+05:30
 draft: false
-images: ["images/ios-27-beta-5-adds-option-to-upgrade-icloud-subscription-for-more-ai.jpg"]
-thumbnail: "images/ios-27-beta-5-adds-option-to-upgrade-icloud-subscription-for-more-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-beta-5-adds-option-to-upgrade-icloud-subscription-for-more-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-beta-5-adds-option-to-upgrade-icloud-subscription-for-more-ai.webp"
 description: "Explore why tech journalists sometimes face storyless briefs, the techniques to add depth, SEO strategies, and the broader impact on the industry."
 categories: ["Business"]
 tags: ["Tech Journalism", "SEO", "Content Strategy"]

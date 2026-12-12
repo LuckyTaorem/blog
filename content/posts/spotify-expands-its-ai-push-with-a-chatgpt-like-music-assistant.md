@@ -2,8 +2,8 @@
 title: "Spotify AI Music Assistant"
 date: 2026-07-15T11:24:57.842592+05:30
 draft: false
-images: ["images/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant.jpg"]
-thumbnail: "images/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant.webp"
 description: "Spotify expands AI push with ChatGPT-like music assistant for mobile devices"
 categories: ["Software"]
 tags: ["Spotify", "AI", "Music Assistant"]

@@ -2,8 +2,8 @@
 title: "Texas Breach"
 date: 2026-06-18T20:27:10.437209+00:00
 draft: false
-images: ["images/texas-government-data-breach-allowed-hackers-to-steal-3-million-drivers-licenses-and-passports.jpg"]
-thumbnail: "images/texas-government-data-breach-allowed-hackers-to-steal-3-million-drivers-licenses-and-passports.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/texas-government-data-breach-allowed-hackers-to-steal-3-million-drivers-licenses-and-passports.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/texas-government-data-breach-allowed-hackers-to-steal-3-million-drivers-licenses-and-passports.webp"
 description: "Discover the shocking details of the Texas data breach affecting 3 million people, learn how to protect yourself and understand the implications."
 categories: ["Security"]
 tags: ["Data Breach", "Cybersecurity", "Identity Theft"]

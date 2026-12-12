@@ -2,8 +2,8 @@
 title: "Instagram Takes On Streaming"
 date: 2026-06-24T04:30:06.615969+05:30
 draft: false
-images: ["images/instagram-looks-to-take-on-streaming-services-with-longer-form-episodic-and-live-formats-for-its-tv-app.jpg"]
-thumbnail: "images/instagram-looks-to-take-on-streaming-services-with-longer-form-episodic-and-live-formats-for-its-tv-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-looks-to-take-on-streaming-services-with-longer-form-episodic-and-live-formats-for-its-tv-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-looks-to-take-on-streaming-services-with-longer-form-episodic-and-live-formats-for-its-tv-app.webp"
 description: "Instagram explores new formats for TV app, targets streaming services"
 categories: ["Software"]
 tags: ["Instagram", "Streaming Services", "TV App", "Social Media"]

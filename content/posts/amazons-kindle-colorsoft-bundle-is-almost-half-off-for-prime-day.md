@@ -2,8 +2,8 @@
 title: "Kindle Colorsoft Bundle Deal Alert"
 date: 2026-06-18T13:26:37.695450+00:00
 draft: false
-images: ["images/amazons-kindle-colorsoft-bundle-is-almost-half-off-for-prime-day.jpg"]
-thumbnail: "images/amazons-kindle-colorsoft-bundle-is-almost-half-off-for-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-kindle-colorsoft-bundle-is-almost-half-off-for-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-kindle-colorsoft-bundle-is-almost-half-off-for-prime-day.webp"
 description: "Get the Kindle Colorsoft Essentials Bundle for $182.97, down from $334.97, an early Prime Day deal for avid readers."
 categories: ["Hardware"]
 tags: ["Amazon", "Kindle", "Prime Day", "E Ink", "Colorsoft"]

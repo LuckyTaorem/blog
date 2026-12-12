@@ -2,8 +2,8 @@
 title: "Google Dismantles x.cpe Botnet on 1.3M Android TV Boxes"
 date: 2026-11-08T16:13:06.259462+05:30
 draft: false
-images: ["images/google-dismantles-botnet-secretly-running-on-13-million-android-tv-boxes.jpg"]
-thumbnail: "images/google-dismantles-botnet-secretly-running-on-13-million-android-tv-boxes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-dismantles-botnet-secretly-running-on-13-million-android-tv-boxes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-dismantles-botnet-secretly-running-on-13-million-android-tv-boxes.webp"
 description: "Google’s Threat Intelligence Group dismantled the x.cpe botnet, exposing 1.3 million Android TV boxes and underscoring supply‑chain security flaws."
 categories: ["Security"]
 tags: ["Android TV", "Botnet", "Google Security"]

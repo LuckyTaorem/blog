@@ -2,8 +2,8 @@
 title: "Meta Strips Controversial AI Scraping Clause from Terms"
 date: 2026-10-18T13:50:17.041315+05:30
 draft: false
-images: ["images/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites.jpg"]
-thumbnail: "images/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-removes-language-that-may-have-allowed-it-to-scrape-news-sites.webp"
 description: "Meta removes a clause that suggested it could scrape news sites for AI training, easing legal pressure and reshaping data‑use policies online."
 categories: ["Legal/Compliance"]
 tags: ["Meta", "AI", "Data Privacy"]

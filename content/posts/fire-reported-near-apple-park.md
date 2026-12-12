@@ -2,8 +2,8 @@
 title: "Fire Near Apple Park Triggers Safety and Ops Review"
 date: 2026-07-31T12:03:29.030531+05:30
 draft: false
-images: ["images/fire-reported-near-apple-park.jpg"]
-thumbnail: "images/fire-reported-near-apple-park.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fire-reported-near-apple-park.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fire-reported-near-apple-park.webp"
 description: "A fire erupted at Apple‑leased Forge 1 building beside Apple Park Thursday evening, prompting a fire‑department response and raising safety concerns."
 categories: ["Business"]
 tags: ["Apple", "Fire Incident", "Apple Park"]

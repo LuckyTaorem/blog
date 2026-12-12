@@ -2,8 +2,8 @@
 title: "Apple Deals: AirPods Pro 3"
 date: 2026-07-19T21:57:58.733820+05:30
 draft: false
-images: ["images/deals-airpods-pro-3-nomad-25w-magsafe-stands-find-my-cards-titaniumleather-apple-watch-bands-more.jpg"]
-thumbnail: "images/deals-airpods-pro-3-nomad-25w-magsafe-stands-find-my-cards-titaniumleather-apple-watch-bands-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-airpods-pro-3-nomad-25w-magsafe-stands-find-my-cards-titaniumleather-apple-watch-bands-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-airpods-pro-3-nomad-25w-magsafe-stands-find-my-cards-titaniumleather-apple-watch-bands-more.webp"
 description: "Apple products and accessories on sale, including AirPods Pro 3"
 categories: ["Hardware"]
 tags: ["Apple", "Deals", "AirPods Pro 3"]

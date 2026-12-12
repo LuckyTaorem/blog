@@ -2,8 +2,8 @@
 title: "Convert Old Laptop SSD to a Fast USB‑C External Drive"
 date: 2026-11-09T01:25:16.395669+05:30
 draft: false
-images: ["images/dont-throw-away-your-laptops-old-ssds-do-this-instead.jpg"]
-thumbnail: "images/dont-throw-away-your-laptops-old-ssds-do-this-instead.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-throw-away-your-laptops-old-ssds-do-this-instead.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-throw-away-your-laptops-old-ssds-do-this-instead.webp"
 description: "Learn how to repurpose a removable laptop SSD with a Sabrent USB‑C enclosure, extending storage life, cutting e‑waste, and boosting performance."
 categories: ["Hardware"]
 tags: ["SSD", "External Storage", "E-waste"]

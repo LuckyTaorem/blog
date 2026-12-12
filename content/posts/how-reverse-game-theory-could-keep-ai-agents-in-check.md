@@ -2,8 +2,8 @@
 title: "Reverse Game Theory: Guiding Super‑Intelligent AI"
 date: 2026-11-16T02:00:43.766947+05:30
 draft: false
-images: ["images/how-reverse-game-theory-could-keep-ai-agents-in-check.jpg"]
-thumbnail: "images/how-reverse-game-theory-could-keep-ai-agents-in-check.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-reverse-game-theory-could-keep-ai-agents-in-check.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-reverse-game-theory-could-keep-ai-agents-in-check.webp"
 description: "Reverse game theory uses mechanism design to reward AI for following safety rules, offering a fresh alignment path beyond probing model internals."
 categories: ["Artificial Intelligence"]
 tags: ["AI alignment", "Mechanism design", "Reverse game theory"]

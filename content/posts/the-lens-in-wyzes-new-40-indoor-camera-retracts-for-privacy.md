@@ -2,8 +2,8 @@
 title: "Wyze Indoor Cam Pan Launches at $39.98 – A Deep Dive"
 date: 2026-08-27T14:23:22.432506+05:30
 draft: false
-images: ["images/the-lens-in-wyzes-new-40-indoor-camera-retracts-for-privacy.jpg"]
-thumbnail: "images/the-lens-in-wyzes-new-40-indoor-camera-retracts-for-privacy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-lens-in-wyzes-new-40-indoor-camera-retracts-for-privacy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-lens-in-wyzes-new-40-indoor-camera-retracts-for-privacy.webp"
 description: "Wyze introduces the $39.98 Indoor Cam Pan, offering 360° rotation, a retractable lens for privacy, and a competitive edge over the Cam Pan v3."
 categories: ["Security"]
 tags: ["Wyze", "Indoor Camera", "Home Security"]

@@ -2,8 +2,8 @@
 title: "Apple Unveils M6 & M5 Ultra in New Mac mini & Studio"
 date: 2026-08-28T21:07:05.654608+05:30
 draft: false
-images: ["images/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development.jpg"]
-thumbnail: "images/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-new-desktop-computers-are-designed-specifically-for-local-ai-development.webp"
 description: "Apple refreshes its Mac mini and Mac Studio with the 2 nm M6 and the high‑performance M5 Ultra, targeting local AI inference and developer workloads."
 categories: ["Hardware"]
 tags: ["Apple", "M6", "Mac mini"]

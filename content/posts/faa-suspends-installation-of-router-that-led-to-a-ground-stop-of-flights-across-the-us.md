@@ -2,8 +2,8 @@
 title: "FAA Halts Juniper Router After Nationwide Ground Stop"
 date: 2026-11-27T05:30:21.584825+05:30
 draft: false
-images: ["images/faa-suspends-installation-of-router-that-led-to-a-ground-stop-of-flights-across-the-us.jpg"]
-thumbnail: "images/faa-suspends-installation-of-router-that-led-to-a-ground-stop-of-flights-across-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/faa-suspends-installation-of-router-that-led-to-a-ground-stop-of-flights-across-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/faa-suspends-installation-of-router-that-led-to-a-ground-stop-of-flights-across-the-us.webp"
 description: "A faulty Juniper router forced the FAA to halt installations, causing a U.S. air‑traffic ground stop and spurring a $50 billion modernization request."
 categories: ["Networking"]
 tags: ["FAA", "Juniper", "Air Traffic Control"]

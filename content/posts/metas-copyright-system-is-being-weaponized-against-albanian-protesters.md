@@ -2,8 +2,8 @@
 title: "Meta’s Copyright System Weaponized in Albanian Protests"
 date: 2026-09-22T14:16:35.176224+05:30
 draft: false
-images: ["images/metas-copyright-system-is-being-weaponized-against-albanian-protesters.jpg"]
-thumbnail: "images/metas-copyright-system-is-being-weaponized-against-albanian-protesters.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-copyright-system-is-being-weaponized-against-albanian-protesters.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-copyright-system-is-being-weaponized-against-albanian-protesters.webp"
 description: "EU investigators probe Meta after coordinated copyright takedowns silenced Albanian protest accounts, exposing a DMCA‑based abuse vector globally."
 categories: ["Legal/Compliance"]
 tags: ["Meta", "Digital Services Act", "Copyright Abuse"]

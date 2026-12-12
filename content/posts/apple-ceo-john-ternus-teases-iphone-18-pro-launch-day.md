@@ -2,8 +2,8 @@
 title: "Apple Readies iPhone 18 Pro Launch at Fifth Avenue"
 date: 2026-09-28T00:45:04.507370+05:30
 draft: false
-images: ["images/apple-ceo-john-ternus-teases-iphone-18-pro-launch-day.jpg"]
-thumbnail: "images/apple-ceo-john-ternus-teases-iphone-18-pro-launch-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-teases-iphone-18-pro-launch-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ceo-john-ternus-teases-iphone-18-pro-launch-day.webp"
 description: "Apple CEO John Ternus teases the iPhone 18 Pro launch tomorrow, unveiling Burgundy and Glacier colors as the Fifth Avenue glass cube gets a look."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Apple Store", "Launch Event"]

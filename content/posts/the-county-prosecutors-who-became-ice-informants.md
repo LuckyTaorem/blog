@@ -2,8 +2,8 @@
 title: "Illinois Prosecutors as ICE Informants: A Deep Dive"
 date: 2026-08-28T06:06:57.914060+05:30
 draft: false
-images: ["images/the-county-prosecutors-who-became-ice-informants.jpg"]
-thumbnail: "images/the-county-prosecutors-who-became-ice-informants.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-county-prosecutors-who-became-ice-informants.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-county-prosecutors-who-became-ice-informants.webp"
 description: "An investigative report uncovers how Illinois prosecutors shared defendant data with ICE, violating the TRUST Act and raising civil‑rights concerns."
 categories: ["Legal/Compliance"]
 tags: ["Immigration", "Data Privacy", "Illinois Law"]

@@ -2,8 +2,8 @@
 title: "SNL Skit Roasts Anthropic CEO Dario Amodei Over AI Doom"
 date: 2026-09-28T15:38:51.607784+05:30
 draft: false
-images: ["images/anthropics-dario-amodei-gets-the-snl-treatment.jpg"]
-thumbnail: "images/anthropics-dario-amodei-gets-the-snl-treatment.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropics-dario-amodei-gets-the-snl-treatment.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropics-dario-amodei-gets-the-snl-treatment.webp"
 description: "Saturday Night Live lampooned Anthropic’s Dario Amodei, blending AI apocalypse jokes with absurd confessions, sparking debate on industry hype."
 categories: ["Artificial Intelligence"]
 tags: ["SNL", "Anthropic", "AI satire"]

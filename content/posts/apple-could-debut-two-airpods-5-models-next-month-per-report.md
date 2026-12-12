@@ -2,8 +2,8 @@
 title: "Apple May Unveil Two New AirPods 5 Models Next Month"
 date: 2026-08-31T15:32:09.941836+05:30
 draft: false
-images: ["images/apple-could-debut-two-airpods-5-models-next-month-per-report.jpg"]
-thumbnail: "images/apple-could-debut-two-airpods-5-models-next-month-per-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-could-debut-two-airpods-5-models-next-month-per-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-could-debut-two-airpods-5-models-next-month-per-report.webp"
 description: "A new report hints Apple will launch two AirPods 5 variants next month, sparking debate over design tweaks, pricing and the future of wireless audio."
 categories: ["Hardware"]
 tags: ["Apple", "AirPods", "Wireless Audio"]

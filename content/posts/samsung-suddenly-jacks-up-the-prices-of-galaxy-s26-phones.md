@@ -2,8 +2,8 @@
 title: "Samsung Hikes Galaxy S26 Prices $100‑$200 – What’s Next"
 date: 2026-10-08T02:14:52.518355+05:30
 draft: false
-images: ["images/samsung-suddenly-jacks-up-the-prices-of-galaxy-s26-phones.jpg"]
-thumbnail: "images/samsung-suddenly-jacks-up-the-prices-of-galaxy-s26-phones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-suddenly-jacks-up-the-prices-of-galaxy-s26-phones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-suddenly-jacks-up-the-prices-of-galaxy-s26-phones.webp"
 description: "Samsung has increased the price of its Galaxy S26, S26+ and S26 Ultra models by $100‑$200, with the 1TB Ultra now $2,000. We explore the reasons and market impact."
 categories: ["Hardware"]
 tags: ["Samsung", "Galaxy S26", "Pricing"]

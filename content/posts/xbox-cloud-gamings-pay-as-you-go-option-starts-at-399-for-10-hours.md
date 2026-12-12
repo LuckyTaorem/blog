@@ -2,8 +2,8 @@
 title: "Xbox Cloud Gaming Pay‑As‑You‑Go: 10‑Hour for $3.99"
 date: 2026-10-24T00:59:58.844352+05:30
 draft: false
-images: ["images/xbox-cloud-gamings-pay-as-you-go-option-starts-at-399-for-10-hours.jpg"]
-thumbnail: "images/xbox-cloud-gamings-pay-as-you-go-option-starts-at-399-for-10-hours.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xbox-cloud-gamings-pay-as-you-go-option-starts-at-399-for-10-hours.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xbox-cloud-gamings-pay-as-you-go-option-starts-at-399-for-10-hours.webp"
 description: "Microsoft rolls out a pay‑as‑you‑go Xbox Cloud Gaming model, with 10‑hour, 25‑hour and 50‑hour bundles starting at $3.99, launching November."
 categories: ["Gaming"]
 tags: ["Xbox Cloud Gaming", "Pay As You Go", "Microsoft"]

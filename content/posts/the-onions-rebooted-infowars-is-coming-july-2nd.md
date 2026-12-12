@@ -2,8 +2,8 @@
 title: "InfoWars Reboot"
 date: 2026-06-19T12:06:45.635374+00:00
 draft: false
-images: ["images/the-onions-rebooted-infowars-is-coming-july-2nd.jpg"]
-thumbnail: "images/the-onions-rebooted-infowars-is-coming-july-2nd.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-onions-rebooted-infowars-is-coming-july-2nd.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-onions-rebooted-infowars-is-coming-july-2nd.webp"
 description: "The Onion's InfoWars launch date is July 2nd, a comedy & media platform, after acquisition from Alex Jones, a new direction for the brand"
 categories: ["Web Development"]
 tags: ["The Onion", "InfoWars", "Comedy Platform"]

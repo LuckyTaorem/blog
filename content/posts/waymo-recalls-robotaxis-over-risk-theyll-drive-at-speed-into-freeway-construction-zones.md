@@ -2,8 +2,8 @@
 title: "Robotaxi Recall"
 date: 2026-06-20T03:28:14.922607+00:00
 draft: false
-images: ["images/waymo-recalls-robotaxis-over-risk-theyll-drive-at-speed-into-freeway-construction-zones.jpg"]
-thumbnail: "images/waymo-recalls-robotaxis-over-risk-theyll-drive-at-speed-into-freeway-construction-zones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-recalls-robotaxis-over-risk-theyll-drive-at-speed-into-freeway-construction-zones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-recalls-robotaxis-over-risk-theyll-drive-at-speed-into-freeway-construction-zones.webp"
 description: "Waymo recalls 3,871 robotaxis due to safety concerns over construction zones"
 categories: ["Robotics"]
 tags: ["Autonomous Vehicles", "Robotaxis", "Waymo"]

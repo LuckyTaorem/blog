@@ -2,8 +2,8 @@
 title: "Apple’s Record iPhone Revenue Signals New Growth Model"
 date: 2026-11-13T16:56:47.609690+05:30
 draft: false
-images: ["images/apple-earnings-suggest-the-iphone-18-launch-strategy-is-really-working.jpg"]
-thumbnail: "images/apple-earnings-suggest-the-iphone-18-launch-strategy-is-really-working.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-earnings-suggest-the-iphone-18-launch-strategy-is-really-working.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-earnings-suggest-the-iphone-18-launch-strategy-is-really-working.webp"
 description: "Apple posted an iPhone revenue peak in Q3, driven by just two new models, reshaping expectations for future product cadence and market dynamics."
 categories: ["Business"]
 tags: ["Apple", "iPhone", "Earnings"]

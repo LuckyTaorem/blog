@@ -2,8 +2,8 @@
 title: "Apple’s 20th‑Anniversary iPhone: Flat & Curved Glass"
 date: 2026-11-30T19:49:41.484979+05:30
 draft: false
-images: ["images/apple-reportedly-developing-two-designs-for-20th-anniversary-iphone.jpg"]
-thumbnail: "images/apple-reportedly-developing-two-designs-for-20th-anniversary-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reportedly-developing-two-designs-for-20th-anniversary-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reportedly-developing-two-designs-for-20th-anniversary-iphone.webp"
 description: "Apple is prototyping four iPhone 20 models—two flat‑glass and two four‑sided curved‑glass—targeting a 2027 launch with a near‑borderless design."
 categories: ["Hardware"]
 tags: ["iPhone", "Apple", "Design"]

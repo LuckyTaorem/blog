@@ -2,8 +2,8 @@
 title: "EV Battery Longevity Surpasses Early Predictions"
 date: 2026-07-28T22:32:34.035828+05:30
 draft: false
-images: ["images/ev-batteries-could-last-much-longer-than-experts-first-predicted.jpg"]
-thumbnail: "images/ev-batteries-could-last-much-longer-than-experts-first-predicted.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ev-batteries-could-last-much-longer-than-experts-first-predicted.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ev-batteries-could-last-much-longer-than-experts-first-predicted.webp"
 description: "New data shows modern EV batteries retain up to 95% range after five years, with replacement rates dropping to 0.3% and lifespans exceeding 20 years."
 categories: ["Hardware"]
 tags: ["EV batteries", "degradation", "electric vehicles"]

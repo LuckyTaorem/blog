@@ -2,8 +2,8 @@
 title: "Roomba Revolution"
 date: 2026-06-21T19:42:27.703457+00:00
 draft: false
-images: ["images/how-roomba-started-a-robot-revolution.jpg"]
-thumbnail: "images/how-roomba-started-a-robot-revolution.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-roomba-started-a-robot-revolution.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-roomba-started-a-robot-revolution.webp"
 description: "Discover the story of Roomba and its impact on robotics"
 categories: ["Robotics"]
 tags: ["Roomba", "Robotics", "Vacuum Cleaners"]

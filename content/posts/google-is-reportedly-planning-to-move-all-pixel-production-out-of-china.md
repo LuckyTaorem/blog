@@ -2,8 +2,8 @@
 title: "Google Moves Pixel Production to Vietnam, India by 2027"
 date: 2026-08-22T09:39:20.004910+05:30
 draft: false
-images: ["images/google-is-reportedly-planning-to-move-all-pixel-production-out-of-china.jpg"]
-thumbnail: "images/google-is-reportedly-planning-to-move-all-pixel-production-out-of-china.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-is-reportedly-planning-to-move-all-pixel-production-out-of-china.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-is-reportedly-planning-to-move-all-pixel-production-out-of-china.webp"
 description: "Google will cease all Pixel manufacturing in China, relocating phones, watches and earbuds to Vietnam and India, with full transition slated for 2027."
 categories: ["Hardware"]
 tags: ["Pixel", "Supply Chain", "Google"]

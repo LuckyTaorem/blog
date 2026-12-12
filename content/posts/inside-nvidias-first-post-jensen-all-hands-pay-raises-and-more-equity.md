@@ -2,8 +2,8 @@
 title: "Nvidia All‑Hands After Huang’s Exit: Pay Raises & Equity"
 date: 2026-11-23T02:40:30.668030+05:30
 draft: false
-images: ["images/inside-nvidias-first-post-jensen-all-hands-pay-raises-and-more-equity.jpg"]
-thumbnail: "images/inside-nvidias-first-post-jensen-all-hands-pay-raises-and-more-equity.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-nvidias-first-post-jensen-all-hands-pay-raises-and-more-equity.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-nvidias-first-post-jensen-all-hands-pay-raises-and-more-equity.webp"
 description: "Interim CEO Colette Kress tells Nvidia staff about December pay raises, extra equity, and the board’s hunt for a permanent leader amid the crisis."
 categories: ["Business"]
 tags: ["Nvidia", "Leadership", "Compensation"]

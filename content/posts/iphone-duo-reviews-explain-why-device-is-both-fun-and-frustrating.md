@@ -2,8 +2,8 @@
 title: "iPhone Duo Review: Fun, Frustrating, and Worth the Price"
 date: 2026-10-30T15:55:52.912583+05:30
 draft: false
-images: ["images/iphone-duo-reviews-explain-why-device-is-both-fun-and-frustrating.jpg"]
-thumbnail: "images/iphone-duo-reviews-explain-why-device-is-both-fun-and-frustrating.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-reviews-explain-why-device-is-both-fun-and-frustrating.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-reviews-explain-why-device-is-both-fun-and-frustrating.webp"
 description: "Apple's first folding phone, the iPhone Duo, offers performance and a dual‑display experience, but its price, compromises, and app support spark debate."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "foldable phones", "Apple"]

@@ -2,8 +2,8 @@
 title: "Cisco Merges Network AI with OpenAI to Boost Security"
 date: 2026-11-16T17:27:07.354385+05:30
 draft: false
-images: ["images/how-cisco-defends-at-machine-speed-with-openai.jpg"]
-thumbnail: "images/how-cisco-defends-at-machine-speed-with-openai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-cisco-defends-at-machine-speed-with-openai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-cisco-defends-at-machine-speed-with-openai.webp"
 description: "Cisco integrates its network intelligence platform with OpenAI models, delivering adaptive AI‑driven threat detection and response for enterprises."
 categories: ["Security"]
 tags: ["Cisco", "OpenAI", "Network Security"]

@@ -2,8 +2,8 @@
 title: "Apple Unveils iOS 27.3 Beta, Health App Gets Redesign"
 date: 2026-11-12T17:13:26.459628+05:30
 draft: false
-images: ["images/apple-releases-first-ios-273-developer-beta-for-iphone.jpg"]
-thumbnail: "images/apple-releases-first-ios-273-developer-beta-for-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-first-ios-273-developer-beta-for-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-first-ios-273-developer-beta-for-iphone.webp"
 description: "Apple releases the first iOS 27.3 developer beta for iPhone, bringing back a new Health app with Health Age and Quest Diagnostics lab scheduling."
 categories: ["Software"]
 tags: ["iOS 27.3","Health app","Apple beta"]

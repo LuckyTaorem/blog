@@ -2,8 +2,8 @@
 title: "Apple Arcade Adds Two Beloved Puzzlers in September"
 date: 2026-08-14T10:48:56.605403+05:30
 draft: false
-images: ["images/apple-arcade-adding-two-beloved-puzzlers-to-ad-free-platform-in-september.jpg"]
-thumbnail: "images/apple-arcade-adding-two-beloved-puzzlers-to-ad-free-platform-in-september.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-arcade-adding-two-beloved-puzzlers-to-ad-free-platform-in-september.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-arcade-adding-two-beloved-puzzlers-to-ad-free-platform-in-september.webp"
 description: "Apple Arcade expands its ad‑free library this September with two fan‑favorite puzzle games, underscoring the service’s commitment to quality gaming."
 categories: ["Gaming"]
 tags: ["Apple Arcade", "Puzzle Games", "Subscription Gaming"]

@@ -2,8 +2,8 @@
 title: "Xbox App on Hisense & VIDAA TVs – Game Pass Goes Console-Free"
 date: 2026-08-04T22:46:11.499254+05:30
 draft: false
-images: ["images/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console.jpg"]
-thumbnail: "images/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-now-play-xbox-games-on-hisense-tvs-without-a-console.webp"
 description: "Microsoft brings the Xbox app to Hisense and other VIDAA‑OS TVs, letting Game Pass subscribers stream games without a console using an Xbox controller."
 categories: ["Gaming"]
 tags: ["Xbox", "Game Pass", "VIDAA OS"]

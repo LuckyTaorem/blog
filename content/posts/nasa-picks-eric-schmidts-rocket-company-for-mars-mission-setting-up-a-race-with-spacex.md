@@ -2,8 +2,8 @@
 title: "Mars Race"
 date: 2026-06-19T07:07:37.032657+00:00
 draft: false
-images: ["images/nasa-picks-eric-schmidts-rocket-company-for-mars-mission-setting-up-a-race-with-spacex.jpg"]
-thumbnail: "images/nasa-picks-eric-schmidts-rocket-company-for-mars-mission-setting-up-a-race-with-spacex.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-picks-eric-schmidts-rocket-company-for-mars-mission-setting-up-a-race-with-spacex.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-picks-eric-schmidts-rocket-company-for-mars-mission-setting-up-a-race-with-spacex.webp"
 description: "Relativity Space acquired by Eric Schmidt, beats SpaceX to Mars with innovative tech"
 categories: ["Space"]
 tags: ["Relativity Space", "SpaceX", "Mars Mission"]

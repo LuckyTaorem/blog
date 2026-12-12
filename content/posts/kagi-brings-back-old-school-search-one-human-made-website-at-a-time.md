@@ -2,8 +2,8 @@
 title: "Kagi Revives Old-School Web with Human-Curated Search"
 date: 2026-07-27T22:50:13.421004+05:30
 draft: false
-images: ["images/kagi-brings-back-old-school-search-one-human-made-website-at-a-time.jpg"]
-thumbnail: "images/kagi-brings-back-old-school-search-one-human-made-website-at-a-time.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/kagi-brings-back-old-school-search-one-human-made-website-at-a-time.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/kagi-brings-back-old-school-search-one-human-made-website-at-a-time.webp"
 description: "Kagi’s Small Web initiative counters AI slop and ads by curating human-made, ad-free sites, reviving the 90s web’s authenticity and simplicity."
 categories: ["Software"]
 tags: ["privacy", "search engines", "AI", "web development"]

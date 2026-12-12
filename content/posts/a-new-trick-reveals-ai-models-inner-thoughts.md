@@ -2,8 +2,8 @@
 title: "AI Reasoning Leak: Extracting Models' Inner Thoughts"
 date: 2026-08-13T12:50:37.255159+05:30
 draft: false
-images: ["images/a-new-trick-reveals-ai-models-inner-thoughts.jpg"]
-thumbnail: "images/a-new-trick-reveals-ai-models-inner-thoughts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-new-trick-reveals-ai-models-inner-thoughts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-new-trick-reveals-ai-models-inner-thoughts.webp"
 description: "Researchers reveal a vulnerability that lets smaller AI models reconstruct encrypted reasoning traces from larger systems, risking data leaks."
 categories: ["Security"]
 tags: ["AI security", "model distillation", "reasoning leak"]

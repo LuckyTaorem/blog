@@ -2,8 +2,8 @@
 title: "Prime Day Deals Ahead"
 date: 2026-06-24T21:11:42.339237+05:30
 draft: false
-images: ["images/i-found-37-early-prime-day-deals-that-are-worth-shopping-now-2026.jpg"]
-thumbnail: "images/i-found-37-early-prime-day-deals-that-are-worth-shopping-now-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-37-early-prime-day-deals-that-are-worth-shopping-now-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-37-early-prime-day-deals-that-are-worth-shopping-now-2026.webp"
 description: "Explore early Prime Day deals on laptops, headphones, and more, with expert analysis and recommendations."
 categories: ["Hardware"]
 tags: ["Prime Day", "Laptops", "Headphones", "Deals"]

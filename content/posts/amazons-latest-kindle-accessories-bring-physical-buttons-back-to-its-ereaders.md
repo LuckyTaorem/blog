@@ -2,8 +2,8 @@
 title: "Amazon Launches Kindle Click, Cover & Charging Stand"
 date: 2026-10-08T16:23:20.503888+05:30
 draft: false
-images: ["images/amazons-latest-kindle-accessories-bring-physical-buttons-back-to-its-ereaders.jpg"]
-thumbnail: "images/amazons-latest-kindle-accessories-bring-physical-buttons-back-to-its-ereaders.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-latest-kindle-accessories-bring-physical-buttons-back-to-its-ereaders.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-latest-kindle-accessories-bring-physical-buttons-back-to-its-ereaders.webp"
 description: "Amazon adds three new Kindle accessories—a Bluetooth page‑turn remote, a magnetic button cover, and a wireless charging stand—available for pre‑order now."
 categories: ["Hardware"]
 tags: ["Kindle", "Amazon accessories", "e-reader"]

@@ -2,8 +2,8 @@
 title: "Google Fitbit Air: Waterproof or Not? The Truth"
 date: 2026-10-21T14:21:20.154563+05:30
 draft: false
-images: ["images/is-the-google-fitbit-air-waterproof.jpg"]
-thumbnail: "images/is-the-google-fitbit-air-waterproof.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-the-google-fitbit-air-waterproof.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-the-google-fitbit-air-waterproof.webp"
 description: "Google’s Fitbit Air is water‑resistant, not waterproof. We break down IP68 vs 5 ATM ratings, usage limits, maintenance tips, and how it stacks up against rivals."
 categories: ["Hardware"]
 tags: ["Fitbit Air", "Water Resistance", "Smartwatch"]

@@ -2,8 +2,8 @@
 title: "Google DeepMind & A24: AI's Future in Movie Making"
 date: 2026-06-24T05:34:29.195599+05:30
 draft: false
-images: ["images/google-invests-in-a24-to-build-ai-movie-tools.jpg"]
-thumbnail: "images/google-invests-in-a24-to-build-ai-movie-tools.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-invests-in-a24-to-build-ai-movie-tools.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-invests-in-a24-to-build-ai-movie-tools.webp"
 description: "Google invests $75M in A24 to pioneer AI-driven filmmaking tools, merging DeepMind's tech with indie storytelling innovation."
 categories: ["Artificial Intelligence"]
 tags: ["DeepMind", "A24", "AI in Filmmaking", "Generative AI", "Tech Investments"]

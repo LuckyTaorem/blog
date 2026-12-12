@@ -2,8 +2,8 @@
 title: "Columbia Promo Codes 15% Off"
 date: 2026-07-12T11:49:13.705560+05:30
 draft: false
-images: ["images/columbia-promo-codes-15-off-july-2026.jpg"]
-thumbnail: "images/columbia-promo-codes-15-off-july-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/columbia-promo-codes-15-off-july-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/columbia-promo-codes-15-off-july-2026.webp"
 description: "Get 15% off Columbia products with promo codes, plus discounts for students, teachers, and military members"
 categories: ["Promo Code"]
 tags: ["Columbia", "Promo Codes", "Discounts"]

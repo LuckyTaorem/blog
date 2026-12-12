@@ -2,8 +2,8 @@
 title: "US Battery Installations Hit Record 20.2 GWh in Q2 2026"
 date: 2026-09-19T00:09:31.042767+05:30
 draft: false
-images: ["images/batteries-just-broke-another-record-in-the-us.jpg"]
-thumbnail: "images/batteries-just-broke-another-record-in-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/batteries-just-broke-another-record-in-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/batteries-just-broke-another-record-in-the-us.webp"
 description: "US battery installations hit 20.2 GWh in Q2 2026, a record that drives the forecast to 71 GWh for the year as costs drop and grid storage needs surge."
 categories: ["Business"]
 tags: ["energy storage", "battery installations", "US grid"]

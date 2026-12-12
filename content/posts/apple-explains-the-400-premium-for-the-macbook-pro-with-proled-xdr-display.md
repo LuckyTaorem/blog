@@ -2,8 +2,8 @@
 title: "Apple Justifies $400 Premium for MacBook Pro XDR Display"
 date: 2026-11-13T03:26:43.439801+05:30
 draft: false
-images: ["images/apple-explains-the-400-premium-for-the-macbook-pro-with-proled-xdr-display.jpg"]
-thumbnail: "images/apple-explains-the-400-premium-for-the-macbook-pro-with-proled-xdr-display.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-explains-the-400-premium-for-the-macbook-pro-with-proled-xdr-display.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-explains-the-400-premium-for-the-macbook-pro-with-proled-xdr-display.webp"
 description: "Apple explains why the $400 extra for its new MacBook Pro with PROLED XDR display is a bargain, spotlighting display quality over touchscreen."
 categories: ["Hardware"]
 tags: ["Apple", "MacBook Pro", "Display"]

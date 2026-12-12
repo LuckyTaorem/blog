@@ -2,8 +2,8 @@
 title: "Sony to End Physical PlayStation Discs, Sparks Backlash"
 date: 2026-08-01T22:02:46.094279+05:30
 draft: false
-images: ["images/sony-pushes-forward-with-ditching-discs-despite-backlash.jpg"]
-thumbnail: "images/sony-pushes-forward-with-ditching-discs-despite-backlash.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-pushes-forward-with-ditching-discs-despite-backlash.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-pushes-forward-with-ditching-discs-despite-backlash.webp"
 description: "Sony announced it will cease production of PlayStation physical game discs, citing digitalization trends, prompting fierce community backlash."
 categories: ["Gaming"]
 tags: ["PlayStation", "Digital Distribution", "Gaming Industry"]

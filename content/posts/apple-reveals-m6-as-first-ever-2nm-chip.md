@@ -2,8 +2,8 @@
 title: "Apple M6 Chip: The Dawn of the 2nm Silicon Era"
 date: 2026-09-01T14:24:32.667906+05:30
 draft: false
-images: ["images/apple-reveals-m6-as-first-ever-2nm-chip.jpg"]
-thumbnail: "images/apple-reveals-m6-as-first-ever-2nm-chip.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reveals-m6-as-first-ever-2nm-chip.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reveals-m6-as-first-ever-2nm-chip.webp"
 description: "Apple debuts the M6 chip, the first 2nm processor. Explore the 12-core CPU, dual Neural Engine, and its debut in the new Mac mini on Sept 22."
 categories: ["Hardware"]
 tags: ["Apple M6", "2nm Process", "Mac mini", "Apple Silicon"]

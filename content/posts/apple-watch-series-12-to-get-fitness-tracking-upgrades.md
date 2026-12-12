@@ -2,8 +2,8 @@
 title: "Apple Watch Series 12: Minor Fitness & Speed Boost"
 date: 2026-09-01T14:26:01.894440+05:30
 draft: false
-images: ["images/apple-watch-series-12-to-get-fitness-tracking-upgrades.jpg"]
-thumbnail: "images/apple-watch-series-12-to-get-fitness-tracking-upgrades.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-to-get-fitness-tracking-upgrades.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-to-get-fitness-tracking-upgrades.webp"
 description: "Apple’s Series 12 Watch retains its look but adds modest fitness tracking upgrades, faster performance, and sharper health sensors, Bloomberg reports."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Fitness Tracking", "Series 12"]

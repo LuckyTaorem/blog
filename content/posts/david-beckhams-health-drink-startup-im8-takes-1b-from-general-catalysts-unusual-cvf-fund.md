@@ -2,8 +2,8 @@
 title: "David Beckham's IM8 Gets $1B Funding"
 date: 2026-07-15T11:26:44.798332+05:30
 draft: false
-images: ["images/david-beckhams-health-drink-startup-im8-takes-1b-from-general-catalysts-unusual-cvf-fund.jpg"]
-thumbnail: "images/david-beckhams-health-drink-startup-im8-takes-1b-from-general-catalysts-unusual-cvf-fund.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/david-beckhams-health-drink-startup-im8-takes-1b-from-general-catalysts-unusual-cvf-fund.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/david-beckhams-health-drink-startup-im8-takes-1b-from-general-catalysts-unusual-cvf-fund.webp"
 description: "David Beckham's health drink startup IM8 takes $1B funding from General Catalyst's CVF fund"
 categories: ["Business"]
 tags: ["IM8", "General Catalyst", "David Beckham"]

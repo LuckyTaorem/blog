@@ -2,8 +2,8 @@
 title: "Meta’s Seller App Turns Marketplace into Pro Hub"
 date: 2026-07-29T11:44:57.659726+05:30
 draft: false
-images: ["images/meta-launches-a-storefront-platform-through-facebook-marketplace.jpg"]
-thumbnail: "images/meta-launches-a-storefront-platform-through-facebook-marketplace.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-launches-a-storefront-platform-through-facebook-marketplace.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-launches-a-storefront-platform-through-facebook-marketplace.webp"
 description: "Meta launches Seller, an AI‑powered app that streamlines high‑volume selling on Facebook Marketplace, offering inventory tools, insights, and a verified program."
 categories: ["Software"]
 tags: ["Meta", "Facebook Marketplace", "AI"]

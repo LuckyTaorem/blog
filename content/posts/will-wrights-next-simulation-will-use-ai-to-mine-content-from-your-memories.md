@@ -2,8 +2,8 @@
 title: "Will Wright’s ‘My Mems’: AI‑Driven Simulation"
 date: 2026-11-25T05:33:37.354780+05:30
 draft: false
-images: ["images/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories.jpg"]
-thumbnail: "images/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories.webp"
 description: "Legendary designer Will Wright returns with ‘My Mems’, an AI‑powered simulation that turns personal memories into interactive game scenarios."
 categories: ["Gaming"]
 tags: ["Will Wright", "AI Simulation", "My Mems"]

@@ -2,8 +2,8 @@
 title: "Lovable AI Expands: Vibe‑Code Jobs & Business Tools"
 date: 2026-11-24T08:02:46.515934+05:30
 draft: false
-images: ["images/lovable-wants-you-to-vibe-code-your-dream-job.jpg"]
-thumbnail: "images/lovable-wants-you-to-vibe-code-your-dream-job.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lovable-wants-you-to-vibe-code-your-dream-job.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lovable-wants-you-to-vibe-code-your-dream-job.webp"
 description: "Lovable, a $13B AI startup, launches vibe‑code tools that let creators turn passions into jobs, build websites, automate marketing, secure projects."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Low-code", "Startup"]

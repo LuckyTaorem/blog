@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Delivered in India in 10 Minutes"
 date: 2026-09-19T13:46:48.154130+05:30
 draft: false
-images: ["images/in-india-the-new-iphone-can-arrive-faster-than-a-pizza.jpg"]
-thumbnail: "images/in-india-the-new-iphone-can-arrive-faster-than-a-pizza.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/in-india-the-new-iphone-can-arrive-faster-than-a-pizza.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/in-india-the-new-iphone-can-arrive-faster-than-a-pizza.webp"
 description: "Apple’s iPhone 18 Pro and Pro Max launch in India via quick‑commerce apps, reaching customers in ~10 minutes and reshaping high‑value e‑commerce."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "quick commerce", "India launch"]

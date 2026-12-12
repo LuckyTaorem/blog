@@ -2,8 +2,8 @@
 title: "Apple’s AI Health Study App: Design, Data & Impact"
 date: 2026-11-17T05:19:29.594432+05:30
 draft: false
-images: ["images/apple-launches-new-app-to-study-how-people-use-ai-for-health.jpg"]
-thumbnail: "images/apple-launches-new-app-to-study-how-people-use-ai-for-health.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-new-app-to-study-how-people-use-ai-for-health.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-new-app-to-study-how-people-use-ai-for-health.webp"
 description: "Apple teams with Open Evidence on a free iOS study app that provides AI health answers, shares HealthKit data, and evaluates responsible AI use."
 categories: ["Healthcare Tech"]
 tags: ["Apple", "AI Health", "Open Evidence"]

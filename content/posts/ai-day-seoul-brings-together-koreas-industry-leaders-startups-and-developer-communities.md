@@ -2,8 +2,8 @@
 title: "AI Day Seoul: Korea's Ascent in Physical AI & Agents"
 date: 2026-11-19T04:12:39.298479+05:30
 draft: false
-images: ["images/ai-day-seoul-brings-together-koreas-industry-leaders-startups-and-developer-communities.jpg"]
-thumbnail: "images/ai-day-seoul-brings-together-koreas-industry-leaders-startups-and-developer-communities.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-day-seoul-brings-together-koreas-industry-leaders-startups-and-developer-communities.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-day-seoul-brings-together-koreas-industry-leaders-startups-and-developer-communities.webp"
 description: "AI Day Seoul gathered 2,000+ attendees, showcasing Korea's leadership in physical AI and agent development with NVIDIA's support and community drive."
 categories: ["Artificial Intelligence"]
 tags: ["AI Day Seoul", "Physical AI", "AI Agents"]

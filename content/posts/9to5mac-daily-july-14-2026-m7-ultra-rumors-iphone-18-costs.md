@@ -2,8 +2,8 @@
 title: "9to5Mac Daily News Recap"
 date: 2026-07-19T21:57:56.652555+05:30
 draft: false
-images: ["images/9to5mac-daily-july-14-2026-m7-ultra-rumors-iphone-18-costs.jpg"]
-thumbnail: "images/9to5mac-daily-july-14-2026-m7-ultra-rumors-iphone-18-costs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-july-14-2026-m7-ultra-rumors-iphone-18-costs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-july-14-2026-m7-ultra-rumors-iphone-18-costs.webp"
 description: "Get the latest news from 9to5Mac, including Apple updates and more."
 categories: ["Software"]
 tags: ["9to5Mac", "Apple", "Backblaze"]

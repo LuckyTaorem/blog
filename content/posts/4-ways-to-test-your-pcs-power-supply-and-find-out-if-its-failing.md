@@ -2,8 +2,8 @@
 title: "How to Test a PC Power Supply and Spot Failing Units"
 date: 2026-12-09T22:44:02.007254+05:30
 draft: false
-images: ["images/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing.jpg"]
-thumbnail: "images/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing.webp"
 description: "Learn four proven ways—from a paper‑clip jumper to a dedicated tester—to diagnose a failing PSU and stop persistent random restarts, boot failures, and overall system instability."
 categories: ["Hardware"]
 tags: ["Power Supply", "PC Troubleshooting", "Hardware Testing"]

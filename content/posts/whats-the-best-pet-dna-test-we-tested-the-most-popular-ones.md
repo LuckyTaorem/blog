@@ -2,8 +2,8 @@
 title: "Top At‑Home Pet DNA Tests: Breed, Health & Accuracy"
 date: 2026-09-29T15:36:05.178731+05:30
 draft: false
-images: ["images/whats-the-best-pet-dna-test-we-tested-the-most-popular-ones.jpg"]
-thumbnail: "images/whats-the-best-pet-dna-test-we-tested-the-most-popular-ones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-best-pet-dna-test-we-tested-the-most-popular-ones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-best-pet-dna-test-we-tested-the-most-popular-ones.webp"
 description: "A detailed comparison of Wisdom Panel, Basepaws, Koko Genetics, and Embark DNA kits, covering breed ancestry, health screens and user experience."
 categories: ["Healthcare Tech"]
 tags: ["Pet DNA", "Genetic Testing", "Breed Ancestry"]

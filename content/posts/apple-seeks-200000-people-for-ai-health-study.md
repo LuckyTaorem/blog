@@ -2,8 +2,8 @@
 title: "Apple's Health AI Study: Trust, Data, and Future"
 date: 2026-11-19T04:10:49.294670+05:30
 draft: false
-images: ["images/apple-seeks-200000-people-for-ai-health-study.jpg"]
-thumbnail: "images/apple-seeks-200000-people-for-ai-health-study.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeks-200000-people-for-ai-health-study.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeks-200000-people-for-ai-health-study.webp"
 description: "Apple launches a crucial U.S. study to understand how users interact with AI-generated health information, focusing on trust, evaluation, and privacy."
 categories: ["Healthcare Tech"]
 tags: ["Apple", "Health AI", "AI Study", "Digital Health", "Privacy", "Machine Learning", "Open Evidence", "Sumbul Desai", "Robert M. Wachter"]

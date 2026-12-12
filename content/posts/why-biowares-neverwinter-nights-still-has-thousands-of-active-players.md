@@ -2,8 +2,8 @@
 title: "Why BioWare's Neverwinter Nights Still Thrives After 20 Years"
 date: 2026-10-20T14:19:28.432127+05:30
 draft: false
-images: ["images/why-biowares-neverwinter-nights-still-has-thousands-of-active-players.jpg"]
-thumbnail: "images/why-biowares-neverwinter-nights-still-has-thousands-of-active-players.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-biowares-neverwinter-nights-still-has-thousands-of-active-players.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-biowares-neverwinter-nights-still-has-thousands-of-active-players.webp"
 description: "Explore why BioWare's Neverwinter Nights retains a dedicated player base two decades after release, despite not achieving canonical status like other BioWare titles."
 categories: ["Gaming"]
 tags: ["Neverwinter Nights", "BioWare", "RPG", "Gaming Community"]

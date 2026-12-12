@@ -2,8 +2,8 @@
 title: "Smithsonian Exhibit Sparks White House Fallout"
 date: 2026-09-30T01:41:16.403182+05:30
 draft: false
-images: ["images/how-the-smithsonian-became-the-latest-front-in-trumps-culture-war.jpg"]
-thumbnail: "images/how-the-smithsonian-became-the-latest-front-in-trumps-culture-war.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-the-smithsonian-became-the-latest-front-in-trumps-culture-war.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-the-smithsonian-became-the-latest-front-in-trumps-culture-war.webp"
 description: "Smithsonian’s 2021 Franklin exhibit linking science to slavery triggered a 162‑page White House report accusing the museum of political activism today."
 categories: ["Education"]
 tags: ["Museum", "Slavery", "Politics"]

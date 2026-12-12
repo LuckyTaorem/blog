@@ -2,8 +2,8 @@
 title: "AI Guardrails Bypassed: Hackers Exploit Agentic Models"
 date: 2026-10-24T23:48:43.117607+05:30
 draft: false
-images: ["images/ai-guardrails-arent-stopping-criminal-hackers.jpg"]
-thumbnail: "images/ai-guardrails-arent-stopping-criminal-hackers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-guardrails-arent-stopping-criminal-hackers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-guardrails-arent-stopping-criminal-hackers.webp"
 description: "Four threat groups used older Anthropic Claude and Deepseek models to jailbreak AI guardrails, launching attacks on governments and enterprises."
 categories: ["Security"]
 tags: ["AI security", "Threat actors", "Agentic AI"]

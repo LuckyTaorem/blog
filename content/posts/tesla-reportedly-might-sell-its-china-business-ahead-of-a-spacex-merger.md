@@ -2,8 +2,8 @@
 title: "Tesla May Divest China to Clear Path for SpaceX Merger"
 date: 2026-08-01T17:08:06.672211+05:30
 draft: false
-images: ["images/tesla-reportedly-might-sell-its-china-business-ahead-of-a-spacex-merger.jpg"]
-thumbnail: "images/tesla-reportedly-might-sell-its-china-business-ahead-of-a-spacex-merger.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tesla-reportedly-might-sell-its-china-business-ahead-of-a-spacex-merger.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tesla-reportedly-might-sell-its-china-business-ahead-of-a-spacex-merger.webp"
 description: "Tesla may sell, spin off or shut its China unit to meet U.S. defense contractor rules before a SpaceX merger, intensifying geopolitical risk."
 categories: ["Business"]
 tags: ["Tesla", "SpaceX", "China", "Geopolitics", "Mergers"]

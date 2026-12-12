@@ -2,8 +2,8 @@
 title: "Strictly VC Returns to NYC, Celebrating Startup Surge"
 date: 2026-07-21T11:48:12.007326+05:30
 draft: false
-images: ["images/strictlyvc-returns-to-new-york-city-september-10-to-celebrate-a-huge-year-for-the-citys-startup-community.jpg"]
-thumbnail: "images/strictlyvc-returns-to-new-york-city-september-10-to-celebrate-a-huge-year-for-the-citys-startup-community.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/strictlyvc-returns-to-new-york-city-september-10-to-celebrate-a-huge-year-for-the-citys-startup-community.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/strictlyvc-returns-to-new-york-city-september-10-to-celebrate-a-huge-year-for-the-citys-startup-community.webp"
 description: "Strictly VC returns to NYC Sep 10, highlighting $1.13 B seed funding, larger rounds, and top AI leaders speaking at Ideal Glass Studios in Manhattan."
 categories: ["Business"]
 tags: ["Startup Ecosystem", "NYC Tech", "Venture Capital"]

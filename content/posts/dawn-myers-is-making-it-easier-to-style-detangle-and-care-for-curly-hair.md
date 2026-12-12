@@ -2,8 +2,8 @@
 title: "Mint by Richualist: Redefining Curly‑Hair Styling"
 date: 2026-10-12T16:48:16.149315+05:30
 draft: false
-images: ["images/dawn-myers-is-making-it-easier-to-style-detangle-and-care-for-curly-hair.jpg"]
-thumbnail: "images/dawn-myers-is-making-it-easier-to-style-detangle-and-care-for-curly-hair.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dawn-myers-is-making-it-easier-to-style-detangle-and-care-for-curly-hair.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dawn-myers-is-making-it-easier-to-style-detangle-and-care-for-curly-hair.webp"
 description: "After battling cancer and personal financial risk, Dawn Myers launches Mint, a heated, refillable hair‑tool that detangles, conditions and styles curly hair in minutes."
 categories: ["Hardware"]
 tags: ["Curly Hair", "Beauty Tech", "Startup"]

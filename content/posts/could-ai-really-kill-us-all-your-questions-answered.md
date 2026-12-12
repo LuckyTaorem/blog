@@ -2,8 +2,8 @@
 title: "Can AI Really End Humanity? Experts Answer Risks"
 date: 2026-09-28T15:36:47.942374+05:30
 draft: false
-images: ["images/could-ai-really-kill-us-all-your-questions-answered.jpg"]
-thumbnail: "images/could-ai-really-kill-us-all-your-questions-answered.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/could-ai-really-kill-us-all-your-questions-answered.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/could-ai-really-kill-us-all-your-questions-answered.webp"
 description: "MIT Technology Review’s AI Roundtables dissect immediate threats—from weaponized drones to bio‑engineered pathogens—and explore alignment challenges."
 categories: ["Artificial Intelligence"]
 tags: ["AI safety", "existential risk", "MIT Technology Review"]

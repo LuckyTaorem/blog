@@ -2,8 +2,8 @@
 title: "Inside the US Spyware King: Paragon, REDLattice& Ethics"
 date: 2026-10-06T03:42:32.329979+05:30
 draft: false
-images: ["images/the-secrets-of-the-us-spyware-king.jpg"]
-thumbnail: "images/the-secrets-of-the-us-spyware-king.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-secrets-of-the-us-spyware-king.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-secrets-of-the-us-spyware-king.webp"
 description: "A deep dive into AE Industrial Partners’ $900M Paragon buy, REDLattice merger, and why the lack of kill‑switches raises global security alarms."
 categories: ["Security"]
 tags: ["Spyware", "Paragon Solutions", "Cybersecurity"]

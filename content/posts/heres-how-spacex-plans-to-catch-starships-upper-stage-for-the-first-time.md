@@ -2,8 +2,8 @@
 title: "SpaceX Aims to Catch Starship Booster & Upper Stage"
 date: 2026-10-28T01:41:57.950122+05:30
 draft: false
-images: ["images/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time.jpg"]
-thumbnail: "images/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-spacex-plans-to-catch-starships-upper-stage-for-the-first-time.webp"
 description: "SpaceX will retrieve both Starship’s Super Heavy booster and its upper stage with tower “chopstick” arms on Flight 15, a step toward full reusability."
 categories: ["Space"]
 tags: ["Starship", "SpaceX", "Reusable Launch Vehicles"]

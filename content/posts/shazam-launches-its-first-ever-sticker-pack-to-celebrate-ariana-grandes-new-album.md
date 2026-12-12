@@ -2,8 +2,8 @@
 title: "Shazam Launches Sticker Pack for Ariana Grande Album"
 date: 2026-08-05T22:34:41.579529+05:30
 draft: false
-images: ["images/shazam-launches-its-first-ever-sticker-pack-to-celebrate-ariana-grandes-new-album.jpg"]
-thumbnail: "images/shazam-launches-its-first-ever-sticker-pack-to-celebrate-ariana-grandes-new-album.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shazam-launches-its-first-ever-sticker-pack-to-celebrate-ariana-grandes-new-album.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shazam-launches-its-first-ever-sticker-pack-to-celebrate-ariana-grandes-new-album.webp"
 description: "Shazam rolls out its first sticker pack to celebrate Ariana Grande’s new album, offering iMessage stickers that blend branding with music discovery."
 categories: ["Mobile Development"]
 tags: ["Shazam","Ariana Grande","Sticker Pack"]

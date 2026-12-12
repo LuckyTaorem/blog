@@ -2,8 +2,8 @@
 title: "Apple TV+ Announces Matthew McConaughey Comedy Series"
 date: 2026-08-30T14:56:47.041287+05:30
 draft: false
-images: ["images/apple-tv-unveils-matthew-mcconaughey-comedy-series-from-the-office-alum.jpg"]
-thumbnail: "images/apple-tv-unveils-matthew-mcconaughey-comedy-series-from-the-office-alum.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-unveils-matthew-mcconaughey-comedy-series-from-the-office-alum.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-unveils-matthew-mcconaughey-comedy-series-from-the-office-alum.webp"
 description: "Apple TV+ reveals a new comedy starring Matthew McConaughey, created by a former ‘The Office’ writer, signaling original content for the platform."
 categories: ["Movie"]
 tags: ["Apple TV+", "Matthew McConaughey", "Original Series"]

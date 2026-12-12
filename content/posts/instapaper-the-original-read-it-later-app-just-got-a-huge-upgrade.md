@@ -2,8 +2,8 @@
 title: "Instapaper Gets Its Biggest Upgrade Yet: A Deep Dive"
 date: 2026-08-17T09:52:52.501068+05:30
 draft: false
-images: ["images/instapaper-the-original-read-it-later-app-just-got-a-huge-upgrade.jpg"]
-thumbnail: "images/instapaper-the-original-read-it-later-app-just-got-a-huge-upgrade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instapaper-the-original-read-it-later-app-just-got-a-huge-upgrade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instapaper-the-original-read-it-later-app-just-got-a-huge-upgrade.webp"
 description: "Instapaper’s 2026 overhaul rewrites its web app, adds Android AI voices, and expands customization, reshaping the read‑later experience for users."
 categories: ["Software"]
 tags: ["Instapaper", "Read-it-later", "App Update"]

@@ -2,8 +2,8 @@
 title: "FBI Investigates 153M Driver's License Breach 2026"
 date: 2026-09-09T00:32:18.463433+05:30
 draft: false
-images: ["images/fbi-investigates-as-hackers-sell-digital-scans-of-153m-drivers-licenses.jpg"]
-thumbnail: "images/fbi-investigates-as-hackers-sell-digital-scans-of-153m-drivers-licenses.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fbi-investigates-as-hackers-sell-digital-scans-of-153m-drivers-licenses.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fbi-investigates-as-hackers-sell-digital-scans-of-153m-drivers-licenses.webp"
 description: "The FBI probes a dark‑web sale of 153M+ driver’s license scans, exposing a massive identity theft breach that spans the U.S. and Canada in 2026."
 categories: ["Security"]
 tags: ["Identity Theft", "Dark Web", "FBI Investigation"]

@@ -2,8 +2,8 @@
 title: "Unsiloed AI Raises $7.5M to Make Docs AI‑Ready"
 date: 2026-11-21T03:50:30.397594+05:30
 draft: false
-images: ["images/felicis-leads-75m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents.jpg"]
-thumbnail: "images/felicis-leads-75m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/felicis-leads-75m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/felicis-leads-75m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents.webp"
 description: "Unsiloed AI lands a $7.5M seed round led by Felicis to power document extraction, boasting 99.78% accuracy and a cent‑per‑page pricing model."
 categories: ["Artificial Intelligence"]
 tags: ["AI document processing", "seed funding", "Unsiloed AI"]

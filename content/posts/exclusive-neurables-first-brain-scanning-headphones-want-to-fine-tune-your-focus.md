@@ -2,8 +2,8 @@
 title: "Neurable One: Brain‑Scanning Headphones for Focus"
 date: 2026-10-06T03:39:15.693309+05:30
 draft: false
-images: ["images/exclusive-neurables-first-brain-scanning-headphones-want-to-fine-tune-your-focus.jpg"]
-thumbnail: "images/exclusive-neurables-first-brain-scanning-headphones-want-to-fine-tune-your-focus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exclusive-neurables-first-brain-scanning-headphones-want-to-fine-tune-your-focus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exclusive-neurables-first-brain-scanning-headphones-want-to-fine-tune-your-focus.webp"
 description: "Neurable releases the $499 Neurable One, a Bluetooth headset with 12 EEG sensors that provides focus alerts, burnout detection, and guided meditation."
 categories: ["Hardware"]
 tags: ["EEG", "brain-computer interface", "wearable tech"]

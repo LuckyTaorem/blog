@@ -2,8 +2,8 @@
 title: "Data Centers Ethics Debate"
 date: 2026-06-22T19:28:55.861750+00:00
 draft: false
-images: ["images/some-electricians-think-building-data-centers-is-for-sellouts.jpg"]
-thumbnail: "images/some-electricians-think-building-data-centers-is-for-sellouts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-electricians-think-building-data-centers-is-for-sellouts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-electricians-think-building-data-centers-is-for-sellouts.webp"
 description: "Electricians debate ethics of building data centers, sparking concerns over job losses and community impact"
 categories: ["Hardware"]
 tags: ["Data Centers", "Artificial Intelligence", "Ethics"]

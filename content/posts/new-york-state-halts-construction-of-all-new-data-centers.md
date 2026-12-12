@@ -2,8 +2,8 @@
 title: "New York State Halts Data Center Construction"
 date: 2026-07-14T22:16:45.213451+05:30
 draft: false
-images: ["images/new-york-state-halts-construction-of-all-new-data-centers.jpg"]
-thumbnail: "images/new-york-state-halts-construction-of-all-new-data-centers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-state-halts-construction-of-all-new-data-centers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-state-halts-construction-of-all-new-data-centers.webp"
 description: "New York State halts construction of new data centers due to environmental concerns"
 categories: ["Cloud Computing"]
 tags: ["Data Centers", "New York State", "Environmental Concerns"]

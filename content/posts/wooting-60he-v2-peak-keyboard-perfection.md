@@ -2,8 +2,8 @@
 title: "Wooting 60HE v2 Review"
 date: 2026-06-21T21:14:53.341675+00:00
 draft: false
-images: ["images/wooting-60he-v2-peak-keyboard-perfection.jpg"]
-thumbnail: "images/wooting-60he-v2-peak-keyboard-perfection.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wooting-60he-v2-peak-keyboard-perfection.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wooting-60he-v2-peak-keyboard-perfection.webp"
 description: "Wooting 60HE v2 keyboard review with in-depth analysis and technical details"
 categories: ["Hardware"]
 tags: ["Wooting 60HE v2", "Hall Effect Keyboard", "Gaming Keyboard"]

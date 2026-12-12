@@ -2,8 +2,8 @@
 title: "FGV Capital $35M Fund II, Merging Advisory & VC"
 date: 2026-08-27T09:22:48.290878+05:30
 draft: false
-images: ["images/fiat-ventures-combines-venture-and-advisory-divisions-into-new-brand-raises-35m-fund-ii.jpg"]
-thumbnail: "images/fiat-ventures-combines-venture-and-advisory-divisions-into-new-brand-raises-35m-fund-ii.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fiat-ventures-combines-venture-and-advisory-divisions-into-new-brand-raises-35m-fund-ii.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fiat-ventures-combines-venture-and-advisory-divisions-into-new-brand-raises-35m-fund-ii.webp"
 description: "Fiat Ventures rebrands its advisory and VC arms into FGV Capital, launching a $35M Fund II focused on AI‑driven fintech, healthcare, and commerce."
 categories: ["Finance/FinTech"]
 tags: ["FinTech", "Venture Capital", "AI"]

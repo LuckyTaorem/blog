@@ -2,8 +2,8 @@
 title: "Joby Aviation's 3,100‑mile Autonomous Flight Milestone"
 date: 2026-09-19T23:40:51.109639+05:30
 draft: false
-images: ["images/joby-aviations-3100-mile-autonomous-flight-signals-its-push-beyond-electric-air-taxis.jpg"]
-thumbnail: "images/joby-aviations-3100-mile-autonomous-flight-signals-its-push-beyond-electric-air-taxis.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/joby-aviations-3100-mile-autonomous-flight-signals-its-push-beyond-electric-air-taxis.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/joby-aviations-3100-mile-autonomous-flight-signals-its-push-beyond-electric-air-taxis.webp"
 description: "Explore how Joby Aviation’s historic 3,100‑mile autonomous flight demonstrates the future of eVTOL, defense logistics, and air‑traffic safety."
 categories: ["Hardware"]
 tags: ["Autonomous Flight", "eVTOL", "Defense Technology"]

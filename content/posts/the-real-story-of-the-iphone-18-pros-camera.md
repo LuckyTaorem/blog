@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Variable‑Aperture Lens: Tech Deep Dive"
 date: 2026-09-20T23:49:19.545127+05:30
 draft: false
-images: ["images/the-real-story-of-the-iphone-18-pros-camera.jpg"]
-thumbnail: "images/the-real-story-of-the-iphone-18-pros-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-story-of-the-iphone-18-pros-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-story-of-the-iphone-18-pros-camera.webp"
 description: "Apple’s iPhone 18 Pro adds a variable‑aperture main camera, boosting low‑light shots and giving precise depth‑of‑field control for creators."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Variable Aperture", "Camera Technology"]

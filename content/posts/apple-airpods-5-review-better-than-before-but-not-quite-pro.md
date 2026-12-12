@@ -2,8 +2,8 @@
 title: "Apple AirPods 5 Review: ANC Upgrade & Battery Boost"
 date: 2026-11-07T02:32:41.710057+05:30
 draft: false
-images: ["images/apple-airpods-5-review-better-than-before-but-not-quite-pro.jpg"]
-thumbnail: "images/apple-airpods-5-review-better-than-before-but-not-quite-pro.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-airpods-5-review-better-than-before-but-not-quite-pro.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-airpods-5-review-better-than-before-but-not-quite-pro.webp"
 description: "We dissect the AirPods 5, covering its built‑in ANC, battery boost, fit, controls, and how it compares to AirPods Pro 3 and the older 4 model."
 categories: ["Hardware"]
 tags: ["Apple", "AirPods 5", "ANC"]

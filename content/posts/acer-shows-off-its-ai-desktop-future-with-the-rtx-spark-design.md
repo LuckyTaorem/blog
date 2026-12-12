@@ -2,8 +2,8 @@
 title: "Acer Unveils AI‑Powered RTX Spark Desktops for Pros"
 date: 2026-09-08T00:51:18.338370+05:30
 draft: false
-images: ["images/acer-shows-off-its-ai-desktop-future-with-the-rtx-spark-design.jpg"]
-thumbnail: "images/acer-shows-off-its-ai-desktop-future-with-the-rtx-spark-design.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acer-shows-off-its-ai-desktop-future-with-the-rtx-spark-design.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acer-shows-off-its-ai-desktop-future-with-the-rtx-spark-design.webp"
 description: "Acer launches the compact SFF RTX Spark and a full‑size AI desktop, marrying NVIDIA’s petaflop‑class RTX Spark superchip with Intel AI accelerators for next‑gen workstations."
 categories: ["Hardware"]
 tags: ["Acer", "RTX Spark", "AI Workstations"]

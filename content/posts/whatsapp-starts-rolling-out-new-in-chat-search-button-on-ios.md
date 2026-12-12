@@ -2,8 +2,8 @@
 title: "WhatsApp iOS Adds In‑Chat Search Button for Quick Finds"
 date: 2026-09-26T14:17:45.532922+05:30
 draft: false
-images: ["images/whatsapp-starts-rolling-out-new-in-chat-search-button-on-ios.jpg"]
-thumbnail: "images/whatsapp-starts-rolling-out-new-in-chat-search-button-on-ios.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-starts-rolling-out-new-in-chat-search-button-on-ios.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-starts-rolling-out-new-in-chat-search-button-on-ios.webp"
 description: "WhatsApp adds an in‑chat search button for iOS, letting users find messages inside any conversation. We explore its technical design and impact."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "iOS", "In‑Chat Search"]

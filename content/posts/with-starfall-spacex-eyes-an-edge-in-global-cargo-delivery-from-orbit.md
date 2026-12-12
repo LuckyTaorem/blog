@@ -2,8 +2,8 @@
 title: "SpaceX Starfall Launch"
 date: 2026-07-03T12:19:56.158216+05:30
 draft: false
-images: ["images/with-starfall-spacex-eyes-an-edge-in-global-cargo-delivery-from-orbit.jpg"]
-thumbnail: "images/with-starfall-spacex-eyes-an-edge-in-global-cargo-delivery-from-orbit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/with-starfall-spacex-eyes-an-edge-in-global-cargo-delivery-from-orbit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/with-starfall-spacex-eyes-an-edge-in-global-cargo-delivery-from-orbit.webp"
 description: "SpaceX develops Starfall reentry vehicle for global cargo delivery"
 categories: ["Space"]
 tags: ["SpaceX", "Starfall", "Reentry Vehicle"]

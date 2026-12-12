@@ -2,8 +2,8 @@
 title: "Best Home Diffusers"
 date: 2026-06-20T04:05:30.690873+00:00
 draft: false
-images: ["images/13-best-essential-oil-diffusers-2026-tested-and-reviewed.jpg"]
-thumbnail: "images/13-best-essential-oil-diffusers-2026-tested-and-reviewed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/13-best-essential-oil-diffusers-2026-tested-and-reviewed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/13-best-essential-oil-diffusers-2026-tested-and-reviewed.webp"
 description: "Discover the best home diffusers for scent strength & longevity"
 categories: ["Hardware"]
 tags: ["Home Appliances", "Essential Oils", "Air Purification"]

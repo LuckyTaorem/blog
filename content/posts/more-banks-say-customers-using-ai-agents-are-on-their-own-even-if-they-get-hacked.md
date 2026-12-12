@@ -2,8 +2,8 @@
 title: "Banks Shift Liability to Users for AI Finance Agents"
 date: 2026-11-20T17:33:49.783489+05:30
 draft: false
-images: ["images/more-banks-say-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked.jpg"]
-thumbnail: "images/more-banks-say-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/more-banks-say-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/more-banks-say-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked.webp"
 description: "Major US banks update terms, placing full responsibility on customers for any loss caused by third‑party AI finance agents, even if hacked today."
 categories: ["Finance/FinTech"]
 tags: ["AI", "Banking", "Liability"]

@@ -2,8 +2,8 @@
 title: "GTA 6 Heat System Redefines Police Chases and Player Identity"
 date: 2026-11-26T05:15:32.435603+05:30
 draft: false
-images: ["images/gta-6s-cops-will-remember-you-thanks-to-the-heat-system.jpg"]
-thumbnail: "images/gta-6s-cops-will-remember-you-thanks-to-the-heat-system.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gta-6s-cops-will-remember-you-thanks-to-the-heat-system.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gta-6s-cops-will-remember-you-thanks-to-the-heat-system.webp"
 description: "Rockstar’s GTA 6 adds a three‑layer Heat system that evolves the classic Wanted mechanic with color‑coded stars, tracking icons, and heat zones."
 categories: ["Gaming"]
 tags: ["GTA 6", "Heat system", "Rockstar Games"]

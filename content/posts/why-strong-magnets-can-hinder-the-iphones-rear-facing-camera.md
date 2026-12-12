@@ -2,8 +2,8 @@
 title: "How Strong Magnets Sabotage iPhone 18 Pro Camera"
 date: 2026-10-15T01:08:35.194777+05:30
 draft: false
-images: ["images/why-strong-magnets-can-hinder-the-iphones-rear-facing-camera.jpg"]
-thumbnail: "images/why-strong-magnets-can-hinder-the-iphones-rear-facing-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-strong-magnets-can-hinder-the-iphones-rear-facing-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-strong-magnets-can-hinder-the-iphones-rear-facing-camera.webp"
 description: "Strong magnetic fields from accessories can disable OIS and autofocus on iPhone 18 Pro/Max, causing blur and reduced lens range. Learn the risks."
 categories: ["Hardware"]
 tags: ["iPhone", "magnetic interference", "camera technology"]

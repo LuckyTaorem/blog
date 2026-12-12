@@ -2,8 +2,8 @@
 title: "Why GTA VI’s Mega-Budget Threatens Gaming’s Future"
 date: 2026-10-25T14:10:35.278004+05:30
 draft: false
-images: ["images/gaming-cant-afford-more-games-the-size-of-grand-theft-auto-vi.jpg"]
-thumbnail: "images/gaming-cant-afford-more-games-the-size-of-grand-theft-auto-vi.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gaming-cant-afford-more-games-the-size-of-grand-theft-auto-vi.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gaming-cant-afford-more-games-the-size-of-grand-theft-auto-vi.webp"
 description: "Grand Theft Auto VI’s $80 launch spotlights a risky shift to billion‑dollar AAA titles, urging a return to sustainable AA games and dev work."
 categories: ["Gaming"]
 tags: ["GTA VI", "AAA development", "AA games"]

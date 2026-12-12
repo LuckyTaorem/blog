@@ -2,8 +2,8 @@
 title: "Ebike Safety Scandal: How Fake Certs Endanger Riders"
 date: 2026-07-20T16:23:51.971697+05:30
 draft: false
-images: ["images/an-ebike-company-was-sued-for-misleading-info-on-safety-it-points-to-a-big-problem.jpg"]
-thumbnail: "images/an-ebike-company-was-sued-for-misleading-info-on-safety-it-points-to-a-big-problem.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-ebike-company-was-sued-for-misleading-info-on-safety-it-points-to-a-big-problem.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-ebike-company-was-sued-for-misleading-info-on-safety-it-points-to-a-big-problem.webp"
 description: "Aipas Ebike's fake UL certification lawsuit exposes gaps in ebike safety standards, risking lives and eroding trust in micromobility."
 categories: ["Hardware"]
 tags: ["ebikes", "safety standards", "UL certification", "lithium-ion batteries", "consumer protection"]

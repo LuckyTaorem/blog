@@ -2,8 +2,8 @@
 title: "Is Apple’s Foldable iPhone Duo Worth the Hype?"
 date: 2026-09-27T00:12:28.041658+05:30
 draft: false
-images: ["images/the-macrumors-show-is-the-iphone-duo-actually-worth-it.jpg"]
-thumbnail: "images/the-macrumors-show-is-the-iphone-duo-actually-worth-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-macrumors-show-is-the-iphone-duo-actually-worth-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-macrumors-show-is-the-iphone-duo-actually-worth-it.webp"
 description: "Explore Apple’s first foldable iPhone Duo, AirPods 5 upgrades, Watch Series 12 health overhaul, and iPhone 18 Pro camera buzz—what does it mean for users?"
 categories: ["Hardware"]
 tags: ["Apple", "Foldable", "AirPods"]

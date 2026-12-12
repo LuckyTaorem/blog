@@ -2,8 +2,8 @@
 title: "Napster Reboots as AI Tutor Platform with Dubai Partner"
 date: 2026-09-23T00:35:17.800987+05:30
 draft: false
-images: ["images/napster-is-back-and-it-wants-to-digitally-clone-teachers.jpg"]
-thumbnail: "images/napster-is-back-and-it-wants-to-digitally-clone-teachers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/napster-is-back-and-it-wants-to-digitally-clone-teachers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/napster-is-back-and-it-wants-to-digitally-clone-teachers.webp"
 description: "Napster pivots from music sharing to AI education, teaming with Dubai’s Gems Education to launch digital teacher twins and the Napster Learn platform."
 categories: ["Education"]
 tags: ["AI education", "digital twins", "Napster"]

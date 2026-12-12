@@ -2,8 +2,8 @@
 title: "Nemotron 3.5 Lightning & Switchyard: Faster Agentic AI"
 date: 2026-08-15T21:19:07.184433+05:30
 draft: false
-images: ["images/nvidia-nemotron-35-lightning-and-nemo-switchyard-deliver-faster-smarter-more-efficient-agentic-ai.jpg"]
-thumbnail: "images/nvidia-nemotron-35-lightning-and-nemo-switchyard-deliver-faster-smarter-more-efficient-agentic-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-nemotron-35-lightning-and-nemo-switchyard-deliver-faster-smarter-more-efficient-agentic-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-nemotron-35-lightning-and-nemo-switchyard-deliver-faster-smarter-more-efficient-agentic-ai.webp"
 description: "NVIDIA expands its Nemotron line with the 30B‑parameter Nemotron 3.5 Lightning and introduces NeMo Switchyard, an open‑source routing library that boosts agentic AI efficiency."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "Agentic AI", "Open Source"]

@@ -2,8 +2,8 @@
 title: "Chinese Auto Giant Moves to Apple Wallet Car Keys"
 date: 2026-08-07T05:52:16.914182+05:30
 draft: false
-images: ["images/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet.jpg"]
-thumbnail: "images/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/yet-another-major-chinese-car-brand-is-preparing-to-support-car-keys-in-apple-wallet.webp"
 description: "A major Chinese automaker will support Apple Wallet’s Car Key, delivering digital vehicle access and seamlessly integration with Apple’s ecosystem."
 categories: ["Hardware"]
 tags: ["Apple Wallet", "Car Key", "Automotive IoT"]

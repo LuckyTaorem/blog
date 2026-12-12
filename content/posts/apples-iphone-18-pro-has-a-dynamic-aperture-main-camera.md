@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro & Pro Max: Specs, Pricing & Impact"
 date: 2026-09-12T00:15:28.843069+05:30
 draft: false
-images: ["images/apples-iphone-18-pro-has-a-dynamic-aperture-main-camera.jpg"]
-thumbnail: "images/apples-iphone-18-pro-has-a-dynamic-aperture-main-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-iphone-18-pro-has-a-dynamic-aperture-main-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-iphone-18-pro-has-a-dynamic-aperture-main-camera.webp"
 description: "Apple unveils the iPhone 18 Pro and Pro Max with the new A20 Pro chip, longer battery life, new colors, and higher prices starting at $1,199."
 categories: ["Hardware"]
 tags: ["iPhone 18", "A20 Pro", "Apple pricing"]

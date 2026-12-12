@@ -2,8 +2,8 @@
 title: "My Monthly Car Converts Idle Dealership Cars to Rentals"
 date: 2026-10-02T15:33:30.146179+05:30
 draft: false
-images: ["images/this-startup-wants-to-turn-idle-car-inventory-into-rental-revenue.jpg"]
-thumbnail: "images/this-startup-wants-to-turn-idle-car-inventory-into-rental-revenue.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-startup-wants-to-turn-idle-car-inventory-into-rental-revenue.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-startup-wants-to-turn-idle-car-inventory-into-rental-revenue.webp"
 description: "Florida‑based My Monthly Car launches a platform that lets dealerships rent used cars month‑to‑month, unlocking hidden revenue and a rent‑to‑own path."
 categories: ["Business"]
 tags: ["car rentals", "used cars", "startup"]

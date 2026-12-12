@@ -2,8 +2,8 @@
 title: "iPhone Duo Review: Apple’s First Foldable Phone"
 date: 2026-10-29T15:53:04.585944+05:30
 draft: false
-images: ["images/iphone-duo-review-the-future-is-foldable.jpg"]
-thumbnail: "images/iphone-duo-review-the-future-is-foldable.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-review-the-future-is-foldable.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-review-the-future-is-foldable.webp"
 description: "A deep dive into Apple’s iPhone Duo, the company’s first foldable phone, exploring its notebook chassis, iPad‑like inner screen, and impact."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Foldable Phone", "Apple Review"]

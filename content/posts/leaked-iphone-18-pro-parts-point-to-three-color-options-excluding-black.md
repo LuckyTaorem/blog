@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Color Leak: No Black, New Shades Revealed"
 date: 2026-09-10T00:19:33.277995+05:30
 draft: false
-images: ["images/leaked-iphone-18-pro-parts-point-to-three-color-options-excluding-black.jpg"]
-thumbnail: "images/leaked-iphone-18-pro-parts-point-to-three-color-options-excluding-black.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaked-iphone-18-pro-parts-point-to-three-color-options-excluding-black.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaked-iphone-18-pro-parts-point-to-three-color-options-excluding-black.webp"
 description: "Leaker Sonny Dickson’s SIM tray photos suggest the iPhone 18 Pro will launch in Silver, Dark Cherry and Sky Blue, while Black appears omitted."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Color Options", "Leak"]

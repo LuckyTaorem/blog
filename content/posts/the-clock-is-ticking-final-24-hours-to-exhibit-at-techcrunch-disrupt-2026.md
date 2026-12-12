@@ -2,8 +2,8 @@
 title: "24‑Hour Deadline: Book TechCrunch Disrupt 2026 Table"
 date: 2026-09-20T23:46:55.142704+05:30
 draft: false
-images: ["images/the-clock-is-ticking-final-24-hours-to-exhibit-at-techcrunch-disrupt-2026.jpg"]
-thumbnail: "images/the-clock-is-ticking-final-24-hours-to-exhibit-at-techcrunch-disrupt-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-clock-is-ticking-final-24-hours-to-exhibit-at-techcrunch-disrupt-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-clock-is-ticking-final-24-hours-to-exhibit-at-techcrunch-disrupt-2026.webp"
 description: "Only 24 hours left to secure a $12,500 exhibit table at TechCrunch Disrupt 2026 in San Francisco. Grab discounted tickets before prices rise Sep 25."
 categories: ["Business"]
 tags: ["TechCrunch Disrupt", "Startup Expo", "Exhibit Booking"]

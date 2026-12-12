@@ -2,8 +2,8 @@
 title: "Prime Video’s Blade Runner 2099 Trailer Revealed at NYCC"
 date: 2026-10-14T14:29:04.539342+05:30
 draft: false
-images: ["images/prime-video-unveils-blade-runner-2099-full-trailer-at-nycc.jpg"]
-thumbnail: "images/prime-video-unveils-blade-runner-2099-full-trailer-at-nycc.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-video-unveils-blade-runner-2099-full-trailer-at-nycc.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-video-unveils-blade-runner-2099-full-trailer-at-nycc.webp"
 description: "Prime Video unveils the Blade Runner 2099 full trailer at NYCC, showing a replicant‑ruled world 50 years after 2049 and starring Michelle Yeoh."
 categories: ["Movie"]
 tags: ["Blade Runner 2099", "Prime Video", "Sci‑fi series"]

@@ -2,8 +2,8 @@
 title: "Why CPU Overclocking Is Becoming a Relic in 2026"
 date: 2026-10-16T00:51:40.093685+05:30
 draft: false
-images: ["images/why-cpu-overclocking-is-mostly-now-a-thing-of-the-past.jpg"]
-thumbnail: "images/why-cpu-overclocking-is-mostly-now-a-thing-of-the-past.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-cpu-overclocking-is-mostly-now-a-thing-of-the-past.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-cpu-overclocking-is-mostly-now-a-thing-of-the-past.webp"
 description: "Modern CPUs and motherboards now auto‑boost beyond stock speeds, making manual overclocking less rewarding. Explore the tech, impact, and future."
 categories: ["Hardware"]
 tags: ["CPU", "Overclocking", "Performance"]

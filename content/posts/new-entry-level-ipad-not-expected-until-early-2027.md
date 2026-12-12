@@ -2,8 +2,8 @@
 title: "Apple Pushes Entry‑Level iPad Launch to Early 2027"
 date: 2026-10-17T13:29:47.773959+05:30
 draft: false
-images: ["images/new-entry-level-ipad-not-expected-until-early-2027.jpg"]
-thumbnail: "images/new-entry-level-ipad-not-expected-until-early-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-entry-level-ipad-not-expected-until-early-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-entry-level-ipad-not-expected-until-early-2027.webp"
 description: "Bloomberg’s Mark Gurman says Apple’s entry‑level iPad (J581/J582) is delayed to early 2027, with iPad Air, Pro and mini updates through 2023‑2027."
 categories: ["Hardware"]
 tags: ["Bloomberg", "Mark Gurman", "iPad"]

@@ -2,8 +2,8 @@
 title: "Tesla's Amazing Abundance Vision: One Year Later Analysis"
 date: 2026-10-03T01:38:01.211362+05:30
 draft: false
-images: ["images/one-year-later-tesla-and-musk-still-dont-have-a-good-definition-of-abundance.jpg"]
-thumbnail: "images/one-year-later-tesla-and-musk-still-dont-have-a-good-definition-of-abundance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/one-year-later-tesla-and-musk-still-dont-have-a-good-definition-of-abundance.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/one-year-later-tesla-and-musk-still-dont-have-a-good-definition-of-abundance.webp"
 description: "Examining Tesla's Master Plan IV 'Amazing Abundance' promises, the absent roadmap, product targets, and ripple effects on AI, robotics, and investors."
 categories: ["Robotics"]
 tags: ["Tesla", "Master Plan IV", "Amazing Abundance"]

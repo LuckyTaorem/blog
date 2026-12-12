@@ -2,8 +2,8 @@
 title: "Judge Rejects Trump’s EPA Claim, NAACP Sues Space XAI"
 date: 2026-10-26T00:04:08.688306+05:30
 draft: false
-images: ["images/judge-rejects-trumps-wild-claim-epa-can-dismiss-data-center-pollution-lawsuits.jpg"]
-thumbnail: "images/judge-rejects-trumps-wild-claim-epa-can-dismiss-data-center-pollution-lawsuits.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-rejects-trumps-wild-claim-epa-can-dismiss-data-center-pollution-lawsuits.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-rejects-trumps-wild-claim-epa-can-dismiss-data-center-pollution-lawsuits.webp"
 description: "Judge rejects Trump’s bid to let EPA dismiss NAACP’s lawsuit against Elon Musk’s Space XAI over unpermitted turbines at Memphis’s Colossus data center."
 categories: ["Legal/Compliance"]
 tags: ["EPA", "Space XAI", "Data Center Pollution"]

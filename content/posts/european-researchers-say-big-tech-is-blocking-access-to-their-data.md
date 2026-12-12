@@ -2,8 +2,8 @@
 title: "Big Tech Blocks EU Researchers Under DSA Rules"
 date: 2026-07-27T22:51:50.954337+05:30
 draft: false
-images: ["images/european-researchers-say-big-tech-is-blocking-access-to-their-data.jpg"]
-thumbnail: "images/european-researchers-say-big-tech-is-blocking-access-to-their-data.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/european-researchers-say-big-tech-is-blocking-access-to-their-data.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/european-researchers-say-big-tech-is-blocking-access-to-their-data.webp"
 description: "EU researchers accuse TikTok, Meta, and X of obstructing data access under DSA, hindering disinformation studies despite legal entitlements."
 categories: ["Security"]
 tags: ["Digital Services Act", "Big Tech", "Disinformation", "Data Access", "EU Regulation"]

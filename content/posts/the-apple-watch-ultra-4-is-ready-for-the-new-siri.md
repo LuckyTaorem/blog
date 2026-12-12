@@ -2,8 +2,8 @@
 title: "Apple Watch Ultra 4: S11 Chip Powers New Performance"
 date: 2026-09-12T00:13:14.043752+05:30
 draft: false
-images: ["images/the-apple-watch-ultra-4-is-ready-for-the-new-siri.jpg"]
-thumbnail: "images/the-apple-watch-ultra-4-is-ready-for-the-new-siri.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-apple-watch-ultra-4-is-ready-for-the-new-siri.webp"
 description: "Explore how Apple’s new S11 processor in the Ultra 4 redefines rugged smartwatch performance, setting the stage for watchOS 27’s smarter Siri ahead today."
 categories: ["Hardware"]
 tags: ["Apple Watch", "S11", "watchOS"]

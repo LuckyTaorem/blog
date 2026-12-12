@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro: New Camera, iOS 27, and Action Button"
 date: 2026-09-28T00:42:30.272076+05:30
 draft: false
-images: ["images/iphone-18-pro-the-new-features-you-should-try-first.jpg"]
-thumbnail: "images/iphone-18-pro-the-new-features-you-should-try-first.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-the-new-features-you-should-try-first.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-the-new-features-you-should-try-first.webp"
 description: "Explore the iPhone 18 Pro’s variable‑aperture camera, iOS 27 features, Action Button, and MacRumors’ guide for new users and camera controls."
 categories: ["Mobile Development"]
 tags: ["iPhone 18 Pro", "iOS 27", "MacRumors"]

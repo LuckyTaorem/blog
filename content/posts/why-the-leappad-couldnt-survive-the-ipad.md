@@ -2,8 +2,8 @@
 title: "Why the LeapPad Failed to Survive the Tablet Era"
 date: 2026-10-13T16:28:38.324539+05:30
 draft: false
-images: ["images/why-the-leappad-couldnt-survive-the-ipad.jpg"]
-thumbnail: "images/why-the-leappad-couldnt-survive-the-ipad.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-the-leappad-couldnt-survive-the-ipad.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-the-leappad-couldnt-survive-the-ipad.webp"
 description: "An in‑depth look at the LeapPad smart book, its tech, why it dazzled families, and the market forces that doomed it before the iPad era in early 2000s."
 categories: ["Education"]
 tags: ["LeapPad","EdTech","Smart Books"]

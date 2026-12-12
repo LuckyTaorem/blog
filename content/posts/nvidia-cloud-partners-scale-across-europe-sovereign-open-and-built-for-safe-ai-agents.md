@@ -2,8 +2,8 @@
 title: "NVIDIA Cloud Partners Scale EU AI Infrastructure"
 date: 2026-11-01T16:17:28.226938+05:30
 draft: false
-images: ["images/nvidia-cloud-partners-scale-across-europe-sovereign-open-and-built-for-safe-ai-agents.jpg"]
-thumbnail: "images/nvidia-cloud-partners-scale-across-europe-sovereign-open-and-built-for-safe-ai-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-cloud-partners-scale-across-europe-sovereign-open-and-built-for-safe-ai-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-cloud-partners-scale-across-europe-sovereign-open-and-built-for-safe-ai-agents.webp"
 description: "Explore how NVIDIA’s Cloud Partners are expanding sovereign AI clouds across Europe, Africa, and Central Asia, boosting secure, open AI workloads."
 categories: ["Cloud Computing"]
 tags: ["NVIDIA", "AI Infrastructure", "Sovereign Cloud"]

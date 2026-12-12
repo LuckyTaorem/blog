@@ -2,8 +2,8 @@
 title: "Judge Dismisses Google AI Overviews Traffic Lawsuits"
 date: 2026-10-07T02:02:26.904924+05:30
 draft: false
-images: ["images/judge-dismisses-lawsuits-claiming-googles-ai-overviews-siphon-web-traffic.jpg"]
-thumbnail: "images/judge-dismisses-lawsuits-claiming-googles-ai-overviews-siphon-web-traffic.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-dismisses-lawsuits-claiming-googles-ai-overviews-siphon-web-traffic.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-dismisses-lawsuits-claiming-googles-ai-overviews-siphon-web-traffic.webp"
 description: "A federal judge throws out Penske Media and Chegg's antitrust suits against Google's AI Overviews, citing no legal agreement for traffic in exchange for free content."
 categories: ["Legal/Compliance"]
 tags: ["Google AI", "Antitrust", "AI Overviews"]

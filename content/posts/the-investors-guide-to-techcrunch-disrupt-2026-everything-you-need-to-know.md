@@ -2,8 +2,8 @@
 title: "TechCrunch Disrupt 2026: AI Era, Investors & Startups"
 date: 2026-10-12T16:45:25.000594+05:30
 draft: false
-images: ["images/the-investors-guide-to-techcrunch-disrupt-2026-everything-you-need-to-know.jpg"]
-thumbnail: "images/the-investors-guide-to-techcrunch-disrupt-2026-everything-you-need-to-know.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-investors-guide-to-techcrunch-disrupt-2026-everything-you-need-to-know.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-investors-guide-to-techcrunch-disrupt-2026-everything-you-need-to-know.webp"
 description: "Explore how TechCrunch Disrupt 2026 shapes AI‑driven companies, investor matchmaking, Startup Battlefield, and the future of venture capital. Ecosystem"
 categories: ["Business"]
 tags: ["TechCrunch Disrupt", "AI startups", "venture capital"]

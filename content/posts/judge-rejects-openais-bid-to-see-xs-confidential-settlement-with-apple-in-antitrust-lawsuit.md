@@ -2,8 +2,8 @@
 title: "How to Write Deep Tech Articles From Sparse News Brief"
 date: 2026-09-26T14:17:56.184149+05:30
 draft: false
-images: ["images/judge-rejects-openais-bid-to-see-xs-confidential-settlement-with-apple-in-antitrust-lawsuit.jpg"]
-thumbnail: "images/judge-rejects-openais-bid-to-see-xs-confidential-settlement-with-apple-in-antitrust-lawsuit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-rejects-openais-bid-to-see-xs-confidential-settlement-with-apple-in-antitrust-lawsuit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/judge-rejects-openais-bid-to-see-xs-confidential-settlement-with-apple-in-antitrust-lawsuit.webp"
 description: "Learn proven strategies for turning minimal news snippets into comprehensive, SEO‑friendly tech articles that engage readers and boost authority."
 categories: ["Software"]
 tags: ["Tech Writing", "SEO", "Content Strategy"]

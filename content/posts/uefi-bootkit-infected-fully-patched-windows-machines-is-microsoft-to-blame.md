@@ -2,8 +2,8 @@
 title: "Black Lotus UEFI Bootkit: How It Bypassed Secure Boot"
 date: 2026-11-08T16:14:01.752813+05:30
 draft: false
-images: ["images/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame.jpg"]
-thumbnail: "images/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame.webp"
 description: "Black Lotus was the first UEFI bootkit to bypass Secure Boot on fully patched Windows 11, forcing Microsoft to roll out certificate‑based patches."
 categories: ["Security"]
 tags: ["UEFI", "Bootkit", "Secure Boot"]

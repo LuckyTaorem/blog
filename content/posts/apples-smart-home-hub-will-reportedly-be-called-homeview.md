@@ -2,8 +2,8 @@
 title: "Apple Home View: Siri‑Centric Smart Home Hub Unveiled"
 date: 2026-10-15T01:09:54.189897+05:30
 draft: false
-images: ["images/apples-smart-home-hub-will-reportedly-be-called-homeview.jpg"]
-thumbnail: "images/apples-smart-home-hub-will-reportedly-be-called-homeview.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-smart-home-hub-will-reportedly-be-called-homeview.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-smart-home-hub-will-reportedly-be-called-homeview.webp"
 description: "Apple’s upcoming Home View hub, a Siri‑driven display for smart homes, will launch mid‑November alongside a refreshed HomePod mini and Apple TV."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "Home View"]

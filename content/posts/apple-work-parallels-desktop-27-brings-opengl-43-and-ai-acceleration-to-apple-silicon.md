@@ -2,8 +2,8 @@
 title: "Parallels Desktop 27 Brings OpenGL 4.3 & AI to Apple Silicon"
 date: 2026-08-31T12:43:04.237348+05:30
 draft: false
-images: ["images/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon.jpg"]
-thumbnail: "images/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-parallels-desktop-27-brings-opengl-43-and-ai-acceleration-to-apple-silicon.webp"
 description: "Parallels Desktop 27 adds Metal graphics, OpenGL 4.3 support and AI acceleration for Windows VMs on M‑series Macs, plus enterprise management tools."
 categories: ["Software"]
 tags: ["Parallels Desktop", "Apple Silicon", "OpenGL"]

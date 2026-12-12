@@ -2,8 +2,8 @@
 title: "watchOS 27 Adds Siri Modular Face to Apple Watch"
 date: 2026-09-14T14:44:01.242334+05:30
 draft: false
-images: ["images/watchos-27-will-add-new-siri-modular-face-for-apple-watch.jpg"]
-thumbnail: "images/watchos-27-will-add-new-siri-modular-face-for-apple-watch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-27-will-add-new-siri-modular-face-for-apple-watch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-27-will-add-new-siri-modular-face-for-apple-watch.webp"
 description: "watchOS 27 introduces a Siri‑powered Modular watch face, reshaping how users interact with Apple Watch models from SE to Ultra with dynamic AI insights."
 categories: ["Software"]
 tags: ["watchOS 27", "Siri", "Apple Watch"]

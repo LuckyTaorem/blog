@@ -2,8 +2,8 @@
 title: "Siri AI Waitlist Delays iOS 27 & macOS 27 Access"
 date: 2026-08-31T12:45:37.628286+05:30
 draft: false
-images: ["images/prepare-to-wait-for-siri-ai-access-when-ios-27-launches-next-month.jpg"]
-thumbnail: "images/prepare-to-wait-for-siri-ai-access-when-ios-27-launches-next-month.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prepare-to-wait-for-siri-ai-access-when-ios-27-launches-next-month.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prepare-to-wait-for-siri-ai-access-when-ios-27-launches-next-month.webp"
 description: "Apple’s new Siri AI waitlist means iOS 27 and macOS 27 users must join a beta queue, delaying access to the latest voice assistant features."
 categories: ["Artificial Intelligence"]
 tags: ["Siri", "iOS27", "AI waitlist"]

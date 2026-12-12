@@ -2,8 +2,8 @@
 title: "AI-Discovered PHP Flaws Threaten 33 Million Sites"
 date: 2026-10-22T14:25:49.127939+05:30
 draft: false
-images: ["images/php-armageddon-openai-googles-wiz-find-ancient-holes-panicking-the-internet.jpg"]
-thumbnail: "images/php-armageddon-openai-googles-wiz-find-ancient-holes-panicking-the-internet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/php-armageddon-openai-googles-wiz-find-ancient-holes-panicking-the-internet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/php-armageddon-openai-googles-wiz-find-ancient-holes-panicking-the-internet.webp"
 description: "Two AI-found PHP vulnerabilities, present since 2004, trigger an NSA emergency alert. Learn the technical details, patch path, and industry fallout."
 categories: ["Security"]
 tags: ["PHP", "AI security", "NSA alert"]

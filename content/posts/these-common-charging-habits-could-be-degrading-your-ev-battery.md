@@ -2,8 +2,8 @@
 title: "Everyday EV Charging Habits That Kill Battery Life"
 date: 2026-10-21T14:20:53.822968+05:30
 draft: false
-images: ["images/these-common-charging-habits-could-be-degrading-your-ev-battery.jpg"]
-thumbnail: "images/these-common-charging-habits-could-be-degrading-your-ev-battery.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-common-charging-habits-could-be-degrading-your-ev-battery.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-common-charging-habits-could-be-degrading-your-ev-battery.webp"
 description: "Learn how everyday charging habits degrade EV batteries and get practical limits, temperature tips, and charger choices to preserve range and lifespan."
 categories: ["Hardware"]
 tags: ["EV Battery", "Charging Tips", "Battery Longevity"]

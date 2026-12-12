@@ -2,8 +2,8 @@
 title: "Speed Up Slow Downloads: Proven Router Tweaks & Fixes"
 date: 2026-08-04T13:24:16.707589+05:30
 draft: false
-images: ["images/slow-downloads-these-tweaks-could-speed-up-your-router.jpg"]
-thumbnail: "images/slow-downloads-these-tweaks-could-speed-up-your-router.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/slow-downloads-these-tweaks-could-speed-up-your-router.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/slow-downloads-these-tweaks-could-speed-up-your-router.webp"
 description: "Learn how to diagnose slow Wi‑Fi, fix bufferbloat, optimize placement, switch bands, update firmware, and decide when a router upgrade is essential."
 categories: ["Networking"]
 tags: ["router", "wifi", "bufferbloat"]

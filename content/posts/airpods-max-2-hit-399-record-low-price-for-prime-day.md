@@ -2,8 +2,8 @@
 title: "AirPods Max 2 Drop to $399 – Prime Day Deal Alert!"
 date: 2026-06-23T12:35:23.839799+00:00
 draft: false
-images: ["images/airpods-max-2-hit-399-record-low-price-for-prime-day.jpg"]
-thumbnail: "images/airpods-max-2-hit-399-record-low-price-for-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-max-2-hit-399-record-low-price-for-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-max-2-hit-399-record-low-price-for-prime-day.webp"
 description: "Get the latest AirPods Max 2 at a record low price of $399 on Amazon. Prime Day deal in Starlight color with fast delivery options."
 categories: ["Hardware"]
 tags: ["AirPods Max 2", "Prime Day Deals", "Amazon Discount", "Apple Headphones"]

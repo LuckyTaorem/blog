@@ -2,8 +2,8 @@
 title: "iOS 27 Wallet’s New Apple Cash Push Feature Explained"
 date: 2026-09-25T14:33:07.405148+05:30
 draft: false
-images: ["images/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash.jpg"]
-thumbnail: "images/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash.webp"
 description: "Discover how iOS 27’s Wallet app nudges users toward Apple Cash, the tech behind it, and its impact on mobile payments and the future of wallets."
 categories: ["Mobile Development"]
 tags: ["Apple Cash", "iOS 27", "Wallet"]

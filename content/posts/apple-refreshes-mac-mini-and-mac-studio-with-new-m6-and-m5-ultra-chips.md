@@ -2,8 +2,8 @@
 title: "Apple Updates Mac mini & Mac Studio with M6, M5 Max, M5 Ultra"
 date: 2026-08-30T00:20:24.073988+05:30
 draft: false
-images: ["images/apple-refreshes-mac-mini-and-mac-studio-with-new-m6-and-m5-ultra-chips.jpg"]
-thumbnail: "images/apple-refreshes-mac-mini-and-mac-studio-with-new-m6-and-m5-ultra-chips.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-refreshes-mac-mini-and-mac-studio-with-new-m6-and-m5-ultra-chips.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-refreshes-mac-mini-and-mac-studio-with-new-m6-and-m5-ultra-chips.webp"
 description: "Apple's refreshed Mac mini and Mac Studio debut M6, M5 Max, and M5 Ultra silicon, boosting AI and graphics performance while raising entry prices."
 categories: ["Hardware"]
 tags: ["Mac mini", "Mac Studio", "Apple Silicon"]

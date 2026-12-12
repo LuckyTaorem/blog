@@ -2,8 +2,8 @@
 title: "Jensen Huang’s Exit Sends Shockwaves Through AI"
 date: 2026-11-20T17:35:31.000085+05:30
 draft: false
-images: ["images/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen.jpg"]
-thumbnail: "images/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen.webp"
 description: "Sam Altman and Greg Brockman discuss Jensen Huang’s exit, its security fallout, and the $30 B Nvidia‑OpenAI partnership at the NYT DealBook Summit."
 categories: ["Artificial Intelligence"]
 tags: ["Nvidia", "OpenAI", "Jensen Huang"]

@@ -2,8 +2,8 @@
 title: "STEM Toys for Kids 2026"
 date: 2026-07-12T21:59:40.906362+05:30
 draft: false
-images: ["images/28-best-stem-toys-for-kids-2026-learning-made-fun.jpg"]
-thumbnail: "images/28-best-stem-toys-for-kids-2026-learning-made-fun.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/28-best-stem-toys-for-kids-2026-learning-made-fun.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/28-best-stem-toys-for-kids-2026-learning-made-fun.webp"
 description: "Discover the best STEM toys for kids in 2026, making learning fun and interactive with technology and innovation."
 categories: ["Education"]
 tags: ["STEM", "Kids", "Toys", "Learning", "Technology"]

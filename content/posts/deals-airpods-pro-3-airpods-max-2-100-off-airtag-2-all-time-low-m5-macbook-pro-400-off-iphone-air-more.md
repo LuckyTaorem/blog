@@ -2,8 +2,8 @@
 title: "Apple Deals: AirPods Pro 3, MacBook Pro, AirTag, iPhone"
 date: 2026-07-23T11:49:48.584461+05:30
 draft: false
-images: ["images/deals-airpods-pro-3-airpods-max-2-100-off-airtag-2-all-time-low-m5-macbook-pro-400-off-iphone-air-more.jpg"]
-thumbnail: "images/deals-airpods-pro-3-airpods-max-2-100-off-airtag-2-all-time-low-m5-macbook-pro-400-off-iphone-air-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-airpods-pro-3-airpods-max-2-100-off-airtag-2-all-time-low-m5-macbook-pro-400-off-iphone-air-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-airpods-pro-3-airpods-max-2-100-off-airtag-2-all-time-low-m5-macbook-pro-400-off-iphone-air-more.webp"
 description: "Explore the latest Apple discounts across Amazon, Best Buy and 9to5Toys, covering AirPods Pro 3, AirTag 2, 14‑inch M5 Pro MacBook Pro and iPhone Air."
 categories: ["Hardware"]
 tags: ["Apple", "Deals", "Discounts"]

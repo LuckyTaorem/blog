@@ -2,8 +2,8 @@
 title: "Rare Working Apple I Hatfield Heads to Auction"
 date: 2026-09-06T13:38:05.616114+05:30
 draft: false
-images: ["images/rare-working-apple-i-computer-heads-to-auction.jpg"]
-thumbnail: "images/rare-working-apple-i-computer-heads-to-auction.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rare-working-apple-i-computer-heads-to-auction.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rare-working-apple-i-computer-heads-to-auction.webp"
 description: "A working 1976 Apple I ‘Hatfield’ unit heads to Bonhams auction, estimated $500‑800K, underscoring the soaring value of vintage computing history."
 categories: ["Hardware"]
 tags: ["Apple I", "Vintage Computing", "Auction"]

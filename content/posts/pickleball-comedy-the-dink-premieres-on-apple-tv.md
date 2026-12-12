@@ -2,8 +2,8 @@
 title: "Apple TV’s Pickleball Comedy ‘The Dink’ Hits Screens"
 date: 2026-07-30T22:34:48.205975+05:30
 draft: false
-images: ["images/pickleball-comedy-the-dink-premieres-on-apple-tv.jpg"]
-thumbnail: "images/pickleball-comedy-the-dink-premieres-on-apple-tv.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pickleball-comedy-the-dink-premieres-on-apple-tv.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pickleball-comedy-the-dink-premieres-on-apple-tv.webp"
 description: "Explore why Apple TV’s pickleball comedy ‘The Dink’ matters, its tech‑driven production, streaming impact, and what it signals for niche sports media."
 categories: ["Movie"]
 tags: ["Apple TV", "Pickleball", "The Dink"]

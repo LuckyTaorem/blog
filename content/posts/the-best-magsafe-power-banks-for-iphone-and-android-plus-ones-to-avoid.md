@@ -2,8 +2,8 @@
 title: "Magsafe Power Banks"
 date: 2026-07-11T11:28:17.181195+05:30
 draft: false
-images: ["images/the-best-magsafe-power-banks-for-iphone-and-android-plus-ones-to-avoid.jpg"]
-thumbnail: "images/the-best-magsafe-power-banks-for-iphone-and-android-plus-ones-to-avoid.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-magsafe-power-banks-for-iphone-and-android-plus-ones-to-avoid.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-magsafe-power-banks-for-iphone-and-android-plus-ones-to-avoid.webp"
 description: "Discover the best Magsafe power banks for iPhone and Android devices, featuring top brands like Anker, Apple, and more."
 categories: ["Hardware"]
 tags: ["Magsafe", "Power Banks", "iPhone", "Android"]

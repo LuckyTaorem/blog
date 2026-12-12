@@ -2,8 +2,8 @@
 title: "Apple's iPhone Duo Retail Showcase Amid Limited Supply"
 date: 2026-10-17T13:29:59.766373+05:30
 draft: false
-images: ["images/apple-plans-major-iphone-duo-retail-showcase-but-supply-will-be-limited.jpg"]
-thumbnail: "images/apple-plans-major-iphone-duo-retail-showcase-but-supply-will-be-limited.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-plans-major-iphone-duo-retail-showcase-but-supply-will-be-limited.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-plans-major-iphone-duo-retail-showcase-but-supply-will-be-limited.webp"
 description: "Apple is unveiling a major retail experience for the folding iPhone Duo, with custom fixtures and demo units, even as tight production caps limit supply."
 categories: ["Hardware"]
 tags: ["iPhone Duo","Apple Retail","Foldable Phones"]

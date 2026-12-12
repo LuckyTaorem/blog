@@ -2,8 +2,8 @@
 title: "30% Off Samsung Promo Code | June 2026"
 date: 2026-06-18T13:33:22.985507+00:00
 draft: false
-images: ["images/30-off-samsung-promo-code-june-2026.jpg"]
-thumbnail: "images/30-off-samsung-promo-code-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/30-off-samsung-promo-code-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/30-off-samsung-promo-code-june-2026.webp"
 description: "Get exclusive Samsung deals & promo codes for June 2026, up to $1,000 savings on appliances & flagship devices, plus 30% off your purchase."
 categories: ["Promo Code"]
 tags: ["Samsung promo code", "Samsung deals", "Galaxy Z Fold7", "Galaxy S25"]

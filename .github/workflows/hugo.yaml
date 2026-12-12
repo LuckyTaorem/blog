@@ -134,6 +134,11 @@ jobs:
             echo -n "$INDEXNOW_KEY" > "./public/${INDEXNOW_KEY}.txt"
             echo "✅ Created IndexNow verification file in ./public/${INDEXNOW_KEY}.txt"
           fi
+      
+      - name: Check Public Folder Size
+        run: |
+          du -sh ./public
+          du -sh ./public/* | sort -hr | head -n 15
 
         # 🚀 THE FIX: Use standard Git push instead of GitHub's broken API
       - name: Deploy to GitHub Pages

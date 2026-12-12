@@ -2,8 +2,8 @@
 title: "Neil the Seal: Tasmania’s 2,000‑lb Mascot & Policy"
 date: 2026-11-22T17:22:51.552617+05:30
 draft: false
-images: ["images/australias-plan-to-manage-neil-the-unruly-seal-involves-hazing-and-seal-enrichment.jpg"]
-thumbnail: "images/australias-plan-to-manage-neil-the-unruly-seal-involves-hazing-and-seal-enrichment.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/australias-plan-to-manage-neil-the-unruly-seal-involves-hazing-and-seal-enrichment.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/australias-plan-to-manage-neil-the-unruly-seal-involves-hazing-and-seal-enrichment.webp"
 description: "Explore how Tasmania’s 2,000‑lb elephant seal, Neil, is reshaping wildlife policy, property protection, and tech‑driven monitoring in 2026 for locals."
 categories: ["Business"]
 tags: ["Wildlife", "Tasmania", "Seal", "Policy", "Technology"]

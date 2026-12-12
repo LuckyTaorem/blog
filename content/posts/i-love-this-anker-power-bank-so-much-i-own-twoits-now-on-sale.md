@@ -2,8 +2,8 @@
 title: "Anker 737 Power Bank Review"
 date: 2026-07-06T23:28:17.194110+05:30
 draft: false
-images: ["images/i-love-this-anker-power-bank-so-much-i-own-twoits-now-on-sale.jpg"]
-thumbnail: "images/i-love-this-anker-power-bank-so-much-i-own-twoits-now-on-sale.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-love-this-anker-power-bank-so-much-i-own-twoits-now-on-sale.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-love-this-anker-power-bank-so-much-i-own-twoits-now-on-sale.webp"
 description: "Discover the Anker 737 power bank's features, benefits, and why it's a top pick for portable power needs."
 categories: ["Hardware"]
 tags: ["Anker 737", "Power Bank", "Portable Power", "Amazon Prime Day"]

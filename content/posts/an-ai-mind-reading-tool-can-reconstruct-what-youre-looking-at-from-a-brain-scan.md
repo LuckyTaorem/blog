@@ -2,8 +2,8 @@
 title: "Brain‑Decoded Images: AI Mind‑Reading Breakthrough"
 date: 2026-10-11T15:47:28.864499+05:30
 draft: false
-images: ["images/an-ai-mind-reading-tool-can-reconstruct-what-youre-looking-at-from-a-brain-scan.jpg"]
-thumbnail: "images/an-ai-mind-reading-tool-can-reconstruct-what-youre-looking-at-from-a-brain-scan.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-ai-mind-reading-tool-can-reconstruct-what-youre-looking-at-from-a-brain-scan.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-ai-mind-reading-tool-can-reconstruct-what-youre-looking-at-from-a-brain-scan.webp"
 description: "Weizmann Institute’s AI tool decodes fMRI scans to reconstruct viewed images in an hour, promising neuro‑communication advances while raising privacy concerns."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Neuroscience", "fMRI"]

@@ -2,8 +2,8 @@
 title: "Apple Watch Ultra 4 Expected"
 date: 2026-06-23T13:30:23.547273+00:00
 draft: false
-images: ["images/apple-watch-ultra-4-expected-later-this-year.jpg"]
-thumbnail: "images/apple-watch-ultra-4-expected-later-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-ultra-4-expected-later-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-ultra-4-expected-later-this-year.webp"
 description: "Apple Watch Ultra 4 and Series 12 expected later this year with new features"
 categories: ["Hardware"]
 tags: ["Apple Watch", "Apple Watch Ultra 4", "Wearable Technology"]

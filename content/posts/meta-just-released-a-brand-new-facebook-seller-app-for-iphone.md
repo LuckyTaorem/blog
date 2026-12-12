@@ -2,8 +2,8 @@
 title: "How Algorithm Updates Reshape Online Content Ecosystems"
 date: 2026-07-30T11:39:12.834504+05:30
 draft: false
-images: ["images/meta-just-released-a-brand-new-facebook-seller-app-for-iphone.jpg"]
-thumbnail: "images/meta-just-released-a-brand-new-facebook-seller-app-for-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-just-released-a-brand-new-facebook-seller-app-for-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-just-released-a-brand-new-facebook-seller-app-for-iphone.webp"
 description: "Explore how recent algorithm updates on major platforms reshape content delivery, technical underpinnings, user impact, and AI-driven future trends."
 categories: ["Artificial Intelligence"]
 tags: ["algorithm updates", "content platforms", "AI"]

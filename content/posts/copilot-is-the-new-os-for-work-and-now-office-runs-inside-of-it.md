@@ -2,8 +2,8 @@
 title: "Microsoft Copilot: The New OS for Work with Office Apps"
 date: 2026-11-26T05:14:59.876035+05:30
 draft: false
-images: ["images/copilot-is-the-new-os-for-work-and-now-office-runs-inside-of-it.jpg"]
-thumbnail: "images/copilot-is-the-new-os-for-work-and-now-office-runs-inside-of-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/copilot-is-the-new-os-for-work-and-now-office-runs-inside-of-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/copilot-is-the-new-os-for-work-and-now-office-runs-inside-of-it.webp"
 description: "Satya Nadella unveils Copilot’s general availability, embedding Word, Excel and PowerPoint directly into the AI‑driven workspace, reshaping work."
 categories: ["Artificial Intelligence"]
 tags: ["Microsoft", "Copilot", "Office AI"]

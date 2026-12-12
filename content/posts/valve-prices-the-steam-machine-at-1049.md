@@ -2,8 +2,8 @@
 title: "Steam Machine Priced"
 date: 2026-06-24T15:27:09.508128+05:30
 draft: false
-images: ["images/valve-prices-the-steam-machine-at-1049.jpg"]
-thumbnail: "images/valve-prices-the-steam-machine-at-1049.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-prices-the-steam-machine-at-1049.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-prices-the-steam-machine-at-1049.webp"
 description: "Valve announces Steam Machine price and release details, starting at $1049"
 categories: ["Gaming"]
 tags: ["Steam Machine", "Valve", "Gaming PC", "Living Room Gaming"]

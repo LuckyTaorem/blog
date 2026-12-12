@@ -2,8 +2,8 @@
 title: "X Algorithm Update Prioritizes Replies"
 date: 2026-07-19T11:44:05.375017+05:30
 draft: false
-images: ["images/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow.jpg"]
-thumbnail: "images/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xs-algorithm-will-finally-prioritize-replies-from-people-you-already-follow.webp"
 description: "X's algorithm update aims to make replies feel less like a battleground"
 categories: ["Software"]
 tags: ["X Algorithm", "Social Media", "Reply Section"]

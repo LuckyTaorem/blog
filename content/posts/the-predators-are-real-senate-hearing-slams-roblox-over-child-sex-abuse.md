@@ -2,8 +2,8 @@
 title: "Congressional Hearing on Roblox Safety and Arbitration"
 date: 2026-11-24T19:40:09.901868+05:30
 draft: false
-images: ["images/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse.jpg"]
-thumbnail: "images/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse.webp"
 description: "Survivors testified before a Senate subcommittee on Roblox grooming, spurring legislation to end forced arbitration and let families sue Roblox."
 categories: ["Legal/Compliance"]
 tags: ["Roblox", "Child Safety", "Arbitration Law"]

@@ -2,8 +2,8 @@
 title: "Avengers Doomsday Trailer: Marvel’s Final Bow"
 date: 2026-07-25T11:31:42.585186+05:30
 draft: false
-images: ["images/avengers-doomsday-finally-has-a-real-trailer.jpg"]
-thumbnail: "images/avengers-doomsday-finally-has-a-real-trailer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/avengers-doomsday-finally-has-a-real-trailer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/avengers-doomsday-finally-has-a-real-trailer.webp"
 description: "Marvel’s Avengers: Doomsday trailer drops, promising a massive hero showdown, the X‑Men’s final bow, and a possible farewell for Captain America."
 categories: ["Movie"]
 tags: ["Marvel", "Avengers", "Doomsday"]

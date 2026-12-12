@@ -2,8 +2,8 @@
 title: "US Cracks Down on AI Chip Smuggling and Export Rules"
 date: 2026-11-22T17:22:38.943797+05:30
 draft: false
-images: ["images/americas-ai-chip-war-is-heating-up-in-the-dumbest-possible-ways.jpg"]
-thumbnail: "images/americas-ai-chip-war-is-heating-up-in-the-dumbest-possible-ways.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/americas-ai-chip-war-is-heating-up-in-the-dumbest-possible-ways.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/americas-ai-chip-war-is-heating-up-in-the-dumbest-possible-ways.webp"
 description: "The Trump administration adds licensing rules for overseas data centers and expands chip export bans, targeting Nvidia H100 smuggling to China."
 categories: ["Hardware"]
 tags: ["AI chips", "export controls", "Nvidia"]

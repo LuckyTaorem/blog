@@ -2,8 +2,8 @@
 title: "Apple Pushes for 20% OLED Price Cut in iPhone 18 Pro Max"
 date: 2026-07-31T22:37:34.980401+05:30
 draft: false
-images: ["images/apple-seeking-20-oled-panel-price-cut-for-iphone-18-pro-max.jpg"]
-thumbnail: "images/apple-seeking-20-oled-panel-price-cut-for-iphone-18-pro-max.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeking-20-oled-panel-price-cut-for-iphone-18-pro-max.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-seeking-20-oled-panel-price-cut-for-iphone-18-pro-max.webp"
 description: "Apple negotiates a steep 20% OLED panel price cut for iPhone 18 Pro Max to offset rising memory costs, targeting $66.50 per panel."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone 18", "OLED Displays", "Supply Chain", "Smartphone Tech"]

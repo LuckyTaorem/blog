@@ -2,8 +2,8 @@
 title: "iPhone Duo Gains Reachability in iOS 27.3 Beta"
 date: 2026-11-15T01:32:00.558172+05:30
 draft: false
-images: ["images/iphone-duo-gets-reachability-in-ios-273-beta.jpg"]
-thumbnail: "images/iphone-duo-gets-reachability-in-ios-273-beta.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-gets-reachability-in-ios-273-beta.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-gets-reachability-in-ios-273-beta.webp"
 description: "Apple’s iOS 27.3 beta adds Reachability by default to iPhone Duo, letting users swipe edges to shift outer‑screen content for easier thumb access."
 categories: ["Mobile Development"]
 tags: ["iPhone Duo", "Reachability", "iOS 27.3"]

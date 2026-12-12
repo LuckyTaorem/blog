@@ -2,8 +2,8 @@
 title: "NVIDIA GTC Berlin: RTX Spark & DGX Spark Unveiled"
 date: 2026-11-01T16:16:07.443013+05:30
 draft: false
-images: ["images/bringing-the-spark-to-europe-local-intelligence-powers-next-wave-of-agents.jpg"]
-thumbnail: "images/bringing-the-spark-to-europe-local-intelligence-powers-next-wave-of-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bringing-the-spark-to-europe-local-intelligence-powers-next-wave-of-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bringing-the-spark-to-europe-local-intelligence-powers-next-wave-of-agents.webp"
 description: "Explore NVIDIA’s local AI hardware unveiled at GTC Berlin, from RTX Spark’s personal power to DGX Spark’s enterprise scaling and new model integrations."
 categories: ["Hardware"]
 tags: ["NVIDIA", "AI Hardware", "Local AI"]

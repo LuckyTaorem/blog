@@ -2,8 +2,8 @@
 title: "The Expanse: Osiris Reborn – Zero‑Gravity RPG 2027"
 date: 2026-08-21T08:40:29.369615+05:30
 draft: false
-images: ["images/can-the-upcoming-expanse-game-avoid-mass-effects-biggest-mistake.jpg"]
-thumbnail: "images/can-the-upcoming-expanse-game-avoid-mass-effects-biggest-mistake.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-the-upcoming-expanse-game-avoid-mass-effects-biggest-mistake.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-the-upcoming-expanse-game-avoid-mass-effects-biggest-mistake.webp"
 description: "Owlcat Games’ shooter RPG, The Expanse: Osiris Reborn, arrives spring 2027 with zero‑gravity combat, choice‑driven story and crew mechanics."
 categories: ["Gaming"]
 tags: ["The Expanse", "Osiris Reborn", "Zero-Gravity Combat"]

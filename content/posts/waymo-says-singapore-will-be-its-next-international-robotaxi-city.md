@@ -2,8 +2,8 @@
 title: "Waymo Aims for 2028 Singapore Robotaxi Launch with Ojai"
 date: 2026-09-22T01:36:23.124291+05:30
 draft: false
-images: ["images/waymo-says-singapore-will-be-its-next-international-robotaxi-city.jpg"]
-thumbnail: "images/waymo-says-singapore-will-be-its-next-international-robotaxi-city.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-says-singapore-will-be-its-next-international-robotaxi-city.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-says-singapore-will-be-its-next-international-robotaxi-city.webp"
 description: "Waymo will ship its Ojai robotaxi fleet to Singapore in 2027 for mapping and testing, aiming for a robotaxi service by 2028 after LTA approval."
 categories: ["Robotics"]
 tags: ["Waymo","Robotaxi","Singapore"]

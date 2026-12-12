@@ -2,8 +2,8 @@
 title: "China's AI Surge: How Moonshot and Alibaba Threaten US Tech Supremacy"
 date: 2026-07-20T16:17:35.302789+05:30  
 draft: false  
-images: ["images/china-delivers-a-one-two-punch-to-americas-ai-dominance.jpg"]  
-thumbnail: "images/china-delivers-a-one-two-punch-to-americas-ai-dominance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/china-delivers-a-one-two-punch-to-americas-ai-dominance.webp"]  
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/china-delivers-a-one-two-punch-to-americas-ai-dominance.webp"
 description: "Explore how China's Moonshot AI and Alibaba are disrupting the global AI landscape with Kimi K3, challenging OpenAI and Anthropic. Analyze technical, economic, and geopolitical implications."
 categories: ["Artificial Intelligence"]  
 tags: ["AI Competition", "Kimi K3", "US-China Tech Rivalry"]  

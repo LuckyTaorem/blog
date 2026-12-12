@@ -2,8 +2,8 @@
 title: "Apple M7 Entry‑Level MacBook Pro Arrives Spring 2027"
 date: 2026-10-17T00:29:02.840742+05:30
 draft: false
-images: ["images/macbook-pro-overhaul-entry-level-model-to-gain-new-design-sooner-than-expected.jpg"]
-thumbnail: "images/macbook-pro-overhaul-entry-level-model-to-gain-new-design-sooner-than-expected.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-pro-overhaul-entry-level-model-to-gain-new-design-sooner-than-expected.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-pro-overhaul-entry-level-model-to-gain-new-design-sooner-than-expected.webp"
 description: "Apple will launch an entry‑level MacBook Pro with the M7 chip in spring 2027, bringing the next‑gen redesign to its budget lineup sooner than hoped."
 categories: ["Hardware"]
 tags: ["MacBook Pro", "M7 chip", "Apple hardware"]

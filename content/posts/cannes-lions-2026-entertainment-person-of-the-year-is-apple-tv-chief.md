@@ -2,8 +2,8 @@
 title: "Eddy Cue Honored"
 date: 2026-07-03T22:27:17.576217+05:30
 draft: false
-images: ["images/cannes-lions-2026-entertainment-person-of-the-year-is-apple-tv-chief.jpg"]
-thumbnail: "images/cannes-lions-2026-entertainment-person-of-the-year-is-apple-tv-chief.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cannes-lions-2026-entertainment-person-of-the-year-is-apple-tv-chief.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cannes-lions-2026-entertainment-person-of-the-year-is-apple-tv-chief.webp"
 description: "Eddy Cue recognized as 2026 Entertainment Person of the Year at Cannes Lions for Apple TV work"
 categories: ["Software"]
 tags: ["Apple TV", "Eddy Cue", "Cannes Lions"]

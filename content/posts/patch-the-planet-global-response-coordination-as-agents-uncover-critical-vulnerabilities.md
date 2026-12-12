@@ -2,8 +2,8 @@
 title: "Patch the Planet: Global AI‑Driven Response to PHP Flaws"
 date: 2026-11-02T17:08:22.435372+05:30
 draft: false
-images: ["images/patch-the-planet-global-response-coordination-as-agents-uncover-critical-vulnerabilities.jpg"]
-thumbnail: "images/patch-the-planet-global-response-coordination-as-agents-uncover-critical-vulnerabilities.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/patch-the-planet-global-response-coordination-as-agents-uncover-critical-vulnerabilities.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/patch-the-planet-global-response-coordination-as-agents-uncover-critical-vulnerabilities.webp"
 description: "Researchers, AI agents, and U.S. agencies teamed up to rapidly patch critical PHP flaws, introducing a five‑stage global response framework."
 categories: ["Security"]
 tags: ["PHP", "AI Vulnerability", "Patch the Planet"]

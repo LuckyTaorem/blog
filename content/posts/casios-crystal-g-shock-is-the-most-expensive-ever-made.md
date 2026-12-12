@@ -2,8 +2,8 @@
 title: "Casio’s Blue Rose Project: The $80K Sapphire G‑Shock"
 date: 2026-10-06T16:11:55.528503+05:30
 draft: false
-images: ["images/casios-crystal-g-shock-is-the-most-expensive-ever-made.jpg"]
-thumbnail: "images/casios-crystal-g-shock-is-the-most-expensive-ever-made.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/casios-crystal-g-shock-is-the-most-expensive-ever-made.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/casios-crystal-g-shock-is-the-most-expensive-ever-made.webp"
 description: "Explore Casio’s $80K G‑Shock, the most expensive watch ever made, built from blue sapphire crystal with a revolutionary Multi‑Guard structure."
 categories: ["Hardware"]
 tags: ["Casio", "G‑Shock", "Sapphire"]

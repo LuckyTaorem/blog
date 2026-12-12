@@ -2,8 +2,8 @@
 title: "Dolby Atmos Soundbar Placement & Setup Ultimate Guide"
 date: 2026-09-08T00:53:38.224076+05:30
 draft: false
-images: ["images/this-is-the-best-setting-and-placement-for-your-dolby-atmos-soundbar.jpg"]
-thumbnail: "images/this-is-the-best-setting-and-placement-for-your-dolby-atmos-soundbar.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-is-the-best-setting-and-placement-for-your-dolby-atmos-soundbar.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-is-the-best-setting-and-placement-for-your-dolby-atmos-soundbar.webp"
 description: "Master Dolby Atmos soundbar placement and wiring: room acoustics, eARC connection, TV bitstream settings, and driver alignment for true 3‑D audio."
 categories: ["Hardware"]
 tags: ["Dolby Atmos", "Soundbar Setup", "Home Audio"]

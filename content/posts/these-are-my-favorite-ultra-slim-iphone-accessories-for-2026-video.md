@@ -2,8 +2,8 @@
 title: "How 9to5 Media Shapes Tech, Enterprise & Apple Trends"
 date: 2026-08-24T21:38:37.894493+05:30
 draft: false
-images: ["images/these-are-my-favorite-ultra-slim-iphone-accessories-for-2026-video.jpg"]
-thumbnail: "images/these-are-my-favorite-ultra-slim-iphone-accessories-for-2026-video.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-my-favorite-ultra-slim-iphone-accessories-for-2026-video.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-my-favorite-ultra-slim-iphone-accessories-for-2026-video.webp"
 description: "A dive into how 9to5Mac, 9to5Google and 9to5Toys shape consumer and enterprise tech, featuring Drone DJ and Microsoft‑focused Apple fan Fernando Silva."
 categories: ["Software"]
 tags: ["9to5Mac", "Enterprise Tech", "Apple"]

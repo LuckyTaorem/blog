@@ -2,8 +2,8 @@
 title: "Apple Intelligence Doubles iPhone Storage on New Models"
 date: 2026-09-25T14:35:00.739687+05:30
 draft: false
-images: ["images/apple-intelligence-now-requires-almost-double-the-iphone-storage-on-latest-models.jpg"]
-thumbnail: "images/apple-intelligence-now-requires-almost-double-the-iphone-storage-on-latest-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-intelligence-now-requires-almost-double-the-iphone-storage-on-latest-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-intelligence-now-requires-almost-double-the-iphone-storage-on-latest-models.webp"
 description: "Apple Intelligence’s on‑device AI now uses nearly twice the storage of prior iPhone models, reshaping user expectations, app design, and device plans."
 categories: ["Artificial Intelligence"]
 tags: ["Apple Intelligence", "iPhone storage", "AI on device"]

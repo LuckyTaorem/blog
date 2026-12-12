@@ -2,8 +2,8 @@
 title: "Amazon Redesigns Kindle: Flush Front, Thinner, Lighter"
 date: 2026-10-03T14:54:48.234963+05:30
 draft: false
-images: ["images/the-new-kindle-ditches-the-raised-bezel-in-a-push-toward-a-smaller-lighter-e-reader.jpg"]
-thumbnail: "images/the-new-kindle-ditches-the-raised-bezel-in-a-push-toward-a-smaller-lighter-e-reader.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-kindle-ditches-the-raised-bezel-in-a-push-toward-a-smaller-lighter-e-reader.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-kindle-ditches-the-raised-bezel-in-a-push-toward-a-smaller-lighter-e-reader.webp"
 description: "Amazon unveils a flush‑front Kindle lineup that’s thinner, lighter, and adds a “dead zone” capacitive touch to stop accidental page turns today."
 categories: ["Hardware"]
 tags: ["Kindle", "e-reader", "Amazon"]

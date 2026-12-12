@@ -2,8 +2,8 @@
 title: "GM’s AI-Driven Future: OnStar AI, Self-Driving & More"
 date: 2026-10-24T13:51:41.576483+05:30
 draft: false
-images: ["images/gm-wants-your-car-to-do-your-chores.jpg"]
-thumbnail: "images/gm-wants-your-car-to-do-your-chores.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-wants-your-car-to-do-your-chores.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-wants-your-car-to-do-your-chores.webp"
 description: "GM Forward reveals OnStar AI for 2027 Lyriqs, halves vehicle development time, expands Super Cruise and sketches a personal self‑driving car by 2028."
 categories: ["Artificial Intelligence"]
 tags: ["GM", "OnStar AI", "Self-Driving"]

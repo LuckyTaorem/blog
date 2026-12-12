@@ -2,8 +2,8 @@
 title: "Apple Unveils Four iPhone 20 Models for 2024 Launch"
 date: 2026-11-29T03:43:36.114459+05:30
 draft: false
-images: ["images/leaker-claims-apple-developing-four-models-of-20th-anniversary-iphone.jpg"]
-thumbnail: "images/leaker-claims-apple-developing-four-models-of-20th-anniversary-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaker-claims-apple-developing-four-models-of-20th-anniversary-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaker-claims-apple-developing-four-models-of-20th-anniversary-iphone.webp"
 description: "Apple is reportedly developing four 20th‑anniversary iPhone models, including two Pro and two Pro Max variants, with a radical all‑glass design for 2024."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone", "Anniversary"]

@@ -2,8 +2,8 @@
 title: "Reach Capital Closes $265M Fund V to Back Human AI"
 date: 2026-08-19T21:31:21.223589+05:30
 draft: false
-images: ["images/reach-capital-raises-265m-fund-v-to-back-ai-founders-building-to-expand-human-potential.jpg"]
-thumbnail: "images/reach-capital-raises-265m-fund-v-to-back-ai-founders-building-to-expand-human-potential.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reach-capital-raises-265m-fund-v-to-back-ai-founders-building-to-expand-human-potential.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reach-capital-raises-265m-fund-v-to-back-ai-founders-building-to-expand-human-potential.webp"
 description: "Reach Capital sealed a $265 million Fund V on Aug 18, 2026, targeting 50 AI startups in learning, health, and work to expand human potential."
 categories: ["Artificial Intelligence"]
 tags: ["Reach Capital", "AI venture", "Fund V"]

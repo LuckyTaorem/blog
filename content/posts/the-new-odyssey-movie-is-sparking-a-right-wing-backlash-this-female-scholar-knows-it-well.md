@@ -2,8 +2,8 @@
 title: "Odyssey Movie Sparks Backlash"
 date: 2026-07-07T10:36:03.921687+05:30
 draft: false
-images: ["images/the-new-odyssey-movie-is-sparking-a-right-wing-backlash-this-female-scholar-knows-it-well.jpg"]
-thumbnail: "images/the-new-odyssey-movie-is-sparking-a-right-wing-backlash-this-female-scholar-knows-it-well.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-odyssey-movie-is-sparking-a-right-wing-backlash-this-female-scholar-knows-it-well.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-odyssey-movie-is-sparking-a-right-wing-backlash-this-female-scholar-knows-it-well.webp"
 description: "New Odyssey movie sparks controversy over casting and cultural sensitivity"
 categories: ["Movie"]
 tags: ["The Odyssey", "Lupita Nyong'o", "Christopher Nolan", "Cultural Sensitivity"]

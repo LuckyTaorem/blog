@@ -2,8 +2,8 @@
 title: "Verizon’s $10 Monthly Fee for iPhone Handoff Feature"
 date: 2026-10-22T14:22:33.028653+05:30
 draft: false
-images: ["images/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature.jpg"]
-thumbnail: "images/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/verizon-confirms-10-monthly-fee-for-new-iphone-handoff-feature.webp"
 description: "Verizon will charge iPhone users $10 a month for its new Handoff feature, igniting debate over carrier‑added fees, device integration, and workflows."
 categories: ["Business"]
 tags: ["Verizon", "iPhone", "Handoff"]

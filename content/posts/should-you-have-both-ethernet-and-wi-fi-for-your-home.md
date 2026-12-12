@@ -2,8 +2,8 @@
 title: "Balancing Ethernet and Wi‑Fi: The Ideal Home Network"
 date: 2026-10-21T01:01:59.894105+05:30
 draft: false
-images: ["images/should-you-have-both-ethernet-and-wi-fi-for-your-home.jpg"]
-thumbnail: "images/should-you-have-both-ethernet-and-wi-fi-for-your-home.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/should-you-have-both-ethernet-and-wi-fi-for-your-home.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/should-you-have-both-ethernet-and-wi-fi-for-your-home.webp"
 description: "Explore why mixing Ethernet cables with modern Wi‑Fi (Wi‑Fi 5‑7) delivers speed and reliability, and learn to design a future‑proof home network."
 categories: ["Networking"]
 tags: ["Ethernet", "Wi-Fi", "Home Networking"]

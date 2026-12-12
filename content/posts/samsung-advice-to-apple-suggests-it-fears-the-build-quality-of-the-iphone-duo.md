@@ -2,8 +2,8 @@
 title: "Samsung Greets Apple Foldables, Warns iPhone Duo Build"
 date: 2026-09-16T14:18:10.139627+05:30
 draft: false
-images: ["images/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo.jpg"]
-thumbnail: "images/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-advice-to-apple-suggests-it-fears-the-build-quality-of-the-iphone-duo.webp"
 description: "Samsung publicly applauds Apple’s entry into foldable phones, but warns the iPhone Duo and Ultra could outshine Samsung with superior build quality."
 categories: ["Hardware"]
 tags: ["Foldable Phones", "Samsung", "Apple"]

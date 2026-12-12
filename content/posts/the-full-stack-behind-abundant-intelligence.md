@@ -2,8 +2,8 @@
 title: "OpenAI’s Full‑Stack Shift: Jalapeño Chip Cuts AI Costs"
 date: 2026-09-02T13:38:02.127602+05:30
 draft: false
-images: ["images/the-full-stack-behind-abundant-intelligence.jpg"]
-thumbnail: "images/the-full-stack-behind-abundant-intelligence.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-full-stack-behind-abundant-intelligence.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-full-stack-behind-abundant-intelligence.webp"
 description: "OpenAI unveils Jalapeño, its first custom inference chip, part of a full‑stack compute strategy that slashes token usage and boosts AI efficiency."
 categories: ["Hardware"]
 tags: ["OpenAI", "custom silicon", "AI efficiency"]

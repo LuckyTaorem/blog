@@ -2,8 +2,8 @@
 title: "AI Smell Breakthrough Meets US Hydropower Drought"
 date: 2026-12-02T18:43:13.699042+05:30
 draft: false
-images: ["images/the-download-ai-learns-to-smell-and-hydropower-struggles.jpg"]
-thumbnail: "images/the-download-ai-learns-to-smell-and-hydropower-struggles.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ai-learns-to-smell-and-hydropower-struggles.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ai-learns-to-smell-and-hydropower-struggles.webp"
 description: "Osmo’s human‑level AI smell model debuts as US Southwest hydropower drops 28%, reshaping fragrance, health diagnostics, and energy resilience."
 categories: ["Artificial Intelligence"]
 tags: ["AI smell", "hydropower", "Osmo"]

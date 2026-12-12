@@ -2,8 +2,8 @@
 title: "When Your Home Office Cat Becomes a Full‑Time Intern"
 date: 2026-08-25T00:27:10.837469+05:30
 draft: false
-images: ["images/oops-my-cat-is-an-ipad-kid.jpg"]
-thumbnail: "images/oops-my-cat-is-an-ipad-kid.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/oops-my-cat-is-an-ipad-kid.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/oops-my-cat-is-an-ipad-kid.webp"
 description: "Exploring remote‑work challenges with a demanding cat, this piece offers productivity hacks, tech solutions, and insights into home‑office life."
 categories: ["Other"]
 tags: ["remote work", "cat", "productivity"]

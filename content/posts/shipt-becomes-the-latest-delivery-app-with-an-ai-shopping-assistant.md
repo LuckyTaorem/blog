@@ -2,8 +2,8 @@
 title: "Shipt Launches Ask AI Assistant for Same‑Day Orders"
 date: 2026-09-11T00:10:14.279429+05:30
 draft: false
-images: ["images/shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-assistant.jpg"]
-thumbnail: "images/shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-assistant.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-assistant.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shipt-becomes-the-latest-delivery-app-with-an-ai-shopping-assistant.webp"
 description: "Target‑owned Shipt launches Ask AI, an in‑app assistant that creates custom carts from natural language, photos and budgets, sparking an AI arms race."
 categories: ["Artificial Intelligence"]
 tags: ["Shipt", "AI Assistant", "Same-Day Delivery"]

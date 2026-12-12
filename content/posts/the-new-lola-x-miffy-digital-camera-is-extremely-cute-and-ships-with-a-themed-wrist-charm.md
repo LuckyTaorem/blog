@@ -2,8 +2,8 @@
 title: "Lola x Miffy Camera: Cute Design Meets Minimalist Tech"
 date: 2026-07-28T11:42:32.507015+05:30
 draft: false
-images: ["images/the-new-lola-x-miffy-digital-camera-is-extremely-cute-and-ships-with-a-themed-wrist-charm.jpg"]
-thumbnail: "images/the-new-lola-x-miffy-digital-camera-is-extremely-cute-and-ships-with-a-themed-wrist-charm.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-lola-x-miffy-digital-camera-is-extremely-cute-and-ships-with-a-themed-wrist-charm.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-lola-x-miffy-digital-camera-is-extremely-cute-and-ships-with-a-themed-wrist-charm.webp"
 description: "Lola’s Lola x Miffy camera pairs a star‑studded blue body, 8 MP/4K specs and exclusive Miffy filters with a wrist charm for minimalist‑gadget lovers."
 categories: ["Hardware"]
 tags: ["Lola", "Miffy", "Digital Camera"]

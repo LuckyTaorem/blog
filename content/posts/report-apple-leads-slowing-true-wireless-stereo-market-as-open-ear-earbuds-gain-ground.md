@@ -2,8 +2,8 @@
 title: "Why Scraped Navigation Menus Hurt SEO & Data Quality"
 date: 2026-09-26T14:18:04.406797+05:30
 draft: false
-images: ["images/report-apple-leads-slowing-true-wireless-stereo-market-as-open-ear-earbuds-gain-ground.jpg"]
-thumbnail: "images/report-apple-leads-slowing-true-wireless-stereo-market-as-open-ear-earbuds-gain-ground.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-apple-leads-slowing-true-wireless-stereo-market-as-open-ear-earbuds-gain-ground.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-apple-leads-slowing-true-wireless-stereo-market-as-open-ear-earbuds-gain-ground.webp"
 description: "Explore how extracting raw website text without filtering UI elements can mislead analytics, harm SEO, and compromise data integrity for tech writers."
 categories: ["Software"]
 tags: ["Data Extraction", "SEO", "Content Quality"]

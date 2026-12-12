@@ -2,8 +2,8 @@
 title: "Defcon 2024 Badge Unveils Open‑Source Baochip‑1x"
 date: 2026-08-02T22:02:21.269791+05:30
 draft: false
-images: ["images/the-new-defcon-badges-pack-a-unique-open-source-chip-that-doubles-as-a-security-key.jpg"]
-thumbnail: "images/the-new-defcon-badges-pack-a-unique-open-source-chip-that-doubles-as-a-security-key.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-defcon-badges-pack-a-unique-open-source-chip-that-doubles-as-a-security-key.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-defcon-badges-pack-a-unique-open-source-chip-that-doubles-as-a-security-key.webp"
 description: "Explore how Defcon 2024’s new badge, powered by Andrew Huang’s Baochip‑1x, blends open‑source hardware, security token functionality, and community testing."
 categories: ["Security"]
 tags: ["Hardware", "Open Source", "Defcon"]

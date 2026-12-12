@@ -2,8 +2,8 @@
 title: "Rocket Lab & SpaceX Win $266M US Military Launch Deal"
 date: 2024-08-03T22:56:35.771595+05:30
 draft: false
-images: ["images/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon.jpg"]
-thumbnail: "images/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rocket-report-new-launch-rule-may-limit-environmental-regulations-falcon-9-to-hit-moon.webp"
 description: "Rocket Lab secures $266M Space Force contract for 12+ Electron launches, while SpaceX's Falcon 9 remains key for US military missions."
 categories: ["Space"]
 tags: ["Rocket Lab", "SpaceX", "Space Force", "Launch Contracts", "Electron Rocket"]

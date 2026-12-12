@@ -2,8 +2,8 @@
 title: "AI‑Designed Viruses: Real Threat or Overblown Fear?"
 date: 2026-09-23T14:17:32.756065+05:30
 draft: false
-images: ["images/why-ai-isnt-likely-to-wipe-out-humanity-with-bioweapons.jpg"]
-thumbnail: "images/why-ai-isnt-likely-to-wipe-out-humanity-with-bioweapons.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-ai-isnt-likely-to-wipe-out-humanity-with-bioweapons.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-ai-isnt-likely-to-wipe-out-humanity-with-bioweapons.webp"
 description: "Exploring how AI can draft viral genomes, the bio‑security alarms it raises, scientific countermeasures, and global, long‑term policy implications."
 categories: ["Security"]
 tags: ["AI", "Biosecurity", "Synthetic DNA"]

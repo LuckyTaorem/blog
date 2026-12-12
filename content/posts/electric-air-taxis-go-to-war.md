@@ -2,8 +2,8 @@
 title: "Archer and Anduril Unveil New Electric Aircraft"
 date: 2026-07-21T22:28:00.306903+05:30
 draft: false
-images: ["images/electric-air-taxis-go-to-war.jpg"]
-thumbnail: "images/electric-air-taxis-go-to-war.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/electric-air-taxis-go-to-war.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/electric-air-taxis-go-to-war.webp"
 description: "Archer Aviation and Anduril partner to develop a new electric aircraft, merging urban air mobility with advanced defense technology systems."
 categories: ["Hardware"]
 tags: ["eVTOL", "DefenseTech", "ElectricAviation"]

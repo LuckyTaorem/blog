@@ -2,8 +2,8 @@
 title: "Jabil’s Simplify‑First Strategy Fuels AI Manufacturing"
 date: 2026-09-10T00:21:18.896414+05:30
 draft: false
-images: ["images/facilitating-ai-integration-with-simplicity-at-scale.jpg"]
-thumbnail: "images/facilitating-ai-integration-with-simplicity-at-scale.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facilitating-ai-integration-with-simplicity-at-scale.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facilitating-ai-integration-with-simplicity-at-scale.webp"
 description: "Jabil consolidates tools and standardizes data with SAP to cut complexity, delivering AI‑driven automation and insight across its factories."
 categories: ["Business"]
 tags: ["Jabil", "SAP Integration", "AI Manufacturing"]

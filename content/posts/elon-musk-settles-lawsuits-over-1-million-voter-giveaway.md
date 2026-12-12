@@ -2,8 +2,8 @@
 title: "Elon Musk Settles $1M Daily Voter Giveaway Lawsuits"
 date: 2026-10-18T13:49:19.600378+05:30
 draft: false
-images: ["images/elon-musk-settles-lawsuits-over-1-million-voter-giveaway.jpg"]
-thumbnail: "images/elon-musk-settles-lawsuits-over-1-million-voter-giveaway.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/elon-musk-settles-lawsuits-over-1-million-voter-giveaway.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/elon-musk-settles-lawsuits-over-1-million-voter-giveaway.webp"
 description: "Elon Musk’s $1 million‑a‑day voter giveaway faced fraud lawsuits, a DA injunction, and a confidential settlement, raising legal and regulatory questions."
 categories: ["Legal/Compliance"]
 tags: ["Elon Musk", "voter giveaway", "lottery law"]

@@ -2,8 +2,8 @@
 title: "Apple Home View: Smart Hub Set to Ship Mid‑Nov"
 date: 2026-10-17T13:32:15.153508+05:30
 draft: false
-images: ["images/apple-homeview-smart-hub-to-ship-in-mid-november-in-four-colors.jpg"]
-thumbnail: "images/apple-homeview-smart-hub-to-ship-in-mid-november-in-four-colors.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homeview-smart-hub-to-ship-in-mid-november-in-four-colors.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homeview-smart-hub-to-ship-in-mid-november-in-four-colors.webp"
 description: "Apple unveils Home View, a Siri‑powered smart hub with a display and A18 chip, slated for mid‑November release in four colors. Explore its impact."
 categories: ["Hardware"]
 tags: ["Apple Home View", "Smart Hub", "Apple Ecosystem"]

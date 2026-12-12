@@ -2,8 +2,8 @@
 title: "Fujifilm X‑T6: White‑Pixel Sensor Boosts Autofocus"
 date: 2026-12-04T19:18:50.936911+05:30
 draft: false
-images: ["images/fujifilms-new-x-t6-has-an-upgraded-sensor-with-white-pixels-that-improve-autofocus.jpg"]
-thumbnail: "images/fujifilms-new-x-t6-has-an-upgraded-sensor-with-white-pixels-that-improve-autofocus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fujifilms-new-x-t6-has-an-upgraded-sensor-with-white-pixels-that-improve-autofocus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fujifilms-new-x-t6-has-an-upgraded-sensor-with-white-pixels-that-improve-autofocus.webp"
 description: "Discover how Fujifilm’s X‑T6 40.2‑MP RGBW sensor with white pixels sharpens low‑light autofocus and boosts image quality."
 categories: ["Hardware"]
 tags: ["Camera", "Sensor", "Fujifilm"]

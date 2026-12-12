@@ -2,8 +2,8 @@
 title: "Teens Reject AI Hype: Why Gen Z Distrusts Tech"
 date: 2026-07-27T22:48:47.516075+05:30
 draft: false
-images: ["images/some-kids-will-never-think-ai-is-cool.jpg"]
-thumbnail: "images/some-kids-will-never-think-ai-is-cool.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-kids-will-never-think-ai-is-cool.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-kids-will-never-think-ai-is-cool.webp"
 description: "Teens aged 13-17 are pushing back against AI, citing misinformation, job loss, and environmental harm. Data reveals a generational shift in tech skepticism."
 categories: ["Artificial Intelligence"]
 tags: ["AI skepticism", "Gen Z tech trends", "AI ethics", "youth culture", "digital literacy"]

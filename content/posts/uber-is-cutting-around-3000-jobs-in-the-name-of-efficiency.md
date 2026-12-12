@@ -2,8 +2,8 @@
 title: "Uber Cuts 3,000 Jobs, Enforces Return-to-Office Policy"
 date: 2026-09-06T23:09:39.084164+05:30
 draft: false
-images: ["images/uber-is-cutting-around-3000-jobs-in-the-name-of-efficiency.jpg"]
-thumbnail: "images/uber-is-cutting-around-3000-jobs-in-the-name-of-efficiency.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-is-cutting-around-3000-jobs-in-the-name-of-efficiency.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-is-cutting-around-3000-jobs-in-the-name-of-efficiency.webp"
 description: "Uber announces a 10% workforce reduction, merging teams and mandating a three‑day office week as it refocuses on autonomous vehicles and growth."
 categories: ["Business"]
 tags: ["Uber", "Layoffs", "Remote Work"]

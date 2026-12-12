@@ -2,8 +2,8 @@
 title: "Top LED Grow Lights for Houseplants This Winter"
 date: 2026-10-19T14:46:54.638964+05:30
 draft: false
-images: ["images/the-best-led-grow-lights-for-houseplants-this-winter-2026.jpg"]
-thumbnail: "images/the-best-led-grow-lights-for-houseplants-this-winter-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-led-grow-lights-for-houseplants-this-winter-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-led-grow-lights-for-houseplants-this-winter-2026.webp"
 description: "A detailed guide to the best LED grow lights for indoor houseplants this winter, covering performance, installation, price, and future trends."
 categories: ["Hardware"]
 tags: ["LED grow lights", "houseplants", "winter gardening"]

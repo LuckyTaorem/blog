@@ -2,8 +2,8 @@
 title: "Apple Could Lose Commission on Third‑Party App Sales"
 date: 2026-08-25T09:40:28.088526+05:30
 draft: false
-images: ["images/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores.jpg"]
-thumbnail: "images/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-admits-it-may-not-make-any-commission-from-alternative-app-stores.webp"
 description: "Apple’s filing admits it may earn zero commission from apps sold via alternative stores, igniting fresh legal battles and reshaping the app economy."
 categories: ["Legal/Compliance"]
 tags: ["App Store", "Commission", "Epic Games"]

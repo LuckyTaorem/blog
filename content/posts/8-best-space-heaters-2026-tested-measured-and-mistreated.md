@@ -2,8 +2,8 @@
 title: "8 Best Space Heaters 2026: Safety, Quiet & Efficiency"
 date: 2026-12-08T10:07:00.593425+05:30
 draft: false
-images: ["images/8-best-space-heaters-2026-tested-measured-and-mistreated.jpg"]
-thumbnail: "images/8-best-space-heaters-2026-tested-measured-and-mistreated.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/8-best-space-heaters-2026-tested-measured-and-mistreated.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/8-best-space-heaters-2026-tested-measured-and-mistreated.webp"
 description: "Our hands‑on testing ranks the 8 best 2026 space heaters by safety, noise, performance and efficiency, with real‑world data and expert insights."
 categories: ["Hardware"]
 tags: ["space heaters", "home heating", "safety"]

@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo: Replaceable Folding Display Rumor"
 date: 2026-10-09T15:13:27.086788+05:30
 draft: false
-images: ["images/apple-says-iphone-duo-has-replaceable-folding-display-layer-to-minimize-crease.jpg"]
-thumbnail: "images/apple-says-iphone-duo-has-replaceable-folding-display-layer-to-minimize-crease.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-iphone-duo-has-replaceable-folding-display-layer-to-minimize-crease.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-iphone-duo-has-replaceable-folding-display-layer-to-minimize-crease.webp"
 description: "Deep dive into the unverified iPhone Duo folding‑display rumor, its technical hurdles, market impact, and lessons from Apple’s history in industry."
 categories: ["Hardware"]
 tags: ["iPhone", "Folding Display", "Apple Rumor"]

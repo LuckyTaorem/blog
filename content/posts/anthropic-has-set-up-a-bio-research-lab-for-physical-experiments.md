@@ -2,8 +2,8 @@
 title: "Anthropic Launches Physical Biology Lab in SF Bay Area"
 date: 2026-09-24T14:12:23.818158+05:30
 draft: false
-images: ["images/anthropic-has-set-up-a-bio-research-lab-for-physical-experiments.jpg"]
-thumbnail: "images/anthropic-has-set-up-a-bio-research-lab-for-physical-experiments.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-has-set-up-a-bio-research-lab-for-physical-experiments.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-has-set-up-a-bio-research-lab-for-physical-experiments.webp"
 description: "Anthropic opens a hybrid biology lab in San Francisco, blending AI with real‑world experiments to accelerate drug discovery and therapeutic research."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Biology", "Research"]

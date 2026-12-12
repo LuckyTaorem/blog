@@ -2,8 +2,8 @@
 title: "Apple Commits Aid to Indonesian Earthquake Relief Effort"
 date: 2026-08-23T21:19:09.665555+05:30
 draft: false
-images: ["images/apple-donating-to-indonesian-earthquake-relief-efforts.jpg"]
-thumbnail: "images/apple-donating-to-indonesian-earthquake-relief-efforts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-donating-to-indonesian-earthquake-relief-efforts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-donating-to-indonesian-earthquake-relief-efforts.webp"
 description: "Apple CEO Tim Cook announces a donation to on‑the‑ground relief in Indonesia after the deadly quake, highlighting the tech giant’s CSR role and impact."
 categories: ["Business"]
 tags: ["Apple", "Corporate Social Responsibility", "Indonesia Earthquake"]

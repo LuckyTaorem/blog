@@ -2,8 +2,8 @@
 title: "Iran Abused Telecoms Infrastructure"
 date: 2026-07-14T22:16:48.446485+05:30
 draft: false
-images: ["images/iran-abused-mobile-networks-vulnerabilities-to-locate-us-military-in-the-middle-east-report-says.jpg"]
-thumbnail: "images/iran-abused-mobile-networks-vulnerabilities-to-locate-us-military-in-the-middle-east-report-says.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iran-abused-mobile-networks-vulnerabilities-to-locate-us-military-in-the-middle-east-report-says.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iran-abused-mobile-networks-vulnerabilities-to-locate-us-military-in-the-middle-east-report-says.webp"
 description: "Iran exploited telecoms infrastructure vulnerabilities to locate US military personnel in the Middle East, according to reports."
 categories: ["Security"]
 tags: ["Telecoms", "Cybersecurity", "Middle East"]

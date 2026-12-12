@@ -2,8 +2,8 @@
 title: "SiriusXM & Pandora Require Podcast Transcripts for Deaf"
 date: 2026-11-26T18:34:24.182150+05:30
 draft: false
-images: ["images/siriusxm-and-pandora-will-provide-podcast-transcripts-for-the-deaf-and-hard-of-hearing-community.jpg"]
-thumbnail: "images/siriusxm-and-pandora-will-provide-podcast-transcripts-for-the-deaf-and-hard-of-hearing-community.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siriusxm-and-pandora-will-provide-podcast-transcripts-for-the-deaf-and-hard-of-hearing-community.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siriusxm-and-pandora-will-provide-podcast-transcripts-for-the-deaf-and-hard-of-hearing-community.webp"
 description: "A settlement forces SiriusXM and Pandora to provide fully accessible podcast transcripts, setting a new industry benchmark for Deaf inclusion."
 categories: ["Legal/Compliance"]
 tags: ["Accessibility", "Podcast Transcripts", "ADA"]

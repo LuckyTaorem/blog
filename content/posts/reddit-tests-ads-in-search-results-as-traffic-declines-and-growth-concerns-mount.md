@@ -2,8 +2,8 @@
 title: "Reddit Tests Ads in Search Results Amid Traffic Decline"
 date: 2026-11-04T16:57:29.851769+05:30
 draft: false
-images: ["images/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount.jpg"]
-thumbnail: "images/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount.webp"
 description: "Reddit launches ad placements in search results, aiming to boost revenue as AI‑driven search reduces traffic for advertisers and users alike."
 categories: ["Business"]
 tags: ["Reddit", "Advertising", "AI"]

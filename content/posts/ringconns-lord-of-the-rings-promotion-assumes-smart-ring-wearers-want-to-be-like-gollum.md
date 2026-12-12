@@ -2,8 +2,8 @@
 title: "Ring Conn's Smart Ring"
 date: 2026-06-24T18:03:46.035708+05:30
 draft: false
-images: ["images/ringconns-lord-of-the-rings-promotion-assumes-smart-ring-wearers-want-to-be-like-gollum.jpg"]
-thumbnail: "images/ringconns-lord-of-the-rings-promotion-assumes-smart-ring-wearers-want-to-be-like-gollum.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ringconns-lord-of-the-rings-promotion-assumes-smart-ring-wearers-want-to-be-like-gollum.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ringconns-lord-of-the-rings-promotion-assumes-smart-ring-wearers-want-to-be-like-gollum.webp"
 description: "Ring Conn's smart ring marketing inspired by Lord of the Rings"
 categories: ["Hardware"]
 tags: ["Smart Rings", "Wearables", "Lord of the Rings"]

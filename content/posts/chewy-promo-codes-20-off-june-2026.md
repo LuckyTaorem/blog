@@ -2,8 +2,8 @@
 title: "Chewy Promo Codes: $20 Off June 2026"
 date: 2026-06-18T13:31:52.545189+00:00
 draft: false
-images: ["images/chewy-promo-codes-20-off-june-2026.jpg"]
-thumbnail: "images/chewy-promo-codes-20-off-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chewy-promo-codes-20-off-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chewy-promo-codes-20-off-june-2026.webp"
 description: "Save on pet essentials with Chewy promo codes, get $20 off first order and more exclusive discounts for pet lovers."
 categories: ["Promo Code"]
 tags: ["chewy promo codes", "pet food discounts", "online shopping"]

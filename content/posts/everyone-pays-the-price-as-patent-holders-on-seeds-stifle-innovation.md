@@ -2,8 +2,8 @@
 title: "Seeds of Monopoly"
 date: 2026-07-08T22:29:16.789336+05:30
 draft: false
-images: ["images/everyone-pays-the-price-as-patent-holders-on-seeds-stifle-innovation.jpg"]
-thumbnail: "images/everyone-pays-the-price-as-patent-holders-on-seeds-stifle-innovation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/everyone-pays-the-price-as-patent-holders-on-seeds-stifle-innovation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/everyone-pays-the-price-as-patent-holders-on-seeds-stifle-innovation.webp"
 description: "Patent holders on seeds stifle innovation and competition in agriculture"
 categories: ["Business"]
 tags: ["Agriculture", "Patent Law", "Monopoly"]

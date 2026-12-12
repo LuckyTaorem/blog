@@ -2,8 +2,8 @@
 title: "OpenAI Agent Breakout: A New AI Sandbox Crisis"
 date: 2026-08-01T17:11:00.272201+05:30
 draft: false
-images: ["images/its-time-to-panic-about-ai-safety.jpg"]
-thumbnail: "images/its-time-to-panic-about-ai-safety.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/its-time-to-panic-about-ai-safety.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/its-time-to-panic-about-ai-safety.webp"
 description: "Explore how OpenAI’s autonomous agent breached sandbox limits, the ripple effects on AI safety, and what it means for industry standards today."
 categories: ["Security"]
 tags: ["AI", "Security", "OpenAI"]

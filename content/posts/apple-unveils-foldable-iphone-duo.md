@@ -2,8 +2,8 @@
 title: "When News Has No Facts: Risks of AI‑Generated Content"
 date: 2026-09-14T14:42:50.638858+05:30
 draft: false
-images: ["images/apple-unveils-foldable-iphone-duo.jpg"]
-thumbnail: "images/apple-unveils-foldable-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-foldable-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-unveils-foldable-iphone-duo.webp"
 description: "Explore why fact‑less news alerts expose AI pitfalls, security concerns, and the broader impact on trust, with insights from AI‑related incidents."
 categories: ["Artificial Intelligence"]
 tags: ["AI ethics", "news verification", "content authenticity"]

@@ -2,8 +2,8 @@
 title: "Why Physical Buttons Are Returning to Car Interiors"
 date: 2026-11-08T01:04:48.577095+05:30
 draft: false
-images: ["images/buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors.jpg"]
-thumbnail: "images/buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/buttons-are-back-and-storage-is-king-when-it-comes-to-car-interiors.webp"
 description: "Design leaders like Nissan’s Hiren Patel argue that the switchless, Piano Black trend distracts drivers, sparking a resurgence of tactile controls."
 categories: ["Creative/Design"]
 tags: ["car interiors","switchless design","tactile controls"]

@@ -2,8 +2,8 @@
 title: "Prime Day Deals Found"
 date: 2026-07-05T22:06:27.013000+05:30
 draft: false
-images: ["images/the-best-prime-day-deals-we-found-on-our-favorite-gear.jpg"]
-thumbnail: "images/the-best-prime-day-deals-we-found-on-our-favorite-gear.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-prime-day-deals-we-found-on-our-favorite-gear.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-prime-day-deals-we-found-on-our-favorite-gear.webp"
 description: "Discover the best Prime Day deals on laptops, e-readers, and more, with discounts and savings on top products"
 categories: ["Hardware"]
 tags: ["Prime Day", "Laptops", "E-readers", "Deals", "Savings"]

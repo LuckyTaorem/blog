@@ -2,8 +2,8 @@
 title: "MacBooks Now Affordable"
 date: 2026-06-23T09:40:18.264703+00:00
 draft: false
-images: ["images/these-are-the-best-new-macbook-deals-currently-june-2026-buyers-guide.jpg"]
-thumbnail: "images/these-are-the-best-new-macbook-deals-currently-june-2026-buyers-guide.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-the-best-new-macbook-deals-currently-june-2026-buyers-guide.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-the-best-new-macbook-deals-currently-june-2026-buyers-guide.webp"
 description: "MacBooks are more affordable with Apple Silicon, but price hikes are expected due to AI-induced memory crisis"
 categories: ["Hardware"]
 tags: ["Apple", "MacBook", "Apple Silicon", "AI", "Memory Crisis"]

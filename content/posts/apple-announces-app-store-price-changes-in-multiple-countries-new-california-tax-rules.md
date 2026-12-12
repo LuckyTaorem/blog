@@ -2,8 +2,8 @@
 title: "Apple Updates App Store Prices Globally, Adds CA Tax"
 date: 2026-11-29T17:57:19.903348+05:30
 draft: false
-images: ["images/apple-announces-app-store-price-changes-in-multiple-countries-new-california-tax-rules.jpg"]
-thumbnail: "images/apple-announces-app-store-price-changes-in-multiple-countries-new-california-tax-rules.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-app-store-price-changes-in-multiple-countries-new-california-tax-rules.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-app-store-price-changes-in-multiple-countries-new-california-tax-rules.webp"
 description: "Apple rolls out global App Store price changes and new California tax rules, examining effects on developers, consumers, and the wider ecosystem."
 categories: ["Legal/Compliance"]
 tags: ["App Store", "Price Changes", "California Tax"]

@@ -2,8 +2,8 @@
 title: "Trump Nominee Gives FCC Historic 3‑1 Republican Majority"
 date: 2026-08-13T21:56:34.852611+05:30
 draft: false
-images: ["images/trump-to-give-republicans-a-3-1-fcc-majority-isnt-filling-empty-democratic-seat.jpg"]
-thumbnail: "images/trump-to-give-republicans-a-3-1-fcc-majority-isnt-filling-empty-democratic-seat.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-to-give-republicans-a-3-1-fcc-majority-isnt-filling-empty-democratic-seat.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-to-give-republicans-a-3-1-fcc-majority-isnt-filling-empty-democratic-seat.webp"
 description: "President Trump nominates Danielle Thumann Severs, creating the FCC’s 3‑1 Republican majority and reshaping telecom policy before Senate confirmation."
 categories: ["Legal/Compliance"]
 tags: ["FCC", "Telecom Policy", "Republican Majority"]

@@ -2,8 +2,8 @@
 title: "Prime Day Headphone Deals"
 date: 2026-07-07T23:03:48.821098+05:30
 draft: false
-images: ["images/i-found-the-best-amazon-prime-day-headphone-deals-2026.jpg"]
-thumbnail: "images/i-found-the-best-amazon-prime-day-headphone-deals-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-the-best-amazon-prime-day-headphone-deals-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-the-best-amazon-prime-day-headphone-deals-2026.webp"
 description: "Discover the best Amazon Prime Day headphone deals for summer vacation, gym, and commute"
 categories: ["Hardware"]
 tags: ["Headphones", "Prime Day", "Audio Deals"]

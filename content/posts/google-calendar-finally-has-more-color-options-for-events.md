@@ -2,8 +2,8 @@
 title: "Colors Unleashed"
 date: 2026-06-19T12:49:12.653337+00:00
 draft: false
-images: ["images/google-calendar-finally-has-more-color-options-for-events.jpg"]
-thumbnail: "images/google-calendar-finally-has-more-color-options-for-events.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-calendar-finally-has-more-color-options-for-events.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-calendar-finally-has-more-color-options-for-events.webp"
 description: "Google Calendar expands color options for events, offering up to 200 custom colors for better organization and personalization."
 categories: ["Software"]
 tags: ["Google Calendar", "Productivity", "Organization Tools"]

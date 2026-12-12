@@ -2,8 +2,8 @@
 title: "M7 Ultra RAM Upgrade"
 date: 2026-07-14T11:23:46.875986+05:30
 draft: false
-images: ["images/m7-ultra-to-potentially-feature-up-to-15tb-of-ram-finally-matching-2019-mac-pro-report.jpg"]
-thumbnail: "images/m7-ultra-to-potentially-feature-up-to-15tb-of-ram-finally-matching-2019-mac-pro-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m7-ultra-to-potentially-feature-up-to-15tb-of-ram-finally-matching-2019-mac-pro-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m7-ultra-to-potentially-feature-up-to-15tb-of-ram-finally-matching-2019-mac-pro-report.webp"
 description: "M7 Ultra to feature up to 1.5TB RAM, matching 2019 Mac Pro"
 categories: ["Hardware"]
 tags: ["M7 Ultra", "Mac Pro", "Apple Silicon"]

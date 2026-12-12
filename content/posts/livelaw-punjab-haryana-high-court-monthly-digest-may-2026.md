@@ -2,8 +2,8 @@
 title: "Punjab Haryana High Court"
 date: 2026-06-21T04:39:40.976066+00:00
 draft: false
-images: ["images/livelaw-punjab-haryana-high-court-monthly-digest-may-2026.jpg"]
-thumbnail: "images/livelaw-punjab-haryana-high-court-monthly-digest-may-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/livelaw-punjab-haryana-high-court-monthly-digest-may-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/livelaw-punjab-haryana-high-court-monthly-digest-may-2026.webp"
 description: "Punjab Haryana High Court recent judgments and orders"
 categories: ["Legal/Compliance"]
 tags: ["Punjab Haryana High Court", "Legal Judgments", "Recent Orders"]

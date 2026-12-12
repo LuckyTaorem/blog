@@ -2,8 +2,8 @@
 title: "OpenAI Launches ChatGPT for Teens with Safeguards"
 date: 2026-08-23T09:42:39.720176+05:30
 draft: false
-images: ["images/openai-announces-chatgpt-for-teens-with-built-in-safeguards-and-learning-prompts.jpg"]
-thumbnail: "images/openai-announces-chatgpt-for-teens-with-built-in-safeguards-and-learning-prompts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-announces-chatgpt-for-teens-with-built-in-safeguards-and-learning-prompts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-announces-chatgpt-for-teens-with-built-in-safeguards-and-learning-prompts.webp"
 description: "OpenAI launches ChatGPT for Teens with parental controls, stricter content filters, study mode, break reminders, AI disclosures, rolling out Aug 18."
 categories: ["Education"]
 tags: ["Chat GPT", "OpenAI", "AI Safety"]

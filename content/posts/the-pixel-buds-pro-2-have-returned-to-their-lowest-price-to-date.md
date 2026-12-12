@@ -2,8 +2,8 @@
 title: "Pixel Buds Pro 2 Slashed to $169 – Android Earbud Deal"
 date: 2026-11-06T03:02:11.094554+05:30
 draft: false
-images: ["images/the-pixel-buds-pro-2-have-returned-to-their-lowest-price-to-date.jpg"]
-thumbnail: "images/the-pixel-buds-pro-2-have-returned-to-their-lowest-price-to-date.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pixel-buds-pro-2-have-returned-to-their-lowest-price-to-date.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-pixel-buds-pro-2-have-returned-to-their-lowest-price-to-date.webp"
 description: "Google’s Pixel Buds Pro 2 are now $169 at Amazon, Best Buy and Google Store, offering refined design, stronger ANC, and seamless Pixel integration."
 categories: ["Hardware"]
 tags: ["Pixel Buds Pro 2", "Android earbuds", "Audio tech"]

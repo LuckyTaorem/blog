@@ -2,8 +2,8 @@
 title: "Airbound’s Rocket‑Like Drones Target Trucking Costs"
 date: 2026-08-27T09:25:34.198127+05:30
 draft: false
-images: ["images/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones.jpg"]
-thumbnail: "images/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones.webp"
 description: "Indian startup Airbound raises $37M Series A to launch lightweight, tail‑sitter drones that promise cost‑equivalent aerial delivery against road trucks."
 categories: ["Hardware"]
 tags: ["Drones", "Logistics", "Funding"]

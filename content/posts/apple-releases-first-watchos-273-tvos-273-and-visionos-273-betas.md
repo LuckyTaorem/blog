@@ -2,8 +2,8 @@
 title: "Apple Debuts watchOS 27.3 Beta with Rewind & Siri Recap"
 date: 2026-11-15T16:55:01.939519+05:30
 draft: false
-images: ["images/apple-releases-first-watchos-273-tvos-273-and-visionos-273-betas.jpg"]
-thumbnail: "images/apple-releases-first-watchos-273-tvos-273-and-visionos-273-betas.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-first-watchos-273-tvos-273-and-visionos-273-betas.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-first-watchos-273-tvos-273-and-visionos-273-betas.webp"
 description: "Apple releases watchOS 27.3 beta with Live Rewind transcription and Siri Recap notes, plus tvOS, visionOS, iOS, iPadOS and macOS Golden Gate betas."
 categories: ["Software"]
 tags: ["watchOS", "beta", "Apple"]

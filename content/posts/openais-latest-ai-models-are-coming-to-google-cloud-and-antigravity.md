@@ -2,8 +2,8 @@
 title: "OpenAI GPT‑6.1 Arrives on Google Cloud & Antigravity"
 date: 2026-10-26T00:02:38.514677+05:30
 draft: false
-images: ["images/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity.jpg"]
-thumbnail: "images/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity.webp"
 description: "Google Cloud now hosts OpenAI’s GPT‑6.1 lineup—Astra, Sol, Luna—via Model Garden and Antigravity, enabling dynamic LLM switching for developers."
 categories: ["Cloud Computing"]
 tags: ["OpenAI", "Google Cloud", "LLM"]

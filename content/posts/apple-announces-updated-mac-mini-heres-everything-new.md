@@ -2,8 +2,8 @@
 title: "Apple Mac mini Update: What It Means for Users"
 date: 2026-08-31T00:18:11.632395+05:30
 draft: false
-images: ["images/apple-announces-updated-mac-mini-heres-everything-new.jpg"]
-thumbnail: "images/apple-announces-updated-mac-mini-heres-everything-new.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-updated-mac-mini-heres-everything-new.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-updated-mac-mini-heres-everything-new.webp"
 description: "Explore Apple’s latest Mac mini refresh, its impact on the PC market, technical insights, and future prospects for developers and creators today."
 categories: ["Hardware"]
 tags: ["Apple", "Mac mini", "Apple Silicon"]

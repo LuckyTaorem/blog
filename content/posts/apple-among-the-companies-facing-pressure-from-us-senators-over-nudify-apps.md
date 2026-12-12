@@ -2,8 +2,8 @@
 title: "Apple Under Senate Scrutiny Over AI ‘Nudify’ Apps"
 date: 2026-11-28T05:09:43.252232+05:30
 draft: false
-images: ["images/apple-among-the-companies-facing-pressure-from-us-senators-over-nudify-apps.jpg"]
-thumbnail: "images/apple-among-the-companies-facing-pressure-from-us-senators-over-nudify-apps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-among-the-companies-facing-pressure-from-us-senators-over-nudify-apps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-among-the-companies-facing-pressure-from-us-senators-over-nudify-apps.webp"
 description: "U.S. senators urge Apple to act on AI ‘nudify’ apps, raising privacy, deep‑fake concerns and questioning the App Store’s role in safeguarding content."
 categories: ["Security"]
 tags: ["Apple", "AI", "Regulation"]

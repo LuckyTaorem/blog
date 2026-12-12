@@ -2,8 +2,8 @@
 title: "iPhone Duo 2: Biometric Dilemma and Future Outlook"
 date: 2026-11-30T19:46:12.636956+05:30
 draft: false
-images: ["images/iphone-duo-2-likely-to-retain-touch-id-as-face-id-remains-uncertain.jpg"]
-thumbnail: "images/iphone-duo-2-likely-to-retain-touch-id-as-face-id-remains-uncertain.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-2-likely-to-retain-touch-id-as-face-id-remains-uncertain.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-2-likely-to-retain-touch-id-as-face-id-remains-uncertain.webp"
 description: "Apple's iPhone Duo 2 faces a biometric crossroads, likely retaining Touch ID while Face ID's integration remains uncertain for its 2027 launch."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Apple", "Digital Chat Station", "Face ID", "Touch ID"]

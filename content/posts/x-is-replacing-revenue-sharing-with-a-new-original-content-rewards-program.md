@@ -2,8 +2,8 @@
 title: "X’s Original Content Rewards: Creators’ 2026 Guide"
 date: 2026-08-11T10:20:32.535281+05:30
 draft: false
-images: ["images/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program.jpg"]
-thumbnail: "images/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/x-is-replacing-revenue-sharing-with-a-new-original-content-rewards-program.webp"
 description: "Explore X’s Original Content Rewards Program, eligibility criteria, payout mechanics, and how it reshapes creator monetization the revenue‑sharing exit."
 categories: ["Business"]
 tags: ["X", "Creator Monetization", "Revenue Sharing"]

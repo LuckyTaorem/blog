@@ -2,8 +2,8 @@
 title: "Ribbie Baseball Stats"
 date: 2026-07-04T22:03:26.042295+05:30
 draft: false
-images: ["images/ribbie-turns-real-time-baseball-stats-into-arcade-like-pixel-art-broadcasts.jpg"]
-thumbnail: "images/ribbie-turns-real-time-baseball-stats-into-arcade-like-pixel-art-broadcasts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ribbie-turns-real-time-baseball-stats-into-arcade-like-pixel-art-broadcasts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ribbie-turns-real-time-baseball-stats-into-arcade-like-pixel-art-broadcasts.webp"
 description: "Ribbie turns real-time baseball stats into arcade-like broadcasts with pixel art"
 categories: ["Software"]
 tags: ["Ribbie", "Baseball Stats", "Pixel Art", "Arcade-like Broadcasts"]

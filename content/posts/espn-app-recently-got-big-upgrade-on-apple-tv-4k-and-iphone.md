@@ -2,8 +2,8 @@
 title: "ESPN App Upgrade on Apple TV 4K & iPhone: What We Know"
 date: 2026-10-09T15:14:40.023618+05:30
 draft: false
-images: ["images/espn-app-recently-got-big-upgrade-on-apple-tv-4k-and-iphone.jpg"]
-thumbnail: "images/espn-app-recently-got-big-upgrade-on-apple-tv-4k-and-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/espn-app-recently-got-big-upgrade-on-apple-tv-4k-and-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/espn-app-recently-got-big-upgrade-on-apple-tv-4k-and-iphone.webp"
 description: "Explore the limited details on ESPN’s recent app upgrade for Apple TV 4K and iPhone, its technical implications, and future outlook."
 categories: ["Software"]
 tags: ["ESPN", "Apple TV", "iPhone"]

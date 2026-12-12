@@ -2,8 +2,8 @@
 title: "Apple Launches iPhone Duo Foldable: Design & Tech"
 date: 2026-09-12T23:21:16.219318+05:30
 draft: false
-images: ["images/apple-event-live-blog-folding-iphone-apple-watch-series-12-airpods-and-more.jpg"]
-thumbnail: "images/apple-event-live-blog-folding-iphone-apple-watch-series-12-airpods-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-live-blog-folding-iphone-apple-watch-series-12-airpods-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-event-live-blog-folding-iphone-apple-watch-series-12-airpods-and-more.webp"
 description: "Apple’s Media Showcase reveals the iPhone Duo, its crease‑free folding display, Touch ID redesign, revamped Siri AI, and new Apple Watch models."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "foldable smartphone", "Apple Watch"]

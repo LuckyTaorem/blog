@@ -2,8 +2,8 @@
 title: "Pet Cameras Review 2026"
 date: 2026-07-13T12:08:39.798557+05:30
 draft: false
-images: ["images/the-10-best-pet-cameras-of-2026-furbo-petcube-and-enabot.jpg"]
-thumbnail: "images/the-10-best-pet-cameras-of-2026-furbo-petcube-and-enabot.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-10-best-pet-cameras-of-2026-furbo-petcube-and-enabot.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-10-best-pet-cameras-of-2026-furbo-petcube-and-enabot.webp"
 description: "Discover the top 10 pet cameras of 2026 with features, pros, and cons"
 categories: ["Hardware"]
 tags: ["Pet Cameras", "Furbo", "Petcube", "Enabot"]

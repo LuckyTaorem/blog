@@ -2,8 +2,8 @@
 title: "Apple's M7 M8 Chips Born"
 date: 2026-07-14T19:20:54.236280+05:30
 draft: false
-images: ["images/power-of-apples-m7-m8-chips-was-born-from-apple-car-research.jpg"]
-thumbnail: "images/power-of-apples-m7-m8-chips-was-born-from-apple-car-research.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/power-of-apples-m7-m8-chips-was-born-from-apple-car-research.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/power-of-apples-m7-m8-chips-was-born-from-apple-car-research.webp"
 description: "Apple's M7 and M8 chips performance improvement from Apple Car research"
 categories: ["Hardware"]
 tags: ["Apple", "M7", "M8", "Apple Car"]

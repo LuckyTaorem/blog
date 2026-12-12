@@ -2,8 +2,8 @@
 title: "Razer Naga V3 Pro Review: Versatile Gaming Mouse"
 date: 2026-08-19T09:39:46.591926+05:30
 draft: false
-images: ["images/razer-naga-v3-pro-review-buttons-galore.jpg"]
-thumbnail: "images/razer-naga-v3-pro-review-buttons-galore.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/razer-naga-v3-pro-review-buttons-galore.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/razer-naga-v3-pro-review-buttons-galore.webp"
 description: "An in‑depth look at Razer’s Naga V3 Pro, covering interchangeable side panels, weight balance, software reliance, and how it compares to rivals."
 categories: ["Gaming"]
 tags: ["Razer", "Naga V3 Pro", "Gaming Mouse"]

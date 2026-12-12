@@ -2,8 +2,8 @@
 title: "macOS 27 Boosts iPhone Mirroring with Three Upgrades"
 date: 2026-08-06T11:44:06.714629+05:30
 draft: false
-images: ["images/macos-27-brings-three-key-upgrades-to-iphone-mirroring.jpg"]
-thumbnail: "images/macos-27-brings-three-key-upgrades-to-iphone-mirroring.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-brings-three-key-upgrades-to-iphone-mirroring.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-brings-three-key-upgrades-to-iphone-mirroring.webp"
 description: "Apple’s macOS 27 adds three key iPhone Mirroring upgrades—lower latency, synced audio, and persistent sessions—cross‑device work smoother than ever."
 categories: ["Software"]
 tags: ["macOS", "iPhone Mirroring", "Apple"]

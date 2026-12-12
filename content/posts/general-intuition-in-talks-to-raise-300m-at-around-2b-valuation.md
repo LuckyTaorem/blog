@@ -2,8 +2,8 @@
 title: "AI Evolved"
 date: 2026-06-19T01:45:32.749983+00:00
 draft: false
-images: ["images/general-intuition-in-talks-to-raise-300m-at-around-2b-valuation.jpg"]
-thumbnail: "images/general-intuition-in-talks-to-raise-300m-at-around-2b-valuation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/general-intuition-in-talks-to-raise-300m-at-around-2b-valuation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/general-intuition-in-talks-to-raise-300m-at-around-2b-valuation.webp"
 description: "Discover the future of AI with embodied intelligence and world models, trained on 2 billion videos per year"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Machine Learning", "Embodied Intelligence"]

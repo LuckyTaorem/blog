@@ -2,8 +2,8 @@
 title: "Nvidia’s $8,300‑Per‑Second Profit Amid CEO Turmoil"
 date: 2026-11-21T17:11:21.013918+05:30
 draft: false
-images: ["images/nvidias-rise-visualized.jpg"]
-thumbnail: "images/nvidias-rise-visualized.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidias-rise-visualized.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidias-rise-visualized.webp"
 description: "Nvidia pulls in $8,300 of profit every second, topping $45,000 in a single paragraph, even after its visionary founder‑CEO’s exit. Why it matters."
 categories: ["Business"]
 tags: ["Nvidia", "AI", "Profitability"]

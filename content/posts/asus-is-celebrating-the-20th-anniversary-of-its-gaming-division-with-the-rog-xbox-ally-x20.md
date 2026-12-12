@@ -2,8 +2,8 @@
 title: "ASUS ROG XBOX Ally X20 Launch Marks 20‑Year Milestone"
 date: 2026-08-30T00:21:52.645843+05:30
 draft: false
-images: ["images/asus-is-celebrating-the-20th-anniversary-of-its-gaming-division-with-the-rog-xbox-ally-x20.jpg"]
-thumbnail: "images/asus-is-celebrating-the-20th-anniversary-of-its-gaming-division-with-the-rog-xbox-ally-x20.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/asus-is-celebrating-the-20th-anniversary-of-its-gaming-division-with-the-rog-xbox-ally-x20.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/asus-is-celebrating-the-20th-anniversary-of-its-gaming-division-with-the-rog-xbox-ally-x20.webp"
 description: "ASUS marks ROG’s 20th anniversary with the XBOX Ally X20 handheld, now with a 7.4‑inch HDR OLED display, sleek chassis and an AR‑glass bundle option."
 categories: ["Gaming"]
 tags: ["ASUS", "ROG", "Handheld Gaming"]

@@ -2,8 +2,8 @@
 title: "Waymo Expands Autonomous Ride‑Hailing to Singapore"
 date: 2026-09-25T00:56:44.790037+05:30
 draft: false
-images: ["images/waymo-is-expanding-to-singapore.jpg"]
-thumbnail: "images/waymo-is-expanding-to-singapore.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-is-expanding-to-singapore.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-is-expanding-to-singapore.webp"
 description: "Waymo will launch its Jaguar I‑PACE fleet in Singapore, mapping streets in 2027 and offering public rides via the Waymo app in 2028 for Asian growth."
 categories: ["Robotics"]
 tags: ["Waymo", "Autonomous Vehicles", "Singapore"]

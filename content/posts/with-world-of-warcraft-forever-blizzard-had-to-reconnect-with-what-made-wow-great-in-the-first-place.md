@@ -2,8 +2,8 @@
 title: "World of Warcraft: Forever – Classic Remaster Details"
 date: 2026-11-10T05:22:52.550910+05:30
 draft: false
-images: ["images/with-world-of-warcraft-forever-blizzard-had-to-reconnect-with-what-made-wow-great-in-the-first-place.jpg"]
-thumbnail: "images/with-world-of-warcraft-forever-blizzard-had-to-reconnect-with-what-made-wow-great-in-the-first-place.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/with-world-of-warcraft-forever-blizzard-had-to-reconnect-with-what-made-wow-great-in-the-first-place.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/with-world-of-warcraft-forever-blizzard-had-to-reconnect-with-what-made-wow-great-in-the-first-place.webp"
 description: "Blizzard's WoW: Forever revives the 2004 Classic era with 1,000+ quests, new zones, Skyborne Elves, and a modern lighting engine, launching Nov 4."
 categories: ["Gaming"]
 tags: ["World of Warcraft", "Remaster", "Blizzard"]

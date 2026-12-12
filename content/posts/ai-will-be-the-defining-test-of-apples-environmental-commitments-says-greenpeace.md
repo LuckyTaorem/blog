@@ -2,8 +2,8 @@
 title: "Greenpeace Calls AI Apple’s Defining Eco Test for Future"
 date: 2026-09-09T00:26:39.563325+05:30
 draft: false
-images: ["images/ai-will-be-the-defining-test-of-apples-environmental-commitments-says-greenpeace.jpg"]
-thumbnail: "images/ai-will-be-the-defining-test-of-apples-environmental-commitments-says-greenpeace.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-will-be-the-defining-test-of-apples-environmental-commitments-says-greenpeace.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-will-be-the-defining-test-of-apples-environmental-commitments-says-greenpeace.webp"
 description: "Greenpeace warns Apple’s new Siri AI and Apple Intelligence could jeopardize climate gains, making AI energy use the defining test of its eco pledge."
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "Greenpeace", "AI sustainability"]

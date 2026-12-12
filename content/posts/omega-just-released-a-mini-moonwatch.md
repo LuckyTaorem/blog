@@ -2,8 +2,8 @@
 title: "Omega 38‑mm Mini Moonwatch: Design & Tech Deep Dive"
 date: 2026-08-28T17:49:29.931945+05:30
 draft: false
-images: ["images/omega-just-released-a-mini-moonwatch.jpg"]
-thumbnail: "images/omega-just-released-a-mini-moonwatch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/omega-just-released-a-mini-moonwatch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/omega-just-released-a-mini-moonwatch.webp"
 description: "Explore Omega’s new 38‑mm Speedmaster collection, the ‘Mini Moonwatch’, with in‑depth design analysis, technical specs, market impact, and future outlook."
 categories: ["Hardware"]
 tags: ["Omega", "Speedmaster", "Watch Technology"]

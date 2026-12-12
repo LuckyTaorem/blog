@@ -2,8 +2,8 @@
 title: "Meta VR Glasses: A Game‑Changing Leap for Users"
 date: 2026-10-04T15:33:00.732936+05:30
 draft: false
-images: ["images/can-vr-glasses-save-vr.jpg"]
-thumbnail: "images/can-vr-glasses-save-vr.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-vr-glasses-save-vr.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-vr-glasses-save-vr.webp"
 description: "Meta’s $1,299 VR Glasses blend opaque VR and transparent AR, promising a consumer‑friendly breakthrough that could finally push mainstream adoption."
 categories: ["Hardware"]
 tags: ["VR", "Meta", "Mixed Reality"]

@@ -2,8 +2,8 @@
 title: "Blue Origin Raises $10B"
 date: 2026-07-09T12:34:48.633469+05:30
 draft: false
-images: ["images/blue-origin-reportedly-raising-10b-at-130b-valuation.jpg"]
-thumbnail: "images/blue-origin-reportedly-raising-10b-at-130b-valuation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blue-origin-reportedly-raising-10b-at-130b-valuation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blue-origin-reportedly-raising-10b-at-130b-valuation.webp"
 description: "Blue Origin raises $10B at $130B valuation, Bezos invests $2B"
 categories: ["Space"]
 tags: ["Blue Origin", "SpaceX", "Jeff Bezos", "Space Technology"]

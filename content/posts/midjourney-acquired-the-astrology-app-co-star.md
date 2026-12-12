@@ -2,8 +2,8 @@
 title: "Midjourney Acquires Co‑Star: AI Meets Astrology 4.3M"
 date: 2026-07-25T21:57:39.821129+05:30
 draft: false
-images: ["images/midjourney-acquired-the-astrology-app-co-star.jpg"]
-thumbnail: "images/midjourney-acquired-the-astrology-app-co-star.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/midjourney-acquired-the-astrology-app-co-star.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/midjourney-acquired-the-astrology-app-co-star.webp"
 description: "Midjourney, the AI image lab, has bought astrology app Co‑Star, adding 4.3 million monthly users and a new consumer‑focused product line, terms hidden."
 categories: ["Artificial Intelligence"]
 tags: ["Midjourney", "Co‑Star", "AI acquisitions"]

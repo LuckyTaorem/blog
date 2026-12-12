@@ -2,8 +2,8 @@
 title: "Smart Bird Feeders Review"
 date: 2026-07-07T23:03:53.307502+05:30
 draft: false
-images: ["images/best-prime-day-smart-bird-feeder-deals-2026-up-to-150-off.jpg"]
-thumbnail: "images/best-prime-day-smart-bird-feeder-deals-2026-up-to-150-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-smart-bird-feeder-deals-2026-up-to-150-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-smart-bird-feeder-deals-2026-up-to-150-off.webp"
 description: "Discover the best smart bird feeders with cameras for a premium birdwatching experience"
 categories: ["Hardware"]
 tags: ["Smart Bird Feeders", "Birdwatching", "Wildlife Cameras"]

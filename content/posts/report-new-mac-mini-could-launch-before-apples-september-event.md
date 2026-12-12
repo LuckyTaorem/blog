@@ -2,8 +2,8 @@
 title: "Mac mini Rumor: Possible Launch Ahead of September Event"
 date: 2026-08-31T15:33:34.710523+05:30
 draft: false
-images: ["images/report-new-mac-mini-could-launch-before-apples-september-event.jpg"]
-thumbnail: "images/report-new-mac-mini-could-launch-before-apples-september-event.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-new-mac-mini-could-launch-before-apples-september-event.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-new-mac-mini-could-launch-before-apples-september-event.webp"
 description: "A Mac mini launch before Apple’s September keynote could reshape the 2024 Mac lineup, hinting at newer Apple Silicon and a pricing approach."
 categories: ["Hardware"]
 tags: ["Mac mini", "Apple Silicon", "Rumor"]

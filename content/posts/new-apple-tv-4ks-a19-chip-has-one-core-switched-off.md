@@ -2,8 +2,8 @@
 title: "Apple TV 4K A19 Chip: One Core Disabled Explained"
 date: 2026-11-19T04:10:37.557547+05:30
 draft: false
-images: ["images/new-apple-tv-4ks-a19-chip-has-one-core-switched-off.jpg"]
-thumbnail: "images/new-apple-tv-4ks-a19-chip-has-one-core-switched-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4ks-a19-chip-has-one-core-switched-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4ks-a19-chip-has-one-core-switched-off.webp"
 description: "Dive into the new Apple TV 4K's A19 chip, its disabled core, performance specs, and what this means for streaming tech and future Apple hardware."
 categories: ["Hardware"]
 tags: ["Apple TV", "A19 chip", "Streaming tech"]

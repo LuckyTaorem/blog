@@ -2,8 +2,8 @@
 title: "Moana Mystery Unveiled"
 date: 2026-07-13T12:10:09.287351+05:30
 draft: false
-images: ["images/the-real-mystery-behind-moana-after-1700-years-why-did-polynesians-suddenly-sail-east.jpg"]
-thumbnail: "images/the-real-mystery-behind-moana-after-1700-years-why-did-polynesians-suddenly-sail-east.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-mystery-behind-moana-after-1700-years-why-did-polynesians-suddenly-sail-east.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-mystery-behind-moana-after-1700-years-why-did-polynesians-suddenly-sail-east.webp"
 description: "Uncovering the secrets behind Moana and Polynesian voyagers' sudden eastward sail"
 categories: ["Movie"]
 tags: ["Moana", "Polynesian Voyagers", "Maritime Exploration"]

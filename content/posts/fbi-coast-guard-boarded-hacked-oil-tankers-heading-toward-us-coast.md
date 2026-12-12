@@ -2,8 +2,8 @@
 title: "FBI, Coast Guard Board Hacked Oil Tankers in Gulf"
 date: 2026-09-19T23:43:14.880446+05:30
 draft: false
-images: ["images/fbi-coast-guard-boarded-hacked-oil-tankers-heading-toward-us-coast.jpg"]
-thumbnail: "images/fbi-coast-guard-boarded-hacked-oil-tankers-heading-toward-us-coast.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fbi-coast-guard-boarded-hacked-oil-tankers-heading-toward-us-coast.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fbi-coast-guard-boarded-hacked-oil-tankers-heading-toward-us-coast.webp"
 description: "In August 2026, FBI and Coast Guard boarded two U.S.-bound oil tankers after hackers hijacked their navigation and propulsion systems, averting a crisis."
 categories: ["Security"]
 tags: ["Cybersecurity", "Maritime", "FBI"]

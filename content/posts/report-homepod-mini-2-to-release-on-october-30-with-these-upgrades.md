@@ -2,8 +2,8 @@
 title: "Apple HomePod mini 2, TV 4K, Home View & LG Accessories"
 date: 2026-10-16T14:00:27.540658+05:30
 draft: false
-images: ["images/report-homepod-mini-2-to-release-on-october-30-with-these-upgrades.jpg"]
-thumbnail: "images/report-homepod-mini-2-to-release-on-october-30-with-these-upgrades.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-homepod-mini-2-to-release-on-october-30-with-these-upgrades.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-homepod-mini-2-to-release-on-october-30-with-these-upgrades.webp"
 description: "Apple will debut a refreshed HomePod mini, new Apple TV 4K, the Home View hub, and LG‑partnered smart‑home accessories, expanding its home ecosystem."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "HomePod"]

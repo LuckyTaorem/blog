@@ -2,8 +2,8 @@
 title: "Apple's Adhesive iPhone Case: A Sticky Situation?"
 date: 2026-10-22T01:02:30.827638+05:30
 draft: false
-images: ["images/psa-apples-official-silicone-iphone-duo-case-will-require-adhesive-to-stick.jpg"]
-thumbnail: "images/psa-apples-official-silicone-iphone-duo-case-will-require-adhesive-to-stick.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-apples-official-silicone-iphone-duo-case-will-require-adhesive-to-stick.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-apples-official-silicone-iphone-duo-case-will-require-adhesive-to-stick.webp"
 description: "Apple's new silicone iPhone Duo case requires adhesive for attachment. We explore the implications, user experience, and industry trends."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone", "Accessories", "Adhesive Technology"]

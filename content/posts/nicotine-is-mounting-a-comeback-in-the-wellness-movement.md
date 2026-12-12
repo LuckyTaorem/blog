@@ -2,8 +2,8 @@
 title: "Nicotine’s Wellness Comeback: Myths, Risks & Tech"
 date: 2026-09-30T01:40:11.848222+05:30
 draft: false
-images: ["images/nicotine-is-mounting-a-comeback-in-the-wellness-movement.jpg"]
-thumbnail: "images/nicotine-is-mounting-a-comeback-in-the-wellness-movement.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nicotine-is-mounting-a-comeback-in-the-wellness-movement.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nicotine-is-mounting-a-comeback-in-the-wellness-movement.webp"
 description: "A deep dive into nicotine’s rebranding as a wellness tool, examining influencer hype, scientific evidence, delivery tech, and health implications."
 categories: ["Healthcare Tech"]
 tags: ["Nicotine", "Wellness", "Tech Startups"]

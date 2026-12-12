@@ -2,8 +2,8 @@
 title: "How AI, Robotaxis, and Data Centers Are Redefining Tech"
 date: 2026-08-24T09:55:02.738751+05:30
 draft: false
-images: ["images/the-download-how-people-really-use-ai-and-flocks-design-choices.jpg"]
-thumbnail: "images/the-download-how-people-really-use-ai-and-flocks-design-choices.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-how-people-really-use-ai-and-flocks-design-choices.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-how-people-really-use-ai-and-flocks-design-choices.webp"
 description: "A deep dive into AI usage trends, Flock Safety reforms, Meta’s child‑privacy trial, Nvidia‑backed OpenAI data center, Tesla’s Cybercab, and the energy trilemma."
 categories: ["Artificial Intelligence"]
 tags: ["AI usage", "Robotaxi", "Data Center"]

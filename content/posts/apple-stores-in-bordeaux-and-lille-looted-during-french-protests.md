@@ -2,8 +2,8 @@
 title: "Apple Stores Looted in Bordeaux & Lille Amid Protests"
 date: 2026-10-31T01:32:40.629653+05:30
 draft: false
-images: ["images/apple-stores-in-bordeaux-and-lille-looted-during-french-protests.jpg"]
-thumbnail: "images/apple-stores-in-bordeaux-and-lille-looted-during-french-protests.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-in-bordeaux-and-lille-looted-during-french-protests.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-in-bordeaux-and-lille-looted-during-french-protests.webp"
 description: "Apple’s Bordeaux and Lille stores were looted amid France’s cost‑of‑living protests, exposing supply‑chain risks and brand vulnerability to Apple."
 categories: ["Business"]
 tags: ["Apple", "France protests", "Retail security"]

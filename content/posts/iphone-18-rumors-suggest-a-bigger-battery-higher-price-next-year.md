@@ -2,8 +2,8 @@
 title: "iPhone 18 Base Rumors: Bigger Battery, Higher Price"
 date: 2026-11-06T03:02:21.301561+05:30
 draft: false
-images: ["images/iphone-18-rumors-suggest-a-bigger-battery-higher-price-next-year.jpg"]
-thumbnail: "images/iphone-18-rumors-suggest-a-bigger-battery-higher-price-next-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-rumors-suggest-a-bigger-battery-higher-price-next-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-rumors-suggest-a-bigger-battery-higher-price-next-year.webp"
 description: "Leak suggests the iPhone 18 base will outprice the iPhone 17, adding a larger battery and Apple’s first 2‑nm A20 chip, while dropping Dynamic Island."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Apple rumors", "Mobile hardware"]

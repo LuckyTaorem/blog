@@ -2,8 +2,8 @@
 title: "Cross Point Reader Adds Plug‑In Support for DRM eBooks"
 date: 2026-08-16T21:20:45.560831+05:30
 draft: false
-images: ["images/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby.jpg"]
-thumbnail: "images/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xteinks-tiny-e-readers-are-getting-access-to-free-books-through-libby.webp"
 description: "Cross Point Reader firmware adds third‑party plug‑ins, letting Xteink X3, X4 and X4 Pro owners borrow DRM‑protected books via OverDrive’s Libby."
 categories: ["Hardware"]
 tags: ["Xteink", "Cross Point Reader", "DRM"]

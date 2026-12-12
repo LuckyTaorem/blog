@@ -2,8 +2,8 @@
 title: "Efferon’s Quest to End Pediatric Sepsis Tech Innovation"
 date: 2026-10-12T16:49:14.251168+05:30
 draft: false
-images: ["images/efferon-wants-to-eradicate-the-devastating-toll-of-pediatric-sepsis.jpg"]
-thumbnail: "images/efferon-wants-to-eradicate-the-devastating-toll-of-pediatric-sepsis.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/efferon-wants-to-eradicate-the-devastating-toll-of-pediatric-sepsis.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/efferon-wants-to-eradicate-the-devastating-toll-of-pediatric-sepsis.webp"
 description: "Explore how Efferon’s breakthrough platform aims to eliminate pediatric sepsis, its tech, market impact, and future prospects for healthcare."
 categories: ["Healthcare Tech"]
 tags: ["Pediatric Sepsis", "Biotech", "Healthcare Tech"]

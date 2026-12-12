@@ -2,8 +2,8 @@
 title: "Google CC AI Agent Moves to Family Household Management"
 date: 2026-09-19T13:47:57.860356+05:30
 draft: false
-images: ["images/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households.jpg"]
-thumbnail: "images/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households.webp"
 description: "Google tests CC, an AI agent powered by Gemini and Antigravity, re‑engineered to help U.S. families sync emails, calendars, tasks and paperwork."
 categories: ["Artificial Intelligence"]
 tags: ["Google", "AI Agent", "Family Productivity"]

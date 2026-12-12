@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro Variable Aperture: Full Technical Guide"
 date: 2026-09-28T00:44:03.210354+05:30
 draft: false
-images: ["images/iphone-18-pro-using-the-new-variable-aperture-lens.jpg"]
-thumbnail: "images/iphone-18-pro-using-the-new-variable-aperture-lens.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-using-the-new-variable-aperture-lens.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-using-the-new-variable-aperture-lens.webp"
 description: "Explore Apple’s new four‑stop variable aperture on the iPhone 18 Pro/Max, its manual controls, low‑light gains, and impact on mobile photography."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro","Variable Aperture","Mobile Photography"]

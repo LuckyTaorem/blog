@@ -2,8 +2,8 @@
 title: "Why Putting PC Tower on the Floor Shortens Its Life"
 date: 2026-10-01T01:44:35.179475+05:30
 draft: false
-images: ["images/why-its-important-to-not-put-your-pc-on-the-floor.jpg"]
-thumbnail: "images/why-its-important-to-not-put-your-pc-on-the-floor.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-its-important-to-not-put-your-pc-on-the-floor.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-its-important-to-not-put-your-pc-on-the-floor.webp"
 description: "Placing a PC tower on the floor invites dust, heat and fan strain, cutting performance and halving component lifespan. Learn mitigation tactics."
 categories: ["Hardware"]
 tags: ["PC maintenance", "dust management", "thermal performance"]

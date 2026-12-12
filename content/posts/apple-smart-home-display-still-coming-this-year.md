@@ -2,8 +2,8 @@
 title: "Apple’s 7‑Inch Smart Home Display Confirmed for 2024"
 date: 2026-09-01T02:30:06.606227+05:30
 draft: false
-images: ["images/apple-smart-home-display-still-coming-this-year.jpg"]
-thumbnail: "images/apple-smart-home-display-still-coming-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-smart-home-display-still-coming-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-smart-home-display-still-coming-this-year.webp"
 description: "Apple confirms its first home screen device—a 7‑inch display with facial recognition, tvOS‑based OS, and $350 price, shipping before year‑end 2024."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "Display"]

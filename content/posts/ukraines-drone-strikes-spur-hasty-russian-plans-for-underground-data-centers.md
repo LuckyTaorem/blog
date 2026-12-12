@@ -2,8 +2,8 @@
 title: "Russia’s Underground Data Centers: New Defense"
 date: 2026-11-08T01:04:16.408137+05:30
 draft: false
-images: ["images/ukraines-drone-strikes-spur-hasty-russian-plans-for-underground-data-centers.jpg"]
-thumbnail: "images/ukraines-drone-strikes-spur-hasty-russian-plans-for-underground-data-centers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ukraines-drone-strikes-spur-hasty-russian-plans-for-underground-data-centers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ukraines-drone-strikes-spur-hasty-russian-plans-for-underground-data-centers.webp"
 description: "Explore how Ukraine’s drone attacks forced Russia to relocate AI supercomputers underground, the security implications, and future resilience plans."
 categories: ["Security"]
 tags: ["Data Centers", "Cybersecurity", "Infrastructure"]

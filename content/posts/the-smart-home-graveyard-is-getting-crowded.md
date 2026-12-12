@@ -2,8 +2,8 @@
 title: "June Oven: Apple Engineers’ Smart Cooking Revolution"
 date: 2026-09-29T15:34:53.432879+05:30
 draft: false
-images: ["images/the-smart-home-graveyard-is-getting-crowded.jpg"]
-thumbnail: "images/the-smart-home-graveyard-is-getting-crowded.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-smart-home-graveyard-is-getting-crowded.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-smart-home-graveyard-is-getting-crowded.webp"
 description: "Former Apple engineers created the June Oven, a $1,495 appliance with a built‑in scale, camera, and AI that cooks food, reshaping kitchen tech."
 categories: ["Hardware"]
 tags: ["June Oven","Smart Kitchen","IoT"]

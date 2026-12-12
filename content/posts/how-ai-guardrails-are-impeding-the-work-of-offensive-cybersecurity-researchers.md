@@ -2,8 +2,8 @@
 title: "AI Guardrails Hamper Offensive Cyber Research"
 date: 2026-07-25T21:59:19.899967+05:30
 draft: false
-images: ["images/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers.jpg"]
-thumbnail: "images/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers.webp"
 description: "Strict guardrails from Anthropic and OpenAI limit offensive security work, pushing U.S. researchers to unrestricted open‑source and Chinese AI models."
 categories: ["Security"]
 tags: ["AI guardrails", "offensive security", "open source AI"]

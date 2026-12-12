@@ -2,8 +2,8 @@
 title: "Apple Responds to Epic"
 date: 2026-07-20T12:05:39.118590+05:30
 draft: false
-images: ["images/apple-says-epics-arguments-against-pausing-the-case-are-wrong.jpg"]
-thumbnail: "images/apple-says-epics-arguments-against-pausing-the-case-are-wrong.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-epics-arguments-against-pausing-the-case-are-wrong.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-epics-arguments-against-pausing-the-case-are-wrong.webp"
 description: "Apple says Epic's arguments against pausing the case are wrong, as reported by tech experts like Marcus Mendes, a Brazilian tech podcaster and journalist."
 categories: ["Software"]
 tags: ["Apple", "Epic", "Tech Law"]

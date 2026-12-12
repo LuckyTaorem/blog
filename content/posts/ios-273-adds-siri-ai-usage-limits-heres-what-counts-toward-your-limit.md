@@ -2,8 +2,8 @@
 title: "iOS 27.3 Introduces Siri AI Usage Limits – What Counts?"
 date: 2026-11-28T17:42:27.297154+05:30
 draft: false
-images: ["images/ios-273-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit.jpg"]
-thumbnail: "images/ios-273-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit.webp"
 description: "Apple's iOS 27.3 adds Siri AI usage caps; iCloud+ lifts the ceiling. Discover how limits are counted, real‑world effects, and developer implications."
 categories: ["Artificial Intelligence"]
 tags: ["iOS 27.3", "Siri AI", "iCloud+"]

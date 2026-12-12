@@ -2,8 +2,8 @@
 title: "Germany’s Data Center Boom Collides With Climate Goals"
 date: 2026-10-26T00:02:08.342175+05:30
 draft: false
-images: ["images/europe-wants-data-centers-its-climate-goals-are-getting-in-the-way.jpg"]
-thumbnail: "images/europe-wants-data-centers-its-climate-goals-are-getting-in-the-way.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/europe-wants-data-centers-its-climate-goals-are-getting-in-the-way.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/europe-wants-data-centers-its-climate-goals-are-getting-in-the-way.webp"
 description: "Germany plans to double data centers and quadruple AI compute by 2030, but new waste‑heat recycling rules clash with EU climate targets, sparking industry backlash and risk."
 categories: ["Cloud Computing"]
 tags: ["Germany", "Data Centers", "AI Policy"]

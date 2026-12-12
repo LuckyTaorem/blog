@@ -2,8 +2,8 @@
 title: "CrowdStrike buys AI‑Security firms for $495M total"
 date: 2026-11-04T23:30:53.199350+05:30
 draft: false
-images: ["images/crowdstrike-to-shell-out-nearly-500m-for-2-ai-security-startups-as-the-market-for-securing-agents-takes-off.jpg"]
-thumbnail: "images/crowdstrike-to-shell-out-nearly-500m-for-2-ai-security-startups-as-the-market-for-securing-agents-takes-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crowdstrike-to-shell-out-nearly-500m-for-2-ai-security-startups-as-the-market-for-securing-agents-takes-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crowdstrike-to-shell-out-nearly-500m-for-2-ai-security-startups-as-the-market-for-securing-agents-takes-off.webp"
 description: "CrowdStrike acquires Fiddler AI and Dreadnode for nearly $500 million, adding observability and automated testing to Falcon for enterprise AI agents."
 categories: ["Security"]
 tags: ["CrowdStrike", "AI security", "M&A"]

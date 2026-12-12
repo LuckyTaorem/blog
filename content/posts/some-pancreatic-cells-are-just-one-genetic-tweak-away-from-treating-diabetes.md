@@ -2,8 +2,8 @@
 title: "ALDH3B2 Silencing Turns Duct Cells Into Insulin Makers"
 date: 2026-09-30T01:40:24.523637+05:30
 draft: false
-images: ["images/some-pancreatic-cells-are-just-one-genetic-tweak-away-from-treating-diabetes.jpg"]
-thumbnail: "images/some-pancreatic-cells-are-just-one-genetic-tweak-away-from-treating-diabetes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-pancreatic-cells-are-just-one-genetic-tweak-away-from-treating-diabetes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/some-pancreatic-cells-are-just-one-genetic-tweak-away-from-treating-diabetes.webp"
 description: "Harvard researchers silenced ALDH3B2, boosting pancreatic duct‑to‑beta conversion to 8.5% and restoring near‑normal glucose in diabetic mice for weeks."
 categories: ["Healthcare Tech"]
 tags: ["gene therapy", "diabetes", "pancreatic research"]

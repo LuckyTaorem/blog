@@ -2,8 +2,8 @@
 title: "Apple Omitted TV & HomePod"
 date: 2026-07-02T12:25:31.056397+05:30
 draft: false
-images: ["images/apple-left-apple-tv-homepod-out-of-wwdc-and-siri-ai-is-the-culprit.jpg"]
-thumbnail: "images/apple-left-apple-tv-homepod-out-of-wwdc-and-siri-ai-is-the-culprit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-left-apple-tv-homepod-out-of-wwdc-and-siri-ai-is-the-culprit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-left-apple-tv-homepod-out-of-wwdc-and-siri-ai-is-the-culprit.webp"
 description: "Apple left Apple TV and HomePod out of WWDC, raising questions about Siri AI plans"
 categories: ["Software"]
 tags: ["Apple", "Siri AI", "WWDC 2026"]

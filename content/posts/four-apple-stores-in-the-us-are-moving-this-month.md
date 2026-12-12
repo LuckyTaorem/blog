@@ -2,8 +2,8 @@
 title: "Apple Moves Four U.S. Stores in July – Impact Explained"
 date: 2026-07-24T11:41:21.702281+05:30
 draft: false
-images: ["images/four-apple-stores-in-the-us-are-moving-this-month.jpg"]
-thumbnail: "images/four-apple-stores-in-the-us-are-moving-this-month.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/four-apple-stores-in-the-us-are-moving-this-month.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/four-apple-stores-in-the-us-are-moving-this-month.webp"
 description: "Apple is moving four U.S. stores—in New York, Mississippi, Michigan, and Colorado—to new mall spots this July, signaling evolving retail strategy."
 categories: ["Business"]
 tags: ["Apple", "Retail", "Store Relocation"]

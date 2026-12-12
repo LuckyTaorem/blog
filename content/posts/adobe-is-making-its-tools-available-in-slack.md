@@ -2,8 +2,8 @@
 title: "Adobe Integrates Full Creative Suite into Slack AI Bot"
 date: 2026-09-04T13:42:53.583210+05:30
 draft: false
-images: ["images/adobe-is-making-its-tools-available-in-slack.jpg"]
-thumbnail: "images/adobe-is-making-its-tools-available-in-slack.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-is-making-its-tools-available-in-slack.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-is-making-its-tools-available-in-slack.webp"
 description: "Adobe embeds Firefly, Photoshop, Premiere and 70+ Creative Cloud tools into Slack, enabling teams to create, edit and share assets via Slackbot."
 categories: ["Creative/Design"]
 tags: ["Adobe", "Slack", "AI Integration"]

@@ -2,8 +2,8 @@
 title: "New Leaks Reveal iPhone Pro Redesign & Duo 2 Details"
 date: 2026-11-28T05:10:27.631010+05:30
 draft: false
-images: ["images/new-leaks-detail-next-years-iphone-pro-redesign-and-iphone-duo-2.jpg"]
-thumbnail: "images/new-leaks-detail-next-years-iphone-pro-redesign-and-iphone-duo-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-leaks-detail-next-years-iphone-pro-redesign-and-iphone-duo-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-leaks-detail-next-years-iphone-pro-redesign-and-iphone-duo-2.webp"
 description: "Recent leaks expose the upcoming iPhone Pro redesign and the mysterious iPhone Duo 2, sparking debate on Apple’s hardware strategy and future ecosystem."
 categories: ["Hardware"]
 tags: ["iPhone", "Leaks", "Apple"]

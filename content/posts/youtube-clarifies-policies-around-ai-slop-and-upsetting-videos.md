@@ -2,8 +2,8 @@
 title: "YouTube Fights AI Slop with New Monetization Rules"
 date: 2026-07-20T22:31:25.375337+05:30
 draft: false
-images: ["images/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos.jpg"]
-thumbnail: "images/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos.webp"
 description: "YouTube updates its policies to demonetize low_quality AI slop and distressing content to protect viewer experience and creator integrity."
 categories: ["Artificial Intelligence"]
 tags: ["YouTube", "AI Content", "Monetization"]

@@ -2,8 +2,8 @@
 title: "Apple watchOS 27.3 Beta Launches Audio Intelligence"
 date: 2026-11-06T16:53:30.267589+05:30
 draft: false
-images: ["images/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features.jpg"]
-thumbnail: "images/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-latest-watchos-beta-includes-its-new-always-on-audio-intelligence-features.webp"
 description: "Apple’s watchOS 27.3 developer beta adds audio intelligence, Siri Recap, Live Rewind, a redesigned Health app, and broader language support."
 categories: ["Software"]
 tags: ["watchOS", "Apple", "Audio Intelligence"]

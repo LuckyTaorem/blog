@@ -2,8 +2,8 @@
 title: "FMCSA Exempts Aurora & Kodiak Beacons Replace Triangles"
 date: 2026-10-12T16:47:04.910109+05:30
 draft: false
-images: ["images/techcrunch-mobility-a-roadblock-clears-for-self-driving-trucks.jpg"]
-thumbnail: "images/techcrunch-mobility-a-roadblock-clears-for-self-driving-trucks.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-a-roadblock-clears-for-self-driving-trucks.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-a-roadblock-clears-for-self-driving-trucks.webp"
 description: "Federal exemption lets Aurora and Kodiak AI use cab‑mounted beacons instead of roadside triangles, removing a key hurdle for freight trucks."
 categories: ["Robotics"]
 tags: ["autonomous trucking", "FMCSA exemption", "cab-mounted beacons"]

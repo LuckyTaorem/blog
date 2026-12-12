@@ -2,8 +2,8 @@
 title: "Ember Mug 3 Review 2026: Bigger Capacity & Slider Lid"
 date: 2026-12-04T19:19:59.787229+05:30
 draft: false
-images: ["images/ember-mug-3-review-2026-bigger-than-ever.jpg"]
-thumbnail: "images/ember-mug-3-review-2026-bigger-than-ever.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ember-mug-3-review-2026-bigger-than-ever.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ember-mug-3-review-2026-bigger-than-ever.webp"
 description: "WIRED’s Alexis Berger reviews the Ember Mug 3, a 2026 temperature‑controlled mug with a 16‑oz capacity, slider lid, on‑mug controls, and new pricing."
 categories: ["Hardware"]
 tags: ["Ember", "temperature-controlled mug", "product review"]

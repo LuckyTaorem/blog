@@ -2,8 +2,8 @@
 title: "Apple Introduces Reachability for iPhone Duo via Update"
 date: 2026-10-31T01:32:33.426249+05:30
 draft: false
-images: ["images/apple-says-reachability-feature-coming-to-iphone-duo-later-this-year.jpg"]
-thumbnail: "images/apple-says-reachability-feature-coming-to-iphone-duo-later-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-reachability-feature-coming-to-iphone-duo-later-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-says-reachability-feature-coming-to-iphone-duo-later-this-year.webp"
 description: "Apple will roll out the Reachability feature to its dual‑screen iPhone Duo later this year, improving one‑hand use across both displays and UI."
 categories: ["Mobile Development"]
 tags: ["Reachability", "iPhone Duo", "Apple Software Update"]

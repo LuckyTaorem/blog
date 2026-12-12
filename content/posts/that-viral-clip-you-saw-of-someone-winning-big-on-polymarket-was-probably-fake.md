@@ -2,8 +2,8 @@
 title: "Polymarket Fake Bets Scandal"
 date: 2026-06-21T19:42:23.452502+00:00
 draft: false
-images: ["images/that-viral-clip-you-saw-of-someone-winning-big-on-polymarket-was-probably-fake.jpg"]
-thumbnail: "images/that-viral-clip-you-saw-of-someone-winning-big-on-polymarket-was-probably-fake.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/that-viral-clip-you-saw-of-someone-winning-big-on-polymarket-was-probably-fake.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/that-viral-clip-you-saw-of-someone-winning-big-on-polymarket-was-probably-fake.webp"
 description: "Polymarket pays people to create fake bet videos on social media, deceiving users with staged wins"
 categories: ["Software"]
 tags: ["Polymarket", "Fake Bets", "Social Media", "Scandal"]

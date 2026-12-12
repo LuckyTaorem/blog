@@ -2,8 +2,8 @@
 title: "Open vs Closed AI: The Shift Reshaping Tech Giants"
 date: 2026-07-14T22:18:27.008479+05:30
 draft: false
-images: ["images/the-real-ai-race-may-no-longer-be-at-the-frontier.jpg"]
-thumbnail: "images/the-real-ai-race-may-no-longer-be-at-the-frontier.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-ai-race-may-no-longer-be-at-the-frontier.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-ai-race-may-no-longer-be-at-the-frontier.webp"
 description: "Tech leaders debate open AI models vs proprietary systems, with Hugging Face and Microsoft advocating for transparency and control."
 categories: ["Artificial Intelligence"]
 tags: ["AI Models", "Open Source", "Tech Competition", "Hugging Face", "Anthropic"]

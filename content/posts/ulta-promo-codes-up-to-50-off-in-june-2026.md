@@ -2,8 +2,8 @@
 title: "Ulta Promo Codes: Up to 50% Off in June 2026"
 date: 2026-06-18T13:31:41.077370+00:00
 draft: false
-images: ["images/ulta-promo-codes-up-to-50-off-in-june-2026.jpg"]
-thumbnail: "images/ulta-promo-codes-up-to-50-off-in-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ulta-promo-codes-up-to-50-off-in-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ulta-promo-codes-up-to-50-off-in-june-2026.webp"
 description: "Get up to 50% off beauty products with Ulta promo codes and stay on top of the latest trends without breaking the bank this June."
 categories: ["Promo Code"]
 tags: ["Ulta", "beauty products", "makeup", "beauty tech", "promotional codes"]

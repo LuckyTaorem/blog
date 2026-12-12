@@ -2,8 +2,8 @@
 title: "Apple’s M6 Mac Mini: Price Hike, AI Boost & New Chips"
 date: 2026-09-03T00:24:57.634770+05:30
 draft: false
-images: ["images/apples-latest-mac-mini-runs-on-a-new-m6-chip-and-starts-at-899.jpg"]
-thumbnail: "images/apples-latest-mac-mini-runs-on-a-new-m6-chip-and-starts-at-899.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-latest-mac-mini-runs-on-a-new-m6-chip-and-starts-at-899.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-latest-mac-mini-runs-on-a-new-m6-chip-and-starts-at-899.webp"
 description: "Apple’s new M6 Mac Mini starts at $899, doubling storage and AI speed. Here’s the full breakdown of specs, pricing, and industry impact."
 categories: ["Hardware"]
 tags: ["Apple", "Mac Mini", "M6 Chip", "AI Hardware", "Tech News"]

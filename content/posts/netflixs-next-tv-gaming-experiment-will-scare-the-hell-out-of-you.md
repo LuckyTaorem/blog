@@ -2,8 +2,8 @@
 title: "Netflix Gaming Evolution"
 date: 2026-07-05T12:25:55.154047+05:30
 draft: false
-images: ["images/netflixs-next-tv-gaming-experiment-will-scare-the-hell-out-of-you.jpg"]
-thumbnail: "images/netflixs-next-tv-gaming-experiment-will-scare-the-hell-out-of-you.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflixs-next-tv-gaming-experiment-will-scare-the-hell-out-of-you.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflixs-next-tv-gaming-experiment-will-scare-the-hell-out-of-you.webp"
 description: "Netflix pushes into cloud-based gaming with a new horror experience"
 categories: ["Gaming"]
 tags: ["Netflix", "Cloud Gaming", "Gaming Initiative"]

@@ -2,8 +2,8 @@
 title: "Northrop Grumman’s MRV & MEPs Reach Geosynchronous Orbit"
 date: 2026-07-28T11:40:10.648695+05:30
 draft: false
-images: ["images/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about.jpg"]
-thumbnail: "images/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-is-the-worlds-most-advanced-robotic-servicing-satellitethat-we-know-about.webp"
 description: "Northrop Grumman’s MRV and three MEPs launched on SpaceX’s Falcon 9, kicking off a decade‑long mission to service geosynchronous satellites in orbit."
 categories: ["Space"]
 tags: ["Northrop Grumman", "Mission Robotic Vehicle", "Satellite Servicing"]

@@ -2,8 +2,8 @@
 title: "AirPods Max 2 Price Drop"
 date: 2026-06-23T21:51:22.005777+05:30
 draft: false
-images: ["images/airpods-max-2-plunge-to-record-low-399-ahead-of-amazon-prime-day.jpg"]
-thumbnail: "images/airpods-max-2-plunge-to-record-low-399-ahead-of-amazon-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-max-2-plunge-to-record-low-399-ahead-of-amazon-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-max-2-plunge-to-record-low-399-ahead-of-amazon-prime-day.webp"
 description: "Amazon drops AirPods Max 2 price to $399 ahead of Prime Day"
 categories: ["Hardware"]
 tags: ["AirPods Max 2", "Amazon Prime Day", "Apple Headphones"]

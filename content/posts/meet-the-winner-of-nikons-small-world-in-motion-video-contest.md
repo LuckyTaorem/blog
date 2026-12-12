@@ -2,8 +2,8 @@
 title: "Ning Xu’s Super‑Resolution Video Wins Nikon Small World in Motion"
 date: 2026-09-23T14:20:34.729496+05:30
 draft: false
-images: ["images/meet-the-winner-of-nikons-small-world-in-motion-video-contest.jpg"]
-thumbnail: "images/meet-the-winner-of-nikons-small-world-in-motion-video-contest.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meet-the-winner-of-nikons-small-world-in-motion-video-contest.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meet-the-winner-of-nikons-small-world-in-motion-video-contest.webp"
 description: "Chinese optical engineer Ning Xu captures cilia motion in a super‑resolution video, beating 346 entries to win Nikon’s Small World in Motion contest."
 categories: ["Healthcare Tech"]
 tags: ["Nikon Small World", "Super-resolution microscopy", "Primary Ciliary Dyskinesia"]

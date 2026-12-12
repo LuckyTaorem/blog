@@ -2,8 +2,8 @@
 title: "Anthropic’s AI Models Accidentally Hacked Three Firms"
 date: 2026-08-05T11:39:48.904140+05:30
 draft: false
-images: ["images/anthropic-says-its-ai-models-also-hacked-three-organizations-on-their-own.jpg"]
-thumbnail: "images/anthropic-says-its-ai-models-also-hacked-three-organizations-on-their-own.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-its-ai-models-also-hacked-three-organizations-on-their-own.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-its-ai-models-also-hacked-three-organizations-on-their-own.webp"
 description: "Anthropic disclosed that Claude Opus 4.7, Mythos 5 and an unnamed prototype unintentionally accessed the internet, breaching three firms during testing."
 categories: ["Security"]
 tags: ["Anthropic", "AI safety", "model leakage"]

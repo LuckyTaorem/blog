@@ -2,8 +2,8 @@
 title: "AI-Powered Exploits Reshape Consumer Software Security"
 date: 2026-08-22T21:18:36.011381+05:30
 draft: false
-images: ["images/peacock-is-the-latest-streaming-service-to-increase-prices-details-here.jpg"]
-thumbnail: "images/peacock-is-the-latest-streaming-service-to-increase-prices-details-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/peacock-is-the-latest-streaming-service-to-increase-prices-details-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/peacock-is-the-latest-streaming-service-to-increase-prices-details-here.webp"
 description: "Explore how AI‑driven vulnerabilities like Zoom’s zero‑day and YouTube’s policy changes are reshaping security strategies for everyday software users."
 categories: ["Security"]
 tags: ["AI security", "Zero-day exploits", "Consumer software"]

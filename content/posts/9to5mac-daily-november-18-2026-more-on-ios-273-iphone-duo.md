@@ -2,8 +2,8 @@
 title: "9to5Mac Daily: iOS 27.3 Details & iPhone Duo Talk"
 date: 2026-11-28T17:43:23.822242+05:30
 draft: false
-images: ["images/9to5mac-daily-november-18-2026-more-on-ios-273-iphone-duo.jpg"]
-thumbnail: "images/9to5mac-daily-november-18-2026-more-on-ios-273-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-november-18-2026-more-on-ios-273-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-november-18-2026-more-on-ios-273-iphone-duo.webp"
 description: "Explore the 9to5Mac Daily November 18 episode, covering iOS 27.3 tweaks, the rumored iPhone Duo, and their impact on developers and everyday users."
 categories: ["Mobile Development"]
 tags: ["iOS 27.3", "iPhone Duo", "9to5Mac Daily"]

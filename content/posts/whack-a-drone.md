@@ -2,8 +2,8 @@
 title: "Odyssey Robot’s Empty Pasadena Office: What It Means"
 date: 2026-07-26T22:01:14.596140+05:30
 draft: false
-images: ["images/whack-a-drone.jpg"]
-thumbnail: "images/whack-a-drone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whack-a-drone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whack-a-drone.webp"
 description: "A rare look inside Odyssey Robot’s empty Pasadena office sparks questions about the startup’s trajectory and the wider UAV industry’s health."
 categories: ["Robotics"]
 tags: ["Odyssey Robot", "Drone Startup", "Pasadena coworking"]

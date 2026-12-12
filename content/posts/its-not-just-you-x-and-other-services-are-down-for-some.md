@@ -2,8 +2,8 @@
 title: "Apple Tech News Uncovered"
 date: 2026-06-25T20:53:26.339331+05:30
 draft: false
-images: ["images/its-not-just-you-x-and-other-services-are-down-for-some.jpg"]
-thumbnail: "images/its-not-just-you-x-and-other-services-are-down-for-some.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/its-not-just-you-x-and-other-services-are-down-for-some.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/its-not-just-you-x-and-other-services-are-down-for-some.webp"
 description: "Exploring the latest Apple news, updates, and innovations in tech industry"
 categories: ["Software"]
 tags: ["Apple", "Tech News", "Innovations"]

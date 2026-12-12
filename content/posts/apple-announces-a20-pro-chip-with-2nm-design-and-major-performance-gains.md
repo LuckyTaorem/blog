@@ -2,8 +2,8 @@
 title: "Apple’s A20 Pro Chip: What We Know and Why It Matters"
 date: 2026-09-15T01:25:33.487735+05:30
 draft: false
-images: ["images/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains.jpg"]
-thumbnail: "images/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-a20-pro-chip-with-2nm-design-and-major-performance-gains.webp"
 description: "An in‑depth look at Apple’s rumored A20 Pro chip, exploring its potential specs, industry impact, technical challenges, and future roadmap ahead."
 categories: ["Hardware"]
 tags: ["Apple", "A20 Pro", "Chip Architecture"]

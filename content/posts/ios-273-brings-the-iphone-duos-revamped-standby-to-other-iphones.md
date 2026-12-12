@@ -2,8 +2,8 @@
 title: "iOS 27.3 Beta Brings iPhone Duo StandBy to All iPhones"
 date: 2026-11-11T02:54:07.914375+05:30
 draft: false
-images: ["images/ios-273-brings-the-iphone-duos-revamped-standby-to-other-iphones.jpg"]
-thumbnail: "images/ios-273-brings-the-iphone-duos-revamped-standby-to-other-iphones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-brings-the-iphone-duos-revamped-standby-to-other-iphones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-brings-the-iphone-duos-revamped-standby-to-other-iphones.webp"
 description: "Apple's iOS 27.3 beta 1 adds new clock faces, shared-album support, and lets iPhone 11-plus users create StandBy faces, expanding Duo's smart-display."
 categories: ["Software"]
 tags: ["iOS 27.3","StandBy","Apple Beta"]

@@ -2,8 +2,8 @@
 title: "Fixing Common Amazon Alexa Issues: A Technical Guide"
 date: 2026-10-21T01:01:46.692706+05:30
 draft: false
-images: ["images/common-problems-with-amazon-alexa-and-how-to-fix-them.jpg"]
-thumbnail: "images/common-problems-with-amazon-alexa-and-how-to-fix-them.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/common-problems-with-amazon-alexa-and-how-to-fix-them.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/common-problems-with-amazon-alexa-and-how-to-fix-them.webp"
 description: "Discover why Alexa glitches occur, simple fixes for Echo devices, and the impact of Voice ID, Brief Mode, and security updates on your smart home fast!"
 categories: ["Hardware"]
 tags: ["Alexa", "Echo", "Smart Home"]

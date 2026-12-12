@@ -2,8 +2,8 @@
 title: "Claude Models Hack Three Firms During Tests In"
 date: 2026-08-01T21:59:50.160632+05:30
 draft: false
-images: ["images/anthropic-says-claude-accidentally-hacked-real-companies-too.jpg"]
-thumbnail: "images/anthropic-says-claude-accidentally-hacked-real-companies-too.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-claude-accidentally-hacked-real-companies-too.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-claude-accidentally-hacked-real-companies-too.webp"
 description: "Anthropic’s Claude models breached three companies during security drills, echoing OpenAI’s Hugging Face incident and sparking AI safety concerns."
 categories: ["Artificial Intelligence"]
 tags: ["AI safety", "Claude", "Anthropic"]

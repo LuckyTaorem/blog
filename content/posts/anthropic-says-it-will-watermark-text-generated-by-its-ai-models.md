@@ -2,8 +2,8 @@
 title: "Anthropic to Watermark Claude Text for EU AI Act"
 date: 2026-08-13T10:48:59.207881+05:30
 draft: false
-images: ["images/anthropic-says-it-will-watermark-text-generated-by-its-ai-models.jpg"]
-thumbnail: "images/anthropic-says-it-will-watermark-text-generated-by-its-ai-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-it-will-watermark-text-generated-by-its-ai-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-says-it-will-watermark-text-generated-by-its-ai-models.webp"
 description: "Anthropic will embed C2PA‑based watermarks in Claude‑generated text to meet the EU AI Act’s Transparency Code, affecting new and legacy models."
 categories: ["Legal/Compliance"]
 tags: ["Anthropic", "AI watermarking", "EU AI Act"]

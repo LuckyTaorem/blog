@@ -2,8 +2,8 @@
 title: "Samsung Gets FDA Clearance for Hearing‑Aid on Buds"
 date: 2026-08-14T06:23:55.765887+05:30
 draft: false
-images: ["images/samsung-says-a-hearing-aid-feature-is-coming-to-galaxy-buds-later-this-year.jpg"]
-thumbnail: "images/samsung-says-a-hearing-aid-feature-is-coming-to-galaxy-buds-later-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-says-a-hearing-aid-feature-is-coming-to-galaxy-buds-later-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-says-a-hearing-aid-feature-is-coming-to-galaxy-buds-later-this-year.webp"
 description: "Samsung’s FDA‑cleared hearing‑aid mode for Galaxy Buds 3 Pro and 4 Pro provides OTC sound amplification, a five‑minute medical‑grade hearing test, and syncs results to Samsung Health."
 categories: ["Healthcare Tech"]
 tags: ["Samsung", "Hearing Aid", "Galaxy Buds"]

@@ -2,8 +2,8 @@
 title: "Lenovo Yoga Slim 7X Drops to $999 at Best Buy"
 date: 2026-09-21T14:46:34.737459+05:30
 draft: false
-images: ["images/lenovos-yoga-slim-7x-is-the-most-laptop-that-1000-can-currently-buy.jpg"]
-thumbnail: "images/lenovos-yoga-slim-7x-is-the-most-laptop-that-1000-can-currently-buy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lenovos-yoga-slim-7x-is-the-most-laptop-that-1000-can-currently-buy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lenovos-yoga-slim-7x-is-the-most-laptop-that-1000-can-currently-buy.webp"
 description: "Best Buy slashes the Lenovo Yoga Slim 7X to $999, delivering a Snapdragon X2-powered 14-inch OLED laptop with 16 GB RAM, 1 TB SSD and Wi‑Fi 7."
 categories: ["Hardware"]
 tags: ["Lenovo Yoga Slim 7X", "Best Buy Deal", "Snapdragon X2"]

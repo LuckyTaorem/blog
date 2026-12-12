@@ -2,8 +2,8 @@
 title: "Nvidia Tightens AI Financing Rules After CEO Exit"
 date: 2026-11-21T03:49:46.283780+05:30
 draft: false
-images: ["images/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds.jpg"]
-thumbnail: "images/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds.webp"
 description: "Nvidia clarifies its loan guarantees for neoclouds and AI startups, outlining new criteria after Jensen Huang’s departure and its impact on the AI boom."
 categories: ["Business"]
 tags: ["Nvidia", "AI financing", "Neocloud"]

@@ -2,8 +2,8 @@
 title: "Eco-Surveillance: The Power of eDNA and Spiderwebs"
 date: 2026-09-02T13:35:43.254489+05:30
 draft: false
-images: ["images/welcome-to-the-spiderverse-a-world-measured-through-webs.jpg"]
-thumbnail: "images/welcome-to-the-spiderverse-a-world-measured-through-webs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/welcome-to-the-spiderverse-a-world-measured-through-webs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/welcome-to-the-spiderverse-a-world-measured-through-webs.webp"
 description: "Explore how researchers use eDNA and synthetic spiderwebs to monitor biodiversity and track invasive species without harming natural habitats."
 categories: ["Data Science"]
 tags: ["eDNA", "Biodiversity", "Conservation Tech"]

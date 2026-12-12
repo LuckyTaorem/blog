@@ -2,8 +2,8 @@
 title: "Gaming Laptops Expensive"
 date: 2026-07-10T12:33:34.017600+05:30
 draft: false
-images: ["images/gaming-laptops-are-too-expensive-right-now-but-this-ones-a-good-value.jpg"]
-thumbnail: "images/gaming-laptops-are-too-expensive-right-now-but-this-ones-a-good-value.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gaming-laptops-are-too-expensive-right-now-but-this-ones-a-good-value.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gaming-laptops-are-too-expensive-right-now-but-this-ones-a-good-value.webp"
 description: "Gaming laptops are too expensive due to RAM and storage costs, but MSI Katana offers good value"
 categories: ["Gaming"]
 tags: ["Gaming Laptops", "MSI Katana", "Nvidia RTX 5060"]

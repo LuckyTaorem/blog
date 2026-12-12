@@ -2,8 +2,8 @@
 title: "SpaceX‑Tesla Merger Talks: What the Committees Reveal"
 date: 2026-10-28T15:28:19.271347+05:30
 draft: false
-images: ["images/spacex-and-tesla-are-exploring-a-possible-merger.jpg"]
-thumbnail: "images/spacex-and-tesla-are-exploring-a-possible-merger.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-and-tesla-are-exploring-a-possible-merger.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-and-tesla-are-exploring-a-possible-merger.webp"
 description: "SpaceX and Tesla have set up independent committees to evaluate a merger, outlining voting power, approval thresholds, and AI‑robotics synergies."
 categories: ["Business"]
 tags: ["SpaceX", "Tesla", "Merger"]

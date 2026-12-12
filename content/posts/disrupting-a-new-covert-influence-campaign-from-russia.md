@@ -2,8 +2,8 @@
 title: "OpenAI Exposes Russian AI-Powered Influence Operation"
 date: 2026-09-03T00:23:32.480928+05:30
 draft: false
-images: ["images/disrupting-a-new-covert-influence-campaign-from-russia.jpg"]
-thumbnail: "images/disrupting-a-new-covert-influence-campaign-from-russia.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/disrupting-a-new-covert-influence-campaign-from-russia.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/disrupting-a-new-covert-influence-campaign-from-russia.webp"
 description: "OpenAI dismantles a Russian covert influence campaign using AI-generated content, fake think tanks, and stolen research to manipulate global opinion."
 categories: ["Security"]
 tags: ["OpenAI", "Cybersecurity", "Disinformation", "AI Ethics", "Russia"]

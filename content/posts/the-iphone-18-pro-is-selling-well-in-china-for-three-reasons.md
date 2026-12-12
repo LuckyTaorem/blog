@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro & Pro Max Surge in China: 3 Key Drivers"
 date: 2026-10-10T01:46:53.277542+05:30
 draft: false
-images: ["images/the-iphone-18-pro-is-selling-well-in-china-for-three-reasons.jpg"]
-thumbnail: "images/the-iphone-18-pro-is-selling-well-in-china-for-three-reasons.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-iphone-18-pro-is-selling-well-in-china-for-three-reasons.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-iphone-18-pro-is-selling-well-in-china-for-three-reasons.webp"
 description: "Apple's iPhone 18 Pro and Pro Max dominate China's launch week, driven by premium design, camera upgrades, and seamless Apple ecosystem integration."
 categories: ["Business"]
 tags: ["iPhone 18", "China market", "Apple ecosystem"]

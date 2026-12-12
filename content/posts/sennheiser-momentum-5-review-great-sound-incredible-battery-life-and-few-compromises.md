@@ -2,8 +2,8 @@
 title: "Sennheiser Momentum 5: Sound, Battery, and ANC Showdown"
 date: 2026-09-29T02:50:50.134460+05:30
 draft: false
-images: ["images/sennheiser-momentum-5-review-great-sound-incredible-battery-life-and-few-compromises.jpg"]
-thumbnail: "images/sennheiser-momentum-5-review-great-sound-incredible-battery-life-and-few-compromises.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sennheiser-momentum-5-review-great-sound-incredible-battery-life-and-few-compromises.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sennheiser-momentum-5-review-great-sound-incredible-battery-life-and-few-compromises.webp"
 description: "Explore the Sennheiser Momentum 5 headphones—balanced sound, killer battery life, advanced ANC, and a customizable app that outperforms rivals."
 categories: ["Hardware"]
 tags: ["Headphones", "AudioTech", "Sennheiser"]

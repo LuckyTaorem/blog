@@ -2,8 +2,8 @@
 title: "Prime Day Fitness Tech"
 date: 2026-07-07T12:33:38.251063+05:30
 draft: false
-images: ["images/best-prime-day-fitness-tech-deals-2026-up-to-250-off.jpg"]
-thumbnail: "images/best-prime-day-fitness-tech-deals-2026-up-to-250-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-fitness-tech-deals-2026-up-to-250-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-fitness-tech-deals-2026-up-to-250-off.webp"
 description: "Discover the best Prime Day fitness tech deals on smartwatches, fitness trackers, and more"
 categories: ["Hardware"]
 tags: ["Prime Day", "Fitness Tech", "Smartwatches", "Fitness Trackers"]

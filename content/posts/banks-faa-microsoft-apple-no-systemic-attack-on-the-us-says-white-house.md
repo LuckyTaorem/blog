@@ -2,8 +2,8 @@
 title: "White House Denies Systemic Attack on US Tech Giants"
 date: 2026-11-29T17:56:03.419644+05:30
 draft: false
-images: ["images/banks-faa-microsoft-apple-no-systemic-attack-on-the-us-says-white-house.jpg"]
-thumbnail: "images/banks-faa-microsoft-apple-no-systemic-attack-on-the-us-says-white-house.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/banks-faa-microsoft-apple-no-systemic-attack-on-the-us-says-white-house.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/banks-faa-microsoft-apple-no-systemic-attack-on-the-us-says-white-house.webp"
 description: "The White House refutes claims of a coordinated cyber‑attack on banks, the FAA, Microsoft and Apple, outlining the broader security implications."
 categories: ["Security"]
 tags: ["White House", "Cybersecurity", "Tech Industry"]

@@ -2,8 +2,8 @@
 title: "Complete Checklist to Buy a Used Anker Power Station Today"
 date: 2026-12-05T18:02:42.138607+05:30
 draft: false
-images: ["images/heres-what-you-should-look-for-before-buying-a-used-anker-power-station.jpg"]
-thumbnail: "images/heres-what-you-should-look-for-before-buying-a-used-anker-power-station.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-what-you-should-look-for-before-buying-a-used-anker-power-station.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-what-you-should-look-for-before-buying-a-used-anker-power-station.webp"
 description: "Detailed checklist to confirm model, condition, performance, and warranty when purchasing a used Anker power station, guaranteeing up to ten years of reliable off‑grid power."
 categories: ["Hardware"]
 tags: ["Anker", "Power Station", "Used Gear"]

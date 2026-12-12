@@ -2,8 +2,8 @@
 title: "Pixi’s AR Messaging: The Future of Texting?"
 date: 2026-06-19T04:05:51.961904+00:00
 draft: false
-images: ["images/pixis-new-ios-app-turns-text-messages-into-interactive-ar-experiences.jpg"]
-thumbnail: "images/pixis-new-ios-app-turns-text-messages-into-interactive-ar-experiences.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pixis-new-ios-app-turns-text-messages-into-interactive-ar-experiences.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pixis-new-ios-app-turns-text-messages-into-interactive-ar-experiences.webp"
 description: "Pixi’s iOS app transforms texting with interactive AR. Explore how this tech works, its challenges, and why it could redefine digital communication."
 categories: ["Mobile Development"]
 tags: ["Augmented Reality", "Messaging Apps", "iOS Development", "Digital Communication", "Tech Innovation"]

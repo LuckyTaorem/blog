@@ -2,8 +2,8 @@
 title: "Tesla Cybercab Launches at $29,900 with $299 Fee"
 date: 2026-11-25T18:53:53.065797+05:30
 draft: false
-images: ["images/teslas-30000-cybercab-comes-with-a-299-monthly-catch.jpg"]
-thumbnail: "images/teslas-30000-cybercab-comes-with-a-299-monthly-catch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/teslas-30000-cybercab-comes-with-a-299-monthly-catch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/teslas-30000-cybercab-comes-with-a-299-monthly-catch.webp"
 description: "Tesla opens a limited release of its two‑seat, wheel‑less Cybercab for $29,900, but owners must pay $299 monthly to keep the autonomous software active."
 categories: ["Robotics"]
 tags: ["Tesla", "Cybercab", "Autonomous Vehicles"]

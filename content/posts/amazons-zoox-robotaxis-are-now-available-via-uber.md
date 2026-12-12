@@ -2,8 +2,8 @@
 title: "Zoox Robotaxis Now on Uber in Las Vegas: What It Means"
 date: 2026-11-17T05:20:18.740730+05:30
 draft: false
-images: ["images/amazons-zoox-robotaxis-are-now-available-via-uber.jpg"]
-thumbnail: "images/amazons-zoox-robotaxis-are-now-available-via-uber.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-zoox-robotaxis-are-now-available-via-uber.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazons-zoox-robotaxis-are-now-available-via-uber.webp"
 description: "Uber riders in Las Vegas can now ride Amazon‑owned Zoox robotaxis for free. Explore the tech, impact, and future of this autonomous partnership today."
 categories: ["Robotics"]
 tags: ["Uber", "Zoox", "Autonomous Vehicles"]

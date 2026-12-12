@@ -2,8 +2,8 @@
 title: "US Loses Measles Elimination Status, Years to Recovery"
 date: 2026-11-22T17:26:03.509235+05:30
 draft: false
-images: ["images/the-us-lost-its-measles-elimination-status-itll-take-years-to-get-it-back.jpg"]
-thumbnail: "images/the-us-lost-its-measles-elimination-status-itll-take-years-to-get-it-back.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-us-lost-its-measles-elimination-status-itll-take-years-to-get-it-back.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-us-lost-its-measles-elimination-status-itll-take-years-to-get-it-back.webp"
 description: "After 26 years, the US lost measles elimination status as transmission continues, prompting calls for higher vaccination rates and additional funding."
 categories: ["Healthcare Tech"]
 tags: ["Measles", "Public Health", "Vaccination"]

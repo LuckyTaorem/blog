@@ -2,8 +2,8 @@
 title: "Walmart’s $59.88 Ocarina of Time Pre‑Order Deal"
 date: 2026-09-12T13:36:14.045074+05:30
 draft: false
-images: ["images/ocarina-of-time-remake-physical-preorders-are-10-off-at-walmart.jpg"]
-thumbnail: "images/ocarina-of-time-remake-physical-preorders-are-10-off-at-walmart.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ocarina-of-time-remake-physical-preorders-are-10-off-at-walmart.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ocarina-of-time-remake-physical-preorders-are-10-off-at-walmart.webp"
 description: "Walmart offers the physical copy of the remastered Ocarina of Time for $59.88, $10 off the usual price, shipping by launch day, and a sparkly cover."
 categories: ["Gaming"]
 tags: ["Nintendo", "Zelda", "Walmart"]

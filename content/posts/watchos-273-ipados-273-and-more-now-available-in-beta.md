@@ -2,8 +2,8 @@
 title: "watchOS 27.3, iPadOS 27.3 and tvOS 27.3 Developer Betas"
 date: 2026-11-12T03:42:42.329702+05:30
 draft: false
-images: ["images/watchos-273-ipados-273-and-more-now-available-in-beta.jpg"]
-thumbnail: "images/watchos-273-ipados-273-and-more-now-available-in-beta.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-273-ipados-273-and-more-now-available-in-beta.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/watchos-273-ipados-273-and-more-now-available-in-beta.webp"
 description: "Apple rolls out developer betas for watchOS 27.3, iPadOS 27.3 and tvOS 27.3, bringing new APIs, UI tweaks, and performance gains for early adopters."
 categories: ["Software"]
 tags: ["watchOS", "iPadOS", "tvOS"]

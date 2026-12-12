@@ -2,8 +2,8 @@
 title: "Apple Watch AI Intelligence Beta: Live Rewind & Recaps"
 date: 2026-11-05T16:55:06.572318+05:30
 draft: false
-images: ["images/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing.jpg"]
-thumbnail: "images/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing.webp"
 description: "Apple’s Audio Intelligence AI enters beta on Watch Series 12 and Ultra 4, bringing sound, song, Live Rewind and Siri Recap with on‑device privacy."
 categories: ["Artificial Intelligence"]
 tags: ["Apple Watch", "Audio Intelligence", "AI Privacy"]

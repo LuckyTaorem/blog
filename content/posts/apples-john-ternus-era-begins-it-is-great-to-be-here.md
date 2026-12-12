@@ -2,8 +2,8 @@
 title: "Apple Unveils New CEO John Ternus at Landmark Event"
 date: 2026-09-12T13:35:56.532488+05:30
 draft: false
-images: ["images/apples-john-ternus-era-begins-it-is-great-to-be-here.jpg"]
-thumbnail: "images/apples-john-ternus-era-begins-it-is-great-to-be-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-john-ternus-era-begins-it-is-great-to-be-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-john-ternus-era-begins-it-is-great-to-be-here.webp"
 description: "Apple’s product launch introduced John Ternus as its first new CEO in over a decade, signaling strategic shifts and setting the tone for innovation."
 categories: ["Business"]
 tags: ["Apple", "John Ternus", "CEO transition"]

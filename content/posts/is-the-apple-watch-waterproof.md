@@ -2,8 +2,8 @@
 title: "Apple Watch Water‑Resistance: Myths, Limits & Care"
 date: 2026-08-04T13:22:28.754134+05:30
 draft: false
-images: ["images/is-the-apple-watch-waterproof.jpg"]
-thumbnail: "images/is-the-apple-watch-waterproof.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-the-apple-watch-waterproof.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/is-the-apple-watch-waterproof.webp"
 description: "Apple Watch isn’t waterproof but is water‑resistant. Learn the rating system, model differences, Water Lock, band limits, and protect your watch."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Water Resistance", "Wearables"]

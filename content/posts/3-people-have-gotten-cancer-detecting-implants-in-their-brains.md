@@ -2,8 +2,8 @@
 title: "Brain Implant Tech"
 date: 2026-07-07T23:04:58.280648+05:30
 draft: false
-images: ["images/3-people-have-gotten-cancer-detecting-implants-in-their-brains.jpg"]
-thumbnail: "images/3-people-have-gotten-cancer-detecting-implants-in-their-brains.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/3-people-have-gotten-cancer-detecting-implants-in-their-brains.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/3-people-have-gotten-cancer-detecting-implants-in-their-brains.webp"
 description: "Coherence Neuro develops brain implant to detect and treat cancer"
 categories: ["Healthcare Tech"]
 tags: ["Brain Implant", "Cancer Treatment", "Neuralink"]

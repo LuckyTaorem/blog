@@ -2,8 +2,8 @@
 title: "Apple Arcade Adds Two Puzzle Gems to Growing Catalog"
 date: 2026-08-15T09:35:44.130061+05:30
 draft: false
-images: ["images/two-new-games-coming-to-apple-arcades-growing-puzzle-catalog.jpg"]
-thumbnail: "images/two-new-games-coming-to-apple-arcades-growing-puzzle-catalog.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/two-new-games-coming-to-apple-arcades-growing-puzzle-catalog.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/two-new-games-coming-to-apple-arcades-growing-puzzle-catalog.webp"
 description: "Apple Arcade adds ad‑free Block Blast!+ and Art of Fauna: Cozy Puzzles+ on Sept 3, expanding its puzzle catalog with fresh content across the service."
 categories: ["Gaming"]
 tags: ["Apple Arcade", "Puzzle Games", "iOS Gaming"]

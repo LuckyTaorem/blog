@@ -2,8 +2,8 @@
 title: "Used iPhones Now Better"
 date: 2026-06-21T23:14:30.742970+00:00
 draft: false
-images: ["images/buying-a-used-iphone-makes-more-sense-than-ever.jpg"]
-thumbnail: "images/buying-a-used-iphone-makes-more-sense-than-ever.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/buying-a-used-iphone-makes-more-sense-than-ever.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/buying-a-used-iphone-makes-more-sense-than-ever.webp"
 description: "Buying used iPhones is now more cost-effective and environmentally friendly"
 categories: ["Hardware"]
 tags: ["iPhones", "Used iPhones", "Apple", "Sustainability"]

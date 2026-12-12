@@ -2,8 +2,8 @@
 title: "Nvidia CEO Shakeup: China’s Chip Strategy Impact"
 date: 2026-11-20T04:14:52.282644+05:30
 draft: false
-images: ["images/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated.jpg"]
-thumbnail: "images/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated.webp"
 description: "Explore how Nvidia’s CEO change fuels China’s chip ambitions, market fallout, and the debate over tech leadership amid geopolitical tensions."
 categories: ["Hardware"]
 tags: ["Nvidia", "China", "Chip Export", "Leadership", "AI Chips"]

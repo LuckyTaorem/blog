@@ -2,8 +2,8 @@
 title: "Apple AirPods Max 2 at $449: Why the Price Drop Matters"
 date: 2026-07-21T22:26:54.330507+05:30
 draft: false
-images: ["images/the-airpods-max-2-are-down-to-their-second-best-price.jpg"]
-thumbnail: "images/the-airpods-max-2-are-down-to-their-second-best-price.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-airpods-max-2-are-down-to-their-second-best-price.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-airpods-max-2-are-down-to-their-second-best-price.webp"
 description: "Apple's AirPods Max 2 fall to $449 at Amazon and Best Buy, a $100 discount. We examine the H2 chip, USB‑C, and why this price cut matters for audio."
 categories: ["Hardware"]
 tags: ["AirPods Max 2", "price drop", "Apple"]

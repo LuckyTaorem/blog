@@ -2,8 +2,8 @@
 title: "Amazon Cuts $50 Off iPad 11 Wi‑Fi Models This Weekend"
 date: 2026-08-11T21:56:06.236057+05:30
 draft: false
-images: ["images/score-the-a16-ipad-for-its-best-price-since-junes-hike.jpg"]
-thumbnail: "images/score-the-a16-ipad-for-its-best-price-since-junes-hike.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/score-the-a16-ipad-for-its-best-price-since-junes-hike.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/score-the-a16-ipad-for-its-best-price-since-junes-hike.webp"
 description: "Amazon slashes $50 from every Wi‑Fi iPad 11th‑gen model this weekend, with Prime same‑day delivery and free shipping estimated around August 13."
 categories: ["Hardware"]
 tags: ["iPad", "Amazon Deal", "Apple"]

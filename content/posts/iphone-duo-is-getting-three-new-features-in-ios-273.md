@@ -2,8 +2,8 @@
 title: "iPhone Duo Gains Three iOS 27.3 Features Coming Soon"
 date: 2026-11-28T17:44:40.150384+05:30
 draft: false
-images: ["images/iphone-duo-is-getting-three-new-features-in-ios-273.jpg"]
-thumbnail: "images/iphone-duo-is-getting-three-new-features-in-ios-273.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-is-getting-three-new-features-in-ios-273.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-is-getting-three-new-features-in-ios-273.webp"
 description: "Apple’s iOS 27.3 promises three new capabilities for iPhone Duo, fueling speculation on multitasking, AI integration, and security upgrades."
 categories: ["Mobile Development"]
 tags: ["iOS 27.3", "iPhone Duo", "Apple"]

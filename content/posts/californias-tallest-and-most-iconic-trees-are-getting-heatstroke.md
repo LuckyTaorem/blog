@@ -2,8 +2,8 @@
 title: "Redwoods Close Stomata in Heat, Reducing Carbon Capture"
 date: 2026-10-14T14:28:26.538429+05:30
 draft: false
-images: ["images/californias-tallest-and-most-iconic-trees-are-getting-heatstroke.jpg"]
-thumbnail: "images/californias-tallest-and-most-iconic-trees-are-getting-heatstroke.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/californias-tallest-and-most-iconic-trees-are-getting-heatstroke.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/californias-tallest-and-most-iconic-trees-are-getting-heatstroke.webp"
 description: "A two‑year UC Davis study shows Mendocino redwoods shut stomata during extreme heat, curbing photosynthesis and threatening their carbon‑storage role."
 categories: ["Other"]
 tags: ["Redwoods", "Climate Change", "Carbon Sequestration"]

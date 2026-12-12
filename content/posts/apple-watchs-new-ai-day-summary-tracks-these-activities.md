@@ -2,8 +2,8 @@
 title: "Apple Watch Series 12 Adds AI‑Powered Day Summary"
 date: 2026-09-19T00:07:24.141317+05:30
 draft: false
-images: ["images/apple-watchs-new-ai-day-summary-tracks-these-activities.jpg"]
-thumbnail: "images/apple-watchs-new-ai-day-summary-tracks-these-activities.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watchs-new-ai-day-summary-tracks-these-activities.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watchs-new-ai-day-summary-tracks-these-activities.webp"
 description: "Apple’s Series 12 and Ultra 4 will feature Ambient Sensing, an AI day‑summary that tracks activities, meals, and social moments without audio silently."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Ambient Sensing", "AI"]

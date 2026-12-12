@@ -2,8 +2,8 @@
 title: "Why Gaming's Future Is Getting More Expensive Fast"
 date: 2026-06-24T05:33:43.282794+05:30
 draft: false
-images: ["images/the-steam-machine-is-the-start-of-an-even-more-expensive-future-for-game-consoles.jpg"]
-thumbnail: "images/the-steam-machine-is-the-start-of-an-even-more-expensive-future-for-game-consoles.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-steam-machine-is-the-start-of-an-even-more-expensive-future-for-game-consoles.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-steam-machine-is-the-start-of-an-even-more-expensive-future-for-game-consoles.webp"
 description: "Rising costs in gaming hardware, from consoles to PC components, signal a shift toward pricier tech due to global RAM shortages and inflation."
 categories: ["Gaming"]
 tags: ["Steam Deck", "RAM Shortage", "PC Gaming", "Console Prices", "Gaming Hardware"]

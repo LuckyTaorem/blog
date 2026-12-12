@@ -2,8 +2,8 @@
 title: "Nintendo Switch 2 Bundles: Price, Games & Outlook"
 date: 2026-08-28T21:11:28.406851+05:30
 draft: false
-images: ["images/nintendo-reveals-its-latest-switch-2-bundles-just-ahead-of-the-consoles-price-increase.jpg"]
-thumbnail: "images/nintendo-reveals-its-latest-switch-2-bundles-just-ahead-of-the-consoles-price-increase.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nintendo-reveals-its-latest-switch-2-bundles-just-ahead-of-the-consoles-price-increase.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nintendo-reveals-its-latest-switch-2-bundles-just-ahead-of-the-consoles-price-increase.webp"
 description: "Nintendo rolls out two Switch 2 bundles with Mario Kart World and Switch Sports Resort, timing the offers just before a $50 console price hike."
 categories: ["Gaming"]
 tags: ["Nintendo Switch 2","Bundle Pricing","Gaming Industry"]

@@ -2,8 +2,8 @@
 title: "Top 15 Kindle+ Books for Tech & Culture Enthusiasts"
 date: 2026-12-05T04:12:09.495370+05:30
 draft: false
-images: ["images/the-15-best-books-on-kindle-right-now.jpg"]
-thumbnail: "images/the-15-best-books-on-kindle-right-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-15-best-books-on-kindle-right-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-15-best-books-on-kindle-right-now.webp"
 description: "Explore the 15 best Kindle+ titles that blend science, tech, and culture, from Orwell to Sagan, and discover why these reads shape tomorrow for readers."
 categories: ["Education"]
 tags: ["Kindle+", "Book Recommendations", "Tech Literature"]

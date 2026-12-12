@@ -2,8 +2,8 @@
 title: "Apple’s Command Center Hub: Design, Colors, and Impact"
 date: 2026-10-11T00:57:52.335238+05:30
 draft: false
-images: ["images/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors.jpg"]
-thumbnail: "images/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-all-new-home-hub-rumored-to-launch-in-these-four-colors.webp"
 description: "Apple is set to unveil the Command Center, a 6‑inch smart home hub in four colors with tabletop and wall‑mount options, reshaping the home ecosystem."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "Home Hub"]

@@ -2,8 +2,8 @@
 title: "Quantum AI Drug Discovery"
 date: 2026-07-12T22:00:30.864516+05:30
 draft: false
-images: ["images/scientists-side-hustle-using-ai-and-quantum-computing-to-generate-new-peptides.jpg"]
-thumbnail: "images/scientists-side-hustle-using-ai-and-quantum-computing-to-generate-new-peptides.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/scientists-side-hustle-using-ai-and-quantum-computing-to-generate-new-peptides.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/scientists-side-hustle-using-ai-and-quantum-computing-to-generate-new-peptides.webp"
 description: "Scientists use quantum computing to improve AI drug discovery models"
 categories: ["Artificial Intelligence"]
 tags: ["Quantum Computing", "AI", "Drug Discovery"]

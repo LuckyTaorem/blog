@@ -2,8 +2,8 @@
 title: "WhatsApp Launches Teen Controls, Alerts & AI Limits"
 date: 2026-10-10T15:35:31.331927+05:30
 draft: false
-images: ["images/whatsapp-expands-parental-controls-to-teen-accounts-with-group-alerts-meta-ai-restrictions.jpg"]
-thumbnail: "images/whatsapp-expands-parental-controls-to-teen-accounts-with-group-alerts-meta-ai-restrictions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-expands-parental-controls-to-teen-accounts-with-group-alerts-meta-ai-restrictions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-expands-parental-controls-to-teen-accounts-with-group-alerts-meta-ai-restrictions.webp"
 description: "WhatsApp adds teen‑focused parental controls, featuring group‑activity alerts and Meta AI restrictions, to strengthen safety for younger users."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "Parental Controls", "Meta AI"]

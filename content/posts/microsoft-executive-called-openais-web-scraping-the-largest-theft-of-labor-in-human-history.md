@@ -2,8 +2,8 @@
 title: "Microsoft Execs Label OpenAI Scraping a Massive Theft"
 date: 2026-09-24T14:14:55.406485+05:30
 draft: false
-images: ["images/microsoft-executive-called-openais-web-scraping-the-largest-theft-of-labor-in-human-history.jpg"]
-thumbnail: "images/microsoft-executive-called-openais-web-scraping-the-largest-theft-of-labor-in-human-history.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-executive-called-openais-web-scraping-the-largest-theft-of-labor-in-human-history.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-executive-called-openais-web-scraping-the-largest-theft-of-labor-in-human-history.webp"
 description: "Court filings reveal Microsoft and OpenAI executives warned of AI training as an existential threat to journalism, sparking a landmark lawsuit."
 categories: ["Legal/Compliance"]
 tags: ["AI", "OpenAI", "Microsoft"]

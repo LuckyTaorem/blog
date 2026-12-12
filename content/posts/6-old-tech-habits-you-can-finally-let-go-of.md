@@ -2,8 +2,8 @@
 title: "Stop Doing These 6 Outdated Tech Habits Today"
 date: 2026-12-12T01:30:41.444908+05:30
 draft: false
-images: ["images/6-old-tech-habits-you-can-finally-let-go-of.jpg"]
-thumbnail: "images/6-old-tech-habits-you-can-finally-let-go-of.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/6-old-tech-habits-you-can-finally-let-go-of.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/6-old-tech-habits-you-can-finally-let-go-of.webp"
 description: "Discover six outdated tech habits that harm your devices and security. Learn modern alternatives to optimize your mobile and PC performance."
 categories: ["Software"]
 tags: ["Tech Tips", "Device Performance", "Cybersecurity", "Operating Systems"]

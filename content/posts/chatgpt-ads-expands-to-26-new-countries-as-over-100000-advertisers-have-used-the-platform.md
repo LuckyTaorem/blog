@@ -2,8 +2,8 @@
 title: "ChatGPT Ads Expands to 26 Countries, 100K+ Advertisers"
 date: 2026-11-02T17:09:38.249050+05:30
 draft: false
-images: ["images/chatgpt-ads-expands-to-26-new-countries-as-over-100000-advertisers-have-used-the-platform.jpg"]
-thumbnail: "images/chatgpt-ads-expands-to-26-new-countries-as-over-100000-advertisers-have-used-the-platform.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpt-ads-expands-to-26-new-countries-as-over-100000-advertisers-have-used-the-platform.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpt-ads-expands-to-26-new-countries-as-over-100000-advertisers-have-used-the-platform.webp"
 description: "OpenAI rolls ChatGPT Ads out to 26 new markets, now covering 89 countries, with over 100,000 advertisers leveraging the ad‑supported free and Go plans."
 categories: ["Business"]
 tags: ["ChatGPT", "Advertising", "OpenAI"]

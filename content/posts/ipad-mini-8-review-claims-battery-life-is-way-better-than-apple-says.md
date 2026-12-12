@@ -2,8 +2,8 @@
 title: "iPad Mini 8 Battery Test Beats Apple’s Claim Surprising"
 date: 2026-11-15T01:33:59.055658+05:30
 draft: false
-images: ["images/ipad-mini-8-review-claims-battery-life-is-way-better-than-apple-says.jpg"]
-thumbnail: "images/ipad-mini-8-review-claims-battery-life-is-way-better-than-apple-says.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-mini-8-review-claims-battery-life-is-way-better-than-apple-says.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipad-mini-8-review-claims-battery-life-is-way-better-than-apple-says.webp"
 description: "Tom’s Guide finds iPad Mini 8 lasting 14h24m on Wi‑Fi, outpacing Apple’s 10h claim. Explore why OLED, A20 Pro and power‑efficiency changes matter."
 categories: ["Hardware"]
 tags: ["iPad", "Battery Life", "Apple"]

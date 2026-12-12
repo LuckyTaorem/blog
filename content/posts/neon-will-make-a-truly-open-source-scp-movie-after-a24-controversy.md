@@ -2,8 +2,8 @@
 title: "Neon’s Open‑Source SCP Horror Anthology Challenges A24"
 date: 2026-10-08T16:23:45.554853+05:30
 draft: false
-images: ["images/neon-will-make-a-truly-open-source-scp-movie-after-a24-controversy.jpg"]
-thumbnail: "images/neon-will-make-a-truly-open-source-scp-movie-after-a24-controversy.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/neon-will-make-a-truly-open-source-scp-movie-after-a24-controversy.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/neon-will-make-a-truly-open-source-scp-movie-after-a24-controversy.webp"
 description: "Neon pledges a fully CC BY‑SA SCP horror anthology for 2027, contrasting A24’s disputed V/H/S project and highlighting open‑source film licensing."
 categories: ["Movie"]
 tags: ["SCP Foundation", "Open Source", "Film Licensing"]

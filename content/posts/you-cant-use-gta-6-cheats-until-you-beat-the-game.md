@@ -2,8 +2,8 @@
 title: "GTA 6 Cheat Codes Locked Until Story Finish – Impact"
 date: 2026-11-26T18:31:46.628844+05:30
 draft: false
-images: ["images/you-cant-use-gta-6-cheats-until-you-beat-the-game.jpg"]
-thumbnail: "images/you-cant-use-gta-6-cheats-until-you-beat-the-game.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-cant-use-gta-6-cheats-until-you-beat-the-game.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-cant-use-gta-6-cheats-until-you-beat-the-game.webp"
 description: "Rockstar’s GTA 6 now hides cheat codes behind the full 91‑mission story and extra challenges, reshaping sandbox play and sparking debate among fans."
 categories: ["Gaming"]
 tags: ["GTA 6", "cheat codes", "Rockstar"]

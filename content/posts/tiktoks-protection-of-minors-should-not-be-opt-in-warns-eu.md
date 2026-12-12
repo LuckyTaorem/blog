@@ -2,8 +2,8 @@
 title: "EU Says TikTok Must Make Child Safety Opt‑Out, Not Opt‑In"
 date: 2026-07-26T22:01:52.926506+05:30
 draft: false
-images: ["images/tiktoks-protection-of-minors-should-not-be-opt-in-warns-eu.jpg"]
-thumbnail: "images/tiktoks-protection-of-minors-should-not-be-opt-in-warns-eu.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tiktoks-protection-of-minors-should-not-be-opt-in-warns-eu.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tiktoks-protection-of-minors-should-not-be-opt-in-warns-eu.webp"
 description: "EU DSA review flags TikTok’s default public accounts, For You feed recommendations, and private‑account discoverability, urging opt‑out child safety."
 categories: ["Legal/Compliance"]
 tags: ["TikTok", "EU", "Digital Services Act"]

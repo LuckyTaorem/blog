@@ -2,8 +2,8 @@
 title: "Pathogenic Review: Why Playing a Virus Feels So Good"
 date: 2026-08-03T12:18:14.599273+05:30
 draft: false
-images: ["images/pathogenic-review-damn-it-feels-good-to-be-a-virus.jpg"]
-thumbnail: "images/pathogenic-review-damn-it-feels-good-to-be-a-virus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pathogenic-review-damn-it-feels-good-to-be-a-virus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pathogenic-review-damn-it-feels-good-to-be-a-virus.webp"
 description: "Indie roguelite Pathogenic lets you become a virus, hits 100k sales and an overwhelmingly positive Steam rating, redefining enemy‑side gameplay now."
 categories: ["Gaming"]
 tags: ["Pathogenic", "Aberrant Labs", "Roguelite"]

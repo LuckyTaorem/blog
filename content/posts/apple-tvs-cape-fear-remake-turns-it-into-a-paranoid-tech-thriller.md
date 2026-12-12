@@ -2,8 +2,8 @@
 title: "Apple TV’s 2026 Cape Fear Remake Revamps Thriller"
 date: 2026-08-08T10:06:31.530006+05:30
 draft: false
-images: ["images/apple-tvs-cape-fear-remake-turns-it-into-a-paranoid-tech-thriller.jpg"]
-thumbnail: "images/apple-tvs-cape-fear-remake-turns-it-into-a-paranoid-tech-thriller.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tvs-cape-fear-remake-turns-it-into-a-paranoid-tech-thriller.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tvs-cape-fear-remake-turns-it-into-a-paranoid-tech-thriller.webp"
 description: "Apple TV launches a 2026 series remake of Cape Fear, reimagining the 1991 film’s premise for episodic streaming and modern contemporary audiences."
 categories: ["Movie"]
 tags: ["Apple TV", "Cape Fear", "Streaming Thriller"]

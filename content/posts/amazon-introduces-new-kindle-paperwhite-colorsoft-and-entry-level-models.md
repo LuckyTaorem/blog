@@ -2,8 +2,8 @@
 title: "Amazon Unveils New Kindle Lineup: Colorsoft & More"
 date: 2026-10-08T02:17:27.835872+05:30
 draft: false
-images: ["images/amazon-introduces-new-kindle-paperwhite-colorsoft-and-entry-level-models.jpg"]
-thumbnail: "images/amazon-introduces-new-kindle-paperwhite-colorsoft-and-entry-level-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-introduces-new-kindle-paperwhite-colorsoft-and-entry-level-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-introduces-new-kindle-paperwhite-colorsoft-and-entry-level-models.webp"
 description: "Explore Amazon’s fresh Kindle range—from the ultra‑light entry‑level to the vibrant Colorsoft—covering design, specs, pricing, and future trends."
 categories: ["Hardware"]
 tags: ["Kindle", "Amazon", "E‑Reader"]

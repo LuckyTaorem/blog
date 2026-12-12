@@ -2,8 +2,8 @@
 title: "Google Chat Tips"
 date: 2026-07-17T11:30:37.006897+05:30
 draft: false
-images: ["images/9-tips-to-get-more-out-of-google-chat.jpg"]
-thumbnail: "images/9-tips-to-get-more-out-of-google-chat.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9-tips-to-get-more-out-of-google-chat.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9-tips-to-get-more-out-of-google-chat.webp"
 description: "Get the most out of Google Chat with these tips and features"
 categories: ["Software"]
 tags: ["Google Chat", "Messaging App", "Productivity"]

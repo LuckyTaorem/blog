@@ -2,8 +2,8 @@
 title: "Installer #139: Verge‑ish Picks, Culture & Community"
 date: 2026-08-08T21:30:00.871832+05:30
 draft: false
-images: ["images/my-favorite-feel-good-show-is-back.jpg"]
-thumbnail: "images/my-favorite-feel-good-show-is-back.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/my-favorite-feel-good-show-is-back.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/my-favorite-feel-good-show-is-back.webp"
 description: "The Verge’s 139th Installer blends pop culture, tech picks, and community vibes, urging readers to revisit past editions and join the conversation."
 categories: ["Other"]
 tags: ["The Verge","Installer Series","Tech Culture"]

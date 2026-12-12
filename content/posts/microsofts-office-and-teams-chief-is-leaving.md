@@ -2,8 +2,8 @@
 title: "Microsoft’s Office & Teams Leader Ryan Roslansky Departs"
 date: 2026-10-04T15:34:05.308002+05:30
 draft: false
-images: ["images/microsofts-office-and-teams-chief-is-leaving.jpg"]
-thumbnail: "images/microsofts-office-and-teams-chief-is-leaving.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsofts-office-and-teams-chief-is-leaving.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsofts-office-and-teams-chief-is-leaving.webp"
 description: "After 18 years at LinkedIn and Microsoft, Ryan Roslansky exits, sparking a leadership shuffle for Office and Teams. What it means for the suite."
 categories: ["Business"]
 tags: ["Microsoft", "Leadership", "Office"]

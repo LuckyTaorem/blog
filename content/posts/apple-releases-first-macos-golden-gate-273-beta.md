@@ -2,8 +2,8 @@
 title: "Apple Unveils macOS Golden Gate 27.3 Beta Developers"
 date: 2026-11-15T16:54:16.303495+05:30
 draft: false
-images: ["images/apple-releases-first-macos-golden-gate-273-beta.jpg"]
-thumbnail: "images/apple-releases-first-macos-golden-gate-273-beta.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-first-macos-golden-gate-273-beta.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-first-macos-golden-gate-273-beta.webp"
 description: "Apple releases the first macOS Golden Gate 27.3 beta, giving developers access to new system features, performance tweaks, and AI integration hints."
 categories: ["Software"]
 tags: ["macOS", "Golden Gate", "Beta"]

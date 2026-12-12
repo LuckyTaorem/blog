@@ -2,8 +2,8 @@
 title: "US Senate Candidate Embroiled"
 date: 2026-07-10T22:51:28.048089+05:30
 draft: false
-images: ["images/republicans-gleefully-celebrate-midterms-chaos-in-maine.jpg"]
-thumbnail: "images/republicans-gleefully-celebrate-midterms-chaos-in-maine.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/republicans-gleefully-celebrate-midterms-chaos-in-maine.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/republicans-gleefully-celebrate-midterms-chaos-in-maine.webp"
 description: "Graham Platner faces allegations and calls to drop out from Democratic officials"
 categories: ["Robotics"]
 tags: ["US Senate", "Graham Platner", "Maine Senate Race"]

@@ -2,8 +2,8 @@
 title: "Attorney General Says No Evidence Nvidia Broke Law"
 date: 2026-12-07T04:01:20.162086+05:30
 draft: false
-images: ["images/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes.jpg"]
-thumbnail: "images/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes.webp"
 description: "U.S. Attorney General Todd Blanche declares no criminal evidence against Nvidia, amid House and Senate scrutiny of CEO Jensen Huang’s testimony."
 categories: ["Legal/Compliance"]
 tags: ["Nvidia", "Todd Blanche", "Congress"]

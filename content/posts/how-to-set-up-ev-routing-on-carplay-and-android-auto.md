@@ -2,8 +2,8 @@
 title: "EV Routing on CarPlay & Android Auto: Complete Setup"
 date: 2026-11-27T18:30:29.407482+05:30
 draft: false
-images: ["images/how-to-set-up-ev-routing-on-carplay-and-android-auto.jpg"]
-thumbnail: "images/how-to-set-up-ev-routing-on-carplay-and-android-auto.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-set-up-ev-routing-on-carplay-and-android-auto.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-set-up-ev-routing-on-carplay-and-android-auto.webp"
 description: "Learn how to enable electric‑vehicle routing on CarPlay and Android Auto, configure Apple Maps, Google Maps, and ABRP, and avoid range anxiety."
 categories: ["Software"]
 tags: ["EV Routing", "CarPlay", "Android Auto"]

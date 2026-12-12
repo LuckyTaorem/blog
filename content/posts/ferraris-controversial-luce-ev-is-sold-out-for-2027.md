@@ -2,8 +2,8 @@
 title: "Ferrari Luce EV Sold Out for 2027 – Why It Matters"
 date: 2026-11-04T16:58:42.931505+05:30
 draft: false
-images: ["images/ferraris-controversial-luce-ev-is-sold-out-for-2027.jpg"]
-thumbnail: "images/ferraris-controversial-luce-ev-is-sold-out-for-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ferraris-controversial-luce-ev-is-sold-out-for-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ferraris-controversial-luce-ev-is-sold-out-for-2027.webp"
 description: "Ferrari’s first electric supercar, the Luce, sold out its 2027 run despite mixed reviews, signaling a shift in luxury automotive demand and strategy."
 categories: ["Business"]
 tags: ["Ferrari", "Luce EV", "Luxury Automotive"]

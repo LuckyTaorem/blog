@@ -2,8 +2,8 @@
 title: "Apple Watch Series 12 & Ultra 4 Introduce AI Recap"
 date: 2026-09-16T14:19:19.553240+05:30
 draft: false
-images: ["images/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day.jpg"]
-thumbnail: "images/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day.webp"
 description: "Apple launches Watch Series 12 and Ultra 4 with an AI recap that compiles sensor data into activity and conversation summaries, never storing audio."
 categories: ["Hardware"]
 tags: ["Apple Watch", "AI Recap", "Wearable Technology"]

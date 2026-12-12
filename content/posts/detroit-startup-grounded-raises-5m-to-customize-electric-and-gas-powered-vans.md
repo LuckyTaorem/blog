@@ -2,8 +2,8 @@
 title: "Grounded Raises $5M to Scale Modular Vehicle Platforms"
 date: 2026-08-20T09:39:08.938393+05:30
 draft: false
-images: ["images/detroit-startup-grounded-raises-5m-to-customize-electric-and-gas-powered-vans.jpg"]
-thumbnail: "images/detroit-startup-grounded-raises-5m-to-customize-electric-and-gas-powered-vans.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/detroit-startup-grounded-raises-5m-to-customize-electric-and-gas-powered-vans.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/detroit-startup-grounded-raises-5m-to-customize-electric-and-gas-powered-vans.webp"
 description: "Detroit startup Grounded lands a $5 million seed round, expanding its 50k‑sq‑ft Detroit plant to deliver modular, vehicle‑agnostic workspaces for EV and gas fleets."
 categories: ["Business"]
 tags: ["Grounded", "Modular Vehicles", "Seed Funding"]

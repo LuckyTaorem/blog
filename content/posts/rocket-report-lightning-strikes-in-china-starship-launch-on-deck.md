@@ -2,8 +2,8 @@
 title: "Starship 13th Test Delayed, Skyroot Vikram‑1 Soars"
 date: 2026-07-28T11:40:51.585761+05:30
 draft: false
-images: ["images/rocket-report-lightning-strikes-in-china-starship-launch-on-deck.jpg"]
-thumbnail: "images/rocket-report-lightning-strikes-in-china-starship-launch-on-deck.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rocket-report-lightning-strikes-in-china-starship-launch-on-deck.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rocket-report-lightning-strikes-in-china-starship-launch-on-deck.webp"
 description: "SpaceX’s 13th Starship test faces a last‑second abort and new launch date, while India’s Skyroot celebrates Vikram‑1’s successful 280‑mile orbit."
 categories: ["Space"]
 tags: ["Starship", "Vikram-1", "Spaceflight"]

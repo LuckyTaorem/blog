@@ -2,8 +2,8 @@
 title: "Reed Jobs Revolution"
 date: 2026-07-12T21:59:00.730121+05:30
 draft: false
-images: ["images/reed-jobs-would-rather-talk-about-curing-cancer-than-his-last-name.jpg"]
-thumbnail: "images/reed-jobs-would-rather-talk-about-curing-cancer-than-his-last-name.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reed-jobs-would-rather-talk-about-curing-cancer-than-his-last-name.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reed-jobs-would-rather-talk-about-curing-cancer-than-his-last-name.webp"
 description: "Reed Jobs, son of Steve Jobs, is making waves in oncology with Yosemite"
 categories: ["Healthcare Tech"]
 tags: ["Oncology", "Biotech", "Venture Capital"]

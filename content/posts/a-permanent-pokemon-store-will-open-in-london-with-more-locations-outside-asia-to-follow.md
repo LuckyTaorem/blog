@@ -2,8 +2,8 @@
 title: "London Gets First Permanent Pokémon Store Outside Asia"
 date: 2026-10-27T14:48:26.943026+05:30
 draft: false
-images: ["images/a-permanent-pokemon-store-will-open-in-london-with-more-locations-outside-asia-to-follow.jpg"]
-thumbnail: "images/a-permanent-pokemon-store-will-open-in-london-with-more-locations-outside-asia-to-follow.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-permanent-pokemon-store-will-open-in-london-with-more-locations-outside-asia-to-follow.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-permanent-pokemon-store-will-open-in-london-with-more-locations-outside-asia-to-follow.webp"
 description: "Pokémon Company will open a permanent London store by 2029, the first outside Asia, offering exclusive merch and marking a new global retail milestone."
 categories: ["Gaming"]
 tags: ["Pokémon", "Retail", "London"]

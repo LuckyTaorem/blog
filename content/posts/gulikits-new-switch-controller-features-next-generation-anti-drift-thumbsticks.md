@@ -2,8 +2,8 @@
 title: "Guli Kit ES Max: Anti‑Drift TMR Thumbsticks for Switch"
 date: 2026-08-13T10:51:00.222273+05:30
 draft: false
-images: ["images/gulikits-new-switch-controller-features-next-generation-anti-drift-thumbsticks.jpg"]
-thumbnail: "images/gulikits-new-switch-controller-features-next-generation-anti-drift-thumbsticks.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gulikits-new-switch-controller-features-next-generation-anti-drift-thumbsticks.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gulikits-new-switch-controller-features-next-generation-anti-drift-thumbsticks.webp"
 description: "Guli Kit launches the ES Max, a $49.99 wireless Switch controller featuring refined anti‑drift TMR thumbsticks that outperform the original Switch sticks for pro play."
 categories: ["Gaming"]
 tags: ["Guli Kit", "Nintendo Switch", "Anti‑drift"]

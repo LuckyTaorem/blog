@@ -2,8 +2,8 @@
 title: "FlightAware Sues Kalshi for Flight Cancellation Betting"
 date: 2026-08-12T10:48:20.081701+05:30
 draft: false
-images: ["images/flightaware-sues-kalshi-over-flight-cancellation-prediction-markets.jpg"]
-thumbnail: "images/flightaware-sues-kalshi-over-flight-cancellation-prediction-markets.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/flightaware-sues-kalshi-over-flight-cancellation-prediction-markets.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/flightaware-sues-kalshi-over-flight-cancellation-prediction-markets.webp"
 description: "FlightAware alleges Kalshi used its proprietary flight data to power unauthorized cancellation betting markets, sparking safety and legal concerns."
 categories: ["Legal/Compliance"]
 tags: ["FlightAware", "Kalshi", "Prediction Markets"]

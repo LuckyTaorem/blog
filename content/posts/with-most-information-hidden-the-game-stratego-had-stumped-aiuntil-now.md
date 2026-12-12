@@ -2,8 +2,8 @@
 title: "AI Conquers Stratego: Ataraxos Beats World Champion"
 date: 2026-10-07T01:59:55.563369+05:30
 draft: false
-images: ["images/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now.jpg"]
-thumbnail: "images/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/with-most-information-hidden-the-game-stratego-had-stumped-aiuntil-now.webp"
 description: "A multi‑university AI named Ataraxos, trained on 16 GPUs for a few thousand dollars, defeated top Stratego master Pim Niemeijer 15‑1 with 4 draws."
 categories: ["Artificial Intelligence"]
 tags: ["Stratego", "Ataraxos", "Game AI"]

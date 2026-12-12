@@ -2,8 +2,8 @@
 title: "2026 Gaming Laptops: Power, Portability & OLED"
 date: 2026-08-12T10:47:03.947059+05:30
 draft: false
-images: ["images/best-gaming-laptops-2026-razer-asus-dell-and-more.jpg"]
-thumbnail: "images/best-gaming-laptops-2026-razer-asus-dell-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gaming-laptops-2026-razer-asus-dell-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gaming-laptops-2026-razer-asus-dell-and-more.webp"
 description: "A deep dive into the 2026 gaming laptop landscape, covering sleek designs, RTX 50‑series GPUs, OLED panels, form factors, and future trends."
 categories: ["Gaming"]
 tags: ["Gaming Laptops", "RTX 50-series", "OLED"]

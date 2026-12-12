@@ -2,8 +2,8 @@
 title: "Apple's Back to School Deal"
 date: 2026-07-14T11:25:06.559561+05:30
 draft: false
-images: ["images/gurman-apples-back-to-school-deal-for-us-students-likely-launching-later-this-week.jpg"]
-thumbnail: "images/gurman-apples-back-to-school-deal-for-us-students-likely-launching-later-this-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gurman-apples-back-to-school-deal-for-us-students-likely-launching-later-this-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gurman-apples-back-to-school-deal-for-us-students-likely-launching-later-this-week.webp"
 description: "Apple's Back to School deal for US students is likely launching later this week, featuring discounts on various Apple products"
 categories: ["Hardware"]
 tags: ["Apple", "Back to School", "Deals"]

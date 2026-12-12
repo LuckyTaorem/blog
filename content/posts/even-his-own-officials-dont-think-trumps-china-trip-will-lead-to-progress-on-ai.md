@@ -2,8 +2,8 @@
 title: "Trump-Xi Summit Faces AI Safety Stalemate Amid Nvidia Scandal"
 date: 2026-11-22T02:33:57.874930+05:30
 draft: false
-images: ["images/even-his-own-officials-dont-think-trumps-china-trip-will-lead-to-progress-on-ai.jpg"]
-thumbnail: "images/even-his-own-officials-dont-think-trumps-china-trip-will-lead-to-progress-on-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/even-his-own-officials-dont-think-trumps-china-trip-will-lead-to-progress-on-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/even-his-own-officials-dont-think-trumps-china-trip-will-lead-to-progress-on-ai.webp"
 description: "Trump meets Xi as AI safety talks stall, a new chip‑access rule and the Nvidia‑Megaspeed scandal heighten diplomatic tension, risking a shift in global tech rivalry worldwide"
 categories: ["Artificial Intelligence"]
 tags: ["AI policy", "US-China relations", "Nvidia scandal"]

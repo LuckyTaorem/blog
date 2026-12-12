@@ -2,8 +2,8 @@
 title: "TechCrunch Founder Summit 2026: Build & Impact"
 date: 2026-11-05T02:58:29.449238+05:30
 draft: false
-images: ["images/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4.jpg"]
-thumbnail: "images/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-techcrunch-founder-summit-agenda-is-only-half-the-reason-to-be-in-boston-on-nov-4.webp"
 description: "Explore why the TechCrunch Founder Summit 2026 matters, its Build and Impact stages, speaker insights, and the future of startup growth. Globally"
 categories: ["Business"]
 tags: ["Founder Summit", "Startup Growth", "TechCrunch"]

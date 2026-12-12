@@ -2,8 +2,8 @@
 title: "SpaceX Aims to Be America’s Fourth Mobile Carrier"
 date: 2026-10-18T23:46:55.496169+05:30
 draft: false
-images: ["images/spacexs-ambitious-expensive-gamble-to-replace-att-t-mobile-and-verizon.jpg"]
-thumbnail: "images/spacexs-ambitious-expensive-gamble-to-replace-att-t-mobile-and-verizon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacexs-ambitious-expensive-gamble-to-replace-att-t-mobile-and-verizon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacexs-ambitious-expensive-gamble-to-replace-att-t-mobile-and-verizon.webp"
 description: "SpaceX plans to launch a nationwide mobile network using 800 MHz low‑band spectrum and Starlink satellites, challenging AT&T, Verizon and T‑Mobile."
 categories: ["Networking"]
 tags: ["SpaceX", "Mobile Networks", "Spectrum"]

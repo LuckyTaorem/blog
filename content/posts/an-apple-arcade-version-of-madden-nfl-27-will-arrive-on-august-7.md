@@ -2,8 +2,8 @@
 title: "Madden NFL 27 on Apple Arcade"
 date: 2026-07-18T11:16:47.458551+05:30
 draft: false
-images: ["images/an-apple-arcade-version-of-madden-nfl-27-will-arrive-on-august-7.jpg"]
-thumbnail: "images/an-apple-arcade-version-of-madden-nfl-27-will-arrive-on-august-7.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-apple-arcade-version-of-madden-nfl-27-will-arrive-on-august-7.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-apple-arcade-version-of-madden-nfl-27-will-arrive-on-august-7.webp"
 description: "Madden NFL 27 Arcade Edition arrives on Apple Arcade August 7, with controller support and more"
 categories: ["Gaming"]
 tags: ["Apple Arcade", "Madden NFL 27", "EA Sports"]

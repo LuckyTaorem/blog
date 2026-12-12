@@ -2,8 +2,8 @@
 title: "Microsoft 365 Subscriptions Push Users to Free Office"
 date: 2026-10-21T14:19:41.299135+05:30
 draft: false
-images: ["images/microsoft-really-doesnt-want-you-to-buy-office-heres-a-great-free-alternative.jpg"]
-thumbnail: "images/microsoft-really-doesnt-want-you-to-buy-office-heres-a-great-free-alternative.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-really-doesnt-want-you-to-buy-office-heres-a-great-free-alternative.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-really-doesnt-want-you-to-buy-office-heres-a-great-free-alternative.webp"
 description: "Microsoft’s shift to subscription‑only Office frustrates users with AI‑driven pricing hikes, but free suites like OnlyOffice, LibreOffice and WPS offer comparable tools."
 categories: ["Software"]
 tags: ["Microsoft 365", "Free Office Suite", "Open Source"]

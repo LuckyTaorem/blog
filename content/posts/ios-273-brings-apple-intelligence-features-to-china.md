@@ -2,8 +2,8 @@
 title: "iOS 27.3 Beta 1 Brings Apple Intelligence to China"
 date: 2026-11-11T02:56:55.243963+05:30
 draft: false
-images: ["images/ios-273-brings-apple-intelligence-features-to-china.jpg"]
-thumbnail: "images/ios-273-brings-apple-intelligence-features-to-china.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-brings-apple-intelligence-features-to-china.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-brings-apple-intelligence-features-to-china.webp"
 description: "Apple rolls out iOS 27.3 beta 1 with Apple Intelligence features to Chinese beta testers, marking the first AI rollout outside the US in 2026."
 categories: ["Artificial Intelligence"]
 tags: ["Apple Intelligence", "iOS 27.3", "China AI"]

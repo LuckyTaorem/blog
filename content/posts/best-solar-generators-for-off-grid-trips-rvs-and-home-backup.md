@@ -2,8 +2,8 @@
 title: "Portable Solar Generators: 2026 Guide & Review"
 date: 2026-08-12T10:47:51.142998+05:30
 draft: false
-images: ["images/best-solar-generators-for-off-grid-trips-rvs-and-home-backup.jpg"]
-thumbnail: "images/best-solar-generators-for-off-grid-trips-rvs-and-home-backup.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-solar-generators-for-off-grid-trips-rvs-and-home-backup.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-solar-generators-for-off-grid-trips-rvs-and-home-backup.webp"
 description: "Deep dive into 2026’s top portable solar generators for RVs, off‑grid trips, and home backup. Compare specs, price, and real‑world performance."
 categories: ["Hardware"]
 tags: ["Solar Power", "Portable Generators", "Off-grid"]

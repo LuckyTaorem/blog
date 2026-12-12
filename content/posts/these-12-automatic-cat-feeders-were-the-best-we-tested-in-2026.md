@@ -2,8 +2,8 @@
 title: "12 Best Automatic Cat Feeders 2026: Tech & Rankings"
 date: 2026-10-19T14:47:35.829544+05:30
 draft: false
-images: ["images/these-12-automatic-cat-feeders-were-the-best-we-tested-in-2026.jpg"]
-thumbnail: "images/these-12-automatic-cat-feeders-were-the-best-we-tested-in-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-12-automatic-cat-feeders-were-the-best-we-tested-in-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-12-automatic-cat-feeders-were-the-best-we-tested-in-2026.webp"
 description: "We tested and ranked the 12 top automatic cat feeders of 2026, examining AI cameras, wet‑food cooling, dual‑hopper designs, and subscription models."
 categories: ["Hardware"]
 tags: ["automatic cat feeders", "pet tech", "AI pet devices"]

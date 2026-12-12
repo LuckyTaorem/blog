@@ -2,8 +2,8 @@
 title: "US-China AI Tensions: Open-Weight Models Under Fire"
 date: 2026-07-25T11:33:55.299873+05:30
 draft: false
-images: ["images/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions.jpg"]
-thumbnail: "images/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions.webp"
 description: "US debates banning Chinese open-weight AI models amid IP theft allegations. Tech giants urge caution, warning restrictions could stifle innovation and security."
 categories: ["Artificial Intelligence"]
 tags: ["AI Policy", "Open-Weight Models", "US-China Tech War", "Cybersecurity", "IP Theft"]

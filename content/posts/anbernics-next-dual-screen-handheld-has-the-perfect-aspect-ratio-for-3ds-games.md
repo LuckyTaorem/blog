@@ -2,8 +2,8 @@
 title: "Anbernic RG DDS: Dual‑Screen Handheld Tailored for 3DS"
 date: 2026-10-14T14:30:09.103445+05:30
 draft: false
-images: ["images/anbernics-next-dual-screen-handheld-has-the-perfect-aspect-ratio-for-3ds-games.jpg"]
-thumbnail: "images/anbernics-next-dual-screen-handheld-has-the-perfect-aspect-ratio-for-3ds-games.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anbernics-next-dual-screen-handheld-has-the-perfect-aspect-ratio-for-3ds-games.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anbernics-next-dual-screen-handheld-has-the-perfect-aspect-ratio-for-3ds-games.webp"
 description: "Explore Anbernic’s RG DDS handheld, its dual‑screen design, Snapdragon G2 Gen 2 power, and how it revives 3DS gameplay for modern emulation."
 categories: ["Gaming"]
 tags: ["Handheld", "Emulation", "Snapdragon"]

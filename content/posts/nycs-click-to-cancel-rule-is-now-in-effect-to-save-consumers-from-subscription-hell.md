@@ -2,8 +2,8 @@
 title: "NYC’s Click‑to‑Cancel Rule: Ending Subscription Traps"
 date: 2026-10-07T16:01:21.761576+05:30
 draft: false
-images: ["images/nycs-click-to-cancel-rule-is-now-in-effect-to-save-consumers-from-subscription-hell.jpg"]
-thumbnail: "images/nycs-click-to-cancel-rule-is-now-in-effect-to-save-consumers-from-subscription-hell.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nycs-click-to-cancel-rule-is-now-in-effect-to-save-consumers-from-subscription-hell.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nycs-click-to-cancel-rule-is-now-in-effect-to-save-consumers-from-subscription-hell.webp"
 description: "NYC’s Click‑to‑Cancel rule forces businesses to make subscription cancellations as easy as sign‑up, with penalties and a consumer complaint portal."
 categories: ["Legal/Compliance"]
 tags: ["NYC", "subscription", "consumer protection"]

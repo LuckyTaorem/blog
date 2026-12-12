@@ -2,8 +2,8 @@
 title: "AT&T Teams with OpenAI to Transform In‑House Legal Work"
 date: 2026-11-02T17:06:35.805097+05:30
 draft: false
-images: ["images/how-att-is-rethinking-in-house-legal-work-with-openai.jpg"]
-thumbnail: "images/how-att-is-rethinking-in-house-legal-work-with-openai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-att-is-rethinking-in-house-legal-work-with-openai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-att-is-rethinking-in-house-legal-work-with-openai.webp"
 description: "AT&T partners with OpenAI to embed AI into its Legal Edge program, accelerating intake, knowledge retrieval, and empowering lawyer decision‑making."
 categories: ["Legal/Compliance"]
 tags: ["AT&T", "OpenAI", "Legal AI"]

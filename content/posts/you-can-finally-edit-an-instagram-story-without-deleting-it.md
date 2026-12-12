@@ -2,8 +2,8 @@
 title: "Instagram Stories Can Now Be Edited Without Deleting"
 date: 2026-11-26T05:17:10.490337+05:30
 draft: false
-images: ["images/you-can-finally-edit-an-instagram-story-without-deleting-it.jpg"]
-thumbnail: "images/you-can-finally-edit-an-instagram-story-without-deleting-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-finally-edit-an-instagram-story-without-deleting-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-finally-edit-an-instagram-story-without-deleting-it.webp"
 description: "Meta rolls out a 15‑minute edit window for Instagram Stories, letting creators fix captions, music and more without losing views or engagement."
 categories: ["Software"]
 tags: ["Instagram", "Stories", "Feature Update"]

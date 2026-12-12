@@ -2,8 +2,8 @@
 title: "Warp Factories: AI‑Driven Software Factories Simplified"
 date: 2026-08-19T09:41:42.216074+05:30
 draft: false
-images: ["images/warps-new-system-is-an-out-of-the-box-software-factory-for-ai-development.jpg"]
-thumbnail: "images/warps-new-system-is-an-out-of-the-box-software-factory-for-ai-development.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/warps-new-system-is-an-out-of-the-box-software-factory-for-ai-development.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/warps-new-system-is-an-out-of-the-box-software-factory-for-ai-development.webp"
 description: "Explore Warp’s new Factories platform that automates AI coding workflows, integrates with Jira and Slack, and boosts developer productivity efficiency."
 categories: ["Artificial Intelligence"]
 tags: ["AI Development", "Software Automation", "Warp Factories"]

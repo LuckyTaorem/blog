@@ -2,8 +2,8 @@
 title: "Kingdom Hearts Anime: Disney+ Launch & Industry Impact"
 date: 2026-08-18T09:43:28.568372+05:30
 draft: false
-images: ["images/a-kingdom-hearts-anime-is-coming-to-disney.jpg"]
-thumbnail: "images/a-kingdom-hearts-anime-is-coming-to-disney.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-kingdom-hearts-anime-is-coming-to-disney.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-kingdom-hearts-anime-is-coming-to-disney.webp"
 description: "Explore Disney’s new Kingdom Hearts anime, its production details, industry ripple effects, and what this means for fans and the gaming‑anime crossover."
 categories: ["Gaming"]
 tags: ["Kingdom Hearts", "Disney+", "Anime"]

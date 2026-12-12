@@ -2,8 +2,8 @@
 title: "GeForce NOW Adds 25 Games in October, Boosts Cloud Play"
 date: 2026-10-11T15:49:55.974865+05:30
 draft: false
-images: ["images/fall-into-25-new-games-on-geforce-now-this-october.jpg"]
-thumbnail: "images/fall-into-25-new-games-on-geforce-now-this-october.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fall-into-25-new-games-on-geforce-now-this-october.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fall-into-25-new-games-on-geforce-now-this-october.webp"
 description: "NVIDIA’s GeForce NOW adds 25 games in October, featuring CONTROL rewards, Witcher 3 remaster, and RTX 5080 performance for Ultimate members now."
 categories: ["Gaming"]
 tags: ["GeForce NOW", "Cloud Gaming", "October Game Additions"]

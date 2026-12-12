@@ -2,8 +2,8 @@
 title: "No-Reply Emails Leak Sensitive Data—Here’s the Fix"
 date: 2026-08-09T21:32:12.378253+05:30
 draft: false
-images: ["images/sensitive-info-goes-into-no-reply-emails-constantly-this-guy-sees-it-all.jpg"]
-thumbnail: "images/sensitive-info-goes-into-no-reply-emails-constantly-this-guy-sees-it-all.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sensitive-info-goes-into-no-reply-emails-constantly-this-guy-sees-it-all.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sensitive-info-goes-into-no-reply-emails-constantly-this-guy-sees-it-all.webp"
 description: "Security researchers reveal how misconfigured no-reply emails expose private data, credentials, and company secrets—plus how to stop the leaks."
 categories: ["Security"]
 tags: ["data leaks", "email security", "cybersecurity", "privacy", "misconfiguration"]

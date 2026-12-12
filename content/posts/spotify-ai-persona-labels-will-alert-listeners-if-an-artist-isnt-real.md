@@ -2,8 +2,8 @@
 title: "Spotify Adds AI Persona Badges to Clarify Artists"
 date: 2026-08-14T06:26:58.412036+05:30
 draft: false
-images: ["images/spotify-ai-persona-labels-will-alert-listeners-if-an-artist-isnt-real.jpg"]
-thumbnail: "images/spotify-ai-persona-labels-will-alert-listeners-if-an-artist-isnt-real.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-ai-persona-labels-will-alert-listeners-if-an-artist-isnt-real.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-ai-persona-labels-will-alert-listeners-if-an-artist-isnt-real.webp"
 description: "Spotify will label generative‑AI music accounts with an AI Persona badge, adding transparency, an appeal process, and exclusion from recommendations."
 categories: ["Artificial Intelligence"]
 tags: ["Spotify", "AI Personas", "Music Industry"]

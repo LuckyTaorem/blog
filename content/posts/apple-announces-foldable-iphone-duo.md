@@ -2,8 +2,8 @@
 title: "Apple Announces iPhone Duo: Dual‑Screen Foldable iPhone"
 date: 2026-09-17T00:33:07.511288+05:30
 draft: false
-images: ["images/apple-announces-foldable-iphone-duo.jpg"]
-thumbnail: "images/apple-announces-foldable-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-foldable-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-foldable-iphone-duo.webp"
 description: "Apple's iPhone Duo introduces a passport‑sized, dual‑screen design with a flexible inner display, marking the company's first foldable iPhone."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "foldable", "Apple"]

@@ -2,8 +2,8 @@
 title: "Priceline Promo Codes: Save Big on Summer Travel 2026"
 date: 2026-06-22T19:29:21.791846+00:00
 draft: false
-images: ["images/priceline-promo-codes-coupons-10-off-june.jpg"]
-thumbnail: "images/priceline-promo-codes-coupons-10-off-june.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/priceline-promo-codes-coupons-10-off-june.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/priceline-promo-codes-coupons-10-off-june.webp"
 description: "Unlock exclusive Priceline promo codes for 2026 summer travel. Save up to 60% on hotels, flights, and car rentals with expert tips and deals."
 categories: ["Business"]
 tags: ["Travel Deals", "Promo Codes", "Budget Travel"]

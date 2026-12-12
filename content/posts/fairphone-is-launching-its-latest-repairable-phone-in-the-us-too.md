@@ -2,8 +2,8 @@
 title: "Fairphone 6+ Hits US Market: Mid‑Range Repairable Phone"
 date: 2026-08-19T21:32:50.000526+05:30
 draft: false
-images: ["images/fairphone-is-launching-its-latest-repairable-phone-in-the-us-too.jpg"]
-thumbnail: "images/fairphone-is-launching-its-latest-repairable-phone-in-the-us-too.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fairphone-is-launching-its-latest-repairable-phone-in-the-us-too.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fairphone-is-launching-its-latest-repairable-phone-in-the-us-too.webp"
 description: "Fairphone launches the Gen 6+ in the US for $649, a 12‑GB Snapdragon 7s Gen 4 phone with modular repairability and a 30 kg CO₂e carbon footprint."
 categories: ["Hardware"]
 tags: ["Fairphone", "Sustainable Tech", "Repairable Phone"]

@@ -2,8 +2,8 @@
 title: "Meta’s Instagram Suspension Sparks AI Moderation Debate"
 date: 2026-11-08T16:15:08.745505+05:30
 draft: false
-images: ["images/trump-wanted-to-give-no-kings-no-air-then-meta-suspended-its-instagram.jpg"]
-thumbnail: "images/trump-wanted-to-give-no-kings-no-air-then-meta-suspended-its-instagram.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-wanted-to-give-no-kings-no-air-then-meta-suspended-its-instagram.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-wanted-to-give-no-kings-no-air-then-meta-suspended-its-instagram.webp"
 description: "Meta’s four‑hour Instagram suspension of the No Kings Coalition highlights the tension between AI‑driven moderation and political free speech and rights."
 categories: ["Artificial Intelligence"]
 tags: ["Meta", "AI Moderation", "Political Content"]

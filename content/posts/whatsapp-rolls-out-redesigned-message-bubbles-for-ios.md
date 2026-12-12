@@ -2,8 +2,8 @@
 title: "WhatsApp Redesigns iOS Message Bubbles for Cleaner Chat"
 date: 2026-07-31T22:37:27.880680+05:30
 draft: false
-images: ["images/whatsapp-rolls-out-redesigned-message-bubbles-for-ios.jpg"]
-thumbnail: "images/whatsapp-rolls-out-redesigned-message-bubbles-for-ios.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-rolls-out-redesigned-message-bubbles-for-ios.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-rolls-out-redesigned-message-bubbles-for-ios.webp"
 description: "WhatsApp rolls out rounder, softer message bubbles on iOS, echoing iMessage’s design and removing media borders for a cleaner chat experience."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "iOS UI", "Message Bubbles"]

@@ -2,8 +2,8 @@
 title: "Fantastical Solves Double Booking"
 date: 2026-06-25T14:06:58.122094+05:30
 draft: false
-images: ["images/fantastical-just-solved-the-classic-double-booking-calendar-problem-heres-how.jpg"]
-thumbnail: "images/fantastical-just-solved-the-classic-double-booking-calendar-problem-heres-how.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fantastical-just-solved-the-classic-double-booking-calendar-problem-heres-how.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fantastical-just-solved-the-classic-double-booking-calendar-problem-heres-how.webp"
 description: "Fantastical tackles double booking with granular control and common sense solutions"
 categories: ["Software"]
 tags: ["Fantastical", "Calendar Apps", "Productivity"]

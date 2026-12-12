@@ -2,8 +2,8 @@
 title: "Tech Crunch Founder Summit"
 date: 2026-07-04T22:03:21.494612+05:30
 draft: false
-images: ["images/4-days-left-to-save-up-to-190-on-techcrunch-founder-summit-2026.jpg"]
-thumbnail: "images/4-days-left-to-save-up-to-190-on-techcrunch-founder-summit-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/4-days-left-to-save-up-to-190-on-techcrunch-founder-summit-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/4-days-left-to-save-up-to-190-on-techcrunch-founder-summit-2026.webp"
 description: "Save up to $190 on Tech Crunch Founder Summit 2026, learn from peers and operators"
 categories: ["Software"]
 tags: ["Tech Crunch", "Founder Summit", "Startup Growth"]

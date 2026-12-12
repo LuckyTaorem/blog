@@ -2,8 +2,8 @@
 title: "Apple @ Work Podcast: AI, Endpoint Management & Mosyle"
 date: 2026-08-23T09:41:03.499943+05:30
 draft: false
-images: ["images/apple-work-podcast-agentic-networking-actions.jpg"]
-thumbnail: "images/apple-work-podcast-agentic-networking-actions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-agentic-networking-actions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-agentic-networking-actions.webp"
 description: "Explore how Mosyle’s unified platform and AI-driven agentic solutions reshape enterprise Apple device management, highlighted in the Apple @ Work podcast."
 categories: ["Software"]
 tags: ["Apple", "Mosyle", "AI"]

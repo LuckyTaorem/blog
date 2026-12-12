@@ -2,8 +2,8 @@
 title: "PixVerse Raises $439M"
 date: 2026-07-15T22:23:10.259702+05:30
 draft: false
-images: ["images/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b.jpg"]
-thumbnail: "images/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b.webp"
 description: "PixVerse valuation soars past $2B after raising $439M"
 categories: ["Artificial Intelligence"]
 tags: ["PixVerse", "Video Generation", "AI"]

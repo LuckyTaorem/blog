@@ -2,8 +2,8 @@
 title: "iOS 27.3 Beta Expands Siri AI to Four New Languages"
 date: 2026-11-11T02:56:12.220770+05:30
 draft: false
-images: ["images/ios-273-expands-siri-ai-to-these-new-languages.jpg"]
-thumbnail: "images/ios-273-expands-siri-ai-to-these-new-languages.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-expands-siri-ai-to-these-new-languages.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-expands-siri-ai-to-these-new-languages.webp"
 description: "Apple’s iOS 27.3 beta adds Siri AI support for four new languages, introduces Siri Recap, in‑app actions and developer tools, rolling out next month."
 categories: ["Artificial Intelligence"]
 tags: ["iOS 27.3", "Siri AI", "Language Support"]

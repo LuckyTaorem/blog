@@ -2,8 +2,8 @@
 title: "Google Cloud & NVIDIA Launch A5X Vera Rubin Instances"
 date: 2026-11-01T16:16:44.737679+05:30
 draft: false
-images: ["images/google-cloud-and-nvidia-announce-general-availability-of-nvidia-vera-rubin-infrastructure.jpg"]
-thumbnail: "images/google-cloud-and-nvidia-announce-general-availability-of-nvidia-vera-rubin-infrastructure.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-cloud-and-nvidia-announce-general-availability-of-nvidia-vera-rubin-infrastructure.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-cloud-and-nvidia-announce-general-availability-of-nvidia-vera-rubin-infrastructure.webp"
 description: "Google Cloud and NVIDIA debut A5X Vera Rubin instances, pairing compute, high‑bandwidth networking and liquid‑cooling for reinforcement learning and secure AI."
 categories: ["Cloud Computing"]
 tags: ["NVIDIA", "Google Cloud", "Reinforcement Learning"]

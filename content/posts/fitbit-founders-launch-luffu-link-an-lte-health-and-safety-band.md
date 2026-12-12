@@ -2,8 +2,8 @@
 title: "Luffu Link Launch: LTE Wearable Redefines Family Care"
 date: 2026-08-27T09:23:35.269518+05:30
 draft: false
-images: ["images/fitbit-founders-launch-luffu-link-an-lte-health-and-safety-band.jpg"]
-thumbnail: "images/fitbit-founders-launch-luffu-link-an-lte-health-and-safety-band.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fitbit-founders-launch-luffu-link-an-lte-health-and-safety-band.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fitbit-founders-launch-luffu-link-an-lte-health-and-safety-band.webp"
 description: "Fitbit co‑founders unveil Luffu Link, a screenless LTE band that monitors health, offers voice‑logged updates and emergency alerts, easing caregiver load."
 categories: ["Healthcare Tech"]
 tags: ["Luffu", "Wearable", "LTE"]

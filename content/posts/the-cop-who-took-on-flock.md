@@ -2,8 +2,8 @@
 title: "Whistleblower Officer vs Flock: ALPR Privacy Battle"
 date: 2026-08-21T09:35:04.668512+05:30
 draft: false
-images: ["images/the-cop-who-took-on-flock.jpg"]
-thumbnail: "images/the-cop-who-took-on-flock.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-cop-who-took-on-flock.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-cop-who-took-on-flock.webp"
 description: "Rookie Pawtucket cop Noel Pichardo exposed a secret Flock Safety ALPR rollout, sparking privacy outcry, internal probes, and a career‑ending whistleblower saga."
 categories: ["Security"]
 tags: ["ALPR", "Whistleblower", "Privacy"]

@@ -2,8 +2,8 @@
 title: "Hairmax LaserBand 82: Fast Red‑Light Hair Regrowth"
 date: 2026-08-09T21:33:11.060365+05:30
 draft: false
-images: ["images/hairmax-laserband-82-comfortflex-review-putting-down-new-roots.jpg"]
-thumbnail: "images/hairmax-laserband-82-comfortflex-review-putting-down-new-roots.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hairmax-laserband-82-comfortflex-review-putting-down-new-roots.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hairmax-laserband-82-comfortflex-review-putting-down-new-roots.webp"
 description: "Explore Hairmax’s LaserBand 82, a $849 red‑light device promising quick scalp treatment for perimenopausal hair loss—results, tech, and user data."
 categories: ["Hardware"]
 tags: ["Haircare", "Laser Therapy", "Perimenopause"]

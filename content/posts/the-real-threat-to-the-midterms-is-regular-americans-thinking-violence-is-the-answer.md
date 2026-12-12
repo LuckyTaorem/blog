@@ -2,8 +2,8 @@
 title: "Mainstream Violence Threatens 2026 US Midterms"
 date: 2026-10-05T16:19:57.157155+05:30
 draft: false
-images: ["images/the-real-threat-to-the-midterms-is-regular-americans-thinking-violence-is-the-answer.jpg"]
-thumbnail: "images/the-real-threat-to-the-midterms-is-regular-americans-thinking-violence-is-the-answer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-threat-to-the-midterms-is-regular-americans-thinking-violence-is-the-answer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-real-threat-to-the-midterms-is-regular-americans-thinking-violence-is-the-answer.webp"
 description: "Robert Pape warns that ordinary, middle‑class Americans embracing political violence, not fringe groups, could jeopardize the 2026 midterms."
 categories: ["Security"]
 tags: ["Political Violence", "Midterms 2026", "Populism"]

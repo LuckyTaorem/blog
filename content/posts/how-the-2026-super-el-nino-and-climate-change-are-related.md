@@ -2,8 +2,8 @@
 title: "Super El Niño 2025‑26: Climate Change Boosts Record Heat"
 date: 2026-10-14T02:20:59.065694+05:30
 draft: false
-images: ["images/how-the-2026-super-el-nino-and-climate-change-are-related.jpg"]
-thumbnail: "images/how-the-2026-super-el-nino-and-climate-change-are-related.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-the-2026-super-el-nino-and-climate-change-are-related.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-the-2026-super-el-nino-and-climate-change-are-related.webp"
 description: "A 'super' El Niño forecast for winter 2025‑26 may push ocean temps past historic highs, linking with climate change to spark severe global impacts."
 categories: ["Business"]
 tags: ["El Niño", "Climate Change", "Economic Impact"]

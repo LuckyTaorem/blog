@@ -2,8 +2,8 @@
 title: "AI Debt-Collection Platform Leak Exposes 6.6M Accounts"
 date: 2026-11-22T17:25:05.193808+05:30
 draft: false
-images: ["images/an-ai-debt-collection-service-exposed-66-million-accounts-and-315000-call-recordings.jpg"]
-thumbnail: "images/an-ai-debt-collection-service-exposed-66-million-accounts-and-315000-call-recordings.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-ai-debt-collection-service-exposed-66-million-accounts-and-315000-call-recordings.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-ai-debt-collection-service-exposed-66-million-accounts-and-315000-call-recordings.webp"
 description: "Critical bugs in Perfios' AI‑driven Credit Nirvana leaked 6.6 M borrower records and 315 k call recordings, highlighting security and compliance gaps."
 categories: ["Security"]
 tags: ["AI", "FinTech", "Data Breach"]

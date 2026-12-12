@@ -2,8 +2,8 @@
 title: "Sony PS-LX3BT Turntable: Easy Vinyl Entry for Newbies"
 date: 2026-11-21T03:49:01.173617+05:30
 draft: false
-images: ["images/sonys-updated-turntable-is-an-easy-entry-into-the-world-of-vinyl.jpg"]
-thumbnail: "images/sonys-updated-turntable-is-an-easy-entry-into-the-world-of-vinyl.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonys-updated-turntable-is-an-easy-entry-into-the-world-of-vinyl.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonys-updated-turntable-is-an-easy-entry-into-the-world-of-vinyl.webp"
 description: "Sony’s new PS-LX3BT turntable upgrades the entry‑level PS-LX310BT with aptX Adaptive Bluetooth, USB‑C power and automatic tonearm, priced at $399.99."
 categories: ["Hardware"]
 tags: ["Sony", "Turntable", "Vinyl"]

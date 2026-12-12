@@ -2,8 +2,8 @@
 title: "Mercedes‑AMG 2028 GT SUV: 1,150 hp Electric Beast"
 date: 2026-10-18T13:48:06.998016+05:30
 draft: false
-images: ["images/mercedes-amgs-first-ground-up-suv-is-a-1150hp-electric-beast.jpg"]
-thumbnail: "images/mercedes-amgs-first-ground-up-suv-is-a-1150hp-electric-beast.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mercedes-amgs-first-ground-up-suv-is-a-1150hp-electric-beast.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mercedes-amgs-first-ground-up-suv-is-a-1150hp-electric-beast.webp"
 description: "Mercedes‑AMG’s first ground‑up electric GT SUV packs 1,150 hp, ultra‑fast charging and full‑size practicality, debuting in the U.S. next summer."
 categories: ["Hardware"]
 tags: ["Mercedes-AMG", "Electric SUV", "AMG.EA architecture"]

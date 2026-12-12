@@ -2,8 +2,8 @@
 title: "ChatGPT Search Reaches 20% of Google Queries Daily"
 date: 2026-11-06T16:53:41.489813+05:30
 draft: false
-images: ["images/openai-says-chatgpt-is-catching-up-to-google-in-search.jpg"]
-thumbnail: "images/openai-says-chatgpt-is-catching-up-to-google-in-search.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-says-chatgpt-is-catching-up-to-google-in-search.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-says-chatgpt-is-catching-up-to-google-in-search.webp"
 description: "OpenAI says ChatGPT’s web‑search feature now handles 20 % of the queries Google processes, a milestone that reshapes AI‑driven search dynamics."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "Search", "OpenAI", "Google", "AI"]

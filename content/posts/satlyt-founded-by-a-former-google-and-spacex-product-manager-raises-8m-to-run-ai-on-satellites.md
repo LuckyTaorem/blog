@@ -2,8 +2,8 @@
 title: "Satlyt Raises $8M to Power AI on Satellite Orbit"
 date: 2026-10-04T00:17:47.792169+05:30
 draft: false
-images: ["images/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites.jpg"]
-thumbnail: "images/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites.webp"
 description: "Satlyt raises $8 million seed to deliver software that runs AI on satellites, creating an open orbital cloud where spacecraft share computing power."
 categories: ["Space"]
 tags: ["Satlyt", "AI on satellites", "Orbital computing"]

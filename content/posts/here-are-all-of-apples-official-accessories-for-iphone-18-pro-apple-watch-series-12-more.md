@@ -2,8 +2,8 @@
 title: "Inside 9to5Mac: How a Niche Blog Shapes Apple News"
 date: 2026-09-26T00:57:38.946128+05:30
 draft: false
-images: ["images/here-are-all-of-apples-official-accessories-for-iphone-18-pro-apple-watch-series-12-more.jpg"]
-thumbnail: "images/here-are-all-of-apples-official-accessories-for-iphone-18-pro-apple-watch-series-12-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/here-are-all-of-apples-official-accessories-for-iphone-18-pro-apple-watch-series-12-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/here-are-all-of-apples-official-accessories-for-iphone-18-pro-apple-watch-series-12-more.webp"
 description: "Explore 9to5Mac’s editorial network, its impact on Apple news, and why its community‑driven model raises the bar for tech journalism accuracy."
 categories: ["Business"]
 tags: ["9to5Mac", "Tech Journalism", "Apple News"]

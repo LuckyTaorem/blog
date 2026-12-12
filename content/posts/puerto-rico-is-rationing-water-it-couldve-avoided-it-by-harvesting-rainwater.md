@@ -2,8 +2,8 @@
 title: "Puerto Rico Drought: Rainwater Harvesting as a Lifeline"
 date: 2026-08-17T21:25:41.588669+05:30
 draft: false
-images: ["images/puerto-rico-is-rationing-water-it-couldve-avoided-it-by-harvesting-rainwater.jpg"]
-thumbnail: "images/puerto-rico-is-rationing-water-it-couldve-avoided-it-by-harvesting-rainwater.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/puerto-rico-is-rationing-water-it-couldve-avoided-it-by-harvesting-rainwater.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/puerto-rico-is-rationing-water-it-couldve-avoided-it-by-harvesting-rainwater.webp"
 description: "Historic drought forces water shutoffs for 180,000 Puerto Rican homes. Rainwater harvesting could offset 60% loss and secure the island’s future."
 categories: ["Business"]
 tags: ["rainwater harvesting", "Puerto Rico", "drought crisis"]

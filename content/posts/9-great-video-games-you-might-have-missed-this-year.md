@@ -2,8 +2,8 @@
 title: "9 Overlooked 2026 Games Worth Playing Over GTA VI"
 date: 2026-12-05T04:11:53.898090+05:30
 draft: false
-images: ["images/9-great-video-games-you-might-have-missed-this-year.jpg"]
-thumbnail: "images/9-great-video-games-you-might-have-missed-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9-great-video-games-you-might-have-missed-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9-great-video-games-you-might-have-missed-this-year.webp"
 description: "Discover nine indie gems of 2026 that slipped under the radar, from rhythm roguelikes to sci‑fi metroidvanias, and why they matter amid GTA VI hype."
 categories: ["Gaming"]
 tags: ["Indie Games", "2026 Releases", "Game Recommendations"]

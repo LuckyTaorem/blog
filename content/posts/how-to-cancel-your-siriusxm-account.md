@@ -2,8 +2,8 @@
 title: "How to Cancel Your SiriusXM Subscription Guide"
 date: 2026-12-12T01:31:20.635644+05:30
 draft: false
-images: ["images/how-to-cancel-your-siriusxm-account.jpg"]
-thumbnail: "images/how-to-cancel-your-siriusxm-account.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-cancel-your-siriusxm-account.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-cancel-your-siriusxm-account.webp"
 description: "Master the step-by-step process of canceling your SiriusXM subscription across direct channels, mobile stores, and partner platforms easily."
 categories: ["Software"]
 tags: ["SiriusXM", "Subscription Management", "Account Cancellation", "Guide"]

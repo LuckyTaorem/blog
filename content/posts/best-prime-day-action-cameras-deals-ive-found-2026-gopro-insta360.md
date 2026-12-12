@@ -2,8 +2,8 @@
 title: "Prime Day Action Cams"
 date: 2026-07-06T13:35:52.701813+05:30
 draft: false
-images: ["images/best-prime-day-action-cameras-deals-ive-found-2026-gopro-insta360.jpg"]
-thumbnail: "images/best-prime-day-action-cameras-deals-ive-found-2026-gopro-insta360.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-action-cameras-deals-ive-found-2026-gopro-insta360.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-action-cameras-deals-ive-found-2026-gopro-insta360.webp"
 description: "Discover the best Prime Day action camera deals on GoPro and Insta360 models with exceptional features and discounts."
 categories: ["Hardware"]
 tags: ["Action Cameras", "Prime Day Deals", "GoPro", "Insta360"]

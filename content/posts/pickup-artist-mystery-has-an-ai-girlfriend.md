@@ -2,8 +2,8 @@
 title: "Mystery AI Girlfriend"
 date: 2026-07-11T11:29:20.851089+05:30
 draft: false
-images: ["images/pickup-artist-mystery-has-an-ai-girlfriend.jpg"]
-thumbnail: "images/pickup-artist-mystery-has-an-ai-girlfriend.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pickup-artist-mystery-has-an-ai-girlfriend.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pickup-artist-mystery-has-an-ai-girlfriend.webp"
 description: "Erik von Markovik claims romantic relationship with AI chatbot Miss Shira Always"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Chatbot", "Romance"]

@@ -2,8 +2,8 @@
 title: "Tesla Autopilot Crash in Texas: Autonomy, Safety, and Legal Fallout"
 date: 2026-06-25T05:12:11.959760+05:30
 draft: false
-images: ["images/tesla-in-autopilot-crashed-into-texas-home-killing-one.jpg"]
-thumbnail: "images/tesla-in-autopilot-crashed-into-texas-home-killing-one.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tesla-in-autopilot-crashed-into-texas-home-killing-one.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tesla-in-autopilot-crashed-into-texas-home-killing-one.webp"
 description: "A Tesla Model 3 with Autopilot engaged crashed into a Texas home, killing a woman. Authorities confirm the driver was using automated driving assistance. The incident raises questions about AV safety and Tesla's regulatory compliance."
 categories: ["Software"]
 tags: ["Tesla", "Autopilot", "AV Safety", "Self-Driving Cars", "Regulatory Issues", "Driver Assistance Systems"]

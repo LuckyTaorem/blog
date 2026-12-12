@@ -2,8 +2,8 @@
 title: "Why You Must Backup Data on Old USB Thumb Drives Now"
 date: 2026-10-15T14:05:11.909709+05:30
 draft: false
-images: ["images/why-its-important-to-backup-data-saved-on-your-older-thumb-drives.jpg"]
-thumbnail: "images/why-its-important-to-backup-data-saved-on-your-older-thumb-drives.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-its-important-to-backup-data-saved-on-your-older-thumb-drives.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-its-important-to-backup-data-saved-on-your-older-thumb-drives.webp"
 description: "Older USB thumb drives suffer loss, bit‑rot, and limited write cycles. Discover why the 3‑2‑1 backup rule and cloud alternatives are vital today."
 categories: ["Hardware"]
 tags: ["USB backup", "data retention", "3-2-1 rule"]

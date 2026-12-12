@@ -2,8 +2,8 @@
 title: "South Korea Charts AI Future with NVIDIA Alliance"
 date: 2026-07-31T22:39:50.925387+05:30
 draft: false
-images: ["images/at-ai-summit-south-korea-outlines-its-ai-future-with-nvidia-and-partners.jpg"]
-thumbnail: "images/at-ai-summit-south-korea-outlines-its-ai-future-with-nvidia-and-partners.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/at-ai-summit-south-korea-outlines-its-ai-future-with-nvidia-and-partners.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/at-ai-summit-south-korea-outlines-its-ai-future-with-nvidia-and-partners.webp"
 description: "President Jae Myung Lee and Korean CEOs met NVIDIA at the AI Summit, unveiling a KAIST joint lab and new SK memory ties, positioning Korea as an AI hub."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "South Korea", "AI Summit"]

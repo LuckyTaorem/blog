@@ -2,8 +2,8 @@
 title: "Vibe-Coded Website Risks"
 date: 2026-06-22T15:52:28.558229+00:00
 draft: false
-images: ["images/read-this-before-you-vibe-code-another-app.jpg"]
-thumbnail: "images/read-this-before-you-vibe-code-another-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/read-this-before-you-vibe-code-another-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/read-this-before-you-vibe-code-another-app.webp"
 description: "Discover the hidden dangers of vibe-coded websites and how to protect yours from SQL injection risks"
 categories: ["Software"]
 tags: ["Vibe-Coded Website", "SQL Injection", "Web Development", "Cybersecurity"]

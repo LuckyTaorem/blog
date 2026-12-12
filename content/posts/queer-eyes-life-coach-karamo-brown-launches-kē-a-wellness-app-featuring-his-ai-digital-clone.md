@@ -2,8 +2,8 @@
 title: "Kē App"
 date: 2026-06-18T22:56:25.238887+00:00
 draft: false
-images: ["images/queer-eyes-life-coach-karamo-brown-launches-kē-a-wellness-app-featuring-his-ai-digital-clone.jpg"]
-thumbnail: "images/queer-eyes-life-coach-karamo-brown-launches-kē-a-wellness-app-featuring-his-ai-digital-clone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/queer-eyes-life-coach-karamo-brown-launches-kē-a-wellness-app-featuring-his-ai-digital-clone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/queer-eyes-life-coach-karamo-brown-launches-kē-a-wellness-app-featuring-his-ai-digital-clone.webp"
 description: "Kē App: Karamo Brown's AI-Powered Wellness Platform for Personal Growth"
 categories: ["Healthcare Tech"]
 tags: ["Wellness", "Artificial Intelligence", "Mental Health"]

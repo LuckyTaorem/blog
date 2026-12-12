@@ -2,8 +2,8 @@
 title: "Artex AI Hacking Tool: Automating Cyber Attacks"
 date: 2026-11-23T02:42:03.077864+05:30
 draft: false
-images: ["images/artex-is-criminals-new-favorite-point-and-shoot-ai-hacking-tool.jpg"]
-thumbnail: "images/artex-is-criminals-new-favorite-point-and-shoot-ai-hacking-tool.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/artex-is-criminals-new-favorite-point-and-shoot-ai-hacking-tool.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/artex-is-criminals-new-favorite-point-and-shoot-ai-hacking-tool.webp"
 description: "AI-driven Artex framework lets unskilled hackers launch rapid, automated penetration tests, threatening banks, governments, and tech firms worldwide."
 categories: ["Security"]
 tags: ["Artex", "AI hacking", "penetration testing"]

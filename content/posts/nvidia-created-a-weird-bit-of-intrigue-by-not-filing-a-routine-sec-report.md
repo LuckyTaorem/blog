@@ -2,8 +2,8 @@
 title: "Nvidia’s 10‑Q Delay Sparks Legal, AI, and Market Turmoil"
 date: 2026-11-19T17:34:20.462129+05:30
 draft: false
-images: ["images/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report.jpg"]
-thumbnail: "images/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report.webp"
 description: "Nvidia's routine 10‑Q filing is weeks late amid SEC scrutiny, internal probes into CEO Jensen Huang, and federal AI‑chip investigations, shaking investor confidence."
 categories: ["Legal/Compliance"]
 tags: ["Nvidia", "SEC filing", "AI chip investigation"]

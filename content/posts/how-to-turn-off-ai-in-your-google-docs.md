@@ -2,8 +2,8 @@
 title: "How to turn off AI in your Google Docs"
 date: 2026-06-18T13:26:34.165709+00:00
 draft: false
-images: ["images/how-to-turn-off-ai-in-your-google-docs.jpg"]
-thumbnail: "images/how-to-turn-off-ai-in-your-google-docs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-turn-off-ai-in-your-google-docs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-turn-off-ai-in-your-google-docs.webp"
 description: "Learn how to turn off AI in Google Docs and eliminate Gemini pop-ups, giving you full control over your writing experience in this step-by-step guide."
 categories: ["Software"]
 tags: ["Google Docs", "AI", "Productivity"]

@@ -2,8 +2,8 @@
 title: "Census Data Flaws Undermine Noncitizen Voting Claims"
 date: 2026-09-13T14:00:43.779757+05:30
 draft: false
-images: ["images/a-us-census-report-on-noncitizen-voting-used-bad-data-to-reach-faulty-conclusions.jpg"]
-thumbnail: "images/a-us-census-report-on-noncitizen-voting-used-bad-data-to-reach-faulty-conclusions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-us-census-report-on-noncitizen-voting-used-bad-data-to-reach-faulty-conclusions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-us-census-report-on-noncitizen-voting-used-bad-data-to-reach-faulty-conclusions.webp"
 description: "Explore the WIRED‑exposed Census report’s statistical flaws, how its noncitizen voting claims were politicized, and the impact on data credibility."
 categories: ["Data Science"]
 tags: ["Census", "Noncitizen Voting", "Data Integrity"]

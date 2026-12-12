@@ -2,8 +2,8 @@
 title: "Apple Watch Technical Insights"
 date: 2026-07-02T22:42:33.878270+05:30
 draft: false
-images: ["images/apple-watch-series-11-ultra-3-and-more-hit-new-prime-day-lows-from-199.jpg"]
-thumbnail: "images/apple-watch-series-11-ultra-3-and-more-hit-new-prime-day-lows-from-199.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-11-ultra-3-and-more-hit-new-prime-day-lows-from-199.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-11-ultra-3-and-more-hit-new-prime-day-lows-from-199.webp"
 description: "Exploring Apple Watch features, specs, and tech details for users"
 categories: ["Hardware"]
 tags: ["Apple Watch", "Wearable Tech", "Smartwatch"]

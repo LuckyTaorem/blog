@@ -2,8 +2,8 @@
 title: "James Dolan’s Surveillance Money Fuels NY Governor Race"
 date: 2026-10-06T03:40:13.596004+05:30
 draft: false
-images: ["images/madison-square-gardens-james-dolan-is-spending-big-on-new-yorks-governor-race.jpg"]
-thumbnail: "images/madison-square-gardens-james-dolan-is-spending-big-on-new-yorks-governor-race.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/madison-square-gardens-james-dolan-is-spending-big-on-new-yorks-governor-race.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/madison-square-gardens-james-dolan-is-spending-big-on-new-yorks-governor-race.webp"
 description: "Owner of MSG, James Dolan, pours millions into Bruce Blakeman’s campaign, linking surveillance tech, AI and Trump ties to reshape New York GOP."
 categories: ["Security"]
 tags: ["James Dolan", "Bruce Blakeman", "Surveillance Politics"]

@@ -2,8 +2,8 @@
 title: "Cortical Cells That Trigger Sleep: New Nature Discovery"
 date: 2026-09-23T14:18:20.608730+05:30
 draft: false
-images: ["images/finding-the-cells-that-put-our-brain-to-sleep.jpg"]
-thumbnail: "images/finding-the-cells-that-put-our-brain-to-sleep.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/finding-the-cells-that-put-our-brain-to-sleep.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/finding-the-cells-that-put-our-brain-to-sleep.webp"
 description: "Nature reveals that 1% of cortical inhibitory neurons can launch sleep, overturning subcortical dogma and hinting at novel insomnia therapies."
 categories: ["Healthcare Tech"]
 tags: ["sleep neuroscience", "cortical inhibitory neurons", "Nature study"]

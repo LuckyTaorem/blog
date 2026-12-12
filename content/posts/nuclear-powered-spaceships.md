@@ -2,8 +2,8 @@
 title: "NASA’s SR‑1 Freedom: First Nuclear‑Powered Mars Probe"
 date: 2026-11-01T00:59:44.391796+05:30
 draft: false
-images: ["images/nuclear-powered-spaceships.jpg"]
-thumbnail: "images/nuclear-powered-spaceships.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nuclear-powered-spaceships.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nuclear-powered-spaceships.webp"
 description: "NASA’s $2 billion SR‑1 Freedom mission will launch a 20 kW nuclear reactor‑powered spacecraft to Mars by 2029, reshaping deep‑space propulsion."
 categories: ["Space"]
 tags: ["Nuclear Propulsion", "Mars Mission", "SR-1 Freedom"]

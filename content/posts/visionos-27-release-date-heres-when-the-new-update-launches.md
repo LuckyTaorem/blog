@@ -2,8 +2,8 @@
 title: "visionOS 27 Release Date: When Apple AR Update Arrives"
 date: 2026-09-15T01:25:07.571438+05:30
 draft: false
-images: ["images/visionos-27-release-date-heres-when-the-new-update-launches.jpg"]
-thumbnail: "images/visionos-27-release-date-heres-when-the-new-update-launches.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/visionos-27-release-date-heres-when-the-new-update-launches.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/visionos-27-release-date-heres-when-the-new-update-launches.webp"
 description: "Explore visionOS 27’s expected launch date, why the update matters to developers and users, and its impact on Apple’s mixed‑reality roadmap."
 categories: ["Software"]
 tags: ["visionOS", "Apple", "AR"]

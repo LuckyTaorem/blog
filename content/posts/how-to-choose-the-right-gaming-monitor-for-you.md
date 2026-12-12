@@ -2,8 +2,8 @@
 title: "How to Choose the Perfect Gaming Monitor in 2026"
 date: 2026-11-09T17:33:18.871355+05:30
 draft: false
-images: ["images/how-to-choose-the-right-gaming-monitor-for-you.jpg"]
-thumbnail: "images/how-to-choose-the-right-gaming-monitor-for-you.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-choose-the-right-gaming-monitor-for-you.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-choose-the-right-gaming-monitor-for-you.webp"
 description: "A deep technical guide to match panel type, refresh rate, resolution, VRR and connectivity with your gaming style, hardware and budget today."
 categories: ["Gaming"]
 tags: ["gaming monitors", "refresh rate", "panel types"]

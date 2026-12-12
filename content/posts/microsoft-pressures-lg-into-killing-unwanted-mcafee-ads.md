@@ -2,8 +2,8 @@
 title: "Microsoft Forces LG to Stop McAfee Ads in Windows 11"
 date: 2026-07-26T22:04:03.724413+05:30
 draft: false
-images: ["images/microsoft-pressures-lg-into-killing-unwanted-mcafee-ads.jpg"]
-thumbnail: "images/microsoft-pressures-lg-into-killing-unwanted-mcafee-ads.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-pressures-lg-into-killing-unwanted-mcafee-ads.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-pressures-lg-into-killing-unwanted-mcafee-ads.webp"
 description: "Microsoft pressured LG to disable intrusive McAfee trial pop‑ups delivered via the LG Monitor App Installer on Windows 11, ending unwanted bloatware."
 categories: ["Security"]
 tags: ["Microsoft", "LG", "McAfee", "Windows 11"]

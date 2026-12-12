@@ -2,8 +2,8 @@
 title: "Ray-Ban Meta Optics Review"
 date: 2026-06-25T03:23:30.706109+05:30
 draft: false
-images: ["images/ray-ban-meta-optics-review-a-better-fit-comes-with-a-higher-price.jpg"]
-thumbnail: "images/ray-ban-meta-optics-review-a-better-fit-comes-with-a-higher-price.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ray-ban-meta-optics-review-a-better-fit-comes-with-a-higher-price.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ray-ban-meta-optics-review-a-better-fit-comes-with-a-higher-price.webp"
 description: "Meta's Ray-Ban Optics line offers premium fit and features, but at a high price, making it a luxury for those who need prescription smart glasses."
 categories: ["Hardware"]
 tags: ["Ray-Ban Meta Optics", "Smart Glasses", "Prescription Lenses", "Wearables"]

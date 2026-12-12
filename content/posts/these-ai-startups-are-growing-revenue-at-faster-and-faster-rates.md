@@ -2,8 +2,8 @@
 title: "AI Startups Grow Revenue Fast"
 date: 2026-07-09T08:42:38.920129+05:30
 draft: false
-images: ["images/these-ai-startups-are-growing-revenue-at-faster-and-faster-rates.jpg"]
-thumbnail: "images/these-ai-startups-are-growing-revenue-at-faster-and-faster-rates.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-ai-startups-are-growing-revenue-at-faster-and-faster-rates.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-ai-startups-are-growing-revenue-at-faster-and-faster-rates.webp"
 description: "AI startups experience rapid revenue growth with innovative approaches"
 categories: ["Artificial Intelligence"]
 tags: ["AI Startups", "Revenue Growth", "Innovation"]

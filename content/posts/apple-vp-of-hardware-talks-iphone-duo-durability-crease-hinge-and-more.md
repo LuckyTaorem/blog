@@ -2,8 +2,8 @@
 title: "Apple VP Tom Marieb Details iPhone Duo Durability"
 date: 2026-09-25T00:56:57.343473+05:30
 draft: false
-images: ["images/apple-vp-of-hardware-talks-iphone-duo-durability-crease-hinge-and-more.jpg"]
-thumbnail: "images/apple-vp-of-hardware-talks-iphone-duo-durability-crease-hinge-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-vp-of-hardware-talks-iphone-duo-durability-crease-hinge-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-vp-of-hardware-talks-iphone-duo-durability-crease-hinge-and-more.webp"
 description: "Apple’s VP Tom Marieb details the iPhone Duo’s hinge, durability testing, and display‑crease mitigation, raising the bar for foldable phones."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Tom Marieb", "Foldable Tech"]

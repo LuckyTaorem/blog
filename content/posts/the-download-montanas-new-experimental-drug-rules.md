@@ -2,8 +2,8 @@
 title: "Montana Right‑to‑Try Law: Early Drug Access vs Ethics"
 date: 2026-08-08T21:28:15.173351+05:30
 draft: false
-images: ["images/the-download-montanas-new-experimental-drug-rules.jpg"]
-thumbnail: "images/the-download-montanas-new-experimental-drug-rules.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-montanas-new-experimental-drug-rules.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-montanas-new-experimental-drug-rules.webp"
 description: "Montana's right‑to‑try law lets biotech firms sell experimental drugs after minimal testing, igniting debate over safety, ethics, and industry impact."
 categories: ["Legal/Compliance"]
 tags: ["right-to-try", "experimental drugs", "bioethics"]

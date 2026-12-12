@@ -2,8 +2,8 @@
 title: "Prime Day Tech Deals"
 date: 2026-07-05T22:06:44.698542+05:30
 draft: false
-images: ["images/95-prime-day-deals-on-gear-weve-tested-and-would-spend-our-own-money-on.jpg"]
-thumbnail: "images/95-prime-day-deals-on-gear-weve-tested-and-would-spend-our-own-money-on.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/95-prime-day-deals-on-gear-weve-tested-and-would-spend-our-own-money-on.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/95-prime-day-deals-on-gear-weve-tested-and-would-spend-our-own-money-on.webp"
 description: "Explore the best Prime Day tech deals on gear we've tested and approved"
 categories: ["Hardware"]
 tags: ["Prime Day", "Tech Deals", "Amazon"]

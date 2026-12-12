@@ -2,8 +2,8 @@
 title: "Never Dock Your Switch 2 Without a Screen Protector"
 date: 2026-12-11T00:17:25.927939+05:30
 draft: false
-images: ["images/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector.jpg"]
-thumbnail: "images/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector.webp"
 description: "Learn why docking a Nintendo Switch 2 without a screen protector can cause scratches, and discover protectors, dock socks, and third‑party docks."
 categories: ["Gaming"]
 tags: ["Nintendo Switch 2", "Screen Protector", "Docking"]

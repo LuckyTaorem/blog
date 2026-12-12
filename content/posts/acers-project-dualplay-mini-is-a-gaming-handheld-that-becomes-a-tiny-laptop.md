@@ -2,8 +2,8 @@
 title: "Acer Dual Play Mini: Handheld Gaming Turns Laptop"
 date: 2026-09-08T00:51:30.190987+05:30
 draft: false
-images: ["images/acers-project-dualplay-mini-is-a-gaming-handheld-that-becomes-a-tiny-laptop.jpg"]
-thumbnail: "images/acers-project-dualplay-mini-is-a-gaming-handheld-that-becomes-a-tiny-laptop.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-project-dualplay-mini-is-a-gaming-handheld-that-becomes-a-tiny-laptop.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-project-dualplay-mini-is-a-gaming-handheld-that-becomes-a-tiny-laptop.webp"
 description: "Acer’s Project Dual Play Mini, unveiled at IFA 2026, flips into a compact laptop, blending Predator performance, 50‑year legacy, and Atlas 8 cooling."
 categories: ["Gaming"]
 tags: ["Acer", "Project Dual Play Mini", "Handheld Gaming"]

@@ -2,8 +2,8 @@
 title: "CompuLock Adapters Restore Cable Locks for MacBooks"
 date: 2026-08-31T12:44:25.140092+05:30
 draft: false
-images: ["images/macbook-lock-aims-to-keep-your-laptop-safe-in-coffee-shops.jpg"]
-thumbnail: "images/macbook-lock-aims-to-keep-your-laptop-safe-in-coffee-shops.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-lock-aims-to-keep-your-laptop-safe-in-coffee-shops.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-lock-aims-to-keep-your-laptop-safe-in-coffee-shops.webp"
 description: "CompuLock’s adapters give MacBook Air, Pro and Neo models a physical lock point, reviving a lost security slot so users can tether laptops to tables in cafés."
 categories: ["Security"]
 tags: ["MacBook", "Cable Lock", "CompuLock"]

@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro: Smaller Island, 3 Live Activities"
 date: 2026-09-17T14:22:52.754625+05:30
 draft: false
-images: ["images/iphone-18-pro-features-smaller-dynamic-island-with-support-for-three-live-activities.jpg"]
-thumbnail: "images/iphone-18-pro-features-smaller-dynamic-island-with-support-for-three-live-activities.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-features-smaller-dynamic-island-with-support-for-three-live-activities.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-features-smaller-dynamic-island-with-support-for-three-live-activities.webp"
 description: "Apple’s iPhone 18 Pro and Pro Max introduce a smaller Dynamic Island that can show and toggle three Live Activities at once, boosting multitasking."
 categories: ["Hardware"]
 tags: ["Dynamic Island", "Live Activities", "iPhone 18 Pro"]

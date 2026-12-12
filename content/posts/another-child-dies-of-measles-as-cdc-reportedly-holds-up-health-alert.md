@@ -2,8 +2,8 @@
 title: "New York Measles Death Highlights Vaccine Crisis in US"
 date: 2026-11-08T01:06:09.836287+05:30
 draft: false
-images: ["images/another-child-dies-of-measles-as-cdc-reportedly-holds-up-health-alert.jpg"]
-thumbnail: "images/another-child-dies-of-measles-as-cdc-reportedly-holds-up-health-alert.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/another-child-dies-of-measles-as-cdc-reportedly-holds-up-health-alert.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/another-child-dies-of-measles-as-cdc-reportedly-holds-up-health-alert.webp"
 description: "First measles death in New York in 30+ years underscores a national surge, with seven U.S. fatalities this year amid declining vaccination rates."
 categories: ["Healthcare Tech"]
 tags: ["Measles", "Vaccine Policy", "Public Health"]

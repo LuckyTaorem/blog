@@ -2,8 +2,8 @@
 title: "Apple Drops Intel Support for Mac App Store Developers"
 date: 2026-09-09T13:51:04.084569+05:30
 draft: false
-images: ["images/apple-tells-mac-app-store-developers-they-can-now-drop-intel-support.jpg"]
-thumbnail: "images/apple-tells-mac-app-store-developers-they-can-now-drop-intel-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tells-mac-app-store-developers-they-can-now-drop-intel-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tells-mac-app-store-developers-they-can-now-drop-intel-support.webp"
 description: "Apple now lets Mac App Store developers drop Intel support, speeding the shift to Apple Silicon. Read on for technical, market, and future impacts."
 categories: ["Software"]
 tags: ["Apple Silicon", "Mac App Store", "Developer Transition"]

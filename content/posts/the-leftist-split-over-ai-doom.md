@@ -2,8 +2,8 @@
 title: "Left‑Wing Rift Over AI Doom: Safety vs Immediate Harm"
 date: 2026-09-23T00:33:19.752367+05:30
 draft: false
-images: ["images/the-leftist-split-over-ai-doom.jpg"]
-thumbnail: "images/the-leftist-split-over-ai-doom.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-leftist-split-over-ai-doom.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-leftist-split-over-ai-doom.webp"
 description: "A deep dive into the emerging leftist split on AI existential risk, examining Bernie Sanders’ dual‑track legislation, activist critiques, and the broader tech‑policy stakes."
 categories: ["Artificial Intelligence"]
 tags: ["AI safety","Left politics","Bernie Sanders"]

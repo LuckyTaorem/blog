@@ -2,8 +2,8 @@
 title: "Spotify Wrapped 2026 Ignites Copycat Review Trend"
 date: 2026-12-07T19:33:09.782518+05:30
 draft: false
-images: ["images/done-obsessing-over-spotify-wrapped-meet-the-copycats.jpg"]
-thumbnail: "images/done-obsessing-over-spotify-wrapped-meet-the-copycats.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/done-obsessing-over-spotify-wrapped-meet-the-copycats.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/done-obsessing-over-spotify-wrapped-meet-the-copycats.webp"
 description: "Spotify’s 2026 Wrapped adds Audio Twin, trading cards, and Time Machine, sparking copycat year‑in‑review features across music, apps, and rides."
 categories: ["Software"]
 tags: ["Spotify Wrapped", "Year in Review", "Copycat Apps"]

@@ -2,8 +2,8 @@
 title: "Apple Accused of Fraud Over iCloud Private Relay Flaw"
 date: 2026-08-15T09:36:10.607510+05:30
 draft: false
-images: ["images/apple-accused-of-fraud-in-icloud-private-relay-class-action-lawsuit.jpg"]
-thumbnail: "images/apple-accused-of-fraud-in-icloud-private-relay-class-action-lawsuit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-accused-of-fraud-in-icloud-private-relay-class-action-lawsuit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-accused-of-fraud-in-icloud-private-relay-class-action-lawsuit.webp"
 description: "A proposed class action alleges Apple misled iCloud+ users by marketing Private Relay as a privacy shield, despite known IP‑leaking flaws in Safari."
 categories: ["Security"]
 tags: ["Apple", "iCloud Private Relay", "Class Action"]

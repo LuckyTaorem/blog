@@ -2,8 +2,8 @@
 title: "Apple’s New MacBook Pro Redesign: Design, Power, Specs"
 date: 2026-10-09T16:21:13.942495+05:30
 draft: false
-images: ["images/new-macbook-pro-redesign-gets-exciting-launch-timing-update.jpg"]
-thumbnail: "images/new-macbook-pro-redesign-gets-exciting-launch-timing-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-macbook-pro-redesign-gets-exciting-launch-timing-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-macbook-pro-redesign-gets-exciting-launch-timing-update.webp"
 description: "A deep dive into Apple’s new MacBook Pro redesign, covering hardware upgrades, design tweaks, performance gains, and implications for professionals."
 categories: ["Hardware"]
 tags: ["MacBook Pro", "Apple Silicon", "Design"]

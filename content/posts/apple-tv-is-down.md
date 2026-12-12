@@ -2,8 +2,8 @@
 title: "Apple TV Outage Hits Users: Causes, Impact & Next Steps"
 date: 2026-10-09T02:16:49.711118+05:30
 draft: false
-images: ["images/apple-tv-is-down.jpg"]
-thumbnail: "images/apple-tv-is-down.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-is-down.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-is-down.webp"
 description: "Apple TV went down on Sep 30 at 4:43 PM, pulling streaming, App Store, Fitness+, Music offline. We examine the cause, impact and Apple’s response."
 categories: ["Software"]
 tags: ["Apple TV", "Service Outage", "Streaming"]

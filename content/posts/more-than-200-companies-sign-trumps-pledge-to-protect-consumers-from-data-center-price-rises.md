@@ -2,8 +2,8 @@
 title: "200+ Companies Sign Trump’s Data‑Center Rate Pledge"
 date: 2026-07-29T11:46:15.892915+05:30
 draft: false
-images: ["images/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises.jpg"]
-thumbnail: "images/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/more-than-200-companies-sign-trumps-pledge-to-protect-consumers-from-data-center-price-rises.webp"
 description: "Over 200 firms, utilities, and 23 GOP governors join Trump’s non‑binding pledge to shield consumers from data‑center cost hikes amid the AI boom."
 categories: ["Business"]
 tags: ["Ratepayer Protection", "Data Centers", "AI Boom"]

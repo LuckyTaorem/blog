@@ -2,8 +2,8 @@
 title: "Fairphone Gen 6+ Launch: A Sustainable 5G Powerhouse"
 date: 2026-09-13T14:02:22.577455+05:30
 draft: false
-images: ["images/the-fairphone-gen-6-review-finally-in-the-us.jpg"]
-thumbnail: "images/the-fairphone-gen-6-review-finally-in-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-fairphone-gen-6-review-finally-in-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-fairphone-gen-6-review-finally-in-the-us.webp"
 description: "Explore the Fairphone Gen 6+—its ethical design, 12 GB RAM, 50‑MP camera, 7‑year updates, and how it challenges the Apple‑Samsung stronghold in the US."
 categories: ["Hardware"]
 tags: ["Fairphone", "Ethical Tech", "Sustainable Smartphones"]

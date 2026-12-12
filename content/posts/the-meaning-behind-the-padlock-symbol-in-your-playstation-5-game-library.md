@@ -2,8 +2,8 @@
 title: "Why the Padlock Appears on PS5 Games and How to Fix It"
 date: 2026-10-15T01:07:56.486634+05:30
 draft: false
-images: ["images/the-meaning-behind-the-padlock-symbol-in-your-playstation-5-game-library.jpg"]
-thumbnail: "images/the-meaning-behind-the-padlock-symbol-in-your-playstation-5-game-library.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-meaning-behind-the-padlock-symbol-in-your-playstation-5-game-library.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-meaning-behind-the-padlock-symbol-in-your-playstation-5-game-library.webp"
 description: "A deep dive into the mysterious padlock icon in PS5 libraries, its licensing roots, troubleshooting steps, and what it means for gamers today."
 categories: ["Gaming"]
 tags: ["PS5", "License", "Padlock"]

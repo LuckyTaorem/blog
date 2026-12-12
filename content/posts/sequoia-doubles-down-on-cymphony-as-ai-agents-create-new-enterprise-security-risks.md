@@ -2,8 +2,8 @@
 title: "Sequoia Backs Cymphony to Secure AI Agents in Enterprises"
 date: 2026-09-11T02:56:10.969700+05:30
 draft: false
-images: ["images/sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-enterprise-security-risks.jpg"]
-thumbnail: "images/sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-enterprise-security-risks.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-enterprise-security-risks.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sequoia-doubles-down-on-cymphony-as-ai-agents-create-new-enterprise-security-risks.webp"
 description: "Sequoia’s $25M Series A fuels Cymphony’s AI‑agent security platform, tackling non‑human identity risk for enterprises like KKR and Syngenta."
 categories: ["Security"]
 tags: ["AI security", "Cymphony", "Sequoia Capital"]

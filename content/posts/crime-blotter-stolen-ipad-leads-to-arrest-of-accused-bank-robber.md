@@ -2,8 +2,8 @@
 title: "Apple Crime Blotter Analysis"
 date: 2026-07-13T12:10:35.866227+05:30
 draft: false
-images: ["images/crime-blotter-stolen-ipad-leads-to-arrest-of-accused-bank-robber.jpg"]
-thumbnail: "images/crime-blotter-stolen-ipad-leads-to-arrest-of-accused-bank-robber.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crime-blotter-stolen-ipad-leads-to-arrest-of-accused-bank-robber.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/crime-blotter-stolen-ipad-leads-to-arrest-of-accused-bank-robber.webp"
 description: "Apple Crime Blotter: Stolen iPads and Fake AirPods Lead to Arrests"
 categories: ["Security"]
 tags: ["Apple", "Crime", "Security", "Technology"]

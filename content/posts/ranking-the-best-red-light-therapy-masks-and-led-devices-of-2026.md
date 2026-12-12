@@ -2,8 +2,8 @@
 title: "The Best Red Light Therapy Devices of 2026 Guide"
 date: 2026-09-03T00:24:13.059818+05:30
 draft: false
-images: ["images/ranking-the-best-red-light-therapy-masks-and-led-devices-of-2026.jpg"]
-thumbnail: "images/ranking-the-best-red-light-therapy-masks-and-led-devices-of-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ranking-the-best-red-light-therapy-masks-and-led-devices-of-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ranking-the-best-red-light-therapy-masks-and-led-devices-of-2026.webp"
 description: "An expert analysis of 22 LED therapy devices, evaluating efficacy in skin texture, wrinkle reduction, and blemish control for 2026 results."
 categories: ["Healthcare Tech"]
 tags: ["LED Therapy", "Skincare Tech", "Anti-Aging"]

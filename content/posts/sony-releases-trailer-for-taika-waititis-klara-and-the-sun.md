@@ -2,8 +2,8 @@
 title: "Taika Waititi's Klara"
 date: 2026-07-08T22:29:28.676705+05:30
 draft: false
-images: ["images/sony-releases-trailer-for-taika-waititis-klara-and-the-sun.jpg"]
-thumbnail: "images/sony-releases-trailer-for-taika-waititis-klara-and-the-sun.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-releases-trailer-for-taika-waititis-klara-and-the-sun.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-releases-trailer-for-taika-waititis-klara-and-the-sun.webp"
 description: "Klara and the Sun trailer released by Sony Pictures, directed by Taika Waititi"
 categories: ["Movie"]
 tags: ["Klara and the Sun", "Taika Waititi", "Sony Pictures"]

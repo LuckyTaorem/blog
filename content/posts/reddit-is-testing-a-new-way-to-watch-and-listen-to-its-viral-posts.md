@@ -2,8 +2,8 @@
 title: "Reddit Tests ‘Video Reddit’: Watch & Listen to Posts"
 date: 2026-08-01T14:42:22.417052+05:30
 draft: false
-images: ["images/reddit-is-testing-a-new-way-to-watch-and-listen-to-its-viral-posts.jpg"]
-thumbnail: "images/reddit-is-testing-a-new-way-to-watch-and-listen-to-its-viral-posts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-is-testing-a-new-way-to-watch-and-listen-to-its-viral-posts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-is-testing-a-new-way-to-watch-and-listen-to-its-viral-posts.webp"
 description: "Reddit is testing a “video Reddit” format that mixes short clips with text‑to‑speech narration, mirroring TikTok trends and redefining story consumption."
 categories: ["Software"]
 tags: ["Reddit", "Video", "TikTok"]

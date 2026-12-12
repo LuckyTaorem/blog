@@ -2,8 +2,8 @@
 title: "Eddy Cue Cannes"
 date: 2026-07-03T22:26:20.690530+05:30
 draft: false
-images: ["images/eddy-cue-accepts-entertainment-person-of-the-year-award-at-cannes-lions.jpg"]
-thumbnail: "images/eddy-cue-accepts-entertainment-person-of-the-year-award-at-cannes-lions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eddy-cue-accepts-entertainment-person-of-the-year-award-at-cannes-lions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/eddy-cue-accepts-entertainment-person-of-the-year-award-at-cannes-lions.webp"
 description: "Eddy Cue accepts entertainment person of the year award at Cannes Lions, a prestigious event."
 categories: ["Software"]
 tags: ["Apple", "Eddy Cue", "Cannes Lions"]

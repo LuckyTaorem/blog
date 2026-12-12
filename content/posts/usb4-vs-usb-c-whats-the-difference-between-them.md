@@ -2,8 +2,8 @@
 title: "USB4 vs USB‑C: Real Difference for Professionals"
 date: 2026-08-18T09:05:30.394062+05:30
 draft: false
-images: ["images/usb4-vs-usb-c-whats-the-difference-between-them.jpg"]
-thumbnail: "images/usb4-vs-usb-c-whats-the-difference-between-them.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/usb4-vs-usb-c-whats-the-difference-between-them.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/usb4-vs-usb-c-whats-the-difference-between-them.webp"
 description: "Explore the technical gap between USB‑C connectors and the USB4 protocol, bandwidth, video, power delivery, and when upgrading truly matters today."
 categories: ["Hardware"]
 tags: ["USB4", "USB-C", "Data Transfer"]

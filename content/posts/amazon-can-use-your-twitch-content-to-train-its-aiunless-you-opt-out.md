@@ -2,8 +2,8 @@
 title: "Twitch Gives Creators Opt‑Out From AI Training"
 date: 2026-08-18T09:02:16.649293+05:30
 draft: false
-images: ["images/amazon-can-use-your-twitch-content-to-train-its-aiunless-you-opt-out.jpg"]
-thumbnail: "images/amazon-can-use-your-twitch-content-to-train-its-aiunless-you-opt-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-can-use-your-twitch-content-to-train-its-aiunless-you-opt-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-can-use-your-twitch-content-to-train-its-aiunless-you-opt-out.webp"
 description: "Twitch now lets streamers disable the use of their videos, clips, and chat for Amazon’s AI models, after a creator backlash over default opt‑in."
 categories: ["Artificial Intelligence"]
 tags: ["Twitch", "AI Training", "Creator Rights"]

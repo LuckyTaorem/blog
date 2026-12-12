@@ -2,8 +2,8 @@
 title: "SpaceX Shifts to AI Compute Powerhouse for the Future"
 date: 2026-10-26T14:48:19.914617+05:30
 draft: false
-images: ["images/spacex-to-attempt-starship-catch-on-next-flight-with-eye-on-rapid-cadence-increase.jpg"]
-thumbnail: "images/spacex-to-attempt-starship-catch-on-next-flight-with-eye-on-rapid-cadence-increase.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-to-attempt-starship-catch-on-next-flight-with-eye-on-rapid-cadence-increase.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-to-attempt-starship-catch-on-next-flight-with-eye-on-rapid-cadence-increase.webp"
 description: "SpaceX pivots from Mars ambitions to a 10GW AI compute platform, leveraging Starlink and a Starmind constellation. What this means for space and AI."
 categories: ["Space"]
 tags: ["SpaceX", "AI Compute", "Starlink"]

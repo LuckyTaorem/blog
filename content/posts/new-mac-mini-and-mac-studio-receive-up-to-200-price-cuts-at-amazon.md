@@ -2,8 +2,8 @@
 title: "Amazon Cuts Up to $200 on New Mac mini & Mac Studio"
 date: 2026-10-17T13:31:50.890124+05:30
 draft: false
-images: ["images/new-mac-mini-and-mac-studio-receive-up-to-200-price-cuts-at-amazon.jpg"]
-thumbnail: "images/new-mac-mini-and-mac-studio-receive-up-to-200-price-cuts-at-amazon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-mac-mini-and-mac-studio-receive-up-to-200-price-cuts-at-amazon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-mac-mini-and-mac-studio-receive-up-to-200-price-cuts-at-amazon.webp"
 description: "Amazon’s weekend sale slashes $119‑$200 off select Mac mini and Mac Studio configurations, offering Apple’s latest silicon at unprecedented prices."
 categories: ["Hardware"]
 tags: ["Apple", "Mac mini", "Mac Studio", "Amazon Sale"]

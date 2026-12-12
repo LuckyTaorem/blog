@@ -2,8 +2,8 @@
 title: "NVIDIA Open Models Power Sovereign AI Across Industries"
 date: 2026-11-02T01:24:26.822341+05:30
 draft: false
-images: ["images/nvidia-open-models-advance-europes-sovereign-intelligence-across-industries.jpg"]
-thumbnail: "images/nvidia-open-models-advance-europes-sovereign-intelligence-across-industries.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-open-models-advance-europes-sovereign-intelligence-across-industries.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-open-models-advance-europes-sovereign-intelligence-across-industries.webp"
 description: "NVIDIA releases open‑source models for language, robotics, biology and quantum computing, enabling sovereign AI deployment across infrastructure worldwide."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "Open Models", "Sovereign AI"]

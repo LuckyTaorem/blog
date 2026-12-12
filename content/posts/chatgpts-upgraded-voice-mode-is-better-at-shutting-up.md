@@ -2,8 +2,8 @@
 title: "ChatGPT's Voice Upgrade"
 date: 2026-07-10T12:32:12.837489+05:30
 draft: false
-images: ["images/chatgpts-upgraded-voice-mode-is-better-at-shutting-up.jpg"]
-thumbnail: "images/chatgpts-upgraded-voice-mode-is-better-at-shutting-up.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpts-upgraded-voice-mode-is-better-at-shutting-up.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/chatgpts-upgraded-voice-mode-is-better-at-shutting-up.webp"
 description: "Open AI's ChatGPT gets a voice mode upgrade with GPT-Live-1"
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "GPT-Live-1", "Open AI"]

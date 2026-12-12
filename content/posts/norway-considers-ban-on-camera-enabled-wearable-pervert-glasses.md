@@ -2,8 +2,8 @@
 title: "Norway Considers Ban on AI‑Enabled Smart Glasses"
 date: 2026-09-04T13:42:09.310186+05:30
 draft: false
-images: ["images/norway-considers-ban-on-camera-enabled-wearable-pervert-glasses.jpg"]
-thumbnail: "images/norway-considers-ban-on-camera-enabled-wearable-pervert-glasses.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/norway-considers-ban-on-camera-enabled-wearable-pervert-glasses.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/norway-considers-ban-on-camera-enabled-wearable-pervert-glasses.webp"
 description: "Norway’s digital minister proposes strict limits on camera‑enabled wearables, targeting AI‑driven facial recognition and privacy‑invasive smart glasses."
 categories: ["Legal/Compliance"]
 tags: ["smart glasses", "privacy", "AI regulation"]

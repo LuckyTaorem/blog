@@ -2,8 +2,8 @@
 title: "The Verge Optimizer: Blood Tests, Biohacking & Data Risks"
 date: 2026-10-24T01:01:22.576858+05:30
 draft: false
-images: ["images/they-want-your-blood.jpg"]
-thumbnail: "images/they-want-your-blood.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/they-want-your-blood.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/they-want-your-blood.webp"
 description: "Victoria Song’s Optimizer newsletter reveals her rigorous blood‑donation routine, exposing the biohacking craze and the privacy stakes of personal health data today."
 categories: ["Healthcare Tech"]
 tags: ["biohacking", "blood testing", "The Verge"]

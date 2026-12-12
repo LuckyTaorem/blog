@@ -2,8 +2,8 @@
 title: "Infinity Raises $15M to Break Nvidia's AI Monopoly"
 date: 2026-07-21T11:42:43.771749+05:30
 draft: false
-images: ["images/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers.jpg"]
-thumbnail: "images/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers.webp"
 description: "Inference startup Infinity raises $15M to automate low_level code for AI chips, challenging Nvidia's CUDA dominance with its Ignition agent."
 categories: ["Artificial Intelligence"]
 tags: ["AI Inference", "Nvidia", "CUDA", "Machine Learning Hardware"]

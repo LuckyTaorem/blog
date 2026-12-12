@@ -2,8 +2,8 @@
 title: "Steve Kornacki’s Election Night Tech & Habits"
 date: 2026-11-07T02:32:06.710146+05:30
 draft: false
-images: ["images/the-endlessly-meme-able-steve-kornacki-is-not-a-meme-person.jpg"]
-thumbnail: "images/the-endlessly-meme-able-steve-kornacki-is-not-a-meme-person.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-endlessly-meme-able-steve-kornacki-is-not-a-meme-person.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-endlessly-meme-able-steve-kornacki-is-not-a-meme-person.webp"
 description: "A deep dive into Steve Kornacki’s hardware choices, screen‑time habits, and data‑driven workflow that power his iconic election night coverage."
 categories: ["Hardware"]
 tags: ["Steve Kornacki", "Election Night", "Tech Workflow"]

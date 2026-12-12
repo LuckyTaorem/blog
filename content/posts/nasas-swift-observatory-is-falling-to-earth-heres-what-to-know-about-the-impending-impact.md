@@ -2,8 +2,8 @@
 title: "Swift Observatory's Fiery End: A Legacy Re-enters"
 date: 2026-11-07T16:08:17.126223+05:30
 draft: false
-images: ["images/nasas-swift-observatory-is-falling-to-earth-heres-what-to-know-about-the-impending-impact.jpg"]
-thumbnail: "images/nasas-swift-observatory-is-falling-to-earth-heres-what-to-know-about-the-impending-impact.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasas-swift-observatory-is-falling-to-earth-heres-what-to-know-about-the-impending-impact.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasas-swift-observatory-is-falling-to-earth-heres-what-to-know-about-the-impending-impact.webp"
 description: "After 22 years, NASA's Swift Observatory is falling to Earth. Explore its scientific legacy, the failed rescue, and the implications of its re-entry."
 categories: ["Space"]
 tags: ["Swift Observatory", "NASA", "Space Debris", "Satellite Re-entry", "Astrophysics", "Gamma-ray Bursts"]

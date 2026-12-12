@@ -2,8 +2,8 @@
 title: "Hims Launches At-Home Testosterone Therapy Service"
 date: 2026-10-24T23:48:56.085916+05:30
 draft: false
-images: ["images/telehealth-giant-hims-wants-to-test-every-dude-for-low-testosterone.jpg"]
-thumbnail: "images/telehealth-giant-hims-wants-to-test-every-dude-for-low-testosterone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/telehealth-giant-hims-wants-to-test-every-dude-for-low-testosterone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/telehealth-giant-hims-wants-to-test-every-dude-for-low-testosterone.webp"
 description: "Telehealth leader Hims rolls out a fully remote testosterone replacement therapy, combining at‑home blood testing, injectable and oral options, and clinician video visits."
 categories: ["Healthcare Tech"]
 tags: ["telehealth", "testosterone therapy", "digital health"]

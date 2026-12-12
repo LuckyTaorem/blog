@@ -2,8 +2,8 @@
 title: "Dell 14S vs MacBook Neo: Mid‑Grade Laptop Showdown"
 date: 2026-09-08T00:52:34.233911+05:30
 draft: false
-images: ["images/the-dell-14s-is-yet-another-cheap-laptop-chasing-the-macbook-neo.jpg"]
-thumbnail: "images/the-dell-14s-is-yet-another-cheap-laptop-chasing-the-macbook-neo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-dell-14s-is-yet-another-cheap-laptop-chasing-the-macbook-neo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-dell-14s-is-yet-another-cheap-laptop-chasing-the-macbook-neo.webp"
 description: "Dell unveils the 14S, a lightweight, $700‑targeted laptop with Intel Core 7, aiming to challenge Apple’s entry‑level MacBook Neo in performance and price."
 categories: ["Hardware"]
 tags: ["Dell", "MacBook Neo", "Laptop Competition"]

@@ -2,8 +2,8 @@
 title: "Regain Control"
 date: 2026-06-18T20:26:56.472591+00:00
 draft: false
-images: ["images/the-smartphone-era-created-an-attention-crisis-slowtech-is-fixing-it.jpg"]
-thumbnail: "images/the-smartphone-era-created-an-attention-crisis-slowtech-is-fixing-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-smartphone-era-created-an-attention-crisis-slowtech-is-fixing-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-smartphone-era-created-an-attention-crisis-slowtech-is-fixing-it.webp"
 description: "Discover how people are taking back control of their time, lives, and attention in the digital age with new tech trends"
 categories: ["Software"]
 tags: ["Digital Wellness", "Productivity", "Slow Tech"]

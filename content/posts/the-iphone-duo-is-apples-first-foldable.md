@@ -2,8 +2,8 @@
 title: "Apple Launches iPhone Duo: First Foldable iPhone"
 date: 2026-09-11T13:48:41.413997+05:30
 draft: false
-images: ["images/the-iphone-duo-is-apples-first-foldable.jpg"]
-thumbnail: "images/the-iphone-duo-is-apples-first-foldable.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-iphone-duo-is-apples-first-foldable.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-iphone-duo-is-apples-first-foldable.webp"
 description: "Apple's iPhone Duo brings a 5.4‑inch closed screen and a 7.6‑inch unfolded display, debuting Apple's foldable phone and reshaping the mobile market."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Foldable Phones", "Apple"]

@@ -2,8 +2,8 @@
 title: "Tecno Unveils Zero‑Millimeter Border, Bezel‑Less Phone"
 date: 2026-08-05T11:37:46.831721+05:30
 draft: false
-images: ["images/tecnos-new-concept-may-be-the-first-truly-bezel-less-smartphone.jpg"]
-thumbnail: "images/tecnos-new-concept-may-be-the-first-truly-bezel-less-smartphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tecnos-new-concept-may-be-the-first-truly-bezel-less-smartphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tecnos-new-concept-may-be-the-first-truly-bezel-less-smartphone.webp"
 description: "At IFA 2026, Tecno unveils a concept phone with a 0‑mm bezel, delivering 100% screen coverage and a fresh design language for its next‑gen devices."
 categories: ["Hardware"]
 tags: ["bezel-less", "smartphone", "Tecno", "IFA2026"]

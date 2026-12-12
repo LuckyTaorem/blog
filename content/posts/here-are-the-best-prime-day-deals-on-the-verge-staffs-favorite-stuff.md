@@ -2,8 +2,8 @@
 title: "Prime Day Deals Tech"
 date: 2026-07-05T12:25:31.374111+05:30
 draft: false
-images: ["images/here-are-the-best-prime-day-deals-on-the-verge-staffs-favorite-stuff.jpg"]
-thumbnail: "images/here-are-the-best-prime-day-deals-on-the-verge-staffs-favorite-stuff.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/here-are-the-best-prime-day-deals-on-the-verge-staffs-favorite-stuff.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/here-are-the-best-prime-day-deals-on-the-verge-staffs-favorite-stuff.webp"
 description: "Discover the best Prime Day deals on tech favorites, including discounts on Logitech, Eero, and Instant Pot products."
 categories: ["Hardware"]
 tags: ["Prime Day", "Tech Deals", "Logitech", "Eero", "Instant Pot"]

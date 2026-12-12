@@ -2,8 +2,8 @@
 title: "Shazam Adds iMessage Stickers Inspired by Ariana Grande"
 date: 2026-08-07T10:48:30.972025+05:30
 draft: false
-images: ["images/shazam-updated-with-imessage-stickers-inspired-by-ariana-grandes-new-album.jpg"]
-thumbnail: "images/shazam-updated-with-imessage-stickers-inspired-by-ariana-grandes-new-album.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shazam-updated-with-imessage-stickers-inspired-by-ariana-grandes-new-album.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shazam-updated-with-imessage-stickers-inspired-by-ariana-grandes-new-album.webp"
 description: "Apple updates Shazam with iMessage stickers, launching an exclusive Ariana Grande petal album pack and showing how to send them in Messages, FaceTime, and more."
 categories: ["Software"]
 tags: ["Shazam","iMessage Stickers","Ariana Grande"]

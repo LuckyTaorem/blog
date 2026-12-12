@@ -2,8 +2,8 @@
 title: "Waymo to Launch Munich Robotaxi Service by 2027"
 date: 2026-08-28T21:08:34.419274+05:30
 draft: false
-images: ["images/waymo-is-expanding-to-germany-with-service-in-munich-planned-for-2027.jpg"]
-thumbnail: "images/waymo-is-expanding-to-germany-with-service-in-munich-planned-for-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-is-expanding-to-germany-with-service-in-munich-planned-for-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waymo-is-expanding-to-germany-with-service-in-munich-planned-for-2027.webp"
 description: "Waymo announces its first EU robotaxi rollout in Munich, targeting commercial autonomous rides by end‑2027 after mapping and safety‑driver testing."
 categories: ["Robotics"]
 tags: ["Waymo", "Robotaxi", "Munich"]

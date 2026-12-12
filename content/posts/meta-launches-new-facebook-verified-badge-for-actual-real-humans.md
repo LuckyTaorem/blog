@@ -2,8 +2,8 @@
 title: "Meta Launches Free Facebook Verified Badge for Humans"
 date: 2026-07-29T11:45:08.539544+05:30
 draft: false
-images: ["images/meta-launches-new-facebook-verified-badge-for-actual-real-humans.jpg"]
-thumbnail: "images/meta-launches-new-facebook-verified-badge-for-actual-real-humans.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-launches-new-facebook-verified-badge-for-actual-real-humans.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-launches-new-facebook-verified-badge-for-actual-real-humans.webp"
 description: "Meta's free Facebook Verified badge uses facial‑recognition selfies to confirm real human users, helping fight AI‑generated scams and fake profiles."
 categories: ["Security"]
 tags: ["Facebook Verified", "Facial Recognition", "AI Fraud"]

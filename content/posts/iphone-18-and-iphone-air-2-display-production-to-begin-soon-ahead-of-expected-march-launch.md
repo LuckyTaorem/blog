@@ -2,8 +2,8 @@
 title: "Apple's OLED Push: iPhone Air 2 & 18 Set for March 2027"
 date: 2026-12-01T11:31:37.931097+05:30
 draft: false
-images: ["images/iphone-18-and-iphone-air-2-display-production-to-begin-soon-ahead-of-expected-march-launch.jpg"]
-thumbnail: "images/iphone-18-and-iphone-air-2-display-production-to-begin-soon-ahead-of-expected-march-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-and-iphone-air-2-display-production-to-begin-soon-ahead-of-expected-march-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-and-iphone-air-2-display-production-to-begin-soon-ahead-of-expected-march-launch.webp"
 description: "Apple’s display suppliers begin mass‑production of OLED panels for the iPhone Air 2 and iPhone 18, marking a new split‑launch strategy and spring release."
 categories: ["Hardware"]
 tags: ["Apple", "OLED", "iPhone"]

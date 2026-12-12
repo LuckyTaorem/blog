@@ -2,8 +2,8 @@
 title: "Nvidia Post‑Huang: Chip Wars, China Limits & AI Rivals"
 date: 2026-11-17T17:53:56.125594+05:30
 draft: false
-images: ["images/nvidia-was-already-in-trouble-before-the-jensen-huang-mess.jpg"]
-thumbnail: "images/nvidia-was-already-in-trouble-before-the-jensen-huang-mess.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-was-already-in-trouble-before-the-jensen-huang-mess.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-was-already-in-trouble-before-the-jensen-huang-mess.webp"
 description: "Nvidia’s grip loosens as Jensen Huang exits, China bans tighten, and AMD, cloud giants plus AI‑driven startups roll out rival chips in the AI market."
 categories: ["Hardware"]
 tags: ["Nvidia", "AI chips", "Chip competition"]

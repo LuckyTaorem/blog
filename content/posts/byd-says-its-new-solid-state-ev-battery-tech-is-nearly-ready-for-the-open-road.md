@@ -2,8 +2,8 @@
 title: "BYD Leads the Race to Solid‑State EV Batteries by 2027"
 date: 2026-09-30T01:42:17.413294+05:30
 draft: false
-images: ["images/byd-says-its-new-solid-state-ev-battery-tech-is-nearly-ready-for-the-open-road.jpg"]
-thumbnail: "images/byd-says-its-new-solid-state-ev-battery-tech-is-nearly-ready-for-the-open-road.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/byd-says-its-new-solid-state-ev-battery-tech-is-nearly-ready-for-the-open-road.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/byd-says-its-new-solid-state-ev-battery-tech-is-nearly-ready-for-the-open-road.webp"
 description: "BYD says it leads solid‑state EV battery commercialization, targeting a 2027 high‑end model that could boost range, safety and performance globally across major markets."
 categories: ["Hardware"]
 tags: ["BYD", "solid-state battery", "electric vehicles"]

@@ -2,8 +2,8 @@
 title: "Trump Endorses MyPillow Founder for Minnesota Governor"
 date: 2026-07-27T22:51:01.559623+05:30
 draft: false
-images: ["images/trump-endorsed-the-mypillow-guy-as-minnesota-governor-the-state-gop-isnt-buying-it.jpg"]
-thumbnail: "images/trump-endorsed-the-mypillow-guy-as-minnesota-governor-the-state-gop-isnt-buying-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-endorsed-the-mypillow-guy-as-minnesota-governor-the-state-gop-isnt-buying-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-endorsed-the-mypillow-guy-as-minnesota-governor-the-state-gop-isnt-buying-it.webp"
 description: "Donald Trump backs MyPillow founder Mike Lindell for Minnesota governor, sparking backlash over his finances, lack of experience, and electability."
 categories: ["Legal/Compliance"]
 tags: ["Trump", "Mike Lindell", "Minnesota GOP"]

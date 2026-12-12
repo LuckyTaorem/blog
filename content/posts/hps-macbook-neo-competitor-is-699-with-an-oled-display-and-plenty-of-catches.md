@@ -2,8 +2,8 @@
 title: "HP launches $699 OLED Laptop to Challenge MacBook Neo"
 date: 2026-10-09T15:15:20.062679+05:30
 draft: false
-images: ["images/hps-macbook-neo-competitor-is-699-with-an-oled-display-and-plenty-of-catches.jpg"]
-thumbnail: "images/hps-macbook-neo-competitor-is-699-with-an-oled-display-and-plenty-of-catches.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hps-macbook-neo-competitor-is-699-with-an-oled-display-and-plenty-of-catches.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hps-macbook-neo-competitor-is-699-with-an-oled-display-and-plenty-of-catches.webp"
 description: "HP unveils a $699 OLED‑equipped laptop aimed at Apple’s MacBook Neo, promising premium visuals at a low entry price but with notable trade‑offs."
 categories: ["Hardware"]
 tags: ["HP", "OLED laptop", "MacBook Neo"]

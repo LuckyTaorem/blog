@@ -2,8 +2,8 @@
 title: "Death Valley Shatters Rain Record Amid Super El Niño"
 date: 2026-12-05T04:13:41.589181+05:30
 draft: false
-images: ["images/death-valley-got-more-rain-today-than-it-normally-does-in-a-year.jpg"]
-thumbnail: "images/death-valley-got-more-rain-today-than-it-normally-does-in-a-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/death-valley-got-more-rain-today-than-it-normally-does-in-a-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/death-valley-got-more-rain-today-than-it-normally-does-in-a-year.webp"
 description: "Death Valley National Park logged its wettest day ever, over 2 inches of rain, driven by a super El Niño and climate change, reshaping desert ecology."
 categories: ["Other"]
 tags: ["Climate Change", "El Niño", "Desert Ecology"]

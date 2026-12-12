@@ -2,8 +2,8 @@
 title: "Decoding the Conflicting 20th‑Anniversary iPhone Rumors"
 date: 2026-08-14T15:35:38.177873+05:30
 draft: false
-images: ["images/making-sense-of-the-conflicting-20th-anniversary-iphone-reports.jpg"]
-thumbnail: "images/making-sense-of-the-conflicting-20th-anniversary-iphone-reports.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/making-sense-of-the-conflicting-20th-anniversary-iphone-reports.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/making-sense-of-the-conflicting-20th-anniversary-iphone-reports.webp"
 description: "A deep dive into why the 20th‑anniversary iPhone reports clash, their technical implications, industry impact, and what the future may hold."
 categories: ["Mobile Development"]
 tags: ["iPhone", "Anniversary Rumors", "Tech Analysis"]

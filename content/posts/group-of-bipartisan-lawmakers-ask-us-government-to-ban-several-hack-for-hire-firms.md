@@ -2,8 +2,8 @@
 title: "Bipartisan Lawmakers Target Indian Hack‑for‑Hire Firms"
 date: 2026-09-11T02:54:16.626099+05:30
 draft: false
-images: ["images/group-of-bipartisan-lawmakers-ask-us-government-to-ban-several-hack-for-hire-firms.jpg"]
-thumbnail: "images/group-of-bipartisan-lawmakers-ask-us-government-to-ban-several-hack-for-hire-firms.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/group-of-bipartisan-lawmakers-ask-us-government-to-ban-several-hack-for-hire-firms.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/group-of-bipartisan-lawmakers-ask-us-government-to-ban-several-hack-for-hire-firms.webp"
 description: "U.S. senators and a congressman urge Commerce to blacklist three Indian cyber‑espionage firms, citing decade‑long attacks and censorship campaigns."
 categories: ["Security"]
 tags: ["Cybersecurity", "Sanctions", "Hack-for-Hire"]

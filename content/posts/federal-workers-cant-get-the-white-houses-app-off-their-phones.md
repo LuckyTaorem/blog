@@ -2,8 +2,8 @@
 title: "White House App Issue"
 date: 2026-07-07T12:32:58.322945+05:30
 draft: false
-images: ["images/federal-workers-cant-get-the-white-houses-app-off-their-phones.jpg"]
-thumbnail: "images/federal-workers-cant-get-the-white-houses-app-off-their-phones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/federal-workers-cant-get-the-white-houses-app-off-their-phones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/federal-workers-cant-get-the-white-houses-app-off-their-phones.webp"
 description: "Federal workers unable to remove White House app from phones due to security concerns"
 categories: ["Software"]
 tags: ["White House App", "Federal Workers", "Security Concerns"]

@@ -2,8 +2,8 @@
 title: "iPhone Air 2 Keeps Same OLED, Samsung Sole Supplier"
 date: 2026-12-01T11:30:43.046249+05:30
 draft: false
-images: ["images/iphone-air-2-reportedly-sticks-with-same-display.jpg"]
-thumbnail: "images/iphone-air-2-reportedly-sticks-with-same-display.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-air-2-reportedly-sticks-with-same-display.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-air-2-reportedly-sticks-with-same-display.webp"
 description: "Apple will reuse its current OLED panels for the iPhone Air 2, with Samsung Display as the sole supplier, delaying display upgrades until later."
 categories: ["Hardware"]
 tags: ["iPhone Air 2", "OLED display", "Samsung Display"]

@@ -2,8 +2,8 @@
 title: "Apple Plans Agentic Siri: AI Chatbot via App Store"
 date: 2026-12-07T19:34:11.670145+05:30
 draft: false
-images: ["images/apple-could-build-an-app-store-for-ai-agents.jpg"]
-thumbnail: "images/apple-could-build-an-app-store-for-ai-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-could-build-an-app-store-for-ai-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-could-build-an-app-store-for-ai-agents.webp"
 description: "Apple is reshaping Siri into an agentic AI chatbot, adding service hooks and a bundled AI‑agent app that could spawn a new App Store section."
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "Siri", "AI chatbot"]

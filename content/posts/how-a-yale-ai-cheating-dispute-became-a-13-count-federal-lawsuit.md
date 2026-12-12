@@ -2,8 +2,8 @@
 title: "Yale MBA Cheating Scandal: Valedictorian Stripped"
 date: 2026-08-03T22:56:28.289085+05:30
 draft: false
-images: ["images/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit.jpg"]
-thumbnail: "images/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-a-yale-ai-cheating-dispute-became-a-13-count-federal-lawsuit.webp"
 description: "Yale suspends Executive MBA student Thierry Rignol for cheating, revokes his valedictorian honor, and issues an F in Sourcing and Managing Funds."
 categories: ["Education"]
 tags: ["Yale", "MBA", "Academic Integrity"]

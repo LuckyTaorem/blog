@@ -2,8 +2,8 @@
 title: "AI Sparkle Tattoo: Ink That May Arrive By Mail"
 date: 2026-08-01T22:01:14.327054+05:30
 draft: false
-images: ["images/this-tattoo-is-permanent-pain-free-and-might-soon-come-in-the-mail.jpg"]
-thumbnail: "images/this-tattoo-is-permanent-pain-free-and-might-soon-come-in-the-mail.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-tattoo-is-permanent-pain-free-and-might-soon-come-in-the-mail.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-tattoo-is-permanent-pain-free-and-might-soon-come-in-the-mail.webp"
 description: "A journalist receives a painless, permanent AI sparkle tattoo in a repurposed London railway station, hinting at a future mail‑order ink service soon."
 categories: ["Artificial Intelligence"]
 tags: ["AI tattoo", "body modification", "mail-order tech"]

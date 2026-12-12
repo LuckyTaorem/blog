@@ -2,8 +2,8 @@
 title: "Google Lets Schools Opt Out of AI, but Search Goes Dark"
 date: 2026-11-08T01:05:36.795940+05:30
 draft: false
-images: ["images/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too.jpg"]
-thumbnail: "images/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too.webp"
 description: "Google will default‑disable Gemini AI tools in education, forcing districts to choose between AI assistance and core Google Search functionality."
 categories: ["Education"]
 tags: ["Google AI", "Education Technology", "Gemini"]

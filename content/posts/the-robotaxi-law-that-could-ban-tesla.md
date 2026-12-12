@@ -2,8 +2,8 @@
 title: "Tesla's Autonomous Vehicles"
 date: 2026-07-10T22:50:31.654684+05:30
 draft: false
-images: ["images/the-robotaxi-law-that-could-ban-tesla.jpg"]
-thumbnail: "images/the-robotaxi-law-that-could-ban-tesla.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-robotaxi-law-that-could-ban-tesla.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-robotaxi-law-that-could-ban-tesla.webp"
 description: "New Jersey lawmakers consider banning Tesla's autonomous vehicles over safety concerns"
 categories: ["Artificial Intelligence"]
 tags: ["Tesla", "Autonomous Vehicles", "Artificial Intelligence"]

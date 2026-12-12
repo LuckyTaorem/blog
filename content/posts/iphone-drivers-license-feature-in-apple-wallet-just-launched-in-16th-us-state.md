@@ -2,8 +2,8 @@
 title: "iPhone Drivers License in Apple Wallet Launches Today"
 date: 2026-09-09T13:51:56.773974+05:30
 draft: false
-images: ["images/iphone-drivers-license-feature-in-apple-wallet-just-launched-in-16th-us-state.jpg"]
-thumbnail: "images/iphone-drivers-license-feature-in-apple-wallet-just-launched-in-16th-us-state.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-drivers-license-feature-in-apple-wallet-just-launched-in-16th-us-state.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-drivers-license-feature-in-apple-wallet-just-launched-in-16th-us-state.webp"
 description: "Apple Wallet now supports digital driver’s licenses in its 16th US state, expanding ID verification, privacy, and convenience for iPhone users."
 categories: ["Mobile Development"]
 tags: ["Apple Wallet", "Digital ID", "iOS 18"]

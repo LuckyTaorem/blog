@@ -2,8 +2,8 @@
 title: "Prop 65 Crash Course: Essential Facts for Californians"
 date: 2026-09-05T23:00:19.363514+05:30
 draft: false
-images: ["images/a-prop-65-crash-course-what-you-need-to-know-2026.jpg"]
-thumbnail: "images/a-prop-65-crash-course-what-you-need-to-know-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-prop-65-crash-course-what-you-need-to-know-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-prop-65-crash-course-what-you-need-to-know-2026.webp"
 description: "A deep dive into California’s Proposition 65, its warning rules, industry compliance, upcoming label specifics, and key takeaways for consumers."
 categories: ["Legal/Compliance"]
 tags: ["Proposition 65", "California", "Consumer Safety"]

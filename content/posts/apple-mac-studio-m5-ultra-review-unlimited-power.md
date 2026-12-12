@@ -2,8 +2,8 @@
 title: "Apple Mac Studio M5 Ultra: AI Powerhouse & Gaming Beast"
 date: 2026-10-06T03:41:20.462380+05:30
 draft: false
-images: ["images/apple-mac-studio-m5-ultra-review-unlimited-power.jpg"]
-thumbnail: "images/apple-mac-studio-m5-ultra-review-unlimited-power.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-mac-studio-m5-ultra-review-unlimited-power.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-mac-studio-m5-ultra-review-unlimited-power.webp"
 description: "WIRED’s Luke Larsen tests the $11,000 Mac Studio M5 Ultra on AI, LLM and gaming benchmarks, showing how Apple’s quad‑die chip reshapes performance."
 categories: ["Hardware"]
 tags: ["Apple", "Mac Studio", "M5 Ultra"]

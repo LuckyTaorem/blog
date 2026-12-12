@@ -2,8 +2,8 @@
 title: "2024 Power Surge: 368 New Plants & Sun Zia Wind"
 date: 2026-08-18T09:02:54.771845+05:30
 draft: false
-images: ["images/so-much-solar-digging-into-the-list-of-every-us-power-plant-that-went-online-this-year.jpg"]
-thumbnail: "images/so-much-solar-digging-into-the-list-of-every-us-power-plant-that-went-online-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/so-much-solar-digging-into-the-list-of-every-us-power-plant-that-went-online-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/so-much-solar-digging-into-the-list-of-every-us-power-plant-that-went-online-this-year.webp"
 description: "A deep dive into the first half of 2024 U.S. power sector, highlighting 368 utility‑scale plants, the Sun Zia wind farms, and what this growth means for the grid."
 categories: ["Business"]
 tags: ["U.S. Power Sector", "Solar", "Wind Energy"]

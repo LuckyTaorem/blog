@@ -2,8 +2,8 @@
 title: "Best Robotic Pool Cleaners 2026"
 date: 2026-07-13T12:09:20.435010+05:30
 draft: false
-images: ["images/the-best-robotic-pool-cleaners-of-2026-beatbot-igarden-dreame.jpg"]
-thumbnail: "images/the-best-robotic-pool-cleaners-of-2026-beatbot-igarden-dreame.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-robotic-pool-cleaners-of-2026-beatbot-igarden-dreame.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-robotic-pool-cleaners-of-2026-beatbot-igarden-dreame.webp"
 description: "Discover the best robotic pool cleaners of 2026 from Beatbot, iGarden, and more"
 categories: ["Hardware"]
 tags: ["Robotics", "Pool Cleaners", "Beatbot", "iGarden"]

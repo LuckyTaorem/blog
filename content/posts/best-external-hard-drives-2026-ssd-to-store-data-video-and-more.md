@@ -2,8 +2,8 @@
 title: "Best External Hard Drives 2026"
 date: 2026-07-12T22:01:17.915791+05:30
 draft: false
-images: ["images/best-external-hard-drives-2026-ssd-to-store-data-video-and-more.jpg"]
-thumbnail: "images/best-external-hard-drives-2026-ssd-to-store-data-video-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-external-hard-drives-2026-ssd-to-store-data-video-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-external-hard-drives-2026-ssd-to-store-data-video-and-more.webp"
 description: "Discover the best external hard drives for backups, storage, and high-speed data transfer, featuring top brands like Western Digital and San Disk."
 categories: ["Hardware"]
 tags: ["External Hard Drives", "SSD", "Data Storage", "Backup Solutions"]

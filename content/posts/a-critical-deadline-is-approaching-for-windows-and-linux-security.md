@@ -2,8 +2,8 @@
 title: "Windows Linux Security Deadline"
 date: 2026-06-22T04:18:03.017468+00:00
 draft: false
-images: ["images/a-critical-deadline-is-approaching-for-windows-and-linux-security.jpg"]
-thumbnail: "images/a-critical-deadline-is-approaching-for-windows-and-linux-security.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-critical-deadline-is-approaching-for-windows-and-linux-security.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-critical-deadline-is-approaching-for-windows-and-linux-security.webp"
 description: "A critical deadline is approaching for Windows and Linux security updates to protect against UEFI infections"
 categories: ["Security"]
 tags: ["Windows", "Linux", "UEFI", "Security", "Malware"]

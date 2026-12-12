@@ -2,8 +2,8 @@
 title: "Transforming Thin Tech News Into SEO‑Friendly Content"
 date: 2026-09-25T00:58:02.284913+05:30
 draft: false
-images: ["images/metas-new-muse-ai-agent-app-overtakes-chatgpt-as-top-iphone-app.jpg"]
-thumbnail: "images/metas-new-muse-ai-agent-app-overtakes-chatgpt-as-top-iphone-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-new-muse-ai-agent-app-overtakes-chatgpt-as-top-iphone-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-new-muse-ai-agent-app-overtakes-chatgpt-as-top-iphone-app.webp"
 description: "Explore proven tactics for tech writers to add depth, improve SEO, and keep readers engaged when a story offers little concrete information."
 categories: ["Business"]
 tags: ["Tech Journalism", "SEO", "Content Strategy"]

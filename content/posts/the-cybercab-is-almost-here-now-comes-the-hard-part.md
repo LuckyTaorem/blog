@@ -2,8 +2,8 @@
 title: "Tesla Cybercab Debut: Steering‑Free Robotaxi Launch"
 date: 2026-09-05T19:44:41.899662+05:30
 draft: false
-images: ["images/the-cybercab-is-almost-here-now-comes-the-hard-part.jpg"]
-thumbnail: "images/the-cybercab-is-almost-here-now-comes-the-hard-part.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-cybercab-is-almost-here-now-comes-the-hard-part.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-cybercab-is-almost-here-now-comes-the-hard-part.webp"
 description: "Tesla's Austin event unveils the Cybercab, a steering‑wheel‑free robotaxi that relies solely on cameras, marking a pivotal shift toward autonomous ride‑hail services."
 categories: ["Robotics"]
 tags: ["Tesla", "Cybercab", "Autonomous Vehicles"]

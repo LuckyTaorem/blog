@@ -2,8 +2,8 @@
 title: "Montana Expands Right‑to‑Try for Kids with Rare Disease"
 date: 2026-08-07T21:57:39.915527+05:30
 draft: false
-images: ["images/montanas-new-right-to-try-law-cant-come-soon-enough-for-some.jpg"]
-thumbnail: "images/montanas-new-right-to-try-law-cant-come-soon-enough-for-some.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/montanas-new-right-to-try-law-cant-come-soon-enough-for-some.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/montanas-new-right-to-try-law-cant-come-soon-enough-for-some.webp"
 description: "Montana’s new right‑to‑try rules let non‑terminal children access drugs after Phase I, sparking hope for rare‑disease families amid regulatory debate."
 categories: ["Healthcare Tech"]
 tags: ["Right to Try", "Montana", "Rare Diseases", "Experimental Drugs"]

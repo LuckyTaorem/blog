@@ -2,8 +2,8 @@
 title: "California Bans AI‑Only Layoffs, Grants Worker Rights"
 date: 2026-10-09T02:16:37.270873+05:30
 draft: false
-images: ["images/californias-new-law-bans-companies-from-relying-on-ai-to-fire-workers.jpg"]
-thumbnail: "images/californias-new-law-bans-companies-from-relying-on-ai-to-fire-workers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/californias-new-law-bans-companies-from-relying-on-ai-to-fire-workers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/californias-new-law-bans-companies-from-relying-on-ai-to-fire-workers.webp"
 description: "California's new law bars employers from using AI as the basis for firing or disciplining staff, bans bathroom surveillance, and demands transparency."
 categories: ["Legal/Compliance"]
 tags: ["AI regulation", "California law", "workplace AI"]

@@ -2,8 +2,8 @@
 title: "iOS 27 Release Date Confirmed September 14 Apple"
 date: 2026-09-14T14:44:36.125372+05:30
 draft: false
-images: ["images/apple-confirms-ios-27-release-date-september-14.jpg"]
-thumbnail: "images/apple-confirms-ios-27-release-date-september-14.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-confirms-ios-27-release-date-september-14.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-confirms-ios-27-release-date-september-14.webp"
 description: "Apple confirms iOS 27 will launch on September 14. Find out what this means for developers, users, and the ecosystem and how it shapes future updates."
 categories: ["Software"]
 tags: ["iOS", "Apple", "Release Schedule"]

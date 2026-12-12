@@ -2,8 +2,8 @@
 title: "Apple TV 4K Next‑Gen to Debut Upgraded Siri Remote"
 date: 2026-08-23T21:19:16.782532+05:30
 draft: false
-images: ["images/new-apple-tv-to-come-with-upgraded-siri-remote.jpg"]
-thumbnail: "images/new-apple-tv-to-come-with-upgraded-siri-remote.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-to-come-with-upgraded-siri-remote.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-to-come-with-upgraded-siri-remote.webp"
 description: "Apple’s upcoming Apple TV 4K will ship with a refreshed Siri Remote and likely run the A17 Pro chip, with a launch slated for September‑October 2026."
 categories: ["Hardware"]
 tags: ["Apple TV", "Siri Remote", "A17 Pro"]

@@ -2,8 +2,8 @@
 title: "Home Batteries Explained"
 date: 2026-06-20T12:25:44.547751+00:00
 draft: false
-images: ["images/home-batteries-how-theyre-installed-and-how-much-they-cost.jpg"]
-thumbnail: "images/home-batteries-how-theyre-installed-and-how-much-they-cost.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/home-batteries-how-theyre-installed-and-how-much-they-cost.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/home-batteries-how-theyre-installed-and-how-much-they-cost.webp"
 description: "Discover the world of home batteries, their benefits, and how to choose the right one for your needs"
 categories: ["Hardware"]
 tags: ["Home Batteries", "Renewable Energy", "Energy Storage"]

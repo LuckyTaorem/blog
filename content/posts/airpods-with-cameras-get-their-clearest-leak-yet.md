@@ -2,8 +2,8 @@
 title: "AirPods With Cameras: Detailed Look at the New Leak"
 date: 2026-08-23T09:41:15.673735+05:30
 draft: false
-images: ["images/airpods-with-cameras-get-their-clearest-leak-yet.jpg"]
-thumbnail: "images/airpods-with-cameras-get-their-clearest-leak-yet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-with-cameras-get-their-clearest-leak-yet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-with-cameras-get-their-clearest-leak-yet.webp"
 description: "A comprehensive analysis of the most vivid AirPods camera leak, covering hardware specs, privacy concerns, industry impact, and what to expect next."
 categories: ["Hardware"]
 tags: ["AirPods", "Camera Leak", "Apple"]

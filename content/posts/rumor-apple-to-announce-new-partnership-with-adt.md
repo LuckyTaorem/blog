@@ -2,8 +2,8 @@
 title: "Apple Rumors: ADT Partnership & New Smart Home Hub"
 date: 2026-10-17T23:26:01.046396+05:30
 draft: false
-images: ["images/rumor-apple-to-announce-new-partnership-with-adt.jpg"]
-thumbnail: "images/rumor-apple-to-announce-new-partnership-with-adt.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rumor-apple-to-announce-new-partnership-with-adt.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rumor-apple-to-announce-new-partnership-with-adt.webp"
 description: "Apple may unveil a dual‑form smart home hub on Oct 13, potentially teaming with ADT for professional installation after ADT’s Google exclusivity ends."
 categories: ["Hardware"]
 tags: ["Apple", "ADT", "Smart Home"]

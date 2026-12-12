@@ -2,8 +2,8 @@
 title: "Breaking down PFAS: New Tech, Policy & Future Paths"
 date: 2026-11-01T01:02:33.201342+05:30
 draft: false
-images: ["images/cleaning-up-pfas.jpg"]
-thumbnail: "images/cleaning-up-pfas.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cleaning-up-pfas.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/cleaning-up-pfas.webp"
 description: "Discover electrochemical breakthroughs, engineering tactics, and regulations fighting the PFAS “forever‑chemical” threat to health and ecosystems."
 categories: ["Healthcare Tech"]
 tags: ["PFAS", "Environmental Engineering", "Electrochemical Degradation"]

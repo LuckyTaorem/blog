@@ -2,8 +2,8 @@
 title: "Satellite Images Expose Myanmar Scam Compound Boom"
 date: 2026-07-27T22:49:40.129806+05:30
 draft: false
-images: ["images/satellite-images-reveal-how-suspected-scam-compounds-appear-out-of-nowhere.jpg"]
-thumbnail: "images/satellite-images-reveal-how-suspected-scam-compounds-appear-out-of-nowhere.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/satellite-images-reveal-how-suspected-scam-compounds-appear-out-of-nowhere.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/satellite-images-reveal-how-suspected-scam-compounds-appear-out-of-nowhere.webp"
 description: "Satellite analysis shows 25 new criminal scam compounds rising in Myanmar’s Myawaddy region, powered by Starlink, despite junta raids and growing."
 categories: ["Security"]
 tags: ["Myanmar", "Scam compounds", "Satellite imagery"]

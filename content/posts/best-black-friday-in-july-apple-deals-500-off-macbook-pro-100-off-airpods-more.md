@@ -2,8 +2,8 @@
 title: "July Black Friday Apple Deals: $500 MacBook Cut & More"
 date: 2026-08-01T11:46:54.808776+05:30
 draft: false
-images: ["images/best-black-friday-in-july-apple-deals-500-off-macbook-pro-100-off-airpods-more.jpg"]
-thumbnail: "images/best-black-friday-in-july-apple-deals-500-off-macbook-pro-100-off-airpods-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-black-friday-in-july-apple-deals-500-off-macbook-pro-100-off-airpods-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-black-friday-in-july-apple-deals-500-off-macbook-pro-100-off-airpods-more.webp"
 description: "Amazon's Black Friday in July offers Apple discounts: $500 off a 14‑inch M5 Pro MacBook Pro, $100 off AirPods Max 2, 40% off MagSafe battery, plus more."
 categories: ["Hardware"]
 tags: ["Apple", "Black Friday", "Deals"]

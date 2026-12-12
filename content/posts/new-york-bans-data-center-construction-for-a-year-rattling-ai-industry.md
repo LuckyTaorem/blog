@@ -2,8 +2,8 @@
 title: "New York Bans Data Centers"
 date: 2026-07-17T22:14:34.642845+05:30
 draft: false
-images: ["images/new-york-bans-data-center-construction-for-a-year-rattling-ai-industry.jpg"]
-thumbnail: "images/new-york-bans-data-center-construction-for-a-year-rattling-ai-industry.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-bans-data-center-construction-for-a-year-rattling-ai-industry.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-bans-data-center-construction-for-a-year-rattling-ai-industry.webp"
 description: "New York state imposes a one-year moratorium on data center construction over 50 megawatts"
 categories: ["Cloud Computing"]
 tags: ["Data Centers", "New York", "AI Industry"]

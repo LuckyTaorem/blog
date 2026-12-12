@@ -2,8 +2,8 @@
 title: "Apple's Health AI Study Offers Safer Chatbot Answers"
 date: 2026-11-19T04:10:30.138788+05:30
 draft: false
-images: ["images/apple-provides-a-safe-way-to-ask-an-ai-questions-about-your-health.jpg"]
-thumbnail: "images/apple-provides-a-safe-way-to-ask-an-ai-questions-about-your-health.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-provides-a-safe-way-to-ask-an-ai-questions-about-your-health.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-provides-a-safe-way-to-ask-an-ai-questions-about-your-health.webp"
 description: "Apple's Health AI Usage Study lets volunteers safely ask health questions to AI chatbots, focusing on privacy, data security, and trustworthy guidance."
 categories: ["Healthcare Tech"]
 tags: ["Apple", "AI", "Health"]

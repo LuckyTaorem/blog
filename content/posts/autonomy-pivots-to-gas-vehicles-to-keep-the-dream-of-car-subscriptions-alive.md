@@ -2,8 +2,8 @@
 title: "Autonomy Shifts to Gas Cars: Subscription Model Revamp"
 date: 2026-09-11T02:55:30.490890+05:30
 draft: false
-images: ["images/autonomy-pivots-to-gas-vehicles-to-keep-the-dream-of-car-subscriptions-alive.jpg"]
-thumbnail: "images/autonomy-pivots-to-gas-vehicles-to-keep-the-dream-of-car-subscriptions-alive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/autonomy-pivots-to-gas-vehicles-to-keep-the-dream-of-car-subscriptions-alive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/autonomy-pivots-to-gas-vehicles-to-keep-the-dream-of-car-subscriptions-alive.webp"
 description: "Facing EV losses, Autonomy adds Ford ICE models to its subscription fleet, targeting students, military families, and foreign workers across 7 states."
 categories: ["Business"]
 tags: ["Vehicle Subscription", "ICE Pivot", "Autonomy", "Ford", "Mobility"]

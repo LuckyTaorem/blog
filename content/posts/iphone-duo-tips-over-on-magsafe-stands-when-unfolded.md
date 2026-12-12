@@ -2,8 +2,8 @@
 title: "iPhone Duo Tips Over on MagSafe Stands When Unfolded"
 date: 2026-10-30T02:00:10.934106+05:30
 draft: false
-images: ["images/iphone-duo-tips-over-on-magsafe-stands-when-unfolded.jpg"]
-thumbnail: "images/iphone-duo-tips-over-on-magsafe-stands-when-unfolded.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-tips-over-on-magsafe-stands-when-unfolded.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-tips-over-on-magsafe-stands-when-unfolded.webp"
 description: "Upright MagSafe chargers can tip the unfolded iPhone Duo due to uneven weight, while flat pads stay stable; stands may add ledges for support."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "MagSafe", "Charging Issues"]

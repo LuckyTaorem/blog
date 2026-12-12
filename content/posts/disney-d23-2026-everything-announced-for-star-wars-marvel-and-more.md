@@ -2,8 +2,8 @@
 title: "D23 2026 Unveils Marvel, Star Wars & Disney+ Lineup"
 date: 2026-08-16T21:18:42.253900+05:30
 draft: false
-images: ["images/disney-d23-2026-everything-announced-for-star-wars-marvel-and-more.jpg"]
-thumbnail: "images/disney-d23-2026-everything-announced-for-star-wars-marvel-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/disney-d23-2026-everything-announced-for-star-wars-marvel-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/disney-d23-2026-everything-announced-for-star-wars-marvel-and-more.webp"
 description: "Disney’s D23 2026 unveiled X‑Men cast, Avengers: Doomsday trailer, Vision Quest series, Ahsoka teaser, Starfighter cameo and Kingdom Hearts news."
 categories: ["Movie"]
 tags: ["Disney", "D23", "Marvel"]

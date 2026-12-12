@@ -2,8 +2,8 @@
 title: "iOS 27.3 Beta Unveils All‑New Apple Health App Features"
 date: 2026-11-12T03:40:19.160514+05:30
 draft: false
-images: ["images/ios-273-adds-all-new-apple-health-app-details-here.jpg"]
-thumbnail: "images/ios-273-adds-all-new-apple-health-app-details-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adds-all-new-apple-health-app-details-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-adds-all-new-apple-health-app-details-here.webp"
 description: "Apple’s iOS 27.3 beta brings a revamped Health app with Insights, Longevity, AI at‑home movement tests, language support, launching Dec 2026."
 categories: ["Healthcare Tech"]
 tags: ["Apple Health", "iOS 27.3", "AI"]

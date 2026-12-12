@@ -2,8 +2,8 @@
 title: "Steam Machine Tech Review"
 date: 2026-06-24T10:28:09.750013+05:30
 draft: false
-images: ["images/valve-is-working-with-amd-to-bring-fsr-4-to-the-steam-machine.jpg"]
-thumbnail: "images/valve-is-working-with-amd-to-bring-fsr-4-to-the-steam-machine.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-is-working-with-amd-to-bring-fsr-4-to-the-steam-machine.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-is-working-with-amd-to-bring-fsr-4-to-the-steam-machine.webp"
 description: "Steam Machine console review and AMD FSR upscaler analysis"
 categories: ["Gaming"]
 tags: ["Steam Machine", "AMD FSR", "PS5", "Gaming Console"]

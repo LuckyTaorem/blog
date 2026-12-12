@@ -2,8 +2,8 @@
 title: "Twelve South AirFly Pro On Sale"
 date: 2026-07-09T23:01:19.651573+05:30
 draft: false
-images: ["images/twelve-souths-airfly-pro-is-a-great-travel-companion-and-its-on-sale-for-40.jpg"]
-thumbnail: "images/twelve-souths-airfly-pro-is-a-great-travel-companion-and-its-on-sale-for-40.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/twelve-souths-airfly-pro-is-a-great-travel-companion-and-its-on-sale-for-40.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/twelve-souths-airfly-pro-is-a-great-travel-companion-and-its-on-sale-for-40.webp"
 description: "Twelve South AirFly Pro is a great travel companion and it's on sale for $40, making it an ideal accessory"
 categories: ["Hardware"]
 tags: ["Twelve South", "AirFly Pro", "Travel Accessories"]

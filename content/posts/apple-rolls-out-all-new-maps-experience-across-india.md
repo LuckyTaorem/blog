@@ -2,8 +2,8 @@
 title: "Apple Maps India Adds 3D, AR & Dual‑Language Support"
 date: 2026-12-01T11:30:31.556617+05:30
 draft: false
-images: ["images/apple-rolls-out-all-new-maps-experience-across-india.jpg"]
-thumbnail: "images/apple-rolls-out-all-new-maps-experience-across-india.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-rolls-out-all-new-maps-experience-across-india.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-rolls-out-all-new-maps-experience-across-india.webp"
 description: "Apple launches a revamped Maps experience in India with 3D landmarks, Look Around, AR walking directions, dual‑language labels and smarter navigation."
 categories: ["Software"]
 tags: ["Apple Maps", "India", "AR Navigation"]

@@ -2,8 +2,8 @@
 title: "EverQuest Revival Underway"
 date: 2026-07-16T11:32:05.223048+05:30
 draft: false
-images: ["images/everquests-biggest-fans-are-leading-its-revival.jpg"]
-thumbnail: "images/everquests-biggest-fans-are-leading-its-revival.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/everquests-biggest-fans-are-leading-its-revival.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/everquests-biggest-fans-are-leading-its-revival.webp"
 description: "EverQuest Legends preorder beta available, reimagining the original MMORPG"
 categories: ["Gaming"]
 tags: ["EverQuest", "MMORPG", "Gaming News"]

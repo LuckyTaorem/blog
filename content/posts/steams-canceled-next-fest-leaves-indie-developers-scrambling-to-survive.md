@@ -2,8 +2,8 @@
 title: "Steam’s Next Fest Cancellation: Indie Devs in Crisis"
 date: 2026-12-09T06:58:20.406318+05:30
 draft: false
-images: ["images/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive.jpg"]
-thumbnail: "images/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive.webp"
 description: "Valve’s abrupt cancellation of Steam Next Fest throws indie studios like Imagination Port into chaos, forcing them to rethink funding, hiring plans."
 categories: ["Gaming"]
 tags: ["Steam", "Indie", "Next Fest"]

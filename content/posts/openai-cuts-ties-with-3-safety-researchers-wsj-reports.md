@@ -2,8 +2,8 @@
 title: "OpenAI Dismisses Three Safety Researchers Over Leak"
 date: 2026-10-02T15:31:29.632496+05:30
 draft: false
-images: ["images/openai-cuts-ties-with-3-safety-researchers-wsj-reports.jpg"]
-thumbnail: "images/openai-cuts-ties-with-3-safety-researchers-wsj-reports.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-cuts-ties-with-3-safety-researchers-wsj-reports.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-cuts-ties-with-3-safety-researchers-wsj-reports.webp"
 description: "OpenAI fired three safety researchers after a probe found they shared confidential data with an external AI safety group, raising security concerns."
 categories: ["Security"]
 tags: ["OpenAI", "AI Safety", "Data Leak"]

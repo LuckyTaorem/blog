@@ -2,8 +2,8 @@
 title: "Noware’s ‘Puff’ Necklace: Retro‑Futuristic USB Drive"
 date: 2026-08-17T09:50:59.440511+05:30
 draft: false
-images: ["images/this-beautifully-weird-necklace-is-secretly-a-usb-drive.jpg"]
-thumbnail: "images/this-beautifully-weird-necklace-is-secretly-a-usb-drive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-beautifully-weird-necklace-is-secretly-a-usb-drive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-beautifully-weird-necklace-is-secretly-a-usb-drive.webp"
 description: "Noware turns jewelry into tech with the ‘Puff’ necklace—a stainless‑steel, retro‑futuristic USB flash drive with 128 GB, a tiny screen, and custom animations."
 categories: ["Hardware"]
 tags: ["Noware", "USB jewelry", "retro-futuristic design"]

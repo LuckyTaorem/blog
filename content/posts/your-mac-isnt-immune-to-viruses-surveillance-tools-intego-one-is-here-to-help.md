@@ -2,8 +2,8 @@
 title: "Mac Antivirus Intego One"
 date: 2026-07-02T12:25:57.443522+05:30
 draft: false
-images: ["images/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help.jpg"]
-thumbnail: "images/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/your-mac-isnt-immune-to-viruses-surveillance-tools-intego-one-is-here-to-help.webp"
 description: "Get Intego One antivirus for Mac at 50% off, combining four security tools for comprehensive protection"
 categories: ["Software"]
 tags: ["Intego One", "Mac Antivirus", "Cyber Security"]

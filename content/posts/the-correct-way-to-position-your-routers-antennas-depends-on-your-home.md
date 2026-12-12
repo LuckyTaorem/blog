@@ -2,8 +2,8 @@
 title: "Optimizing Router Antenna Position"
 date: 2026-07-14T11:23:41.677066+05:30
 draft: false
-images: ["images/the-correct-way-to-position-your-routers-antennas-depends-on-your-home.jpg"]
-thumbnail: "images/the-correct-way-to-position-your-routers-antennas-depends-on-your-home.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-correct-way-to-position-your-routers-antennas-depends-on-your-home.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-correct-way-to-position-your-routers-antennas-depends-on-your-home.webp"
 description: "Improve Wi-Fi signal strength and coverage by optimizing router antenna position and placement."
 categories: ["Hardware"]
 tags: ["Router Antennas", "Wi-Fi Signal Strength", "Networking"]

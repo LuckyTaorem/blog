@@ -2,8 +2,8 @@
 title: "Hisense A10 E Ink Phone Details"
 date: 2026-07-19T11:44:58.806531+05:30
 draft: false
-images: ["images/hisenses-e-ink-phone-has-a-full-color-lcd-you-can-snap-on-the-back.jpg"]
-thumbnail: "images/hisenses-e-ink-phone-has-a-full-color-lcd-you-can-snap-on-the-back.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hisenses-e-ink-phone-has-a-full-color-lcd-you-can-snap-on-the-back.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hisenses-e-ink-phone-has-a-full-color-lcd-you-can-snap-on-the-back.webp"
 description: "Hisense A10 phone features E Ink display and detachable LCD screen"
 categories: ["Hardware"]
 tags: ["Hisense A10", "E Ink Phone", "Detachable LCD"]

@@ -2,8 +2,8 @@
 title: "Decoding Bluetooth Speaker Wattage: Loudness vs Power"
 date: 2026-10-21T01:02:58.984975+05:30
 draft: false
-images: ["images/how-many-watts-should-your-bluetooth-speaker-have.jpg"]
-thumbnail: "images/how-many-watts-should-your-bluetooth-speaker-have.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-many-watts-should-your-bluetooth-speaker-have.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-many-watts-should-your-bluetooth-speaker-have.webp"
 description: "Explore how RMS wattage, peak power, and sensitivity shape Bluetooth speaker loudness. Learn why 10× power is needed to double perceived volume for everyday use."
 categories: ["Hardware"]
 tags: ["Bluetooth Speakers", "Wattage", "Audio Engineering"]

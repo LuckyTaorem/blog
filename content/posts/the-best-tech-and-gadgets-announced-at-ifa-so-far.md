@@ -2,8 +2,8 @@
 title: "IFA 2026: Gaming‑Centric Laptops and Dual‑Play Concept"
 date: 2026-09-05T00:05:04.386865+05:30
 draft: false
-images: ["images/the-best-tech-and-gadgets-announced-at-ifa-so-far.jpg"]
-thumbnail: "images/the-best-tech-and-gadgets-announced-at-ifa-so-far.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-tech-and-gadgets-announced-at-ifa-so-far.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-tech-and-gadgets-announced-at-ifa-so-far.webp"
 description: "IFA 2026 sees Acer launch a MacBook Neo rival, a handheld gaming controller, and the Project Dual Play Mini, redefining portable work‑play balance."
 categories: ["Hardware"]
 tags: ["IFA2026", "Gaming Laptops", "Acer"]

@@ -2,8 +2,8 @@
 title: "Nvidia's Plug‑In AI Centers & Robotics for Europe"
 date: 2026-10-24T13:52:34.262859+05:30
 draft: false
-images: ["images/jensen-huangs-vision-for-europe-runs-on-plug-in-data-centers.jpg"]
-thumbnail: "images/jensen-huangs-vision-for-europe-runs-on-plug-in-data-centers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jensen-huangs-vision-for-europe-runs-on-plug-in-data-centers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jensen-huangs-vision-for-europe-runs-on-plug-in-data-centers.webp"
 description: "Nvidia CEO Jensen Huang outlines Europe’s AI future with modular DSX Pods, Vera Rubin racks, Agile One robots, and open‑source models for Europe."
 categories: ["Artificial Intelligence"]
 tags: ["Nvidia", "AI", "Robotics"]

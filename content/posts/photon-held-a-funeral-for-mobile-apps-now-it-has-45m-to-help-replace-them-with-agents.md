@@ -2,8 +2,8 @@
 title: "Photon Secures $4.5M to Swap Apps for AI Agents"
 date: 2026-10-03T14:53:00.753918+05:30
 draft: false
-images: ["images/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents.jpg"]
-thumbnail: "images/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/photon-held-a-funeral-for-mobile-apps-now-it-has-45m-to-help-replace-them-with-agents.webp"
 description: "Photon’s seed round fuels a platform that lets developers build AI agents for iMessage, WhatsApp and more, aiming to retire native mobile apps."
 categories: ["Artificial Intelligence"]
 tags: ["AI agents", "messaging platforms", "seed funding"]

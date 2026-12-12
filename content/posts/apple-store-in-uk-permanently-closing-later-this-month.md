@@ -2,8 +2,8 @@
 title: "Apple Closes Basingstoke Store, Shifts Focus to Reading"
 date: 2026-11-15T16:57:21.572062+05:30
 draft: false
-images: ["images/apple-store-in-uk-permanently-closing-later-this-month.jpg"]
-thumbnail: "images/apple-store-in-uk-permanently-closing-later-this-month.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-store-in-uk-permanently-closing-later-this-month.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-store-in-uk-permanently-closing-later-this-month.webp"
 description: "Apple will permanently close its Festival Place store in Basingstoke on Nov 21, moving staff to a redesigned Apple Store at The Oracle in Reading."
 categories: ["Business"]
 tags: ["Apple Store", "UK Retail", "Reading Oracle"]

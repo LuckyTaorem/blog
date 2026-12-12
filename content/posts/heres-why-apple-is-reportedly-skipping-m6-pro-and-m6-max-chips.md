@@ -2,8 +2,8 @@
 title: "Apple Skips M6 Pro Chips"
 date: 2026-07-14T19:20:17.456094+05:30
 draft: false
-images: ["images/heres-why-apple-is-reportedly-skipping-m6-pro-and-m6-max-chips.jpg"]
-thumbnail: "images/heres-why-apple-is-reportedly-skipping-m6-pro-and-m6-max-chips.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-apple-is-reportedly-skipping-m6-pro-and-m6-max-chips.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-apple-is-reportedly-skipping-m6-pro-and-m6-max-chips.webp"
 description: "Apple reportedly skips M6 Pro and M6 Max chips, focusing on M7 series"
 categories: ["Hardware"]
 tags: ["Apple", "M6 Chips", "M7 Chips"]

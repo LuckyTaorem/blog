@@ -2,8 +2,8 @@
 title: "When a Hybrid Battery Fails: Symptoms, Risks & Fixes"
 date: 2026-08-18T09:04:49.320854+05:30
 draft: false
-images: ["images/what-happens-when-a-hybrid-battery-dies-and-what-to-do-about-it.jpg"]
-thumbnail: "images/what-happens-when-a-hybrid-battery-dies-and-what-to-do-about-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-happens-when-a-hybrid-battery-dies-and-what-to-do-about-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-happens-when-a-hybrid-battery-dies-and-what-to-do-about-it.webp"
 description: "Learn how 12‑volt and high‑voltage hybrid batteries fail, recognize warning signs, avoid safety hazards, and navigate warranty‑covered repairs."
 categories: ["Hardware"]
 tags: ["Hybrid Battery", "Vehicle Diagnostics", "Warranty"]

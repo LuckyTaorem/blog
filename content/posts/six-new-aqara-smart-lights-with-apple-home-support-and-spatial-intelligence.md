@@ -2,8 +2,8 @@
 title: "Aqara Launches Six Apple Home‑Ready Smart Lights"
 date: 2026-11-29T03:44:47.357776+05:30
 draft: false
-images: ["images/six-new-aqara-smart-lights-with-apple-home-support-and-spatial-intelligence.jpg"]
-thumbnail: "images/six-new-aqara-smart-lights-with-apple-home-support-and-spatial-intelligence.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/six-new-aqara-smart-lights-with-apple-home-support-and-spatial-intelligence.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/six-new-aqara-smart-lights-with-apple-home-support-and-spatial-intelligence.webp"
 description: "Aqara’s global rollout adds six Apple Home‑compatible smart lights, boasting spatial intelligence, addressable zones, dynamic effects and music sync."
 categories: ["Hardware"]
 tags: ["Aqara", "Smart Lighting", "Apple Home"]

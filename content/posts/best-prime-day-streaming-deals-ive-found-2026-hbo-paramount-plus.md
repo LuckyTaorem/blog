@@ -2,8 +2,8 @@
 title: "Prime Day Streaming Deals"
 date: 2026-07-06T23:29:16.646668+05:30
 draft: false
-images: ["images/best-prime-day-streaming-deals-ive-found-2026-hbo-paramount-plus.jpg"]
-thumbnail: "images/best-prime-day-streaming-deals-ive-found-2026-hbo-paramount-plus.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-streaming-deals-ive-found-2026-hbo-paramount-plus.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-streaming-deals-ive-found-2026-hbo-paramount-plus.webp"
 description: "Discover the best Prime Day streaming deals on HBO, Paramount+, and more, with discounts up to 30% off"
 categories: ["Software"]
 tags: ["Prime Day", "Streaming Deals", "HBO", "Paramount+"]

@@ -2,8 +2,8 @@
 title: "NVIDIA Agent Toolkit: Grounding Enterprise AI"
 date: 2026-11-02T01:24:07.512032+05:30
 draft: false
-images: ["images/nvidia-agent-toolkit-expands-grounding-enterprise-agents-in-company-data.jpg"]
-thumbnail: "images/nvidia-agent-toolkit-expands-grounding-enterprise-agents-in-company-data.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-agent-toolkit-expands-grounding-enterprise-agents-in-company-data.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-agent-toolkit-expands-grounding-enterprise-agents-in-company-data.webp"
 description: "Explore NVIDIA’s expanded Agent Toolkit, its new grounding tools, enterprise use cases, and how it reshapes secure, data‑centric AI across industries."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "Agent Toolkit", "Enterprise AI"]

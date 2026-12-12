@@ -2,8 +2,8 @@
 title: "Voice AI Still Awaits Its ChatGPT Moment, Execs Say"
 date: 2026-10-13T04:03:41.072783+05:30
 draft: false
-images: ["images/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet.jpg"]
-thumbnail: "images/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet.webp"
 description: "Poly AI and Otter execs explain why voice AI, despite full‑duplex breakthroughs, still lacks the seamless, trusted utility of a true ChatGPT moment."
 categories: ["Artificial Intelligence"]
 tags: ["Voice AI","Full Duplex","Enterprise Automation"]

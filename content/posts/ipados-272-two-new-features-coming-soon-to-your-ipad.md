@@ -2,8 +2,8 @@
 title: "iPadOS 27.2 Update: Two New Features Explained"
 date: 2026-10-09T16:21:59.407143+05:30
 draft: false
-images: ["images/ipados-272-two-new-features-coming-soon-to-your-ipad.jpg"]
-thumbnail: "images/ipados-272-two-new-features-coming-soon-to-your-ipad.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipados-272-two-new-features-coming-soon-to-your-ipad.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipados-272-two-new-features-coming-soon-to-your-ipad.webp"
 description: "A deep dive into iPadOS 27.2, exploring the two announced features, performance tweaks, security patches, and what they signal for the iPad ecosystem."
 categories: ["Software"]
 tags: ["iPadOS", "Apple", "Software Update"]

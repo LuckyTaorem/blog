@@ -2,8 +2,8 @@
 title: "ChatGPT Prompts Mastery"
 date: 2026-06-21T23:14:04.619415+00:00
 draft: false
-images: ["images/28-tips-to-take-your-chatgpt-prompts-to-the-next-level.jpg"]
-thumbnail: "images/28-tips-to-take-your-chatgpt-prompts-to-the-next-level.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/28-tips-to-take-your-chatgpt-prompts-to-the-next-level.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/28-tips-to-take-your-chatgpt-prompts-to-the-next-level.webp"
 description: "Unlock ChatGPT's full potential with expert prompt engineering techniques and tips"
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "Prompt Engineering", "AI"]

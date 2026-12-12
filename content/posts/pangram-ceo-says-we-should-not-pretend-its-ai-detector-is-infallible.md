@@ -2,8 +2,8 @@
 title: "Max Spero Says Pangram AI Detector Is Not Infallible"
 date: 2026-12-07T19:32:43.939536+05:30
 draft: false
-images: ["images/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible.jpg"]
-thumbnail: "images/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible.webp"
 description: "Pangram’s AI detection tool faces criticism for false positives and mixed‑text errors; CEO Max Spero urges users to verify results amid funding boost."
 categories: ["Artificial Intelligence"]
 tags: ["AI Detection","Pangram","Max Spero"]

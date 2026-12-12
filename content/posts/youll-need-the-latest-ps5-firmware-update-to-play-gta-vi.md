@@ -2,8 +2,8 @@
 title: "PS5 Firmware 14.23: Must‑Install for GTA VI Launch"
 date: 2026-11-27T05:28:13.413626+05:30
 draft: false
-images: ["images/youll-need-the-latest-ps5-firmware-update-to-play-gta-vi.jpg"]
-thumbnail: "images/youll-need-the-latest-ps5-firmware-update-to-play-gta-vi.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youll-need-the-latest-ps5-firmware-update-to-play-gta-vi.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/youll-need-the-latest-ps5-firmware-update-to-play-gta-vi.webp"
 description: "Discover why PS5 users must download firmware 14.23 to play GTA VI, the technical details, security implications, and what it means for gamers today."
 categories: ["Gaming"]
 tags: ["PS5", "GTA VI", "Firmware Update", "Security", "Gaming"]

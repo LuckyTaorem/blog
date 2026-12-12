@@ -2,8 +2,8 @@
 title: "Oura Ring 5 Review Insights"
 date: 2026-07-13T23:01:56.388828+05:30
 draft: false
-images: ["images/less-is-more-with-the-oura-ring-5.jpg"]
-thumbnail: "images/less-is-more-with-the-oura-ring-5.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/less-is-more-with-the-oura-ring-5.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/less-is-more-with-the-oura-ring-5.webp"
 description: "Explore the Oura Ring 5, a smartwatch alternative and health tracker, and its comparison with the Oura Ring 4 and Gen 3"
 categories: ["Hardware"]
 tags: ["Oura Ring 5", "Smartwatch", "Health Tracker", "Wearable Technology"]

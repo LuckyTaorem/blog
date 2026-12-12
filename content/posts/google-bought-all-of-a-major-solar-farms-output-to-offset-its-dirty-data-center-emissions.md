@@ -2,8 +2,8 @@
 title: "Google Buys Solar Farm Output"
 date: 2026-07-19T11:44:08.227146+05:30
 draft: false
-images: ["images/google-bought-all-of-a-major-solar-farms-output-to-offset-its-dirty-data-center-emissions.jpg"]
-thumbnail: "images/google-bought-all-of-a-major-solar-farms-output-to-offset-its-dirty-data-center-emissions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-bought-all-of-a-major-solar-farms-output-to-offset-its-dirty-data-center-emissions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-bought-all-of-a-major-solar-farms-output-to-offset-its-dirty-data-center-emissions.webp"
 description: "Google buys entire output of Steel River Energy Center solar project to offset emissions"
 categories: ["Cloud Computing"]
 tags: ["Google", "Sustainability", "Cloud Computing"]

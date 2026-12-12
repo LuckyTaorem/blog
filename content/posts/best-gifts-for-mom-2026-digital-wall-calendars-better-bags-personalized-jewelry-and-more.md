@@ -2,8 +2,8 @@
 title: "Best Tech Gifts for Mom 2026: Wellness & Smart Gear"
 date: 2026-10-25T14:10:22.850894+05:30
 draft: false
-images: ["images/best-gifts-for-mom-2026-digital-wall-calendars-better-bags-personalized-jewelry-and-more.jpg"]
-thumbnail: "images/best-gifts-for-mom-2026-digital-wall-calendars-better-bags-personalized-jewelry-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gifts-for-mom-2026-digital-wall-calendars-better-bags-personalized-jewelry-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gifts-for-mom-2026-digital-wall-calendars-better-bags-personalized-jewelry-and-more.webp"
 description: "Explore the 2026 mom‑gift guide featuring LED skin‑care masks, digital wall calendars, smart bird feeders, premium tote bags, and more tech‑savvy picks for busy moms."
 categories: ["Hardware"]
 tags: ["gift guide", "mom tech", "2026 gadgets"]

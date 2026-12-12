@@ -2,8 +2,8 @@
 title: "Xiaomi Phones Loaded with Ads: Why & How to Block"
 date: 2026-10-21T01:04:44.932504+05:30
 draft: false
-images: ["images/why-xiaomi-phones-have-so-many-ads-and-how-to-block-them.jpg"]
-thumbnail: "images/why-xiaomi-phones-have-so-many-ads-and-how-to-block-them.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-xiaomi-phones-have-so-many-ads-and-how-to-block-them.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-xiaomi-phones-have-so-many-ads-and-how-to-block-them.webp"
 description: "Xiaomi’s MIUI and Hyper OS embed ads across system apps to cut costs. Learn why it matters, the technical breakdown, and a guide to disable them."
 categories: ["Mobile Development"]
 tags: ["Xiaomi", "MIUI", "Ad Blocking"]

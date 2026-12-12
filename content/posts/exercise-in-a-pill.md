@@ -2,8 +2,8 @@
 title: "Exercise-Mimicking Drugs: The Next Frontier in Health"
 date: 2026-11-01T01:00:40.114107+05:30
 draft: false
-images: ["images/exercise-in-a-pill.jpg"]
-thumbnail: "images/exercise-in-a-pill.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exercise-in-a-pill.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/exercise-in-a-pill.webp"
 description: "Researchers aim to craft pills that mimic exercise benefits, tackling frailty, obesity and dementia, confronting regulatory and scientific hurdles."
 categories: ["Healthcare Tech"]
 tags: ["exercise mimetics", "pharmacology", "biotech"]

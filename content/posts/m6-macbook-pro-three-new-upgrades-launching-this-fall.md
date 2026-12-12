@@ -2,8 +2,8 @@
 title: "M6 MacBook Pro Upgrades: What Pros Need to Know"
 date: 2026-09-08T13:48:08.426036+05:30
 draft: false
-images: ["images/m6-macbook-pro-three-new-upgrades-launching-this-fall.jpg"]
-thumbnail: "images/m6-macbook-pro-three-new-upgrades-launching-this-fall.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m6-macbook-pro-three-new-upgrades-launching-this-fall.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/m6-macbook-pro-three-new-upgrades-launching-this-fall.webp"
 description: "A deep dive into the anticipated M6 MacBook Pro upgrades, covering why they matter, possible technical enhancements, industry impact, and outlook."
 categories: ["Hardware"]
 tags: ["MacBook Pro", "Apple", "M6"]

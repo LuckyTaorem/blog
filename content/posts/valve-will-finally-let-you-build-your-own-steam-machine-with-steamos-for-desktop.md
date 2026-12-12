@@ -2,8 +2,8 @@
 title: "Valve Enables DIY Steam Machines with SteamOS Desktop Release"
 date: 2026-06-24T10:28:28.642450+05:30
 draft: false
-images: ["images/valve-will-finally-let-you-build-your-own-steam-machine-with-steamos-for-desktop.jpg"]
-thumbnail: "images/valve-will-finally-let-you-build-your-own-steam-machine-with-steamos-for-desktop.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-will-finally-let-you-build-your-own-steam-machine-with-steamos-for-desktop.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/valve-will-finally-let-you-build-your-own-steam-machine-with-steamos-for-desktop.webp"
 description: "Valve's SteamOS 3.8.10 update allows gamers to build custom Steam Machines using any PC components, ending exclusive hardware restrictions and expanding compatibility."
 categories: ["Gaming"]
 tags: ["SteamOS", "Steam Machine", "PC Gaming", "Valve", "Linux Gaming"]

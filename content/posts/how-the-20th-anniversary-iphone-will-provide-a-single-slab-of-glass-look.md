@@ -2,8 +2,8 @@
 title: "Apple's 20th iPhone: Single Slab"
 date: 2026-07-20T12:05:42.310544+05:30
 draft: false
-images: ["images/how-the-20th-anniversary-iphone-will-provide-a-single-slab-of-glass-look.jpg"]
-thumbnail: "images/how-the-20th-anniversary-iphone-will-provide-a-single-slab-of-glass-look.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-the-20th-anniversary-iphone-will-provide-a-single-slab-of-glass-look.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-the-20th-anniversary-iphone-will-provide-a-single-slab-of-glass-look.webp"
 description: "Apple's 20th anniversary iPhone design vision, a single slab of glass, is nearing reality with Liquid Glass prep"
 categories: ["Hardware"]
 tags: ["Apple", "iPhone", "Design"]

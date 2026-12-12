@@ -2,8 +2,8 @@
 title: "Adobe Project Indigo Introduces AI Photo Editing Tools"
 date: 2026-07-23T11:48:46.484789+05:30
 draft: false
-images: ["images/adobes-project-indigo-camera-app-gains-experimental-ai-photo-editing-tools.jpg"]
-thumbnail: "images/adobes-project-indigo-camera-app-gains-experimental-ai-photo-editing-tools.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobes-project-indigo-camera-app-gains-experimental-ai-photo-editing-tools.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobes-project-indigo-camera-app-gains-experimental-ai-photo-editing-tools.webp"
 description: "Adobe's Project Indigo camera app now adds experimental AI-driven photo editing tools, offering generative adjustments and smart filters on mobile."
 categories: ["Artificial Intelligence"]
 tags: ["Adobe", "Project Indigo", "AI Photo Editing"]

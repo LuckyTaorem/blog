@@ -2,8 +2,8 @@
 title: "Mushroom Coffee Guide"
 date: 2026-07-08T11:44:03.648549+05:30
 draft: false
-images: ["images/i-found-the-best-prime-day-mushroom-coffee-deals-2026.jpg"]
-thumbnail: "images/i-found-the-best-prime-day-mushroom-coffee-deals-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-the-best-prime-day-mushroom-coffee-deals-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-found-the-best-prime-day-mushroom-coffee-deals-2026.webp"
 description: "Discover the best mushroom coffee deals on Prime Day and learn about their benefits"
 categories: ["Healthcare Tech"]
 tags: ["Mushroom Coffee", "Prime Day Deals", "Health Benefits"]

@@ -2,8 +2,8 @@
 title: "iOS 27 Public Beta Released"
 date: 2026-07-14T11:25:25.637245+05:30
 draft: false
-images: ["images/ios-27-public-beta-reportedly-available-this-week.jpg"]
-thumbnail: "images/ios-27-public-beta-reportedly-available-this-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-public-beta-reportedly-available-this-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-public-beta-reportedly-available-this-week.webp"
 description: "Apple's latest iOS 27 public beta release brings new features and improvements"
 categories: ["Software"]
 tags: ["iOS 27", "macOS Golden Gate", "Siri AI"]

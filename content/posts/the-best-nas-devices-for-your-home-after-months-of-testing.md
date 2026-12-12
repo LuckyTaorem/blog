@@ -2,8 +2,8 @@
 title: "Best NAS Devices for Home"
 date: 2026-06-21T21:15:12.198817+00:00
 draft: false
-images: ["images/the-best-nas-devices-for-your-home-after-months-of-testing.jpg"]
-thumbnail: "images/the-best-nas-devices-for-your-home-after-months-of-testing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-nas-devices-for-your-home-after-months-of-testing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-nas-devices-for-your-home-after-months-of-testing.webp"
 description: "Discover the top NAS devices for home use, including Synology and more, after months of testing and review."
 categories: ["Hardware"]
 tags: ["NAS Devices", "Home Networking", "Data Storage"]

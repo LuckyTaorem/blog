@@ -2,8 +2,8 @@
 title: "Why TVs Stick With HDMI Over DisplayPort: A Deep Dive"
 date: 2026-12-09T22:45:01.802707+05:30
 draft: false
-images: ["images/why-do-tvs-use-hdmi-instead-of-displayport.jpg"]
-thumbnail: "images/why-do-tvs-use-hdmi-instead-of-displayport.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-do-tvs-use-hdmi-instead-of-displayport.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-do-tvs-use-hdmi-instead-of-displayport.webp"
 description: "Explore the technical, licensing, and market reasons TVs favor HDMI over DisplayPort, with bandwidth history, industry impact, and future outlook."
 categories: ["Hardware"]
 tags: ["HDMI","DisplayPort","TV technology"]

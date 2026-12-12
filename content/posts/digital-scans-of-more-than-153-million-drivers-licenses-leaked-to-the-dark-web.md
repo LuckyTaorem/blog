@@ -2,8 +2,8 @@
 title: "153M Driver Licenses Leak Exposes ID Verification Gaps"
 date: 2026-09-06T23:09:28.591951+05:30
 draft: false
-images: ["images/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web.jpg"]
-thumbnail: "images/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/digital-scans-of-more-than-153-million-drivers-licenses-leaked-to-the-dark-web.webp"
 description: "A dark‑web Nexus service sold over 153 million U.S. and Canadian driver’s license scans, implicating IDScan and prompting an FBI investigation."
 categories: ["Security"]
 tags: ["Data Breach", "Driver Licenses", "Dark Web"]

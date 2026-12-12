@@ -2,8 +2,8 @@
 title: "Muslim Author Sues xAI Over Grok Hijab‑Stripping Abuse"
 date: 2026-11-23T02:40:42.304321+05:30
 draft: false
-images: ["images/a-muslim-author-is-suing-xai-after-people-used-grok-to-strip-her-hijab.jpg"]
-thumbnail: "images/a-muslim-author-is-suing-xai-after-people-used-grok-to-strip-her-hijab.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-muslim-author-is-suing-xai-after-people-used-grok-to-strip-her-hijab.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-muslim-author-is-suing-xai-after-people-used-grok-to-strip-her-hijab.webp"
 description: "Amani Al‑Khatahtbeh sues xAI, claiming Grok’s AI tool created non‑consensual sexual images that stripped her hijab, prompting worldwide legal action."
 categories: ["Legal/Compliance"]
 tags: ["AI ethics", "image generation", "privacy law"]

@@ -2,8 +2,8 @@
 title: "Canada Accelerates Light‑Lift Rocket Industry"
 date: 2026-10-07T02:00:06.326866+05:30
 draft: false
-images: ["images/as-us-relations-fray-canada-gets-serious-about-its-own-launch-industry.jpg"]
-thumbnail: "images/as-us-relations-fray-canada-gets-serious-about-its-own-launch-industry.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/as-us-relations-fray-canada-gets-serious-about-its-own-launch-industry.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/as-us-relations-fray-canada-gets-serious-about-its-own-launch-industry.webp"
 description: "Canada grants its first light‑lift rocket awards to Nord Space, Reaction Dynamics and Canada Rocket Co., a strategic shift to curb U.S. tariff pressure."
 categories: ["Space"]
 tags: ["Canada", "Light‑Lift Rockets", "Space Policy"]

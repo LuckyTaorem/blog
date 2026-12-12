@@ -2,8 +2,8 @@
 title: "Trump Pulls FDA Nominee, Senate Blocks NSF Pick After"
 date: 2026-11-24T19:40:22.205176+05:30
 draft: false
-images: ["images/trump-abandons-his-fda-nominee-and-senate-scraps-vote-on-his-nsf-pick.jpg"]
-thumbnail: "images/trump-abandons-his-fda-nominee-and-senate-scraps-vote-on-his-nsf-pick.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-abandons-his-fda-nominee-and-senate-scraps-vote-on-his-nsf-pick.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trump-abandons-his-fda-nominee-and-senate-scraps-vote-on-his-nsf-pick.webp"
 description: "In a rapid political shakeup, President Trump withdrew his FDA nominee Heidi Overton and the Senate halted a vote on his NSF pick, raising questions about agency leadership and vaccine policy. This move underscores the tension between executive appointments and Senate oversight, and it highlights the contentious debate over vaccine safety and misinformation."
 categories: ["Healthcare Tech"]
 tags: ["FDA", "Trump", "Vaccine Policy"]

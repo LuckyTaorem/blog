@@ -2,8 +2,8 @@
 title: "European Factories Go AI‑First with NVIDIA Stack"
 date: 2026-11-02T01:22:22.658017+05:30
 draft: false
-images: ["images/europes-industrial-leaders-reinvent-engineering-and-manufacturing-with-nvidia.jpg"]
-thumbnail: "images/europes-industrial-leaders-reinvent-engineering-and-manufacturing-with-nvidia.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/europes-industrial-leaders-reinvent-engineering-and-manufacturing-with-nvidia.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/europes-industrial-leaders-reinvent-engineering-and-manufacturing-with-nvidia.webp"
 description: "NVIDIA’s CUDA‑X, Omniverse, Cosmos and FOX let European manufacturers launch AI agents, digital twins and simulations for smarter, faster production."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "AI", "Industrial Automation"]

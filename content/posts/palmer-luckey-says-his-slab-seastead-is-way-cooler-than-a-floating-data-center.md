@@ -2,8 +2,8 @@
 title: "Palmer Luckey’s SLAB: A 1,000‑Year Floating City‑State"
 date: 2026-11-27T05:28:55.624432+05:30
 draft: false
-images: ["images/palmer-luckey-says-his-slab-seastead-is-way-cooler-than-a-floating-data-center.jpg"]
-thumbnail: "images/palmer-luckey-says-his-slab-seastead-is-way-cooler-than-a-floating-data-center.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-says-his-slab-seastead-is-way-cooler-than-a-floating-data-center.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-says-his-slab-seastead-is-way-cooler-than-a-floating-data-center.webp"
 description: "Palmer Luckey unveils SLAB, a millennial‑scale floating seastead designed to bypass regulations, host heavy industry and spark a new sovereign frontier."
 categories: ["Business"]
 tags: ["Palmer Luckey", "Seasteading", "SLAB"]

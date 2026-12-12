@@ -2,8 +2,8 @@
 title: "Massive Data Breach Exposed"
 date: 2026-07-09T08:42:34.652281+05:30
 draft: false
-images: ["images/another-massive-data-breach-exposed-millions-of-drivers-license-numbers.jpg"]
-thumbnail: "images/another-massive-data-breach-exposed-millions-of-drivers-license-numbers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/another-massive-data-breach-exposed-millions-of-drivers-license-numbers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/another-massive-data-breach-exposed-millions-of-drivers-license-numbers.webp"
 description: "Millions of driver's license numbers exposed in massive data breach at Assurance America"
 categories: ["Security"]
 tags: ["Data Breach", "Cybersecurity", "Assurance America"]

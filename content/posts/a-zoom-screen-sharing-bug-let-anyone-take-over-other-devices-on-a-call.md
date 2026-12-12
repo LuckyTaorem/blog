@@ -2,8 +2,8 @@
 title: "AI‑Found Zoom Screen‑Share Bug Lets Callers Hijack"
 date: 2026-08-15T21:21:08.783502+05:30
 draft: false
-images: ["images/a-zoom-screen-sharing-bug-let-anyone-take-over-other-devices-on-a-call.jpg"]
-thumbnail: "images/a-zoom-screen-sharing-bug-let-anyone-take-over-other-devices-on-a-call.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-zoom-screen-sharing-bug-let-anyone-take-over-other-devices-on-a-call.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-zoom-screen-sharing-bug-let-anyone-take-over-other-devices-on-a-call.webp"
 description: "Using fewer than 20 AI prompts, researchers uncovered a silent Zoom screen‑share bug that lets any participant hijack a device, forcing rapid patches."
 categories: ["Security"]
 tags: ["Zoom", "AI security", "screen sharing vulnerability"]

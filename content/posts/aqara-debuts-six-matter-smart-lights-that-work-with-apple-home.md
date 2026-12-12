@@ -2,8 +2,8 @@
 title: "Aqara’s Six New Matter Lights Power Apple Home Ecosystem"
 date: 2026-12-01T11:33:33.668218+05:30
 draft: false
-images: ["images/aqara-debuts-six-matter-smart-lights-that-work-with-apple-home.jpg"]
-thumbnail: "images/aqara-debuts-six-matter-smart-lights-that-work-with-apple-home.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/aqara-debuts-six-matter-smart-lights-that-work-with-apple-home.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/aqara-debuts-six-matter-smart-lights-that-work-with-apple-home.webp"
 description: "Explore Aqara’s six Matter‑enabled smart lights, their Apple Home integration, technical specs, pricing, and what this means for the future of smart homes."
 categories: ["Hardware"]
 tags: ["Apple Home", "Aqara", "Matter"]

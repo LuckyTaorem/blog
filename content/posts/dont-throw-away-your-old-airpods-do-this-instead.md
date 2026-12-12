@@ -2,8 +2,8 @@
 title: "Revive Your Old AirPods: Repair, Repurpose, Recycle"
 date: 2026-11-09T17:30:42.334906+05:30
 draft: false
-images: ["images/dont-throw-away-your-old-airpods-do-this-instead.jpg"]
-thumbnail: "images/dont-throw-away-your-old-airpods-do-this-instead.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-throw-away-your-old-airpods-do-this-instead.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-throw-away-your-old-airpods-do-this-instead.webp"
 description: "Discover sustainable ways to handle old AirPods: battery replacements, repurposing tips, and eco-friendly recycling options to extend their lifespan."
 categories: ["Hardware"]
 tags: ["AirPods", "Sustainability", "Tech Recycling"]

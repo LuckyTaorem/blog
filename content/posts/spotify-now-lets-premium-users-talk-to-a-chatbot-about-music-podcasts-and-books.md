@@ -2,8 +2,8 @@
 title: "Spotify Chatbot for Music"
 date: 2026-07-19T11:46:50.880570+05:30
 draft: false
-images: ["images/spotify-now-lets-premium-users-talk-to-a-chatbot-about-music-podcasts-and-books.jpg"]
-thumbnail: "images/spotify-now-lets-premium-users-talk-to-a-chatbot-about-music-podcasts-and-books.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-now-lets-premium-users-talk-to-a-chatbot-about-music-podcasts-and-books.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-now-lets-premium-users-talk-to-a-chatbot-about-music-podcasts-and-books.webp"
 description: "Spotify introduces a chatbot for Premium users to discuss music, podcasts, and books, enhancing the user experience."
 categories: ["Software"]
 tags: ["Spotify", "Chatbot", "Music Streaming"]

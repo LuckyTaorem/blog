@@ -2,8 +2,8 @@
 title: "Best Movies Streaming"
 date: 2026-07-05T22:08:14.108354+05:30
 draft: false
-images: ["images/the-best-movies-to-stream-this-month-june-2026.jpg"]
-thumbnail: "images/the-best-movies-to-stream-this-month-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-movies-to-stream-this-month-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-movies-to-stream-this-month-june-2026.webp"
 description: "Discover the best movies streaming now on various platforms"
 categories: ["Movie"]
 tags: ["Streaming", "Movies", "Entertainment"]

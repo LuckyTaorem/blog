@@ -2,8 +2,8 @@
 title: "Hotels.com Coupon Codes"
 date: 2026-07-02T22:44:07.670800+05:30
 draft: false
-images: ["images/best-hotelscom-coupon-codes-for-june-2026.jpg"]
-thumbnail: "images/best-hotelscom-coupon-codes-for-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-hotelscom-coupon-codes-for-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-hotelscom-coupon-codes-for-june-2026.webp"
 description: "Get the best Hotels.com coupon codes for June 2026 and save up to 50% on your next trip"
 categories: ["Software"]
 tags: ["Hotels.com", "Coupon Codes", "Travel", "Discounts"]

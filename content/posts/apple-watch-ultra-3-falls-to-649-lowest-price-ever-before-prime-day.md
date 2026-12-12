@@ -2,8 +2,8 @@
 title: "Apple Watch Ultra 3 Hits $649"
 date: 2026-07-04T12:05:29.804673+05:30
 draft: false
-images: ["images/apple-watch-ultra-3-falls-to-649-lowest-price-ever-before-prime-day.jpg"]
-thumbnail: "images/apple-watch-ultra-3-falls-to-649-lowest-price-ever-before-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-ultra-3-falls-to-649-lowest-price-ever-before-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-ultra-3-falls-to-649-lowest-price-ever-before-prime-day.webp"
 description: "Amazon offers Apple Watch Ultra 3 at record-low $649 before Prime Day"
 categories: ["Hardware"]
 tags: ["Apple Watch", "Prime Day", "Wearable Technology"]

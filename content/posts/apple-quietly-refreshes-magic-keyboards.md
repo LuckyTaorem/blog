@@ -2,8 +2,8 @@
 title: "Apple Updates Magic Keyboard Glyphs for US Layouts"
 date: 2026-09-01T02:30:54.649652+05:30
 draft: false
-images: ["images/apple-quietly-refreshes-magic-keyboards.jpg"]
-thumbnail: "images/apple-quietly-refreshes-magic-keyboards.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-quietly-refreshes-magic-keyboards.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-quietly-refreshes-magic-keyboards.webp"
 description: "Apple quietly refreshes its Magic Keyboard lineup, swapping text labels for glyph icons on keycaps in U.S. English models, including Touch ID versions."
 categories: ["Hardware"]
 tags: ["Apple", "Magic Keyboard", "Keyboard Design"]

@@ -2,8 +2,8 @@
 title: "Trump’s Manila Visit Sparks Protest Over Pax Silica!"
 date: 2026-11-21T17:10:15.764018+05:30
 draft: false
-images: ["images/trumps-latest-land-grab-is-an-ai-hub-in-the-philippines.jpg"]
-thumbnail: "images/trumps-latest-land-grab-is-an-ai-hub-in-the-philippines.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trumps-latest-land-grab-is-an-ai-hub-in-the-philippines.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/trumps-latest-land-grab-is-an-ai-hub-in-the-philippines.webp"
 description: "President Trump’s Nov 17, 2026 arrival in Manila sparked protests over the U.S. Pax Silica chip‑supply initiative, raising national‑security concerns."
 categories: ["Security"]
 tags: ["Trump", "Pax Silica", "Philippines"]

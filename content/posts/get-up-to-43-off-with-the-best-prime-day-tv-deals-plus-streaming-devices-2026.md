@@ -2,8 +2,8 @@
 title: "Prime Day TV Deals"
 date: 2026-07-08T11:44:07.955561+05:30
 draft: false
-images: ["images/get-up-to-43-off-with-the-best-prime-day-tv-deals-plus-streaming-devices-2026.jpg"]
-thumbnail: "images/get-up-to-43-off-with-the-best-prime-day-tv-deals-plus-streaming-devices-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/get-up-to-43-off-with-the-best-prime-day-tv-deals-plus-streaming-devices-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/get-up-to-43-off-with-the-best-prime-day-tv-deals-plus-streaming-devices-2026.webp"
 description: "Get up to 43% off with the best Prime Day TV deals plus streaming devices 2026"
 categories: ["Hardware"]
 tags: ["Prime Day", "TV Deals", "Streaming Devices"]

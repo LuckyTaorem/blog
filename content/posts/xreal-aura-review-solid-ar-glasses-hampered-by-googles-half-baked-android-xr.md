@@ -2,8 +2,8 @@
 title: "Xreal Aura XR Headset: Design, Specs, and Reality"
 date: 2026-11-26T05:16:27.695180+05:30
 draft: false
-images: ["images/xreal-aura-review-solid-ar-glasses-hampered-by-googles-half-baked-android-xr.jpg"]
-thumbnail: "images/xreal-aura-review-solid-ar-glasses-hampered-by-googles-half-baked-android-xr.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xreal-aura-review-solid-ar-glasses-hampered-by-googles-half-baked-android-xr.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/xreal-aura-review-solid-ar-glasses-hampered-by-googles-half-baked-android-xr.webp"
 description: "Deep dive into Xreal Aura’s micro‑OLED display, Snapdragon Reality Elite, Android XR challenges, and its limited app ecosystem for developers."
 categories: ["Hardware"]
 tags: ["XR", "Android", "Xreal"]

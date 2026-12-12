@@ -2,8 +2,8 @@
 title: "Apple Watch Ultra 4: S11 Chip, 2‑Day Life, Health Boost"
 date: 2026-09-17T14:24:07.842887+05:30
 draft: false
-images: ["images/apple-announces-apple-watch-ultra-4-with-two-day-battery-life-and-upgraded-health-tracking.jpg"]
-thumbnail: "images/apple-announces-apple-watch-ultra-4-with-two-day-battery-life-and-upgraded-health-tracking.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-apple-watch-ultra-4-with-two-day-battery-life-and-upgraded-health-tracking.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-apple-watch-ultra-4-with-two-day-battery-life-and-upgraded-health-tracking.webp"
 description: "Apple launches the Watch Ultra 4 with an S11 chip, two‑day battery, upgraded health sensors, and AI‑powered audio features for richer wellness data."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Wearables", "Health Tech"]

@@ -2,8 +2,8 @@
 title: "Meta Bets Big on India: WhatsApp’s New Chief & $900M CRED Deal"
 date: 2026-06-24T02:56:11.464881+05:30
 draft: false
-images: ["images/whatsapp-gets-new-chief-as-meta-taps-indias-cred-founder-kunal-shah-and-invests-900m-in-startup.jpg"]
-thumbnail: "images/whatsapp-gets-new-chief-as-meta-taps-indias-cred-founder-kunal-shah-and-invests-900m-in-startup.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-gets-new-chief-as-meta-taps-indias-cred-founder-kunal-shah-and-invests-900m-in-startup.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-gets-new-chief-as-meta-taps-indias-cred-founder-kunal-shah-and-invests-900m-in-startup.webp"
 description: "Meta appoints Kunal Shah as WhatsApp’s new chief and invests $900M in CRED, signaling a strategic push into India’s fintech and messaging markets."
 categories: ["Software"]
 tags: ["WhatsApp", "Meta", "Fintech", "India Tech", "Digital Payments"]

@@ -2,8 +2,8 @@
 title: "Gamma Acquires Lica to Build AI‑Powered Design Lab"
 date: 2026-08-26T09:42:26.985537+05:30
 draft: false
-images: ["images/gamma-acquires-accel-backed-design-startup-lica.jpg"]
-thumbnail: "images/gamma-acquires-accel-backed-design-startup-lica.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gamma-acquires-accel-backed-design-startup-lica.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gamma-acquires-accel-backed-design-startup-lica.webp"
 description: "Gamma’s acquisition of Accel‑backed Lica creates an AI design research lab, aiming to reshape multimodal presentations and video‑first communication."
 categories: ["Artificial Intelligence"]
 tags: ["Gamma", "Lica", "AI presentations"]

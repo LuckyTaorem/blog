@@ -2,8 +2,8 @@
 title: "Hidden Waze Tricks Every Driver Should Unlock"
 date: 2026-10-15T14:02:55.196248+05:30
 draft: false
-images: ["images/the-hidden-features-every-waze-user-should-know-about.jpg"]
-thumbnail: "images/the-hidden-features-every-waze-user-should-know-about.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-hidden-features-every-waze-user-should-know-about.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-hidden-features-every-waze-user-should-know-about.webp"
 description: "Explore Waze’s toolbox: contact navigation, mood avatars, custom voice prompts, secret codes, and calendar‑linked trip planning—all inside the app."
 categories: ["Mobile Development"]
 tags: ["Waze", "Google Maps", "Navigation", "Hidden Features"]

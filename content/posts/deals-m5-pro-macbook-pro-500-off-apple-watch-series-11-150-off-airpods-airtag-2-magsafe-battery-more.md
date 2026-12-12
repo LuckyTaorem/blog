@@ -2,8 +2,8 @@
 title: "July Black Friday: $500 Off M5 Pro MacBook Pro & More"
 date: 2026-07-29T22:21:45.577986+05:30
 draft: false
-images: ["images/deals-m5-pro-macbook-pro-500-off-apple-watch-series-11-150-off-airpods-airtag-2-magsafe-battery-more.jpg"]
-thumbnail: "images/deals-m5-pro-macbook-pro-500-off-apple-watch-series-11-150-off-airpods-airtag-2-magsafe-battery-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-m5-pro-macbook-pro-500-off-apple-watch-series-11-150-off-airpods-airtag-2-magsafe-battery-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/deals-m5-pro-macbook-pro-500-off-apple-watch-series-11-150-off-airpods-airtag-2-magsafe-battery-more.webp"
 description: "Amazon’s July Black Friday sale cuts $500 off 2 TB M5 Pro MacBook Pro, $100 off AirPods Max, $150 off Apple Watch Series 11, and accessory discounts."
 categories: ["Hardware"]
 tags: ["Apple", "Black Friday", "Deals"]

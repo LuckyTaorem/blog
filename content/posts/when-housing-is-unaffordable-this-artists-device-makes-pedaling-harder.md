@@ -2,8 +2,8 @@
 title: "Ground Truth: Cycling Tech That Highlights Housing Costs"
 date: 2026-08-17T09:50:44.615758+05:30
 draft: false
-images: ["images/when-housing-is-unaffordable-this-artists-device-makes-pedaling-harder.jpg"]
-thumbnail: "images/when-housing-is-unaffordable-this-artists-device-makes-pedaling-harder.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/when-housing-is-unaffordable-this-artists-device-makes-pedaling-harder.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/when-housing-is-unaffordable-this-artists-device-makes-pedaling-harder.webp"
 description: "Artist Justin Blinder’s Ground Truth bike device forces harder pedaling in high‑cost neighborhoods, spotlighting hidden urban living expenses."
 categories: ["Hardware"]
 tags: ["Cycling", "Urban Design", "Social Impact"]

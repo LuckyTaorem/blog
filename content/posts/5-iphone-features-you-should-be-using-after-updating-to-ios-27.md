@@ -2,8 +2,8 @@
 title: "iOS 27 Update: 5 Must‑Use iPhone Features Explained"
 date: 2026-11-10T17:10:19.245338+05:30
 draft: false
-images: ["images/5-iphone-features-you-should-be-using-after-updating-to-ios-27.jpg"]
-thumbnail: "images/5-iphone-features-you-should-be-using-after-updating-to-ios-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/5-iphone-features-you-should-be-using-after-updating-to-ios-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/5-iphone-features-you-should-be-using-after-updating-to-ios-27.webp"
 description: "Apple’s iOS 27 adds stability upgrades, faster app launches, AI‑driven shortcuts, and a Wallet slider—five features you can start using now today."
 categories: ["Software"]
 tags: ["iOS 27", "Apple Intelligence", "Shortcuts", "iPhone"]

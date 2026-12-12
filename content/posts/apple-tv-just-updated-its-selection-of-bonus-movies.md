@@ -2,8 +2,8 @@
 title: "Apple TV Adds 13 New Bonus Movies to Free Library"
 date: 2026-10-10T15:36:56.340231+05:30
 draft: false
-images: ["images/apple-tv-just-updated-its-selection-of-bonus-movies.jpg"]
-thumbnail: "images/apple-tv-just-updated-its-selection-of-bonus-movies.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-just-updated-its-selection-of-bonus-movies.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-just-updated-its-selection-of-bonus-movies.webp"
 description: "Apple TV refreshes its free “Great Movies Now” lineup with 13 fresh titles in the U.S., while keeping a rotating catalog across Canada and Philippines."
 categories: ["Movie"]
 tags: ["Apple TV","Streaming","Bonus Movies"]

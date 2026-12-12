@@ -2,8 +2,8 @@
 title: "NYC’s Click‑to‑Cancel Rule Bans Sketchy Subscriptions"
 date: 2026-10-04T15:36:17.873398+05:30
 draft: false
-images: ["images/nyc-is-now-the-first-city-in-america-that-bans-sketchy-subscriptions.jpg"]
-thumbnail: "images/nyc-is-now-the-first-city-in-america-that-bans-sketchy-subscriptions.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nyc-is-now-the-first-city-in-america-that-bans-sketchy-subscriptions.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nyc-is-now-the-first-city-in-america-that-bans-sketchy-subscriptions.webp"
 description: "New York City’s new click‑to‑cancel law forces any subscription service to let users cancel online as easily as they signed up, promising $21.5‑$162.5 M in annual savings."
 categories: ["Legal/Compliance"]
 tags: ["NYC", "subscription", "consumer protection"]

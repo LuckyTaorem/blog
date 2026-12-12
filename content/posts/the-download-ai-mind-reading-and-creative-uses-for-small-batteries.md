@@ -2,8 +2,8 @@
 title: "AI Mind-Reading, Tiny Batteries & Space Threats"
 date: 2026-10-11T15:46:17.574256+05:30
 draft: false
-images: ["images/the-download-ai-mind-reading-and-creative-uses-for-small-batteries.jpg"]
-thumbnail: "images/the-download-ai-mind-reading-and-creative-uses-for-small-batteries.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ai-mind-reading-and-creative-uses-for-small-batteries.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ai-mind-reading-and-creative-uses-for-small-batteries.webp"
 description: "Inside the Pentagon’s AI mind‑reading test, the shift to micro‑batteries for grid relief, and the near‑miss of asteroid 2024 YR4, with tech fallout."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Battery Technology", "Space Threats"]

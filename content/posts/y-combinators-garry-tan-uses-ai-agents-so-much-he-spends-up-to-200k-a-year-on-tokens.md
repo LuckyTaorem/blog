@@ -2,8 +2,8 @@
 title: "Garry Tan’s $200K AI Agent Spend at YC’s Accelerator"
 date: 2026-11-05T16:58:08.221551+05:30
 draft: false
-images: ["images/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens.jpg"]
-thumbnail: "images/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens.webp"
 description: "YC CEO Garry Tan spends up to $200K a year on AI tokens, detailing his personal and YC-wide agents, workflow gains, and the cost barrier to adoption."
 categories: ["Artificial Intelligence"]
 tags: ["AI agents", "Y Combinator", "Garry Tan"]

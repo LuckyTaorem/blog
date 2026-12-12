@@ -2,8 +2,8 @@
 title: "Thunderbolt 4 vs 5: Speed, Power & Real‑World Impact"
 date: 2026-08-29T15:52:25.490434+05:30
 draft: false
-images: ["images/whats-the-difference-between-thunderbolt-4-and-5.jpg"]
-thumbnail: "images/whats-the-difference-between-thunderbolt-4-and-5.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-difference-between-thunderbolt-4-and-5.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-difference-between-thunderbolt-4-and-5.webp"
 description: "A deep dive into Thunderbolt 4 vs 5, covering bandwidth, power delivery, display support, cable options, and use cases for creators and gamers."
 categories: ["Hardware"]
 tags: ["Thunderbolt", "Data Transfer", "Power Delivery"]

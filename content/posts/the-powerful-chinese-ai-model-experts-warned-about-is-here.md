@@ -2,8 +2,8 @@
 title: "GLM 5.3: China’s Open‑Weight AI Sparks Cyber Debate"
 date: 2026-08-25T00:28:26.622111+05:30
 draft: false
-images: ["images/the-powerful-chinese-ai-model-experts-warned-about-is-here.jpg"]
-thumbnail: "images/the-powerful-chinese-ai-model-experts-warned-about-is-here.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-powerful-chinese-ai-model-experts-warned-about-is-here.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-powerful-chinese-ai-model-experts-warned-about-is-here.webp"
 description: "Explore Z.ai’s GLM 5.3, the open‑weight AI model reshaping coding and cybersecurity, and the dual‑use risks that experts warn about to defenders and attackers."
 categories: ["Security"]
 tags: ["AI", "Cybersecurity", "Open-Weight Models"]

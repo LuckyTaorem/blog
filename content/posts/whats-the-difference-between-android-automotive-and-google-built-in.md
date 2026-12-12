@@ -2,8 +2,8 @@
 title: "Android Automotive vs Google Built‑In: AI Shift"
 date: 2026-10-17T23:27:54.319555+05:30
 draft: false
-images: ["images/whats-the-difference-between-android-automotive-and-google-built-in.jpg"]
-thumbnail: "images/whats-the-difference-between-android-automotive-and-google-built-in.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-difference-between-android-automotive-and-google-built-in.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-difference-between-android-automotive-and-google-built-in.webp"
 description: "Explore how Google’s Android Automotive and Built‑In stacks differ, the rise of Gemini AI, and what it means for automakers and drivers today."
 categories: ["Software"]
 tags: ["Android Automotive", "Google Built‑In", "Gemini AI"]

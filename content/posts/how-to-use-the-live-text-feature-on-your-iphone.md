@@ -2,8 +2,8 @@
 title: "Mastering iPhone Live Text & Visual Intelligence"
 date: 2026-10-01T01:45:31.752912+05:30
 draft: false
-images: ["images/how-to-use-the-live-text-feature-on-your-iphone.jpg"]
-thumbnail: "images/how-to-use-the-live-text-feature-on-your-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-the-live-text-feature-on-your-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-the-live-text-feature-on-your-iphone.webp"
 description: "A step‑by‑step guide to iPhone Live Text, its new Visual Intelligence upgrade, activation tips, use cases, and what it means for mobile AI today."
 categories: ["Mobile Development"]
 tags: ["iPhone", "Live Text", "Visual Intelligence"]

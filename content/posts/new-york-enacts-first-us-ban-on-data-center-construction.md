@@ -2,8 +2,8 @@
 title: "New York Bans Data Center Construction"
 date: 2026-07-18T22:00:32.696982+05:30
 draft: false
-images: ["images/new-york-enacts-first-us-ban-on-data-center-construction.jpg"]
-thumbnail: "images/new-york-enacts-first-us-ban-on-data-center-construction.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-enacts-first-us-ban-on-data-center-construction.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-enacts-first-us-ban-on-data-center-construction.webp"
 description: "New York enacts first US ban on data center construction to ensure environmental sustainability"
 categories: ["Cloud Computing"]
 tags: ["Data Centers", "Sustainability", "Cloud Computing"]

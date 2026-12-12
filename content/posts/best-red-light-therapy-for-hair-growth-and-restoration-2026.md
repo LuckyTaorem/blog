@@ -2,8 +2,8 @@
 title: "Red‑Light Therapy: The Home Hair‑Growth Revolution Tech"
 date: 2026-08-13T13:44:05.940057+05:30
 draft: false
-images: ["images/best-red-light-therapy-for-hair-growth-and-restoration-2026.jpg"]
-thumbnail: "images/best-red-light-therapy-for-hair-growth-and-restoration-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-red-light-therapy-for-hair-growth-and-restoration-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-red-light-therapy-for-hair-growth-and-restoration-2026.webp"
 description: "Explore WIRED’s 16‑week study of at‑home red‑light devices, their science, top performers, and what this means for hair‑loss sufferers and how to pick the best."
 categories: ["Healthcare Tech"]
 tags: ["Red Light Therapy", "Hair Loss", "Photobiomodulation"]

@@ -2,8 +2,8 @@
 title: "CarPlay Connection Drops: Core Reasons Uncovered"
 date: 2026-08-11T21:55:58.182344+05:30
 draft: false
-images: ["images/carplay-connection-issues-this-might-explain-why.jpg"]
-thumbnail: "images/carplay-connection-issues-this-might-explain-why.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/carplay-connection-issues-this-might-explain-why.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/carplay-connection-issues-this-might-explain-why.webp"
 description: "Explore the technical culprits behind intermittent CarPlay connectivity, from Bluetooth handoff quirks to USB cable standards and firmware mismatches."
 categories: ["Hardware"]
 tags: ["CarPlay", "iOS", "Connectivity"]

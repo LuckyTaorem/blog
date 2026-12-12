@@ -2,8 +2,8 @@
 title: "RAMaggedon: Samsung Warns Memory Shortage Through 2027"
 date: 2026-08-01T14:40:54.295727+05:30
 draft: false
-images: ["images/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028.jpg"]
-thumbnail: "images/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-expects-memory-shortage-to-worsen-through-2027-and-last-until-2028.webp"
 description: "Samsung warns RAM shortage will worsen through 2027 and last to 2028, as AI data‑center demand lifts prices and pushes costs on consumer devices."
 categories: ["Hardware"]
 tags: ["RAM shortage", "AI data centers", "Samsung"]

@@ -2,8 +2,8 @@
 title: "2001 vs 2026: How Much Faster Is Broadband Today?"
 date: 2026-12-09T22:48:13.148336+05:30
 draft: false
-images: ["images/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later.jpg"]
-thumbnail: "images/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/broadband-speeds-in-2001-vs-2026-how-much-faster-are-they-25-years-later.webp"
 description: "From 2001 to 2026, U.S. broadband speeds surged, adoption jumped, and FCC policies evolved—what this means for consumers and the tech industry in connectivity era."
 categories: ["Networking"]
 tags: ["Broadband", "FCC", "Internet Adoption"]

@@ -2,8 +2,8 @@
 title: "Bosses Talk Less: Meeting Science Explains Productivity"
 date: 2026-10-20T02:14:11.575234+05:30
 draft: false
-images: ["images/science-says-your-boss-should-talk-less-in-meetings.jpg"]
-thumbnail: "images/science-says-your-boss-should-talk-less-in-meetings.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/science-says-your-boss-should-talk-less-in-meetings.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/science-says-your-boss-should-talk-less-in-meetings.webp"
 description: "Meeting‑science research finds CEOs dominate talks, wasting time. Cutting boss chatter can lift productivity in the billion daily meetings worldwide."
 categories: ["Business"]
 tags: ["meeting science", "productivity", "leadership"]

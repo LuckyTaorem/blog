@@ -2,8 +2,8 @@
 title: "Alex Gibney’s ‘Musk’ Doc: Redefining the Tech Titan"
 date: 2026-10-14T14:28:37.849972+05:30
 draft: false
-images: ["images/review-4-hour-musk-documentary-feels-like-two-different-films.jpg"]
-thumbnail: "images/review-4-hour-musk-documentary-feels-like-two-different-films.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/review-4-hour-musk-documentary-feels-like-two-different-films.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/review-4-hour-musk-documentary-feels-like-two-different-films.webp"
 description: "Explore Alex Gibney’s new documentary ‘Musk’, dissecting Elon Musk’s myth, the film’s bold narrative, and its ripple effect on tech storytelling."
 categories: ["Movie"]
 tags: ["Documentary", "Elon Musk", "Alex Gibney"]

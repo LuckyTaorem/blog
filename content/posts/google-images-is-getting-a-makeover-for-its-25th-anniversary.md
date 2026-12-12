@@ -2,8 +2,8 @@
 title: "Google Images Turns 25"
 date: 2026-07-18T11:17:19.986879+05:30
 draft: false
-images: ["images/google-images-is-getting-a-makeover-for-its-25th-anniversary.jpg"]
-thumbnail: "images/google-images-is-getting-a-makeover-for-its-25th-anniversary.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-images-is-getting-a-makeover-for-its-25th-anniversary.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-images-is-getting-a-makeover-for-its-25th-anniversary.webp"
 description: "Google Images gets a makeover for its 25th anniversary with real-time results"
 categories: ["Software"]
 tags: ["Google Images", "Artificial Intelligence", "Search Engine"]

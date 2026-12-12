@@ -2,8 +2,8 @@
 title: "Besxar’s Orbital Fab: SpaceX Boosters Build Chips"
 date: 2026-09-11T13:45:42.236192+05:30
 draft: false
-images: ["images/besxar-is-building-an-orbital-semiconductor-factory-one-spacex-rocket-at-a-time.jpg"]
-thumbnail: "images/besxar-is-building-an-orbital-semiconductor-factory-one-spacex-rocket-at-a-time.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/besxar-is-building-an-orbital-semiconductor-factory-one-spacex-rocket-at-a-time.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/besxar-is-building-an-orbital-semiconductor-factory-one-spacex-rocket-at-a-time.webp"
 description: "Besxar is turning SpaceX Falcon 9 boosters into orbital semiconductor fabs to supply next‑gen chips for data centers, EVs, robotics, and AI accelerators."
 categories: ["Space"]
 tags: ["Semiconductors", "SpaceX", "Besxar"]

@@ -11,6 +11,8 @@ import json
 import argparse
 import subprocess
 from PIL import Image, ImageDraw, ImageFont
+import io
+import boto3
 import textwrap
 from difflib import SequenceMatcher
 from atproto import Client as BskyClient, client_utils
@@ -76,10 +78,58 @@ def get_existing_post_path(news_title):
             continue
     return None
 
+def optimize_and_upload_to_r2(pil_img, slug):
+    """Resizes to max 1200px wide, converts to WebP (q=80), and uploads to Cloudflare R2."""
+    if pil_img.mode in ("RGBA", "P"):
+        pil_img = pil_img.convert("RGB")
+
+    max_width = 1200
+    if pil_img.width > max_width:
+        ratio = max_width / float(pil_img.width)
+        pil_img = pil_img.resize((max_width, int(pil_img.height * ratio)), Image.Resampling.LANCZOS)
+
+    buf = io.BytesIO()
+    pil_img.save(buf, format="WEBP", quality=80, method=6)
+    webp_bytes = buf.getvalue()
+
+    endpoint = os.environ.get("R2_ENDPOINT_URL")
+    access_key = os.environ.get("R2_ACCESS_KEY_ID")
+    secret_key = os.environ.get("R2_SECRET_ACCESS_KEY")
+    bucket = os.environ.get("R2_BUCKET_NAME")
+    public_url = (os.environ.get("R2_PUBLIC_URL") or "").rstrip("/")
+
+    if all([endpoint, access_key, secret_key, bucket, public_url]):
+        key = f"posts/{slug}.webp"
+        try:
+            s3 = boto3.client(
+                "s3",
+                endpoint_url=endpoint,
+                aws_access_key_id=access_key,
+                aws_secret_access_key=secret_key,
+                region_name="auto",
+            )
+            s3.put_object(
+                Bucket=bucket,
+                Key=key,
+                Body=webp_bytes,
+                ContentType="image/webp",
+                CacheControl="public, max-age=31536000, immutable",
+            )
+            cdn_url = f"{public_url}/{key}"
+            print(f"  -> ☁️ Uploaded WebP ({len(webp_bytes)//1024} KB): {cdn_url}")
+            return cdn_url
+        except Exception as e:
+            print(f"  -> ⚠️ R2 upload failed ({e}), falling back to local WebP")
+
+    # Local fallback if R2 env vars aren't configured
+    os.makedirs("assets/images", exist_ok=True)
+    local_path = os.path.join("assets/images", f"{slug}.webp")
+    with open(local_path, "wb") as f:
+        f.write(webp_bytes)
+    return f"images/{slug}.webp"
+
 def generate_fallback_image(title, slug):
     print(f"  -> Generating SPACE fallback image for: {slug}")
-    img_dir = "assets/images"
-    filepath = os.path.join(img_dir, f"{slug}.jpg")
     W, H = 1200, 630
     img = Image.new('RGB', (W, H), color=(12, 14, 25))
     draw = ImageDraw.Draw(img)
@@ -103,7 +153,7 @@ def generate_fallback_image(title, slug):
 
     wrapper = textwrap.TextWrapper(width=26)
     wrapped_text = wrapper.fill(text=title)
-    
+
     try:
         bbox = draw.multiline_textbbox((0, 0), wrapped_text, font=font)
         w, h = bbox[2] - bbox[0], bbox[3] - bbox[1]
@@ -113,8 +163,7 @@ def generate_fallback_image(title, slug):
     x, y = (W - w) / 2, (H - h) / 2
     draw.multiline_text((x + 6, y + 6), wrapped_text, font=font, fill=(0, 0, 0), align="center")
     draw.multiline_text((x, y), wrapped_text, font=font, fill=(255, 255, 255), align="center")
-    img.save(filepath)
-    return f"images/{slug}.jpg"
+    return optimize_and_upload_to_r2(img, slug)
 
 def get_unsplash_image(title):
     if not UNSPLASH_KEY: return None
@@ -138,49 +187,17 @@ def extract_rss_image(entry):
     return None
 
 def download_and_verify_image(url, slug, title):
-    img_dir = "assets/images"
-    filepath = os.path.join(img_dir, f"{slug}.jpg")
-    
-    # Try the provided URL first
-    if url and not url.startswith("images/"):
+    for candidate_url in [url, get_unsplash_image(title)]:
+        if not candidate_url or candidate_url.startswith("images/"):
+            continue
         try:
-            headers = {'User-Agent': 'Mozilla/5.0'}
-            r = requests.get(url, headers=headers, timeout=10)
+            r = requests.get(candidate_url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=10)
             if r.status_code == 200:
-                with open(filepath, 'wb') as f: 
-                    f.write(r.content)
-                try:
-                    # Verify it's a real image
-                    with Image.open(filepath) as img: 
-                        img.verify()
-                    return f"images/{slug}.jpg"
-                except Exception:
-                    # 🚨 CORRUPTED FILE: Delete it immediately so it doesn't crash Hugo
-                    if os.path.exists(filepath):
-                        os.remove(filepath)
-        except Exception: 
-            pass 
-        
-    # If RSS had no image or it failed, try Unsplash
-    unsplash_url = get_unsplash_image(title)
-    if unsplash_url:
-        try:
-            r = requests.get(unsplash_url, timeout=10)
-            if r.status_code == 200:
-                with open(filepath, 'wb') as f: 
-                    f.write(r.content)
-                try:
-                    with Image.open(filepath) as img: 
-                        img.verify()
-                    return f"images/{slug}.jpg"
-                except Exception:
-                    # 🚨 CORRUPTED FILE: Delete it immediately so it doesn't crash Hugo
-                    if os.path.exists(filepath):
-                        os.remove(filepath)
-        except Exception: 
-            pass
-
-    # If all else fails, generate the Space background (which is safely constructed via Pillow)
+                with Image.open(io.BytesIO(r.content)) as img:
+                    img.load()
+                    return optimize_and_upload_to_r2(img.copy(), slug)
+        except Exception:
+            continue
     return generate_fallback_image(title, slug)
 
 def fetch_extended_article_text(url):
@@ -659,13 +676,24 @@ def share_to_social_media(file_path, slug, image_path):
             img_match = re.search(r'^images:\s*\["(.*?)"\]', frontmatter, re.MULTILINE)
             if img_match:
                 img_val = img_match.group(1)
-                # If it's already an absolute URL (from RSS), use it. If local, append your domain.
                 if img_val.startswith("http"):
                     absolute_image_url = img_val
                 else:
                     absolute_image_url = f"https://ltdeveloperblogs.github.io/{img_val.lstrip('/')}"
     except Exception as e:
         print(f"  ⚠️ Could not extract frontmatter data: {e}")
+
+    # Download CDN image to /tmp as JPEG so social APIs can attach it without local repo files
+    if not os.path.exists(image_path) and absolute_image_url.startswith("http"):
+        try:
+            r = requests.get(absolute_image_url, timeout=15)
+            if r.status_code == 200:
+                tmp_jpg = f"/tmp/{slug}.jpg"
+                with Image.open(io.BytesIO(r.content)) as im:
+                    im.convert("RGB").save(tmp_jpg, "JPEG", quality=85)
+                image_path = tmp_jpg
+        except Exception as e:
+            print(f"  ⚠️ Could not fetch CDN image for social upload: {e}")
 
     # -----------------------------------------
     # 1. BLUESKY (Clickable Link Facet via TextBuilder)

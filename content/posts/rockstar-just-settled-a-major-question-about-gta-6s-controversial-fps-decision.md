@@ -2,8 +2,8 @@
 title: "Rockstar Confirms GTA 6 Won’t Reach 60 FPS on PS5 Pro"
 date: 2026-11-26T05:15:07.605451+05:30
 draft: false
-images: ["images/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision.jpg"]
-thumbnail: "images/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/rockstar-just-settled-a-major-question-about-gta-6s-controversial-fps-decision.webp"
 description: "Rockstar says GTA 6 will run locked at 30 fps on PS5 Pro due to CPU limits, despite 1440p rendering, ray‑traced shadows and near‑4K upscaling."
 categories: ["Gaming"]
 tags: ["GTA 6", "PS5 Pro", "frame rate", "Rockstar", "CPU bottleneck"]

@@ -2,8 +2,8 @@
 title: "How to Turn Empty Tech News Into Engaging Content"
 date: 2026-08-14T15:36:21.962904+05:30
 draft: false
-images: ["images/ios-27-code-reveals-six-unreleased-iphone-models-coming-soon.jpg"]
-thumbnail: "images/ios-27-code-reveals-six-unreleased-iphone-models-coming-soon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-code-reveals-six-unreleased-iphone-models-coming-soon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-code-reveals-six-unreleased-iphone-models-coming-soon.webp"
 description: "Explore why empty tech news cycles happen, their impact on SEO, and proven tactics for journalists to craft stories that keep audiences engaged."
 categories: ["Business"]
 tags: ["Content Strategy", "SEO", "Tech Journalism"]

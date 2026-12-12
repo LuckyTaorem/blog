@@ -2,8 +2,8 @@
 title: "Claude Voice Mode Upgrade: Opus & Sonnet Now Speak"
 date: 2026-07-31T22:36:26.289065+05:30
 draft: false
-images: ["images/claude-voice-mode-gains-opus-and-sonnet-model-support.jpg"]
-thumbnail: "images/claude-voice-mode-gains-opus-and-sonnet-model-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/claude-voice-mode-gains-opus-and-sonnet-model-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/claude-voice-mode-gains-opus-and-sonnet-model-support.webp"
 description: "Anthropic expands Claude’s voice mode to Opus & Sonnet, enabling richer conversations, tool integration, and multilingual support across platforms."
 categories: ["Artificial Intelligence"]
 tags: ["Claude", "Anthropic", "AI Voice Assistants", "ChatGPT", "Generative AI"]

@@ -2,8 +2,8 @@
 title: "Google Sends First TPU Satellite to Space on Starship"
 date: 2026-10-02T15:30:18.511193+05:30
 draft: false
-images: ["images/google-thinks-spacexs-starship-has-to-launch-1600-times-before-space-data-centers-get-off-the-ground.jpg"]
-thumbnail: "images/google-thinks-spacexs-starship-has-to-launch-1600-times-before-space-data-centers-get-off-the-ground.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-thinks-spacexs-starship-has-to-launch-1600-times-before-space-data-centers-get-off-the-ground.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-thinks-spacexs-starship-has-to-launch-1600-times-before-space-data-centers-get-off-the-ground.webp"
 description: "Google’s Project Suncatcher launches a TPU‑powered satellite on SpaceX’s Starship, testing AI compute and an 81‑satellite data‑center network."
 categories: ["Space"]
 tags: ["Google", "TPU", "Orbital Compute"]

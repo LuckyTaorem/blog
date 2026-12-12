@@ -2,8 +2,8 @@
 title: "Palmer Luckey Warns AI‑Powered Hacks Outpace Defenses"
 date: 2026-11-20T04:14:41.545817+05:30
 draft: false
-images: ["images/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running.jpg"]
-thumbnail: "images/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running.webp"
 description: "Palmer Luckey warned at the NYT Deal Book Summit that AI‑powered cyberattacks are outpacing defenses, tying recent outages to state‑backed exploits."
 categories: ["Security"]
 tags: ["AI security","cyberattacks","Palmer Luckey"]

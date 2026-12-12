@@ -2,8 +2,8 @@
 title: "Apple TV Tech Insights"
 date: 2026-06-25T17:31:15.165636+05:30
 draft: false
-images: ["images/new-apple-tv-4k-is-coming-this-fall-with-three-new-features-report.jpg"]
-thumbnail: "images/new-apple-tv-4k-is-coming-this-fall-with-three-new-features-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4k-is-coming-this-fall-with-three-new-features-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4k-is-coming-this-fall-with-three-new-features-report.webp"
 description: "Explore Apple TV's latest features and tech advancements"
 categories: ["Hardware"]
 tags: ["Apple TV", "Streaming Devices", "Home Entertainment"]

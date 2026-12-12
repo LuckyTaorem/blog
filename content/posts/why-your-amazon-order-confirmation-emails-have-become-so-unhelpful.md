@@ -2,8 +2,8 @@
 title: "Why Amazon’s New Order Emails Hide Product Details"
 date: 2026-08-13T10:50:19.045007+05:30
 draft: false
-images: ["images/why-your-amazon-order-confirmation-emails-have-become-so-unhelpful.jpg"]
-thumbnail: "images/why-your-amazon-order-confirmation-emails-have-become-so-unhelpful.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-your-amazon-order-confirmation-emails-have-become-so-unhelpful.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-your-amazon-order-confirmation-emails-have-become-so-unhelpful.webp"
 description: "Amazon now sends order‑confirmation emails that replace product names with generic category labels and clip‑art icons, prompting user frustration."
 categories: ["Business"]
 tags: ["Amazon", "Email Design", "Privacy"]

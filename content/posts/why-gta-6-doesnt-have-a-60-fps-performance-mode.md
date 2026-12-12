@@ -2,8 +2,8 @@
 title: "GTA 6's 30 FPS Console Target: A Technical Deep Dive"
 date: 2026-11-26T18:33:35.262680+05:30
 draft: false
-images: ["images/why-gta-6-doesnt-have-a-60-fps-performance-mode.jpg"]
-thumbnail: "images/why-gta-6-doesnt-have-a-60-fps-performance-mode.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-gta-6-doesnt-have-a-60-fps-performance-mode.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-gta-6-doesnt-have-a-60-fps-performance-mode.webp"
 description: "GTA 6 targets 30 fps on consoles at launch, sparking debate. We explore Rockstar's rationale, technical challenges, and the future of high-fidelity gaming."
 categories: ["Gaming"]
 tags: ["GTA 6", "Rockstar Games", "Frame Rate", "Console Gaming", "PC Gaming", "PS5", "Xbox Series X"]

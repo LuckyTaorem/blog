@@ -2,8 +2,8 @@
 title: "Apple iCloud Relay Flaw May Lead to Class Action"
 date: 2026-08-14T15:36:37.770635+05:30
 draft: false
-images: ["images/apple-faces-class-action-lawsuit-for-fraud-over-icloud-private-relay-flaw.jpg"]
-thumbnail: "images/apple-faces-class-action-lawsuit-for-fraud-over-icloud-private-relay-flaw.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-faces-class-action-lawsuit-for-fraud-over-icloud-private-relay-flaw.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-faces-class-action-lawsuit-for-fraud-over-icloud-private-relay-flaw.webp"
 description: "Researchers found a flaw in Apple’s iCloud Private Relay that leaks IP addresses, raising privacy alarms and paving the way for a class‑action suit."
 categories: ["Security"]
 tags: ["iCloud", "Private Relay", "Apple", "Privacy", "Class Action"]

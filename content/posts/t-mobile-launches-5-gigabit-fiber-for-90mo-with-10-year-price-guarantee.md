@@ -2,8 +2,8 @@
 title: "T‑Mobile Offers 5‑Gig Fiber at $90/mo, 10‑Year Guarantee"
 date: 2026-11-13T03:25:30.103445+05:30
 draft: false
-images: ["images/t-mobile-launches-5-gigabit-fiber-for-90mo-with-10-year-price-guarantee.jpg"]
-thumbnail: "images/t-mobile-launches-5-gigabit-fiber-for-90mo-with-10-year-price-guarantee.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/t-mobile-launches-5-gigabit-fiber-for-90mo-with-10-year-price-guarantee.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/t-mobile-launches-5-gigabit-fiber-for-90mo-with-10-year-price-guarantee.webp"
 description: "T‑Mobile introduces a 5‑gigabit symmetric fiber plan at $90 per month, backed by a decade‑long price guarantee and credits for new subscribers."
 categories: ["Networking"]
 tags: ["Fiber", "T-Mobile", "5Gbps", "Price Guarantee"]

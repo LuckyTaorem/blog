@@ -2,8 +2,8 @@
 title: "Subaru to End Gas Cars in Europe, Shifts to EVs by 2027"
 date: 2026-10-28T01:45:30.737225+05:30
 draft: false
-images: ["images/subaru-is-dropping-gas-cars-for-evs-in-europe-by-the-end-of-2027.jpg"]
-thumbnail: "images/subaru-is-dropping-gas-cars-for-evs-in-europe-by-the-end-of-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/subaru-is-dropping-gas-cars-for-evs-in-europe-by-the-end-of-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/subaru-is-dropping-gas-cars-for-evs-in-europe-by-the-end-of-2027.webp"
 description: "Subaru will cease selling gasoline models in Europe by 2027, replacing them with three Toyota‑based EVs and unveiling in‑house battery and motor tech."
 categories: ["Business"]
 tags: ["Subaru", "Electric Vehicles", "EU Regulations"]

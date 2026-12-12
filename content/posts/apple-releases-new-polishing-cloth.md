@@ -2,8 +2,8 @@
 title: "Apple Cuts Price on New Polishing Cloth for Displays"
 date: 2026-09-01T02:32:20.681450+05:30
 draft: false
-images: ["images/apple-releases-new-polishing-cloth.jpg"]
-thumbnail: "images/apple-releases-new-polishing-cloth.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-polishing-cloth.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-new-polishing-cloth.webp"
 description: "Apple slashes the price of its new polishing cloth to $9, offering a soft, nonabrasive wipe that cleans all Apple displays, including nano-texture models."
 categories: ["Hardware"]
 tags: ["Apple", "Polishing Cloth", "Display Care"]

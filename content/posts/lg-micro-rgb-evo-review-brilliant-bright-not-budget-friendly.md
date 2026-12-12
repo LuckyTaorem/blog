@@ -2,8 +2,8 @@
 title: "LG Micro RGB Evo Review"
 date: 2026-07-11T11:28:56.931669+05:30
 draft: false
-images: ["images/lg-micro-rgb-evo-review-brilliant-bright-not-budget-friendly.jpg"]
-thumbnail: "images/lg-micro-rgb-evo-review-brilliant-bright-not-budget-friendly.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lg-micro-rgb-evo-review-brilliant-bright-not-budget-friendly.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lg-micro-rgb-evo-review-brilliant-bright-not-budget-friendly.webp"
 description: "LG Micro RGB Evo TV review with micro RGB technology for improved color accuracy and brightness"
 categories: ["Hardware"]
 tags: ["LG Micro RGB Evo", "Micro RGB Technology", "TV Review"]

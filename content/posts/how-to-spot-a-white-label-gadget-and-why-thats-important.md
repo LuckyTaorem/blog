@@ -2,8 +2,8 @@
 title: "How to Spot White-Label Gadgets and Why It Matters"
 date: 2026-10-27T14:50:36.985508+05:30
 draft: false
-images: ["images/how-to-spot-a-white-label-gadget-and-why-thats-important.jpg"]
-thumbnail: "images/how-to-spot-a-white-label-gadget-and-why-thats-important.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-spot-a-white-label-gadget-and-why-thats-important.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-spot-a-white-label-gadget-and-why-thats-important.webp"
 description: "Learn to identify white‑label gadgets, understand the risks of generic re‑branding, and get practical tips to avoid low‑quality tech purchases."
 categories: ["Hardware"]
 tags: ["white label", "gadget guide", "consumer tech"]

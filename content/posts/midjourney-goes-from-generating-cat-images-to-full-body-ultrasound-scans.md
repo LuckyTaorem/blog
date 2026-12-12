@@ -2,8 +2,8 @@
 title: "Midjourney Revolutionizes AI Art"
 date: 2026-06-18T13:29:06.699374+00:00
 draft: false
-images: ["images/midjourney-goes-from-generating-cat-images-to-full-body-ultrasound-scans.jpg"]
-thumbnail: "images/midjourney-goes-from-generating-cat-images-to-full-body-ultrasound-scans.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/midjourney-goes-from-generating-cat-images-to-full-body-ultrasound-scans.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/midjourney-goes-from-generating-cat-images-to-full-body-ultrasound-scans.webp"
 description: "Midjourney introduces The Midjourney Scanner, an ultrasound-based full-body scanner, marking a significant shift from AI-generated cat images to cutting-edge healthcare tech innovations."
 categories: ["Healthcare Tech"]
 tags: ["AI", "Healthcare Technology", "Midjourney", "Ultrasound Scanner"]

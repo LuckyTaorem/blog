@@ -2,8 +2,8 @@
 title: "Univé Uses ChatGPT Enterprise Build AI‑Ready Workforce"
 date: 2026-08-08T10:06:23.766931+05:30
 draft: false
-images: ["images/univé-builds-an-ai-ready-workforce.jpg"]
-thumbnail: "images/univé-builds-an-ai-ready-workforce.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/univé-builds-an-ai-ready-workforce.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/univé-builds-an-ai-ready-workforce.webp"
 description: "Dutch insurer Univé equips its 10,000‑plus staff with ChatGPT Enterprise, creating 1,500 custom GPTs and cutting claim prep time from hours to minutes."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT Enterprise", "AI governance", "Insurance technology"]

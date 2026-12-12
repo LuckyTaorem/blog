@@ -2,8 +2,8 @@
 title: "iPhone Trade‑In Value Drops During Apple Announcement"
 date: 2026-09-02T00:15:12.049384+05:30
 draft: false
-images: ["images/iphone-trade-in-values-slide-ahead-of-new-model-launch.jpg"]
-thumbnail: "images/iphone-trade-in-values-slide-ahead-of-new-model-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-trade-in-values-slide-ahead-of-new-model-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-trade-in-values-slide-ahead-of-new-model-launch.webp"
 description: "Sell Cell’s analysis shows 75% of iPhone models lose trade‑in value in the 10‑day gap between Apple’s announcement and launch, reshaping upgrade timing."
 categories: ["Business"]
 tags: ["iPhone", "Trade-in", "Apple"]

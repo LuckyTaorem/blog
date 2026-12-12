@@ -2,8 +2,8 @@
 title: "Samsung Galaxy S26 FE Review: Incremental Hype, Higher Price"
 date: 2026-09-24T14:12:13.449367+05:30
 draft: false
-images: ["images/samsung-galaxy-s26-fe-review-an-incremental-price-hike-for-incremental-updates.jpg"]
-thumbnail: "images/samsung-galaxy-s26-fe-review-an-incremental-price-hike-for-incremental-updates.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-galaxy-s26-fe-review-an-incremental-price-hike-for-incremental-updates.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-galaxy-s26-fe-review-an-incremental-price-hike-for-incremental-updates.webp"
 description: "Engadget’s Mat Smith rates the Samsung Galaxy S26 FE 6.7/10, dissecting its glossy design, Exynos 2500 performance, camera quirks, and $700 price."
 categories: ["Hardware"]
 tags: ["Samsung", "Galaxy S26 FE", "Midrange Smartphones"]

@@ -2,8 +2,8 @@
 title: "Reset Any Apple TV Remote and Restore Connection"
 date: 2026-09-06T23:11:49.195701+05:30
 draft: false
-images: ["images/how-to-reset-an-apple-tv-remote.jpg"]
-thumbnail: "images/how-to-reset-an-apple-tv-remote.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-reset-an-apple-tv-remote.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-reset-an-apple-tv-remote.webp"
 description: "Step‑by‑step guide to reset, re‑pair, and troubleshoot every Apple TV remote model, with battery tips, signal checks, and alternative iPhone control."
 categories: ["Hardware"]
 tags: ["Apple TV", "Remote Reset", "tvOS"]

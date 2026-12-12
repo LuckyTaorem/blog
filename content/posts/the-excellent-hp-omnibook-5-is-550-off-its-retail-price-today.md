@@ -2,8 +2,8 @@
 title: "HP OmniBook 5: 42% Off, OLED Powerhouse & Snapdragon"
 date: 2026-08-09T10:20:33.400027+05:30
 draft: false
-images: ["images/the-excellent-hp-omnibook-5-is-550-off-its-retail-price-today.jpg"]
-thumbnail: "images/the-excellent-hp-omnibook-5-is-550-off-its-retail-price-today.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-excellent-hp-omnibook-5-is-550-off-its-retail-price-today.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-excellent-hp-omnibook-5-is-550-off-its-retail-price-today.webp"
 description: "Explore HP's discounted OmniBook 5 laptops—14‑inch OLED, Snapdragon X Plus, 16 GB RAM, 512 GB storage, and a 42% price cut. Get the details for tech enthusiasts and gamers!"
 categories: ["Hardware"]
 tags: ["HP", "Laptop Deals", "Snapdragon"]

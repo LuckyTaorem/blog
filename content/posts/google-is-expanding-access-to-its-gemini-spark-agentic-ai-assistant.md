@@ -2,8 +2,8 @@
 title: "Google Expands Gemini Spark AI Assistant to Paid Users"
 date: 2026-07-29T11:48:00.246774+05:30
 draft: false
-images: ["images/google-is-expanding-access-to-its-gemini-spark-agentic-ai-assistant.jpg"]
-thumbnail: "images/google-is-expanding-access-to-its-gemini-spark-agentic-ai-assistant.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-is-expanding-access-to-its-gemini-spark-agentic-ai-assistant.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-is-expanding-access-to-its-gemini-spark-agentic-ai-assistant.webp"
 description: "Google rolls out its Gemini Spark agentic AI assistant to all Google AI Pro and Ultra subscribers, integrating deep workflow automation across Workspace."
 categories: ["Artificial Intelligence"]
 tags: ["Google AI", "Gemini Spark", "Workspace Automation"]

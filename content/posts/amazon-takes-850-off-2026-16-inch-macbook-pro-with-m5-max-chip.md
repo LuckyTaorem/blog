@@ -2,8 +2,8 @@
 title: "Amazon Slashes $850 Off 2026 16‑Inch MacBook Pro M5 Max"
 date: 2026-11-30T19:46:47.504143+05:30
 draft: false
-images: ["images/amazon-takes-850-off-2026-16-inch-macbook-pro-with-m5-max-chip.jpg"]
-thumbnail: "images/amazon-takes-850-off-2026-16-inch-macbook-pro-with-m5-max-chip.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-takes-850-off-2026-16-inch-macbook-pro-with-m5-max-chip.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-takes-850-off-2026-16-inch-macbook-pro-with-m5-max-chip.webp"
 description: "Amazon offers the deepest discount yet on Apple’s 2026 16‑inch MacBook Pro with M5 Max, cutting $850 to $4,149 and promising November delivery."
 categories: ["Hardware"]
 tags: ["Amazon", "MacBook Pro", "M5 Max", "Discount"]

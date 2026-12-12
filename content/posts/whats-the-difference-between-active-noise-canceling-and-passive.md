@@ -2,8 +2,8 @@
 title: "Noise Canceling Tech"
 date: 2026-07-18T21:59:17.398956+05:30
 draft: false
-images: ["images/whats-the-difference-between-active-noise-canceling-and-passive.jpg"]
-thumbnail: "images/whats-the-difference-between-active-noise-canceling-and-passive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-difference-between-active-noise-canceling-and-passive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whats-the-difference-between-active-noise-canceling-and-passive.webp"
 description: "Understanding active and passive noise canceling technologies"
 categories: ["Hardware"]
 tags: ["Noise Canceling", "Headphones", "Earbuds"]

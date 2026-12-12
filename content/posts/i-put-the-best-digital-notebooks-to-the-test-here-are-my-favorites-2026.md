@@ -2,8 +2,8 @@
 title: "2026 Digital Notebook Showdown: Full Review & Rankings"
 date: 2026-08-21T08:41:20.894588+05:30
 draft: false
-images: ["images/i-put-the-best-digital-notebooks-to-the-test-here-are-my-favorites-2026.jpg"]
-thumbnail: "images/i-put-the-best-digital-notebooks-to-the-test-here-are-my-favorites-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-put-the-best-digital-notebooks-to-the-test-here-are-my-favorites-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-put-the-best-digital-notebooks-to-the-test-here-are-my-favorites-2026.webp"
 description: "Expert comparison of August 2026’s top E‑Ink digital notebooks, evaluating writing feel, battery life, organization tools, and future‑ready features."
 categories: ["Hardware"]
 tags: ["digital notebooks", "e-ink", "note taking"]

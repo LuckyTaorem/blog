@@ -2,8 +2,8 @@
 title: "Apple Store Power: Battery Bank & AirPods Pro 2 Review"
 date: 2026-10-17T00:26:32.155210+05:30
 draft: false
-images: ["images/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report.jpg"]
-thumbnail: "images/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-planning-huge-iphone-duo-demo-experiences-at-select-retail-stores-report.webp"
 description: "Explore how Apple’s expansive retail network supports the latest battery bank and AirPods Pro 2, with technical specs, user benefits, and outlook."
 categories: ["Hardware"]
 tags: ["Apple Retail", "Battery Bank", "AirPods Pro 2"]

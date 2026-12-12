@@ -2,8 +2,8 @@
 title: "German Man Cuts Perfect Bread"
 date: 2026-07-17T11:32:32.503307+05:30
 draft: false
-images: ["images/this-german-man-is-on-a-quest-to-cut-the-perfect-slice-of-bread.jpg"]
-thumbnail: "images/this-german-man-is-on-a-quest-to-cut-the-perfect-slice-of-bread.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-german-man-is-on-a-quest-to-cut-the-perfect-slice-of-bread.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-german-man-is-on-a-quest-to-cut-the-perfect-slice-of-bread.webp"
 description: "Jan, a German man, gains fame for cutting perfect bread slices with Piklohas and Hoshanho knives"
 categories: ["Other"]
 tags: ["Bread Cutting", "Germanbreadcutter", "Piklohas"]

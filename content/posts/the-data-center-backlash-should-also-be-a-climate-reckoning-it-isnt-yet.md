@@ -2,8 +2,8 @@
 title: "Data Center Backlash Ignites Climate Reckoning Debate"
 date: 2026-09-29T15:38:39.213472+05:30
 draft: false
-images: ["images/the-data-center-backlash-should-also-be-a-climate-reckoning-it-isnt-yet.jpg"]
-thumbnail: "images/the-data-center-backlash-should-also-be-a-climate-reckoning-it-isnt-yet.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-data-center-backlash-should-also-be-a-climate-reckoning-it-isnt-yet.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-data-center-backlash-should-also-be-a-climate-reckoning-it-isnt-yet.webp"
 description: "A Climate Week panel on AI‑driven data centers was disrupted by Extinction Rebellion, exposing the clash between tech promises and real emissions."
 categories: ["Business"]
 tags: ["Data Centers", "Climate Change", "AI"]

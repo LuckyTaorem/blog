@@ -2,8 +2,8 @@
 title: "Open Evidence: $15B AI Search Revolutionizing Doctors"
 date: 2026-10-26T14:49:12.004436+05:30
 draft: false
-images: ["images/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using.jpg"]
-thumbnail: "images/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using.webp"
 description: "Explore how Open Evidence’s AI‑powered search engine is reshaping medical decision‑making, driving a $15B valuation and sparking debate on patient care."
 categories: ["Healthcare Tech"]
 tags: ["AI", "Healthcare", "Startup"]

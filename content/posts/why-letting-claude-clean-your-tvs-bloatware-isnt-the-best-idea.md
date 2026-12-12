@@ -2,8 +2,8 @@
 title: "Why Letting Claude Debloat Your Android TV Is Risky"
 date: 2026-10-01T01:44:24.812722+05:30
 draft: false
-images: ["images/why-letting-claude-clean-your-tvs-bloatware-isnt-the-best-idea.jpg"]
-thumbnail: "images/why-letting-claude-clean-your-tvs-bloatware-isnt-the-best-idea.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-letting-claude-clean-your-tvs-bloatware-isnt-the-best-idea.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-letting-claude-clean-your-tvs-bloatware-isnt-the-best-idea.webp"
 description: "Developer Mert Cobanov used Claude AI to strip bloatware from a four‑year‑old Android TV, boosting speed while exposing stability and privacy risks."
 categories: ["Artificial Intelligence"]
 tags: ["Android TV", "Claude AI", "Debloating"]

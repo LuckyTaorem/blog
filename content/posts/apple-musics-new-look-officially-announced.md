@@ -2,8 +2,8 @@
 title: "Apple Music Gets Liquid‑Inspired Rebrand in iOS 27.2"
 date: 2026-10-30T15:53:06.039896+05:30
 draft: false
-images: ["images/apple-musics-new-look-officially-announced.jpg"]
-thumbnail: "images/apple-musics-new-look-officially-announced.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-musics-new-look-officially-announced.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-musics-new-look-officially-announced.webp"
 description: "Apple Music adopts a liquid‑inspired visual identity, ditching its red hue for monochrome, and launches the look with iOS 27.2 and macOS 27.2 updates."
 categories: ["Software"]
 tags: ["Apple Music", "Brand Identity", "iOS 27.2"]

@@ -2,8 +2,8 @@
 title: "Jad Abumrad’s Podcast Legacy: Radiolab to Peabody Wins"
 date: 2026-10-18T23:45:48.871756+05:30
 draft: false
-images: ["images/jad-abumrad-loves-a-butterfly-knife-and-a-good-springy-pillow.jpg"]
-thumbnail: "images/jad-abumrad-loves-a-butterfly-knife-and-a-good-springy-pillow.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jad-abumrad-loves-a-butterfly-knife-and-a-good-springy-pillow.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jad-abumrad-loves-a-butterfly-knife-and-a-good-springy-pillow.webp"
 description: "Explore how Jad Abumrad reshaped podcasting with Radiolab’s sound design and award‑winning series like Dolly Parton's America and Fela Kuti."
 categories: ["Creative/Design"]
 tags: ["Jad Abumrad", "Podcasting", "Radiolab"]

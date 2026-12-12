@@ -2,8 +2,8 @@
 title: "Apple AirPods 5 Launch: Enhanced Noise Cancel & Audio"
 date: 2026-09-18T00:41:59.233946+05:30
 draft: false
-images: ["images/airpods-5-announced-with-improved-noise-cancellation-audio-quality-and-more.jpg"]
-thumbnail: "images/airpods-5-announced-with-improved-noise-cancellation-audio-quality-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-5-announced-with-improved-noise-cancellation-audio-quality-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-5-announced-with-improved-noise-cancellation-audio-quality-and-more.webp"
 description: "Apple introduces AirPods 5 with entry‑level Active Noise Cancellation, adaptive audio, upgraded acoustic design, and a $149 wireless‑charging model."
 categories: ["Hardware"]
 tags: ["AirPods 5", "Active Noise Cancellation", "Apple"]

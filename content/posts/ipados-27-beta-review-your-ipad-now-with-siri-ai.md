@@ -2,8 +2,8 @@
 title: "iPadOS 27: Siri AI and System Enhancements"
 date: 2026-06-23T13:43:45.716846+00:00
 draft: false
-images: ["images/ipados-27-beta-review-your-ipad-now-with-siri-ai.jpg"]
-thumbnail: "images/ipados-27-beta-review-your-ipad-now-with-siri-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipados-27-beta-review-your-ipad-now-with-siri-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ipados-27-beta-review-your-ipad-now-with-siri-ai.webp"
 description: "Explore iPadOS 27's Siri AI upgrades, system optimizations, and how they impact power users and workflows."
 categories: ["Software"]
 tags: ["iPadOS 27", "Siri AI", "Apple"]

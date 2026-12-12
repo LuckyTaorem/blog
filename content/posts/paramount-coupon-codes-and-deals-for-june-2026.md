@@ -2,8 +2,8 @@
 title: "Paramount+ Streaming Guide"
 date: 2026-07-03T12:18:40.336396+05:30
 draft: false
-images: ["images/paramount-coupon-codes-and-deals-for-june-2026.jpg"]
-thumbnail: "images/paramount-coupon-codes-and-deals-for-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/paramount-coupon-codes-and-deals-for-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/paramount-coupon-codes-and-deals-for-june-2026.webp"
 description: "Get the best Paramount+ deals and coupon codes for streaming your favorite shows and movies"
 categories: ["Software"]
 tags: ["Paramount+", "Streaming", "Coupon Codes"]

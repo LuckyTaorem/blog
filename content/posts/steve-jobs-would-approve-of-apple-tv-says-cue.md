@@ -2,8 +2,8 @@
 title: "Apple TV’s Original Vision: Steve Jobs’ Legacy Lives On"
 date: 2026-06-23T13:31:13.156565+00:00
 draft: false
-images: ["images/steve-jobs-would-approve-of-apple-tv-says-cue.jpg"]
-thumbnail: "images/steve-jobs-would-approve-of-apple-tv-says-cue.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steve-jobs-would-approve-of-apple-tv-says-cue.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/steve-jobs-would-approve-of-apple-tv-says-cue.webp"
 description: "Eddy Cue reveals how Steve Jobs’ ethos shaped Apple TV’s strategy, rejecting library buys for original content. A deep dive into Apple’s vision."
 categories: ["Business"]
 tags: ["Apple TV", "Steve Jobs", "Original Content", "Streaming Wars", "Eddy Cue"]

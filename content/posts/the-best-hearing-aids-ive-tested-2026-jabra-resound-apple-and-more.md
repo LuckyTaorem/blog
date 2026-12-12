@@ -2,8 +2,8 @@
 title: "2026’s Best Hearing Aids: OTC, Prescription & Bluetooth"
 date: 2026-10-25T14:14:20.887348+05:30
 draft: false
-images: ["images/the-best-hearing-aids-ive-tested-2026-jabra-resound-apple-and-more.jpg"]
-thumbnail: "images/the-best-hearing-aids-ive-tested-2026-jabra-resound-apple-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-hearing-aids-ive-tested-2026-jabra-resound-apple-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-hearing-aids-ive-tested-2026-jabra-resound-apple-and-more.webp"
 description: "A deep dive into the 2026 hearing‑aid landscape, ranking the top OTC and prescription models, dissecting tech specs, pricing, and future trends."
 categories: ["Healthcare Tech"]
 tags: ["hearing aids", "OTC", "2026 tech"]

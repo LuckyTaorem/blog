@@ -2,8 +2,8 @@
 title: "Apple Wallet Licenses Roll Out in Utah, Kentucky, NC"
 date: 2026-11-12T17:16:43.944966+05:30
 draft: false
-images: ["images/apple-wallet-drivers-licenses-coming-to-three-new-states-soon.jpg"]
-thumbnail: "images/apple-wallet-drivers-licenses-coming-to-three-new-states-soon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-drivers-licenses-coming-to-three-new-states-soon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-drivers-licenses-coming-to-three-new-states-soon.webp"
 description: "Apple Wallet now supports driver’s licenses in Utah, Kentucky and North Carolina, pushing the U.S. digital ID rollout toward 20 states by 2027."
 categories: ["Security"]
 tags: ["Apple Wallet", "Digital ID", "Driver's License"]

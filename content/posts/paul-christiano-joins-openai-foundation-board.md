@@ -2,8 +2,8 @@
 title: "Paul Christiano Joins OpenAI Foundation Board Safety"
 date: 2026-09-19T13:46:21.607689+05:30
 draft: false
-images: ["images/paul-christiano-joins-openai-foundation-board.jpg"]
-thumbnail: "images/paul-christiano-joins-openai-foundation-board.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/paul-christiano-joins-openai-foundation-board.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/paul-christiano-joins-openai-foundation-board.webp"
 description: "Paul Christiano, former OpenAI alignment lead and ARC founder, joins the OpenAI Foundation board and Safety & Security group to enhance AI governance."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "AI Safety", "Governance"]

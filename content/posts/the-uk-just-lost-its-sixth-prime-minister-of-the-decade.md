@@ -2,8 +2,8 @@
 title: "UK's Political Turmoil: Starmer's Shock Resignation Explained"
 date: 2026-06-22T16:00:36.753870+00:00
 draft: false
-images: ["images/the-uk-just-lost-its-sixth-prime-minister-of-the-decade.jpg"]
-thumbnail: "images/the-uk-just-lost-its-sixth-prime-minister-of-the-decade.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uk-just-lost-its-sixth-prime-minister-of-the-decade.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uk-just-lost-its-sixth-prime-minister-of-the-decade.webp"
 description: "Keir Starmer resigns as UK PM after just two years, marking the sixth leadership change in a decade. Analyzing the fallout and what comes next."
 categories: ["Business"]
 tags: ["UK Politics", "Leadership Crisis", "Economic Policy", "Brexit Aftermath", "Public Sentiment"]

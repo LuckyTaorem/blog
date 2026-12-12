@@ -2,8 +2,8 @@
 title: "Mark Wahlberg’s Municipal Gym: Affordable Longevity"
 date: 2026-10-18T13:47:35.970338+05:30
 draft: false
-images: ["images/mark-wahlberg-wants-to-take-on-the-longevity-startup-crowd-with-an-affordable-gym-concept.jpg"]
-thumbnail: "images/mark-wahlberg-wants-to-take-on-the-longevity-startup-crowd-with-an-affordable-gym-concept.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mark-wahlberg-wants-to-take-on-the-longevity-startup-crowd-with-an-affordable-gym-concept.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mark-wahlberg-wants-to-take-on-the-longevity-startup-crowd-with-an-affordable-gym-concept.webp"
 description: "Actor Mark Wahlberg launches Municipal Gym, a $99 membership facility offering blood work, epigenetic testing, recovery tech and community‑focused wellness."
 categories: ["Healthcare Tech"]
 tags: ["Mark Wahlberg", "Municipal Gym", "Longevity"]

@@ -2,8 +2,8 @@
 title: "Anthropic’s Compute Cost Crunch: IPO, Margins, AI"
 date: 2026-11-04T23:31:29.626933+05:30
 draft: false
-images: ["images/anthropic-is-still-grappling-with-the-economics-of-compute.jpg"]
-thumbnail: "images/anthropic-is-still-grappling-with-the-economics-of-compute.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-is-still-grappling-with-the-economics-of-compute.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-is-still-grappling-with-the-economics-of-compute.webp"
 description: "Explore how Anthropic’s soaring compute expenses are reshaping its IPO strategy, margins, and the broader AI infrastructure landscape for investors."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Compute Costs", "IPO"]

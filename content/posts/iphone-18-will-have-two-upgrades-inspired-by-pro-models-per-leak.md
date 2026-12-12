@@ -2,8 +2,8 @@
 title: "iPhone 18 Leak: Battery Boost & New A20 Chip Coming"
 date: 2026-11-12T17:14:32.368909+05:30
 draft: false
-images: ["images/iphone-18-will-have-two-upgrades-inspired-by-pro-models-per-leak.jpg"]
-thumbnail: "images/iphone-18-will-have-two-upgrades-inspired-by-pro-models-per-leak.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-will-have-two-upgrades-inspired-by-pro-models-per-leak.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-will-have-two-upgrades-inspired-by-pro-models-per-leak.webp"
 description: "A Weibo leak shows the iPhone 18 will get a larger battery and a 2nm A20 chip from the Pro line, with a higher price tag and an early‑2027 launch."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Apple", "A20 chip", "Battery"]

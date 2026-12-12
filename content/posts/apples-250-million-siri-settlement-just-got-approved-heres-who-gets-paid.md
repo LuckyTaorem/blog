@@ -2,8 +2,8 @@
 title: "Apple’s $250 Million Siri Settlement Approved"
 date: 2026-07-29T22:21:17.341174+05:30
 draft: false
-images: ["images/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid.jpg"]
-thumbnail: "images/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-250-million-siri-settlement-just-got-approved-heres-who-gets-paid.webp"
 description: "Apple’s $250 million Siri privacy settlement has been approved, detailing the payout structure and its ripple effects across tech, law, and AI."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "Siri", "Settlement"]

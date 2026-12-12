@@ -2,8 +2,8 @@
 title: "Google Gemini 4 Neon: Faster, Cost‑Efficient AI for Enterprise"
 date: 2026-11-27T18:31:16.149531+05:30
 draft: false
-images: ["images/google-launches-gemini-4-neon-with-carbon-quality-at-flash-speeds-live-for-ai-pro.jpg"]
-thumbnail: "images/google-launches-gemini-4-neon-with-carbon-quality-at-flash-speeds-live-for-ai-pro.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-launches-gemini-4-neon-with-carbon-quality-at-flash-speeds-live-for-ai-pro.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-launches-gemini-4-neon-with-carbon-quality-at-flash-speeds-live-for-ai-pro.webp"
 description: "Google unveils Gemini 4 Neon, a flash‑speed AI model that bridges depth and efficiency, topping benchmarks and debuting for AI Pro and Ultra users."
 categories: ["Artificial Intelligence"]
 tags: ["Google Gemini", "AI models", "Enterprise AI"]

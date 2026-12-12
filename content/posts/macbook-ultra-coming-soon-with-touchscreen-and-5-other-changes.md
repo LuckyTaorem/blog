@@ -2,8 +2,8 @@
 title: "MacBook Ultra: OLED Touchscreen Elevates Premium Class"
 date: 2026-09-01T14:26:09.920414+05:30
 draft: false
-images: ["images/macbook-ultra-coming-soon-with-touchscreen-and-5-other-changes.jpg"]
-thumbnail: "images/macbook-ultra-coming-soon-with-touchscreen-and-5-other-changes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-ultra-coming-soon-with-touchscreen-and-5-other-changes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macbook-ultra-coming-soon-with-touchscreen-and-5-other-changes.webp"
 description: "Apple’s rumored MacBook Ultra adds an OLED touchscreen, hinge, Dynamic Island and a slimmer chassis, placing it above the M5 Pro/Max MacBook Pros."
 categories: ["Hardware"]
 tags: ["MacBook Ultra", "OLED", "Touchscreen"]

@@ -2,8 +2,8 @@
 title: "Amazon Alexa+ India"
 date: 2026-06-24T02:54:29.925727+05:30
 draft: false
-images: ["images/amazon-is-testing-alexa-in-india-with-hindi-support.jpg"]
-thumbnail: "images/amazon-is-testing-alexa-in-india-with-hindi-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-is-testing-alexa-in-india-with-hindi-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-is-testing-alexa-in-india-with-hindi-support.webp"
 description: "Amazon tests Alexa+ in India with Hindi support for users"
 categories: ["Artificial Intelligence"]
 tags: ["Alexa", "Amazon", "Hindi Support", "Conversational AI"]

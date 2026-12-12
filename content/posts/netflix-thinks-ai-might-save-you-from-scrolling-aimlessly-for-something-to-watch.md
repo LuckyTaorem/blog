@@ -2,8 +2,8 @@
 title: "Netflix AI Discover: Stop Endless Scrolling for You"
 date: 2026-11-09T01:24:39.717997+05:30
 draft: false
-images: ["images/netflix-thinks-ai-might-save-you-from-scrolling-aimlessly-for-something-to-watch.jpg"]
-thumbnail: "images/netflix-thinks-ai-might-save-you-from-scrolling-aimlessly-for-something-to-watch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflix-thinks-ai-might-save-you-from-scrolling-aimlessly-for-something-to-watch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/netflix-thinks-ai-might-save-you-from-scrolling-aimlessly-for-something-to-watch.webp"
 description: "Netflix introduces AI‑driven Discover tab on TV apps, delivering curated theme‑based recommendations that trim endless scrolling and adapt to each viewer’s taste."
 categories: ["Artificial Intelligence"]
 tags: ["Netflix", "AI Recommendations", "Streaming"]

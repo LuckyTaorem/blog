@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro May Launch at $1,399 – What It Means"
 date: 2026-08-06T11:42:38.932129+05:30
 draft: false
-images: ["images/iphone-18-pro-may-launch-at-1399-starting-price-per-report.jpg"]
-thumbnail: "images/iphone-18-pro-may-launch-at-1399-starting-price-per-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-may-launch-at-1399-starting-price-per-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-may-launch-at-1399-starting-price-per-report.webp"
 description: "A new report hints the iPhone 18 Pro could start at $1,399, sparking debate over Apple’s premium pricing, market strategy, and consumer impact today."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Apple pricing", "Premium smartphones"]

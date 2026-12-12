@@ -2,8 +2,8 @@
 title: "Samsung Galaxy Unpacked 2026: Foldables & Wearables"
 date: 2026-07-25T11:32:49.109782+05:30
 draft: false
-images: ["images/how-to-watch-samsungs-july-2026-galaxy-unpacked-event.jpg"]
-thumbnail: "images/how-to-watch-samsungs-july-2026-galaxy-unpacked-event.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-samsungs-july-2026-galaxy-unpacked-event.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-watch-samsungs-july-2026-galaxy-unpacked-event.webp"
 description: "Samsung's July 22 Galaxy Unpacked will unveil Z Fold 8, Flip 8, Ultra models, and Watch 9 series, featuring Snapdragon upgrades and design cues."
 categories: ["Hardware"]
 tags: ["Samsung", "Galaxy Unpacked", "Foldables"]

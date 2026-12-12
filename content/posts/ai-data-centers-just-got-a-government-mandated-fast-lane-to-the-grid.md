@@ -2,8 +2,8 @@
 title: "Grid Boost"
 date: 2026-06-18T20:26:49.913094+00:00
 draft: false
-images: ["images/ai-data-centers-just-got-a-government-mandated-fast-lane-to-the-grid.jpg"]
-thumbnail: "images/ai-data-centers-just-got-a-government-mandated-fast-lane-to-the-grid.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-data-centers-just-got-a-government-mandated-fast-lane-to-the-grid.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-data-centers-just-got-a-government-mandated-fast-lane-to-the-grid.webp"
 description: "Data centers get a fast lane to the grid, but will it alleviate supply shortages?"
 categories: ["Cloud Computing"]
 tags: ["Data Centers", "Grid Operators", "FERC"]

@@ -2,8 +2,8 @@
 title: "Adobe Brings Photoshop, Firefly & 70 Tools to Slack"
 date: 2026-09-09T00:25:47.125640+05:30
 draft: false
-images: ["images/adobe-brings-photoshop-firefly-and-70-creative-tools-to-slack-with-mcp-app.jpg"]
-thumbnail: "images/adobe-brings-photoshop-firefly-and-70-creative-tools-to-slack-with-mcp-app.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-brings-photoshop-firefly-and-70-creative-tools-to-slack-with-mcp-app.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-brings-photoshop-firefly-and-70-creative-tools-to-slack-with-mcp-app.webp"
 description: "Adobe’s new MCP app embeds Photoshop, Firefly and over 70 creative tools directly into Slack, reshaping collaborative workflows for designers and teams."
 categories: ["Creative/Design"]
 tags: ["Adobe", "Slack", "MCP"]

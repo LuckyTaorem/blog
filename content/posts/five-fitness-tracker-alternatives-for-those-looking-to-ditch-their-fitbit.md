@@ -2,8 +2,8 @@
 title: "Five Fitbit Alternatives After Google’s Changes"
 date: 2026-12-12T01:30:26.414580+05:30
 draft: false
-images: ["images/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit.jpg"]
-thumbnail: "images/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit.webp"
 description: "Google’s Fitbit shutdown pushes users toward five compelling trackers—Garmin, Xiaomi, Ultrahuman, Huawei, and WHOOP—each with unique health features."
 categories: ["Hardware"]
 tags: ["Fitbit", "Fitness Tracker", "Wearables"]

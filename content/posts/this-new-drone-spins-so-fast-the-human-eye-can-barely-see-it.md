@@ -2,8 +2,8 @@
 title: "Phantom Twist: Drones That Spin Into Near‑Invisible"
 date: 2026-08-03T22:58:03.867025+05:30
 draft: false
-images: ["images/this-new-drone-spins-so-fast-the-human-eye-can-barely-see-it.jpg"]
-thumbnail: "images/this-new-drone-spins-so-fast-the-human-eye-can-barely-see-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-new-drone-spins-so-fast-the-human-eye-can-barely-see-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-new-drone-spins-so-fast-the-human-eye-can-barely-see-it.webp"
 description: "Northwestern researchers unveil Phantom Twist, a drone that spins at 25 rpm to exploit human vision, achieving 10× less visibility and its AI‑driven design process."
 categories: ["Robotics"]
 tags: ["Drone", "Human Vision", "AI Design"]

@@ -2,8 +2,8 @@
 title: "Spotify Running Mode: AI‑Driven Playlists for Every Run"
 date: 2026-09-30T15:28:32.244270+05:30
 draft: false
-images: ["images/how-to-use-spotifys-running-mode-on-ios-and-android.jpg"]
-thumbnail: "images/how-to-use-spotifys-running-mode-on-ios-and-android.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-spotifys-running-mode-on-ios-and-android.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-spotifys-running-mode-on-ios-and-android.webp"
 description: "Spotify’s new Running Mode adds AI‑curated, BPM‑matched playlists, voice cues and a Prompted Playlist AI DJ, available on iOS and Android for Premium users, with a daily mix."
 categories: ["Mobile Development"]
 tags: ["Spotify", "AI", "Fitness"]

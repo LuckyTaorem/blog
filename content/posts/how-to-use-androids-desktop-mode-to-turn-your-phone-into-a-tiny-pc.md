@@ -2,8 +2,8 @@
 title: "Android Desktop Mode on Pixel 8: Turning Phone Into a PC"
 date: 2026-09-30T15:27:40.572790+05:30
 draft: false
-images: ["images/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc.jpg"]
-thumbnail: "images/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-use-androids-desktop-mode-to-turn-your-phone-into-a-tiny-pc.webp"
 description: "Google’s Android 16 update adds Desktop Mode to Pixel 8, delivering a taskbar, resizable windows and PC‑like productivity through a USB‑C connection."
 categories: ["Mobile Development"]
 tags: ["Android", "Desktop Mode", "Pixel 8"]

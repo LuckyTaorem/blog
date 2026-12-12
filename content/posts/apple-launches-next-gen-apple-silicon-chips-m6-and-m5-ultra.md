@@ -2,8 +2,8 @@
 title: "Apple Unveils M6 & M5 Ultra: Next-Gen Silicon Power"
 date: 2026-08-31T00:18:29.621635+05:30
 draft: false
-images: ["images/apple-launches-next-gen-apple-silicon-chips-m6-and-m5-ultra.jpg"]
-thumbnail: "images/apple-launches-next-gen-apple-silicon-chips-m6-and-m5-ultra.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-next-gen-apple-silicon-chips-m6-and-m5-ultra.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-launches-next-gen-apple-silicon-chips-m6-and-m5-ultra.webp"
 description: "Apple’s latest M6 and M5 Ultra silicon chips promise performance leaps, redefining Mac power and pushing the envelope for creators and developers for high-end workflows."
 categories: ["Hardware"]
 tags: ["Apple Silicon", "M6", "M5 Ultra"]

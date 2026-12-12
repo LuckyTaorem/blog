@@ -2,8 +2,8 @@
 title: "UK CMA Proposes Rules to Open Apple Pay to Rivals"
 date: 2026-10-31T01:34:16.840895+05:30
 draft: false
-images: ["images/uk-proposes-new-ways-to-help-apple-pay-rivals.jpg"]
-thumbnail: "images/uk-proposes-new-ways-to-help-apple-pay-rivals.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uk-proposes-new-ways-to-help-apple-pay-rivals.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uk-proposes-new-ways-to-help-apple-pay-rivals.webp"
 description: "The UK CMA is urging Apple to lower NFC fees and allow Host Card Emulation, letting rival payment apps run on iPhone while safeguarding security."
 categories: ["Legal/Compliance"]
 tags: ["Apple Pay", "NFC", "UK CMA"]

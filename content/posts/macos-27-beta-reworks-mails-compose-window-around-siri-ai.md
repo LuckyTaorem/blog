@@ -2,8 +2,8 @@
 title: "Apple Mail’s Siri‑AI Formatting Bar in macOS 27 Beta"
 date: 2026-07-31T12:00:43.376552+05:30
 draft: false
-images: ["images/macos-27-beta-reworks-mails-compose-window-around-siri-ai.jpg"]
-thumbnail: "images/macos-27-beta-reworks-mails-compose-window-around-siri-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-beta-reworks-mails-compose-window-around-siri-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-beta-reworks-mails-compose-window-around-siri-ai.webp"
 description: "Apple is testing a Siri‑AI powered formatting bar in the Mail compose window of macOS 27 Golden Gate, reshaping email drafting with AI writing tools."
 categories: ["Software"]
 tags: ["Apple", "macOS", "Siri AI"]

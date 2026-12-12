@@ -2,8 +2,8 @@
 title: "Philips Hue Smart Home"
 date: 2026-07-13T23:01:22.207861+05:30
 draft: false
-images: ["images/how-philips-hue-got-the-smart-home-right.jpg"]
-thumbnail: "images/how-philips-hue-got-the-smart-home-right.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-philips-hue-got-the-smart-home-right.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-philips-hue-got-the-smart-home-right.webp"
 description: "Philips Hue nails the smart home experience with control and adaptability"
 categories: ["Hardware"]
 tags: ["Smart Home", "Philips Hue", "The Verge"]

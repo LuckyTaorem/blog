@@ -2,8 +2,8 @@
 title: "Google Buys 400 MW Geothermal from Fervo for Utah Hub"
 date: 2026-09-04T00:21:36.482767+05:30
 draft: false
-images: ["images/enhanced-geothermal-notches-another-win-as-google-buys-400-mw-from-fervo.jpg"]
-thumbnail: "images/enhanced-geothermal-notches-another-win-as-google-buys-400-mw-from-fervo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/enhanced-geothermal-notches-another-win-as-google-buys-400-mw-from-fervo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/enhanced-geothermal-notches-another-win-as-google-buys-400-mw-from-fervo.webp"
 description: "Google’s new 400 MW geothermal PPA with Fervo powers a Utah AI data center, showcasing enhanced geothermal tech and advancing its 2030 net‑zero goal."
 categories: ["Artificial Intelligence"]
 tags: ["Geothermal", "Power Purchase Agreement", "Google"]

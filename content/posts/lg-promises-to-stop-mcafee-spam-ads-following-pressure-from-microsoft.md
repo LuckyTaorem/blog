@@ -2,8 +2,8 @@
 title: "LG Ends McAfee Pop‑Up Ads on Windows 11 After Microsoft"
 date: 2026-07-29T11:46:41.079695+05:30
 draft: false
-images: ["images/lg-promises-to-stop-mcafee-spam-ads-following-pressure-from-microsoft.jpg"]
-thumbnail: "images/lg-promises-to-stop-mcafee-spam-ads-following-pressure-from-microsoft.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lg-promises-to-stop-mcafee-spam-ads-following-pressure-from-microsoft.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/lg-promises-to-stop-mcafee-spam-ads-following-pressure-from-microsoft.webp"
 description: "LG will disable the intrusive McAfee pop‑up ads from its Monitor App Installer on Windows 11 after Microsoft stepped in over silent updates."
 categories: ["Security"]
 tags: ["LG", "McAfee", "Windows 11"]

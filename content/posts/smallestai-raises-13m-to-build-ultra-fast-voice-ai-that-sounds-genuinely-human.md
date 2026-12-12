@@ -2,8 +2,8 @@
 title: "Smallest.ai Raises $13M for Real‑Time Human Voice AI"
 date: 2026-08-01T14:43:05.132393+05:30
 draft: false
-images: ["images/smallestai-raises-13m-to-build-ultra-fast-voice-ai-that-sounds-genuinely-human.jpg"]
-thumbnail: "images/smallestai-raises-13m-to-build-ultra-fast-voice-ai-that-sounds-genuinely-human.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/smallestai-raises-13m-to-build-ultra-fast-voice-ai-that-sounds-genuinely-human.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/smallestai-raises-13m-to-build-ultra-fast-voice-ai-that-sounds-genuinely-human.webp"
 description: "Smallest.ai lands a $13 million Series A to build an ultra‑fast, small‑scale voice model that converses in real time, aiming to pass the Turing test."
 categories: ["Artificial Intelligence"]
 tags: ["voice AI", "Series A", "real-time conversation"]

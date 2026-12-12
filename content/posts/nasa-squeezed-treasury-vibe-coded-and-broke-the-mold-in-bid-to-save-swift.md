@@ -2,8 +2,8 @@
 title: "NASA’s $30M Swift Rescue Fails, Key Takeaways"
 date: 2026-10-07T02:01:49.233832+05:30
 draft: false
-images: ["images/nasa-squeezed-treasury-vibe-coded-and-broke-the-mold-in-bid-to-save-swift.jpg"]
-thumbnail: "images/nasa-squeezed-treasury-vibe-coded-and-broke-the-mold-in-bid-to-save-swift.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-squeezed-treasury-vibe-coded-and-broke-the-mold-in-bid-to-save-swift.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nasa-squeezed-treasury-vibe-coded-and-broke-the-mold-in-bid-to-save-swift.webp"
 description: "NASA spent $30 million on a private rescue satellite, Link, to save the $500 million Swift Observatory, but a spin‑out failure forced abort."
 categories: ["Space"]
 tags: ["NASA", "Swift Observatory", "Space Rescue"]

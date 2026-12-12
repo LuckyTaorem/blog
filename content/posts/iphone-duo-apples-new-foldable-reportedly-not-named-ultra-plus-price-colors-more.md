@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo: First Foldable iPhone Unveiled"
 date: 2026-09-16T14:20:01.115393+05:30
 draft: false
-images: ["images/iphone-duo-apples-new-foldable-reportedly-not-named-ultra-plus-price-colors-more.jpg"]
-thumbnail: "images/iphone-duo-apples-new-foldable-reportedly-not-named-ultra-plus-price-colors-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-apples-new-foldable-reportedly-not-named-ultra-plus-price-colors-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-apples-new-foldable-reportedly-not-named-ultra-plus-price-colors-more.webp"
 description: "Apple is set to launch its first foldable iPhone, the iPhone Duo, sparking debate on design, pricing, and competition with Samsung's foldables."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Foldable Phones", "Apple"]

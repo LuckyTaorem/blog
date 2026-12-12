@@ -2,8 +2,8 @@
 title: "Apple HomeView 27.2.1 Update: What It Means for Users"
 date: 2026-11-28T05:11:04.852322+05:30
 draft: false
-images: ["images/apple-releases-homeview-2721-update-heres-whats-new.jpg"]
-thumbnail: "images/apple-releases-homeview-2721-update-heres-whats-new.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-homeview-2721-update-heres-whats-new.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-homeview-2721-update-heres-whats-new.webp"
 description: "Apple drops HomeView 27.2.1, but details are scarce. We analyze why it matters, its ecosystem impact, and what to watch for."
 categories: ["Software"]
 tags: ["Apple", "HomeView", "Software Update"]

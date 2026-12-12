@@ -2,8 +2,8 @@
 title: "Meta Smart Glasses Charger"
 date: 2026-07-05T12:27:11.265458+05:30
 draft: false
-images: ["images/metas-smart-glasses-now-have-a-dedicated-charging-stand.jpg"]
-thumbnail: "images/metas-smart-glasses-now-have-a-dedicated-charging-stand.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-smart-glasses-now-have-a-dedicated-charging-stand.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-smart-glasses-now-have-a-dedicated-charging-stand.webp"
 description: "Meta launched a charging stand for smart glasses, priced at $59, compatible with several models"
 categories: ["Hardware"]
 tags: ["Meta", "Smart Glasses", "Charging Stand"]

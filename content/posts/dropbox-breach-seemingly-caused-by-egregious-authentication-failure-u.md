@@ -2,8 +2,8 @@
 title: "Dropbox Breach: The Danger of SSO Auth Failures"
 date: 2026-09-09T00:27:17.849365+05:30
 draft: false
-images: ["images/dropbox-breach-seemingly-caused-by-egregious-authentication-failure-u.jpg"]
-thumbnail: "images/dropbox-breach-seemingly-caused-by-egregious-authentication-failure-u.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dropbox-breach-seemingly-caused-by-egregious-authentication-failure-u.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dropbox-breach-seemingly-caused-by-egregious-authentication-failure-u.webp"
 description: "Dropbox suffers a security breach affecting 5,000 accounts due to a critical SSO authentication failure. Learn the technical root cause here."
 categories: ["Security"]
 tags: ["Dropbox", "Cybersecurity", "SSO"]

@@ -2,8 +2,8 @@
 title: "Adopt a Data Center Plushie: Satire Meets AI Impact"
 date: 2026-09-22T14:16:23.077814+05:30
 draft: false
-images: ["images/adopt-this-data-center-plushie-and-hear-its-piercing-scream.jpg"]
-thumbnail: "images/adopt-this-data-center-plushie-and-hear-its-piercing-scream.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adopt-this-data-center-plushie-and-hear-its-piercing-scream.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adopt-this-data-center-plushie-and-hear-its-piercing-scream.webp"
 description: "A limited‑edition plush server‑rack, Bezzy, lets you hug a data‑center’s hum, turning AI’s energy and noise costs into a tongue‑in‑cheek protest."
 categories: ["Creative/Design"]
 tags: ["AI", "Data Centers", "Art Installation"]

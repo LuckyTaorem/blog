@@ -2,8 +2,8 @@
 title: "British Hackers Sentenced Over GTA VI Crypto Theft"
 date: 2026-11-21T03:49:12.299963+05:30
 draft: false
-images: ["images/british-hackers-face-prison-for-gta-6-data-breach-and-crypto-thefts.jpg"]
-thumbnail: "images/british-hackers-face-prison-for-gta-6-data-breach-and-crypto-thefts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/british-hackers-face-prison-for-gta-6-data-breach-and-crypto-thefts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/british-hackers-face-prison-for-gta-6-data-breach-and-crypto-thefts.webp"
 description: "Two British teens face prison after orchestrating $11M crypto heists and leaking GTA VI footage, exposing teenage APT threats worldwide and and fallout."
 categories: ["Security"]
 tags: ["Cybercrime", "Gaming", "Cryptocurrency"]

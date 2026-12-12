@@ -2,8 +2,8 @@
 title: "Reddit Tests Search Ads, Expanding Its Monetization"
 date: 2026-11-06T16:54:04.122577+05:30
 draft: false
-images: ["images/reddit-is-adding-more-ads.jpg"]
-thumbnail: "images/reddit-is-adding-more-ads.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-is-adding-more-ads.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/reddit-is-adding-more-ads.webp"
 description: "Reddit is piloting contextual ads within its search results, a move that could reshape ad inventory, user experience, and the platform’s revenue model."
 categories: ["Business"]
 tags: ["Reddit", "Search Advertising", "Monetization"]

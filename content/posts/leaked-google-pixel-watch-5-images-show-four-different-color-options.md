@@ -2,8 +2,8 @@
 title: "Google Pixel Watch 5 Leaked"
 date: 2026-07-18T21:58:22.196315+05:30
 draft: false
-images: ["images/leaked-google-pixel-watch-5-images-show-four-different-color-options.jpg"]
-thumbnail: "images/leaked-google-pixel-watch-5-images-show-four-different-color-options.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaked-google-pixel-watch-5-images-show-four-different-color-options.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/leaked-google-pixel-watch-5-images-show-four-different-color-options.webp"
 description: "Google Pixel Watch 5 leaked images show four color options and key features"
 categories: ["Hardware"]
 tags: ["Google Pixel Watch 5", "Smartwatches", "Wear OS 7"]

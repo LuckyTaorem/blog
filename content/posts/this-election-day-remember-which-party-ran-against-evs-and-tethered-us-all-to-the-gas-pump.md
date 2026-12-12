@@ -2,8 +2,8 @@
 title: "Record Gas Prices on Election Day: Voters Face Crisis"
 date: 2026-11-06T03:05:02.356475+05:30
 draft: false
-images: ["images/this-election-day-remember-which-party-ran-against-evs-and-tethered-us-all-to-the-gas-pump.jpg"]
-thumbnail: "images/this-election-day-remember-which-party-ran-against-evs-and-tethered-us-all-to-the-gas-pump.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-election-day-remember-which-party-ran-against-evs-and-tethered-us-all-to-the-gas-pump.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-election-day-remember-which-party-ran-against-evs-and-tethered-us-all-to-the-gas-pump.webp"
 description: "On midterm Election Day, U.S. gas hits $4.12 per gallon and diesel $6.28, the highest ever, as the Strategic Petroleum Reserve drops to a 44‑year low."
 categories: ["Business"]
 tags: ["midterms", "gas prices", "energy policy"]

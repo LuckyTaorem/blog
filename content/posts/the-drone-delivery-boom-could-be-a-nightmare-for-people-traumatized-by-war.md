@@ -2,8 +2,8 @@
 title: "Navigating Ambiguity: The 'Chiter' Conundrum in Tech"
 date: 2026-11-18T04:36:38.453743+05:30
 draft: false
-images: ["images/the-drone-delivery-boom-could-be-a-nightmare-for-people-traumatized-by-war.jpg"]
-thumbnail: "images/the-drone-delivery-boom-could-be-a-nightmare-for-people-traumatized-by-war.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-drone-delivery-boom-could-be-a-nightmare-for-people-traumatized-by-war.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-drone-delivery-boom-could-be-a-nightmare-for-people-traumatized-by-war.webp"
 description: "Explore the critical challenges ambiguous data like 'Chiter' presents to modern tech, from AI interpretation to robust system design and data integrity."
 categories: ["Artificial Intelligence"]
 tags: ["Data Integrity", "AI Challenges", "Information Processing", "Ambiguous Data"]

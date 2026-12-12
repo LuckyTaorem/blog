@@ -2,8 +2,8 @@
 title: "SpaceX Acquires Cursor AI for $60B in Coding Revolution"
 date: 2026-08-18T09:39:25.080101+05:30
 draft: false
-images: ["images/spacex-has-officially-acquired-ai-coding-startup-cursor.jpg"]
-thumbnail: "images/spacex-has-officially-acquired-ai-coding-startup-cursor.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-has-officially-acquired-ai-coding-startup-cursor.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spacex-has-officially-acquired-ai-coding-startup-cursor.webp"
 description: "SpaceX's $60B acquisition of Cursor AI marks a seismic shift in AI coding, merging Grok models with elite GPU resources for next-gen development."
 categories: ["Artificial Intelligence"]
 tags: ["SpaceX", "AI Coding", "Grok", "Elon Musk", "Cursor AI"]

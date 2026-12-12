@@ -2,8 +2,8 @@
 title: "Nexus Mods Acquires Steam DB: What It Means for Modding"
 date: 2026-09-06T13:36:29.280064+05:30
 draft: false
-images: ["images/modding-platform-nexus-mods-now-owns-steamdb.jpg"]
-thumbnail: "images/modding-platform-nexus-mods-now-owns-steamdb.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/modding-platform-nexus-mods-now-owns-steamdb.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/modding-platform-nexus-mods-now-owns-steamdb.webp"
 description: "Explore how Nexus Mods’ acquisition of Steam DB will reshape data access, security, and modder tools, and what it signals for the PC gaming ecosystem."
 categories: ["Gaming"]
 tags: ["Nexus Mods", "Steam DB", "modding"]

@@ -2,8 +2,8 @@
 title: "Apple 9to5Mac Deep Dive: iPad Pro, VisionOS & More"
 date: 2026-06-25T10:16:58.880655+05:30
 draft: false
-images: ["images/apple-releases-beta-2-for-tvos-27-visionos-27-and-more.jpg"]
-thumbnail: "images/apple-releases-beta-2-for-tvos-27-visionos-27-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-beta-2-for-tvos-27-visionos-27-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-beta-2-for-tvos-27-visionos-27-and-more.webp"
 description: "Explore Apple’s latest updates through 9to5Mac—detailed analysis of iPad Pro, VisionOS, macOS tweaks, and insider insights into Apple’s ecosystem."
 categories: ["Software"]
 tags: ["Apple", "9to5Mac", "VisionOS"]

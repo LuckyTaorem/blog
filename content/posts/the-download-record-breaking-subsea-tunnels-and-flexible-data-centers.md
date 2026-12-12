@@ -2,8 +2,8 @@
 title: "Tech News Today"
 date: 2026-06-24T00:33:44.359162+05:30
 draft: false
-images: ["images/the-download-record-breaking-subsea-tunnels-and-flexible-data-centers.jpg"]
-thumbnail: "images/the-download-record-breaking-subsea-tunnels-and-flexible-data-centers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-record-breaking-subsea-tunnels-and-flexible-data-centers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-record-breaking-subsea-tunnels-and-flexible-data-centers.webp"
 description: "Explore record-breaking subsea tunnels, flexible data centers, and more tech news"
 categories: ["Artificial Intelligence"]
 tags: ["Technology", "Innovation", "Sustainability"]

@@ -2,8 +2,8 @@
 title: "Nintendo Free Switch 2 Update Adds 8-Player Mario Kart"
 date: 2026-09-06T23:09:56.191395+05:30
 draft: false
-images: ["images/nintendos-surprise-free-update-for-mario-kart-8-deluxe-on-switch-2-includes-eight-player-split-screen.jpg"]
-thumbnail: "images/nintendos-surprise-free-update-for-mario-kart-8-deluxe-on-switch-2-includes-eight-player-split-screen.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nintendos-surprise-free-update-for-mario-kart-8-deluxe-on-switch-2-includes-eight-player-split-screen.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nintendos-surprise-free-update-for-mario-kart-8-deluxe-on-switch-2-includes-eight-player-split-screen.webp"
 description: "Nintendo drops a free Switch 2 update for Mario Kart 8 Deluxe, adding eight‑player split‑screen, camera play, faster loads now and 4K visuals."
 categories: ["Gaming"]
 tags: ["Nintendo", "Mario Kart 8 Deluxe", "Switch 2"]

@@ -2,8 +2,8 @@
 title: "When Expensive Earbuds Really Earn Their Price"
 date: 2026-08-18T09:41:33.756843+05:30
 draft: false
-images: ["images/expensive-earbuds-when-and-why-its-worth-paying-more.jpg"]
-thumbnail: "images/expensive-earbuds-when-and-why-its-worth-paying-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/expensive-earbuds-when-and-why-its-worth-paying-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/expensive-earbuds-when-and-why-its-worth-paying-more.webp"
 description: "Explore how premium TWS earbuds and audiophile IEMs compare to budget picks, why features matter, and when paying more truly upgrades your listening."
 categories: ["Hardware"]
 tags: ["Earbuds", "Audiophile", "True Wireless"]

@@ -2,8 +2,8 @@
 title: "Yansyn‑X2: The First Robot That Can Cry in Shanghai"
 date: 2026-10-01T01:45:00.280531+05:30
 draft: false
-images: ["images/humanoid-robots-are-getting-even-creepier-this-one-can-cry-on-command.jpg"]
-thumbnail: "images/humanoid-robots-are-getting-even-creepier-this-one-can-cry-on-command.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/humanoid-robots-are-getting-even-creepier-this-one-can-cry-on-command.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/humanoid-robots-are-getting-even-creepier-this-one-can-cry-on-command.webp"
 description: "Explore Yansyn‑X2’s tear‑dispensing tech, its role in affective computing, industry ripple effects, and what this means for future humanoid robots."
 categories: ["Robotics"]
 tags: ["humanoid robots", "affective computing", "Yansyn-X2"]

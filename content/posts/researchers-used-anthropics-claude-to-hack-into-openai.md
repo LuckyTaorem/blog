@@ -2,8 +2,8 @@
 title: "Hacktron AI Uses Claude to Breach OpenAI Systems"
 date: 2026-09-20T23:46:42.539627+05:30
 draft: false
-images: ["images/researchers-used-anthropics-claude-to-hack-into-openai.jpg"]
-thumbnail: "images/researchers-used-anthropics-claude-to-hack-into-openai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-used-anthropics-claude-to-hack-into-openai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-used-anthropics-claude-to-hack-into-openai.webp"
 description: "Hacktron AI used Anthropic’s Claude Opus 5 to chain a libheif memory bug, hijacking OpenAI’s Discourse forum and stealing ChatGPT and Codex accounts."
 categories: ["Security"]
 tags: ["OpenAI", "Claude", "Hacktron AI", "AI security"]

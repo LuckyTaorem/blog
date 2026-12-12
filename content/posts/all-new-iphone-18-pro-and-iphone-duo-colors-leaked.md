@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro, Max & Duo Colors Leaked Before Event"
 date: 2026-09-18T13:59:29.518697+05:30
 draft: false
-images: ["images/all-new-iphone-18-pro-and-iphone-duo-colors-leaked.jpg"]
-thumbnail: "images/all-new-iphone-18-pro-and-iphone-duo-colors-leaked.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/all-new-iphone-18-pro-and-iphone-duo-colors-leaked.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/all-new-iphone-18-pro-and-iphone-duo-colors-leaked.webp"
 description: "Mark Gurman leaks iPhone 18 Pro, Pro Max and the first foldable iPhone Duo color options, fueling excitement before Apple’s 10 a.m. PT event."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Color Leak", "Apple Event"]

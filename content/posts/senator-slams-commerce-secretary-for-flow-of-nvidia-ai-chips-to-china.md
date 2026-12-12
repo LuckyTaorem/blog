@@ -2,8 +2,8 @@
 title: "Cantwell Criticizes Commerce for Nvidia AI Chip Leak"
 date: 2026-11-17T05:21:12.417259+05:30
 draft: false
-images: ["images/senator-slams-commerce-secretary-for-flow-of-nvidia-ai-chips-to-china.jpg"]
-thumbnail: "images/senator-slams-commerce-secretary-for-flow-of-nvidia-ai-chips-to-china.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/senator-slams-commerce-secretary-for-flow-of-nvidia-ai-chips-to-china.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/senator-slams-commerce-secretary-for-flow-of-nvidia-ai-chips-to-china.webp"
 description: "Senator Maria Cantwell says the Commerce Department let advanced Nvidia AI chips flow to China, threatening U.S. national security and its AI edge."
 categories: ["Security"]
 tags: ["Nvidia", "Export Controls", "AI Chips"]

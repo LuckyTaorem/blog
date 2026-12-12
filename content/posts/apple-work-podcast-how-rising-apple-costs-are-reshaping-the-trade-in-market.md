@@ -2,8 +2,8 @@
 title: "Apple Cost Surge & macOS Longevity Reshape Trade‑Ins"
 date: 2026-11-13T16:56:54.926326+05:30
 draft: false
-images: ["images/apple-work-podcast-how-rising-apple-costs-are-reshaping-the-trade-in-market.jpg"]
-thumbnail: "images/apple-work-podcast-how-rising-apple-costs-are-reshaping-the-trade-in-market.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-how-rising-apple-costs-are-reshaping-the-trade-in-market.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-podcast-how-rising-apple-costs-are-reshaping-the-trade-in-market.webp"
 description: "Explore how Apple’s rising device prices and longer macOS support reshape trade‑in strategies, with Mosyle’s platform and Assurant insights."
 categories: ["Business"]
 tags: ["Apple", "Enterprise", "Trade-In"]

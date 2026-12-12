@@ -2,8 +2,8 @@
 title: "Apple's Digital ID in Claude: A New Era of Identity Verification?"
 date: 2026-06-23T09:40:33.604295+00:00
 draft: false
-images: ["images/apple-wallets-digital-id-feature-could-potentially-have-a-major-new-use-case-soon.jpg"]
-thumbnail: "images/apple-wallets-digital-id-feature-could-potentially-have-a-major-new-use-case-soon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallets-digital-id-feature-could-potentially-have-a-major-new-use-case-soon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallets-digital-id-feature-could-potentially-have-a-major-new-use-case-soon.webp"
 description: "Apple's Digital ID may soon integrate with Claude, revolutionizing digital identity verification. Explore the implications and potential use cases here."
 categories: ["Security"]
 tags: ["Apple", "Digital ID", "Claude"]

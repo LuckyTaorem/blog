@@ -2,8 +2,8 @@
 title: "Xcode 27.1 Beta Brings iPhone Duo Support to Developers"
 date: 2026-09-26T14:18:31.689001+05:30
 draft: false
-images: ["images/apple-releases-xcode-271-beta-with-iphone-duo-support.jpg"]
-thumbnail: "images/apple-releases-xcode-271-beta-with-iphone-duo-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-xcode-271-beta-with-iphone-duo-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-releases-xcode-271-beta-with-iphone-duo-support.webp"
 description: "Apple's Xcode 27.1 beta adds iPhone Duo SDKs, simulators, and macOS 26.6+ support, reshaping iOS development for the upcoming dual‑screen device."
 categories: ["Mobile Development"]
 tags: ["Xcode", "iPhone Duo", "iOS Development"]

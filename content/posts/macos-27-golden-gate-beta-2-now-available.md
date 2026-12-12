@@ -2,8 +2,8 @@
 title: "macOS 27 Golden Gate: Beta 2 Unveils Hidden Gems"
 date: 2026-06-25T10:19:08.915680+05:30
 draft: false
-images: ["images/macos-27-golden-gate-beta-2-now-available.jpg"]
-thumbnail: "images/macos-27-golden-gate-beta-2-now-available.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-golden-gate-beta-2-now-available.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macos-27-golden-gate-beta-2-now-available.webp"
 description: "Explore macOS 27 Golden Gate Beta 2’s groundbreaking features, performance boosts, and hidden tools reshaping Apple’s ecosystem."
 categories: ["Software"]
 tags: ["macOS", "Apple Silicon", "Beta Testing", "Operating Systems", "Tech Innovation"]

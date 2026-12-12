@@ -2,8 +2,8 @@
 title: "Google Extends Pixel Updates to Seven Years for Users"
 date: 2026-10-15T14:02:40.941376+05:30
 draft: false
-images: ["images/heres-how-long-your-google-pixel-phone-will-get-software-updates.jpg"]
-thumbnail: "images/heres-how-long-your-google-pixel-phone-will-get-software-updates.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-long-your-google-pixel-phone-will-get-software-updates.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-how-long-your-google-pixel-phone-will-get-software-updates.webp"
 description: "Google guarantees seven years of OS upgrades and security patches for Pixel 8 and newer, surpassing competitors and redefining Android device longevity."
 categories: ["Mobile Development"]
 tags: ["Pixel", "Software Updates", "Android"]

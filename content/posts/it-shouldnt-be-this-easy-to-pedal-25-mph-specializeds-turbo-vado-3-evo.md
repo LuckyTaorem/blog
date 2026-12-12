@@ -2,8 +2,8 @@
 title: "Turbo Vado 3 Evo Eliminates Range Anxiety at 25 mph"
 date: 2026-11-25T05:34:53.509765+05:30
 draft: false
-images: ["images/it-shouldnt-be-this-easy-to-pedal-25-mph-specializeds-turbo-vado-3-evo.jpg"]
-thumbnail: "images/it-shouldnt-be-this-easy-to-pedal-25-mph-specializeds-turbo-vado-3-evo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/it-shouldnt-be-this-easy-to-pedal-25-mph-specializeds-turbo-vado-3-evo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/it-shouldnt-be-this-easy-to-pedal-25-mph-specializeds-turbo-vado-3-evo.webp"
 description: "Explore how Specialized’s Turbo Vado 3 Evo uses an 840 Wh battery, 105 Nm torque and the 3.1 motor to keep riders anxiety‑free at 25 mph on city rides."
 categories: ["Hardware"]
 tags: ["e-bike", "Specialized", "Turbo Vado"]

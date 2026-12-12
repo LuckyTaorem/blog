@@ -2,8 +2,8 @@
 title: "The Impossible Issue: Lunar AI, Drone Zapper & Climate"
 date: 2026-10-31T15:27:00.151071+05:30
 draft: false
-images: ["images/the-download-introducing-the-impossible-issue.jpg"]
-thumbnail: "images/the-download-introducing-the-impossible-issue.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-introducing-the-impossible-issue.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-introducing-the-impossible-issue.webp"
 description: "MIT Technology Review’s final 2026 issue dives into lunar LLM rovers, AI safety mishaps, a microwave drone‑zapper, and alarming permafrost feedback."
 categories: ["Space"]
 tags: ["Lunar AI", "Drone Weapon", "Climate Tech"]

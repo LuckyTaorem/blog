@@ -2,8 +2,8 @@
 title: "Best Prime Day Router Deals"
 date: 2026-07-06T13:35:12.148313+05:30
 draft: false
-images: ["images/the-best-mesh-router-is-at-its-best-price-ever-this-prime-day.jpg"]
-thumbnail: "images/the-best-mesh-router-is-at-its-best-price-ever-this-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-mesh-router-is-at-its-best-price-ever-this-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-best-mesh-router-is-at-its-best-price-ever-this-prime-day.webp"
 description: "Get the best Prime Day router deals for reliable internet connection"
 categories: ["Hardware"]
 tags: ["Prime Day", "Router Deals", "Mesh Wi-Fi Systems"]

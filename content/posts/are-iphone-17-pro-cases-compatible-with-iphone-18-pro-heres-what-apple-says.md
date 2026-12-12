@@ -2,8 +2,8 @@
 title: "iPhone 17 & 18 Pro Cases: Are They Interchangeable?"
 date: 2026-09-27T14:58:52.132962+05:30
 draft: false
-images: ["images/are-iphone-17-pro-cases-compatible-with-iphone-18-pro-heres-what-apple-says.jpg"]
-thumbnail: "images/are-iphone-17-pro-cases-compatible-with-iphone-18-pro-heres-what-apple-says.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/are-iphone-17-pro-cases-compatible-with-iphone-18-pro-heres-what-apple-says.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/are-iphone-17-pro-cases-compatible-with-iphone-18-pro-heres-what-apple-says.webp"
 description: "Apple says iPhone 17 Pro cases won’t fit iPhone 18 Pro due to a 0.1 mm camera plateau change, yet testing shows they’re interchangeable in real‑world use."
 categories: ["Hardware"]
 tags: ["iPhone", "case compatibility", "Apple"]

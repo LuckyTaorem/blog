@@ -2,8 +2,8 @@
 title: "How $2 Stickers Slip Past Meta’s Glasses Privacy Guard"
 date: 2026-08-04T13:24:23.925138+05:30
 draft: false
-images: ["images/a-2-sticker-let-me-bypass-the-meta-glasses-anti-creep-feature.jpg"]
-thumbnail: "images/a-2-sticker-let-me-bypass-the-meta-glasses-anti-creep-feature.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-2-sticker-let-me-bypass-the-meta-glasses-anti-creep-feature.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a-2-sticker-let-me-bypass-the-meta-glasses-anti-creep-feature.webp"
 description: "A $2 LED‑blocking sticker kit hides recordings on Ray‑Ban Meta glasses, revealing a loophole in Meta’s anti‑creep update and igniting privacy concerns."
 categories: ["Security"]
 tags: ["Meta glasses", "LED blocker", "privacy"]

@@ -2,8 +2,8 @@
 title: "Apple Broadcom Deal"
 date: 2026-07-09T12:33:00.560982+05:30
 draft: false
-images: ["images/apple-to-produce-made-in-america-wireless-chips-with-broadcom.jpg"]
-thumbnail: "images/apple-to-produce-made-in-america-wireless-chips-with-broadcom.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-to-produce-made-in-america-wireless-chips-with-broadcom.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-to-produce-made-in-america-wireless-chips-with-broadcom.webp"
 description: "Apple signs $30 billion deal with Broadcom to produce US-made wireless chips"
 categories: ["Hardware"]
 tags: ["Apple", "Broadcom", "Wireless Chips"]

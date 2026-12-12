@@ -2,8 +2,8 @@
 title: "Meta Launches Seller Marketplace App with Free Verified"
 date: 2026-07-25T21:58:25.084745+05:30
 draft: false
-images: ["images/facebook-launches-a-dedicated-marketplace-app-for-sellers-adds-a-free-verification-system.jpg"]
-thumbnail: "images/facebook-launches-a-dedicated-marketplace-app-for-sellers-adds-a-free-verification-system.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-launches-a-dedicated-marketplace-app-for-sellers-adds-a-free-verification-system.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-launches-a-dedicated-marketplace-app-for-sellers-adds-a-free-verification-system.webp"
 description: "Meta launches a Marketplace seller app and a free Facebook Verified badge to boost trust, simplify selling, and challenge rivals in commerce."
 categories: ["Business"]
 tags: ["Meta", "Facebook Marketplace", "Verification"]

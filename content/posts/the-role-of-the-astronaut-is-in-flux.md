@@ -2,8 +2,8 @@
 title: "From Apollo to Artemis: The New Age of Astronauts"
 date: 2026-08-24T21:35:01.697386+05:30
 draft: false
-images: ["images/the-role-of-the-astronaut-is-in-flux.jpg"]
-thumbnail: "images/the-role-of-the-astronaut-is-in-flux.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-role-of-the-astronaut-is-in-flux.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-role-of-the-astronaut-is-in-flux.webp"
 description: "Explore how Artemis II, commercial spaceflight, and new literature reshape astronaut roles, lunar ambitions, and the future of human space travel."
 categories: ["Space"]
 tags: ["Astronauts", "Artemis", "Commercial Space"]

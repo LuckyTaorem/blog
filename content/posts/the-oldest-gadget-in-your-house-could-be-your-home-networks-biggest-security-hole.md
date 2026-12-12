@@ -2,8 +2,8 @@
 title: "Old Home Gadgets: Your Network’s Biggest Security Gap"
 date: 2026-11-18T17:37:25.494431+05:30
 draft: false
-images: ["images/the-oldest-gadget-in-your-house-could-be-your-home-networks-biggest-security-hole.jpg"]
-thumbnail: "images/the-oldest-gadget-in-your-house-could-be-your-home-networks-biggest-security-hole.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-oldest-gadget-in-your-house-could-be-your-home-networks-biggest-security-hole.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-oldest-gadget-in-your-house-could-be-your-home-networks-biggest-security-hole.webp"
 description: "Outdated routers, cameras, and smart devices expose home networks to malware, botnets, and data theft. Learn how to audit, replace, and secure them."
 categories: ["Security"]
 tags: ["IoT", "Home Network", "Cybersecurity"]

@@ -2,8 +2,8 @@
 title: "Apple Watch SE 3 at $199: Full Review and Buying Guide"
 date: 2026-06-24T05:31:47.993572+05:30
 draft: false
-images: ["images/the-apple-watch-se-3-is-just-199-for-prime-day.jpg"]
-thumbnail: "images/the-apple-watch-se-3-is-just-199-for-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-apple-watch-se-3-is-just-199-for-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-apple-watch-se-3-is-just-199-for-prime-day.webp"
 description: "Apple Watch SE 3 drops to $199: in-depth specs, performance, value analysis, buying tips, comparison with Series 11, and FAQs for smart shoppers."
 categories: ["Hardware"]
 tags: ["Apple Watch", "SE 3", "Smartwatch"]

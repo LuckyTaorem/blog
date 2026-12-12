@@ -2,8 +2,8 @@
 title: "Widow's Bay Review"
 date: 2026-06-22T04:18:07.123322+00:00
 draft: false
-images: ["images/review-widows-bay-is-a-boldly-original-take-on-comedic-horror.jpg"]
-thumbnail: "images/review-widows-bay-is-a-boldly-original-take-on-comedic-horror.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/review-widows-bay-is-a-boldly-original-take-on-comedic-horror.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/review-widows-bay-is-a-boldly-original-take-on-comedic-horror.webp"
 description: "Widow's Bay is a comedic horror series on Apple TV with a unique blend of horror tropes and humor."
 categories: ["Movie"]
 tags: ["Widow's Bay", "Comedic Horror", "Apple TV"]

@@ -2,8 +2,8 @@
 title: "Best Buy Revives Blu‑Ray Sales Online and In‑Store"
 date: 2026-11-24T19:43:35.257821+05:30
 draft: false
-images: ["images/best-buy-sells-blu-rays-online-and-in-store-again.jpg"]
-thumbnail: "images/best-buy-sells-blu-rays-online-and-in-store-again.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-buy-sells-blu-rays-online-and-in-store-again.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-buy-sells-blu-rays-online-and-in-store-again.webp"
 description: "Best Buy brings Blu‑Ray back, listing 15 titles—including new 2025‑2026 releases and classics—available for online order, home delivery or same‑day store pickup."
 categories: ["Movie"]
 tags: ["Best Buy","Blu-ray","Home Entertainment"]

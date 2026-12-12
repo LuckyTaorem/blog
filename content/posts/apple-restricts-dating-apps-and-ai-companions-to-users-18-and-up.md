@@ -2,8 +2,8 @@
 title: "Apple Bars Under‑18 Use of Dating & AI Companion Apps"
 date: 2026-11-05T02:57:22.344600+05:30
 draft: false
-images: ["images/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up.jpg"]
-thumbnail: "images/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-restricts-dating-apps-and-ai-companions-to-users-18-and-up.webp"
 description: "Apple's new App Store rules force dating and AI companion apps to carry an 18+ rating, add descriptors, and flag location‑sharing for child safety."
 categories: ["Security"]
 tags: ["Apple", "App Store", "Child Safety"]

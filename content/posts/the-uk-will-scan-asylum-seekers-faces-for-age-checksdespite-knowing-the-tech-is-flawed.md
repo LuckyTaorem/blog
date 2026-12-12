@@ -2,8 +2,8 @@
 title: "UK’s Flawed AI Face Scans for Asylum Seekers Spark Outrage"
 date: 2026-06-20T14:07:14.866241+00:00
 draft: false
-images: ["images/the-uk-will-scan-asylum-seekers-faces-for-age-checksdespite-knowing-the-tech-is-flawed.jpg"]
-thumbnail: "images/the-uk-will-scan-asylum-seekers-faces-for-age-checksdespite-knowing-the-tech-is-flawed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uk-will-scan-asylum-seekers-faces-for-age-checksdespite-knowing-the-tech-is-flawed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-uk-will-scan-asylum-seekers-faces-for-age-checksdespite-knowing-the-tech-is-flawed.webp"
 description: "The UK plans AI facial scans for asylum age checks despite bias risks. Learn how flawed tech could alter lives and why experts demand accountability."
 categories: ["Artificial Intelligence"]
 tags: ["AI bias", "facial recognition", "asylum seekers", "tech ethics", "UK policy"]

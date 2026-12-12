@@ -2,8 +2,8 @@
 title: "Starlink Mini Home Use: Costs, Speed & What’s Next"
 date: 2026-08-22T07:48:44.066845+05:30
 draft: false
-images: ["images/you-can-use-your-starlink-mini-at-home-but-itll-cost-you.jpg"]
-thumbnail: "images/you-can-use-your-starlink-mini-at-home-but-itll-cost-you.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/you-can-use-your-starlink-mini-at-home-but-itll-cost-you.webp"
 description: "Starlink Mini can serve as a home internet dish, but it forces Roam plans, resulting in higher costs and slower speeds than Residential service."
 categories: ["Hardware"]
 tags: ["Starlink Mini", "Roam Plans", "Home Internet"]

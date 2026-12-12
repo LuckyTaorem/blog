@@ -2,8 +2,8 @@
 title: "Switchbot Fan Review"
 date: 2026-06-20T12:25:28.222998+00:00
 draft: false
-images: ["images/switchbots-standing-circulator-fan-is-worth-fighting-for.jpg"]
-thumbnail: "images/switchbots-standing-circulator-fan-is-worth-fighting-for.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/switchbots-standing-circulator-fan-is-worth-fighting-for.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/switchbots-standing-circulator-fan-is-worth-fighting-for.webp"
 description: "Discover the Switchbot Standing Circulator Fan, a game-changer in smart home devices"
 categories: ["Hardware"]
 tags: ["Smart Home", "Switchbot", "Home Automation"]

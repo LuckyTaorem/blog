@@ -2,8 +2,8 @@
 title: "Apple Unveils Home View & New TV 4K at Welcome Home"
 date: 2026-10-17T00:27:50.541616+05:30
 draft: false
-images: ["images/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report.jpg"]
-thumbnail: "images/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-testing-two-new-features-for-upgraded-apple-tv-4k-per-report.webp"
 description: "Apple’s Welcome Home event will debut the Home View smart display and a refreshed Apple TV 4K featuring upgraded microphones and Siri Remote this week."
 categories: ["Hardware"]
 tags: ["Apple", "Apple TV", "Home View"]

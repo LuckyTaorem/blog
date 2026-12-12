@@ -2,8 +2,8 @@
 title: "Engadget’s 2026 Best‑Of: Phones, Laptops & Gaming"
 date: 2026-10-12T01:12:04.942192+05:30
 draft: false
-images: ["images/engadgets-best-of-2026.jpg"]
-thumbnail: "images/engadgets-best-of-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/engadgets-best-of-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/engadgets-best-of-2026.webp"
 description: "Dive into Engadget’s 2026 Best‑Of roundup: top phones, laptops, gaming gear, and more. Discover why Pixel 11, iPhone 18 Pro, and ASUS ROG stand out."
 categories: ["Hardware"]
 tags: ["Smartphones", "Laptops", "Gaming"]

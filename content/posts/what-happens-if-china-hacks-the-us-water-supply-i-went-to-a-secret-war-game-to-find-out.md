@@ -2,8 +2,8 @@
 title: "Cyberattack on US Water"
 date: 2026-07-11T21:57:00.114865+05:30
 draft: false
-images: ["images/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out.jpg"]
-thumbnail: "images/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-happens-if-china-hacks-the-us-water-supply-i-went-to-a-secret-war-game-to-find-out.webp"
 description: "US water utilities hacked, causing disruptions and destruction"
 categories: ["Security"]
 tags: ["Cybersecurity", "US Water Utilities", "Chinese Military Hacking"]

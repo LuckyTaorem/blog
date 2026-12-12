@@ -2,8 +2,8 @@
 title: "Wireless Backup Cameras: Upgrading Older Cars Today"
 date: 2026-10-16T13:57:08.150469+05:30
 draft: false
-images: ["images/how-does-a-backup-camera-actually-work.jpg"]
-thumbnail: "images/how-does-a-backup-camera-actually-work.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-does-a-backup-camera-actually-work.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-does-a-backup-camera-actually-work.webp"
 description: "A deep dive into how aftermarket wireless backup cameras work, their installation, pros, cons, and why they matter for safety in legacy vehicles."
 categories: ["Hardware"]
 tags: ["backup cameras", "wireless", "DIY installation"]

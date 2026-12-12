@@ -2,8 +2,8 @@
 title: "Acer Chromebook Plus Spin 514: $200 Off Today Only"
 date: 2026-07-26T11:53:38.583801+05:30
 draft: false
-images: ["images/one-of-the-best-2-in-1-chromebooks-is-almost-200-off-for-today-only.jpg"]
-thumbnail: "images/one-of-the-best-2-in-1-chromebooks-is-almost-200-off-for-today-only.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/one-of-the-best-2-in-1-chromebooks-is-almost-200-off-for-today-only.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/one-of-the-best-2-in-1-chromebooks-is-almost-200-off-for-today-only.webp"
 description: "Acer’s Chromebook Plus Spin 514 (2025) drops to $559 at Best Buy—$200 off for one day. Here’s why it stands out in performance and design."
 categories: ["Hardware"]
 tags: ["Chromebook", "Deals", "Acer", "2-in-1 Laptops", "MediaTek"]

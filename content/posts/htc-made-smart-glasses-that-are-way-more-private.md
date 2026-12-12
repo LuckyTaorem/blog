@@ -2,8 +2,8 @@
 title: "HTC Vive Eagle Smart Glasses Put Privacy First"
 date: 2026-10-20T02:11:04.380296+05:30
 draft: false
-images: ["images/htc-made-smart-glasses-that-are-way-more-private.jpg"]
-thumbnail: "images/htc-made-smart-glasses-that-are-way-more-private.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/htc-made-smart-glasses-that-are-way-more-private.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/htc-made-smart-glasses-that-are-way-more-private.webp"
 description: "HTC's new Vive Eagle glasses tackle smart‑glasses privacy concerns with on‑device encryption, visible recording lights and a no‑login AI assistant."
 categories: ["Hardware"]
 tags: ["HTC", "Vive Eagle", "Privacy"]

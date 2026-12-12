@@ -2,8 +2,8 @@
 title: "Apple HomeView: First Smart Display Reviewed 2026"
 date: 2026-11-24T08:00:25.780574+05:30
 draft: false
-images: ["images/apple-homeview-review-2026-shouldve-been-better.jpg"]
-thumbnail: "images/apple-homeview-review-2026-shouldve-been-better.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homeview-review-2026-shouldve-been-better.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homeview-review-2026-shouldve-been-better.webp"
 description: "Dive into Apple’s debut smart display, HomeView, examining its design, ecosystem lock‑in, Siri quirks, and how it stacks against Amazon and Google."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Display", "Siri"]

@@ -2,8 +2,8 @@
 title: "Why Your Phone Battery Suddenly Drops & How to Fix It"
 date: 2026-11-18T17:40:01.142282+05:30
 draft: false
-images: ["images/what-causes-a-sudden-drop-in-phone-battery-percentage.jpg"]
-thumbnail: "images/what-causes-a-sudden-drop-in-phone-battery-percentage.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-causes-a-sudden-drop-in-phone-battery-percentage.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-causes-a-sudden-drop-in-phone-battery-percentage.webp"
 description: "Explore the chemistry, software updates, background apps, and temperature factors behind sudden phone battery percentage drops, plus mitigation tips."
 categories: ["Hardware"]
 tags: ["Battery", "iOS", "Android"]

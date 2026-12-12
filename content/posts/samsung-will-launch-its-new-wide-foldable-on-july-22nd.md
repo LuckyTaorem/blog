@@ -2,8 +2,8 @@
 title: "Samsung Galaxy Unpacked July 22nd"
 date: 2026-07-10T22:51:01.311212+05:30
 draft: false
-images: ["images/samsung-will-launch-its-new-wide-foldable-on-july-22nd.jpg"]
-thumbnail: "images/samsung-will-launch-its-new-wide-foldable-on-july-22nd.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-will-launch-its-new-wide-foldable-on-july-22nd.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/samsung-will-launch-its-new-wide-foldable-on-july-22nd.webp"
 description: "Samsung announces Galaxy Unpacked for July 22nd with new foldables"
 categories: ["Hardware"]
 tags: ["Samsung", "Galaxy Unpacked", "Foldable Phones"]

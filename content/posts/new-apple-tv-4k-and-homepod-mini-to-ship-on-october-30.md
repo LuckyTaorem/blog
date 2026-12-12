@@ -2,8 +2,8 @@
 title: "Apple TV 4K & HomePod mini Ship Oct 30 with A19 & S10"
 date: 2026-10-17T23:24:41.055467+05:30
 draft: false
-images: ["images/new-apple-tv-4k-and-homepod-mini-to-ship-on-october-30.jpg"]
-thumbnail: "images/new-apple-tv-4k-and-homepod-mini-to-ship-on-october-30.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4k-and-homepod-mini-to-ship-on-october-30.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4k-and-homepod-mini-to-ship-on-october-30.webp"
 description: "Apple confirms Apple TV 4K with an A19 chip and HomePod mini with an S10 chip will ship on October 30, after the Oct 13 “Welcome Home” event."
 categories: ["Hardware"]
 tags: ["Apple TV 4K", "HomePod mini", "A19 chip", "S10 chip", "Apple Home"]

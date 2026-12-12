@@ -2,8 +2,8 @@
 title: "Optimizer Resumes Wednesdays – What It Means Now"
 date: 2026-07-26T22:00:38.423243+05:30
 draft: false
-images: ["images/what-i-track-in-a-day.jpg"]
-thumbnail: "images/what-i-track-in-a-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-i-track-in-a-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/what-i-track-in-a-day.webp"
 description: "Optimizer newsletter pauses two weeks, then returns Wednesdays Aug 12. Learn why the timing, curation, and “What I eat in a day” video trends matter."
 categories: ["Business"]
 tags: ["The Verge", "Optimizer", "Newsletter"]

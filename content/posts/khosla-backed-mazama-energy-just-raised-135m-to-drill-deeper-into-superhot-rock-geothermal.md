@@ -2,8 +2,8 @@
 title: "Mazama Energy Raises $135M to Drill Super‑Hot Geothermal"
 date: 2026-09-20T23:48:00.274215+05:30
 draft: false
-images: ["images/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-superhot-rock-geothermal.jpg"]
-thumbnail: "images/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-superhot-rock-geothermal.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-superhot-rock-geothermal.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/khosla-backed-mazama-energy-just-raised-135m-to-drill-deeper-into-superhot-rock-geothermal.webp"
 description: "Mazama Energy secures a $135 million Series B to develop supercritical geothermal wells, promising 15 MW per well and up to 10× efficiency over conventional plants. Globally"
 categories: ["Business"]
 tags: ["Geothermal", "Series B", "Supercritical"]

@@ -2,8 +2,8 @@
 title: "Apple Watch 12: S11 Chip, Health Sensors, New Cases"
 date: 2026-09-17T14:24:57.140710+05:30
 draft: false
-images: ["images/apple-announces-apple-watch-series-12-with-s11-chip-upgraded-health-sensors-and-ceramic-models.jpg"]
-thumbnail: "images/apple-announces-apple-watch-series-12-with-s11-chip-upgraded-health-sensors-and-ceramic-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-apple-watch-series-12-with-s11-chip-upgraded-health-sensors-and-ceramic-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-announces-apple-watch-series-12-with-s11-chip-upgraded-health-sensors-and-ceramic-models.webp"
 description: "Apple launches Watch Series 12 with the S11 chip, upgraded health sensors, a Readiness score, and new aluminum, titanium and ceramic case finishes."
 categories: ["Hardware"]
 tags: ["Apple Watch", "S11 chip", "Health Tech"]

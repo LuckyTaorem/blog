@@ -2,8 +2,8 @@
 title: "Apple iPad mini refresh: A12 Bionic, new design, impact"
 date: 2026-07-23T11:47:41.453834+05:30
 draft: false
-images: ["images/new-ipad-mini-coming-soon-with-these-major-changes.jpg"]
-thumbnail: "images/new-ipad-mini-coming-soon-with-these-major-changes.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-coming-soon-with-these-major-changes.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-ipad-mini-coming-soon-with-these-major-changes.webp"
 description: "Apple is set to launch a refreshed iPad mini with the A12 Bionic chip, delivering a major design overhaul and new productivity for mobile users."
 categories: ["Hardware"]
 tags: ["iPad mini", "A12 Bionic", "Apple hardware"]

@@ -2,8 +2,8 @@
 title: "Apple AI Video Summaries for HomeKit: Cost & Tech"
 date: 2026-10-15T01:10:32.536256+05:30
 draft: false
-images: ["images/apple-homes-new-ai-summaries-for-security-cameras-cost-more-than-youd-think.jpg"]
-thumbnail: "images/apple-homes-new-ai-summaries-for-security-cameras-cost-more-than-youd-think.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homes-new-ai-summaries-for-security-cameras-cost-more-than-youd-think.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homes-new-ai-summaries-for-security-cameras-cost-more-than-youd-think.webp"
 description: "Apple adds AI video summaries to HomeKit cameras in iOS 27, but it demands hardware and costly iCloud+ plans, shifting home security economics."
 categories: ["Security"]
 tags: ["HomeKit", "AI", "iCloud+"]

@@ -2,8 +2,8 @@
 title: "Meta AI Glasses Update"
 date: 2026-07-09T08:41:40.968321+05:30
 draft: false
-images: ["images/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise.jpg"]
-thumbnail: "images/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise.webp"
 description: "Meta updates AI glasses for better reputation despite contradictory AI strategy"
 categories: ["Artificial Intelligence"]
 tags: ["Meta AI", "AI Glasses", "Privacy Concerns"]

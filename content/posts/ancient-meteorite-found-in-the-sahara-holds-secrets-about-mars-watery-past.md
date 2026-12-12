@@ -2,8 +2,8 @@
 title: "Teghaza 001: Sahara Meteorite Unlocks Mars’ Ancient Water"
 date: 2026-11-07T16:10:46.913828+05:30
 draft: false
-images: ["images/ancient-meteorite-found-in-the-sahara-holds-secrets-about-mars-watery-past.jpg"]
-thumbnail: "images/ancient-meteorite-found-in-the-sahara-holds-secrets-about-mars-watery-past.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ancient-meteorite-found-in-the-sahara-holds-secrets-about-mars-watery-past.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ancient-meteorite-found-in-the-sahara-holds-secrets-about-mars-watery-past.webp"
 description: "A 2‑lb Sahara meteorite, Teghaza 001, dates back 4.1 billion years and preserves Mars’ early water‑rock interactions, reshaping our view of the Red Planet."
 categories: ["Space"]
 tags: ["Mars", "Meteorite", "Space Exploration"]

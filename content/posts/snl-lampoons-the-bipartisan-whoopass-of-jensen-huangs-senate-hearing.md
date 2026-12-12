@@ -2,8 +2,8 @@
 title: "SNL Satirizes Nvidia’s Senate Hearing: What It Means"
 date: 2026-12-07T04:00:18.844785+05:30
 draft: false
-images: ["images/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing.jpg"]
-thumbnail: "images/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing.webp"
 description: "Explore how SNL’s parody of Jensen Huang’s Senate hearing reflects on tech regulation, executive accountability, and AI governance, shaping the future."
 categories: ["Business"]
 tags: ["SNL", "Nvidia", "TechSatire"]

@@ -2,8 +2,8 @@
 title: "Sony PlayStation Pulse Headset Launches November 19"
 date: 2026-10-27T02:12:57.211590+05:30
 draft: false
-images: ["images/sonys-playstation-pulse-headset-arrives-on-november-19-for-100.jpg"]
-thumbnail: "images/sonys-playstation-pulse-headset-arrives-on-november-19-for-100.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonys-playstation-pulse-headset-arrives-on-november-19-for-100.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sonys-playstation-pulse-headset-arrives-on-november-19-for-100.webp"
 description: "Sony's new PlayStation Pulse wireless headset launches on November 19 for $100, offering enhanced audio and AI-powered noise cancellation."
 categories: ["Gaming"]
 tags: ["PlayStation", "Gaming Headset", "Sony"]

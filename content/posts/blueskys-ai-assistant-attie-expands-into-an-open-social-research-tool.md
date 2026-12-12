@@ -2,8 +2,8 @@
 title: "Bluesky’s Attie AI Expands Into Social Research Tool"
 date: 2026-07-25T21:56:51.107845+05:30
 draft: false
-images: ["images/blueskys-ai-assistant-attie-expands-into-an-open-social-research-tool.jpg"]
-thumbnail: "images/blueskys-ai-assistant-attie-expands-into-an-open-social-research-tool.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blueskys-ai-assistant-attie-expands-into-an-open-social-research-tool.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/blueskys-ai-assistant-attie-expands-into-an-open-social-research-tool.webp"
 description: "Bluesky’s AI assistant Attie evolves into a research tool with Quests, enabling trend analysis and misinformation combat across the AT Protocol ecosystem."
 categories: ["Artificial Intelligence"]
 tags: ["Bluesky", "AI Assistants", "Decentralized Social Media", "AT Protocol", "Misinformation"]

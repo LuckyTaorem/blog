@@ -2,8 +2,8 @@
 title: "OpenAI’s Dots Agent Takes Aim at Meta’s Muse AI"
 date: 2026-10-05T00:14:42.957320+05:30
 draft: false
-images: ["images/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free.jpg"]
-thumbnail: "images/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-new-agent-is-a-shot-at-meta-but-can-it-compete-with-free.webp"
 description: "OpenAI unveiled Dots, a GPT‑6‑powered assistant with cute, customizable avatars, positioning it as a direct challenger to Meta’s Muse AI platform."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "Dots", "AI agents"]

@@ -2,8 +2,8 @@
 title: "Snapchat Launches Easy Lens CLI with AI Coding Assistants"
 date: 2026-11-20T04:16:30.632273+05:30
 draft: false
-images: ["images/snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code-and-cursor.jpg"]
-thumbnail: "images/snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code-and-cursor.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code-and-cursor.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code-and-cursor.webp"
 description: "Snapchat’s Easy Lens CLI lets developers build AR Lenses with AI assistants like Claude Code, Cursor and Codex, cutting creation time to a day and unlocking Lens+ payouts."
 categories: ["Software"]
 tags: ["Snapchat", "AR", "AI coding assistants"]

@@ -2,8 +2,8 @@
 title: "Preparing Fleets for Rosetta’s Removal in macOS 27"
 date: 2026-10-22T14:22:22.416312+05:30
 draft: false
-images: ["images/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27.jpg"]
-thumbnail: "images/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-work-how-im-preparing-my-fleet-for-rosettas-removal-in-macos-27.webp"
 description: "Learn how to ready your Apple device fleet for macOS 27 (Golden Gate) as Rosetta is auto‑removed, and why Mosyle’s unified platform is essential."
 categories: ["Software"]
 tags: ["Apple", "macOS", "Device Management"]

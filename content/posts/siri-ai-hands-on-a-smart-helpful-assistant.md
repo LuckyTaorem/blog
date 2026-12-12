@@ -2,8 +2,8 @@
 title: "Siri AI Revolution: Apple's Smart Travel Assistant"
 date: 2026-06-20T13:51:37Z
 draft: false
-images: ["images/siri-ai-hands-on-a-smart-helpful-assistant.jpg"]
-thumbnail: "images/siri-ai-hands-on-a-smart-helpful-assistant.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-hands-on-a-smart-helpful-assistant.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/siri-ai-hands-on-a-smart-helpful-assistant.webp"
 description: "Discover how Apple’s Siri AI has evolved into a smart travel assistant, offering personalized recommendations and context-aware responses in 2026."
 categories: ["Artificial Intelligence"]
 tags: ["Software", "Mobile Development", "Web Development", "AI", "Apple"]

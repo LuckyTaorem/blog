@@ -2,8 +2,8 @@
 title: "Japanese Court Declares Human Voice a Protected Asset"
 date: 2026-10-08T02:16:50.339018+05:30
 draft: false
-images: ["images/japanese-court-rules-human-voices-are-protected-in-landmark-ai-case.jpg"]
-thumbnail: "images/japanese-court-rules-human-voices-are-protected-in-landmark-ai-case.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/japanese-court-rules-human-voices-are-protected-in-landmark-ai-case.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/japanese-court-rules-human-voices-are-protected-in-landmark-ai-case.webp"
 description: "A Tokyo court rules AI‑cloned voice use violates publicity rights, marking Japan's first legal protection for a human voice and setting a precedent."
 categories: ["Legal/Compliance"]
 tags: ["AI voice cloning", "publicity rights", "Japanese law"]

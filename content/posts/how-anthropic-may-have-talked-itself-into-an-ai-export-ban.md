@@ -2,8 +2,8 @@
 title: "How Anthropic's AI Warnings Might've Triggered Export Ban"
 date: 2026-06-25T01:48:32.621733+05:30
 draft: false
-images: ["images/how-anthropic-may-have-talked-itself-into-an-ai-export-ban.jpg"]
-thumbnail: "images/how-anthropic-may-have-talked-itself-into-an-ai-export-ban.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-anthropic-may-have-talked-itself-into-an-ai-export-ban.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-anthropic-may-have-talked-itself-into-an-ai-export-ban.webp"
 description: "FT analysis reveals Anthropic's frequent AI safety warnings may have led to US export restrictions on Mythos and Fable models."
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "Export Ban", "Regulation"]

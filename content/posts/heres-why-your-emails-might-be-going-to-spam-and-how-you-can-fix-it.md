@@ -2,8 +2,8 @@
 title: "Why Your Emails Land in Spam and How to Fix It"
 date: 2026-12-12T01:32:09.353815+05:30
 draft: false
-images: ["images/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it.jpg"]
-thumbnail: "images/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it.webp"
 description: "Learn why legit emails end up in spam, master SPF/DKIM/DMARC basics, and apply practical steps to improve deliverability and protect your reputation."
 categories: ["Security"]
 tags: ["Email Deliverability", "Spam Filters", "DMARC"]

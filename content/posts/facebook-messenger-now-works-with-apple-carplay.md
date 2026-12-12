@@ -2,8 +2,8 @@
 title: "Facebook Messenger Gains CarPlay Support in Version 589"
 date: 2026-12-06T17:57:14.014815+05:30
 draft: false
-images: ["images/facebook-messenger-now-works-with-apple-carplay.jpg"]
-thumbnail: "images/facebook-messenger-now-works-with-apple-carplay.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-messenger-now-works-with-apple-carplay.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/facebook-messenger-now-works-with-apple-carplay.webp"
 description: "Meta’s Facebook Messenger now works with Apple CarPlay, adding chat and call tabs, Siri dictation, and in‑vehicle messaging for iPhone users today."
 categories: ["Software"]
 tags: ["Facebook Messenger", "Apple CarPlay", "Siri Integration"]

@@ -2,8 +2,8 @@
 title: "Google Debuts Guided Vision for Android in Gemini Live"
 date: 2026-10-04T00:17:59.919993+05:30
 draft: false
-images: ["images/googles-new-guided-vision-feature-can-help-you-read-the-fine-print.jpg"]
-thumbnail: "images/googles-new-guided-vision-feature-can-help-you-read-the-fine-print.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-new-guided-vision-feature-can-help-you-read-the-fine-print.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-new-guided-vision-feature-can-help-you-read-the-fine-print.webp"
 description: "Google's new Guided Vision feature in Gemini Live brings AI‑powered, real‑time audio descriptions to Android cameras, aiding blind and low‑vision users."
 categories: ["Artificial Intelligence"]
 tags: ["Google", "Guided Vision", "Android AI"]

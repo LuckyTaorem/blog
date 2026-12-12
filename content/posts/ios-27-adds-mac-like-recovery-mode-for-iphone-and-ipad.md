@@ -2,8 +2,8 @@
 title: "iOS 27 Introduces Mac-Style Recovery Mode for iPhone and iPad"
 date: 2026-06-23T12:33:21.164704+00:00
 draft: false
-images: ["images/ios-27-adds-mac-like-recovery-mode-for-iphone-and-ipad.jpg"]
-thumbnail: "images/ios-27-adds-mac-like-recovery-mode-for-iphone-and-ipad.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-adds-mac-like-recovery-mode-for-iphone-and-ipad.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-adds-mac-like-recovery-mode-for-iphone-and-ipad.webp"
 description: "iOS 27 brings Mac-like recovery mode to iPhone and iPad, offering on-device repairs without a computer. Explore the new features and implications."
 categories: ["Software"]
 tags: ["iOS 27", "Recovery Mode", "iPhone", "iPad", "Apple"]

@@ -2,8 +2,8 @@
 title: "Windows 11 Gets Real Speed Boost on 8 GB PCs for Users"
 date: 2026-11-10T05:21:31.239973+05:30
 draft: false
-images: ["images/microsoft-has-listed-some-concrete-ways-that-windows-11-is-getting-better-with-8gb-of-ram.jpg"]
-thumbnail: "images/microsoft-has-listed-some-concrete-ways-that-windows-11-is-getting-better-with-8gb-of-ram.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-has-listed-some-concrete-ways-that-windows-11-is-getting-better-with-8gb-of-ram.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-has-listed-some-concrete-ways-that-windows-11-is-getting-better-with-8gb-of-ram.webp"
 description: "Microsoft reveals Windows 11 on 8 GB RAM PCs is up to 20% more responsive, launches apps 33% faster, and cuts Office memory use by up to 360 MB."
 categories: ["Software"]
 tags: ["Windows 11", "Performance", "8GB RAM"]

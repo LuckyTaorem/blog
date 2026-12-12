@@ -2,8 +2,8 @@
 title: "Fitbit, Apple Watch, Oura: Sleep Tracker Accuracy"
 date: 2026-12-06T03:57:06.918415+05:30
 draft: false
-images: ["images/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you.jpg"]
-thumbnail: "images/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you.webp"
 description: "Explore how Fitbit, Apple Watch and Oura Ring track sleep compared to clinical polysomnography, highlighting accuracy, limits and what’s next."
 categories: ["Healthcare Tech"]
 tags: ["sleep tracking", "wearables", "polysomnography"]

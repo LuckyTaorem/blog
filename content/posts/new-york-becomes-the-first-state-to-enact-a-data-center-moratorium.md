@@ -2,8 +2,8 @@
 title: "New York Enacts Data Center Moratorium"
 date: 2026-07-16T22:20:56.350026+05:30
 draft: false
-images: ["images/new-york-becomes-the-first-state-to-enact-a-data-center-moratorium.jpg"]
-thumbnail: "images/new-york-becomes-the-first-state-to-enact-a-data-center-moratorium.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-becomes-the-first-state-to-enact-a-data-center-moratorium.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-becomes-the-first-state-to-enact-a-data-center-moratorium.webp"
 description: "New York becomes the first state to enact a data center moratorium, blocking new permits for hyperscale data centers"
 categories: ["Cloud Computing"]
 tags: ["Data Centers", "New York", "Hyperscale Data Centers"]

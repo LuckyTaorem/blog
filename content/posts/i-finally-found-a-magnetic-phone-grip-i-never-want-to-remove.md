@@ -2,8 +2,8 @@
 title: "Snap Grip Stand: Magnetic Phone Accessory That Stays"
 date: 2026-08-16T21:19:13.288256+05:30
 draft: false
-images: ["images/i-finally-found-a-magnetic-phone-grip-i-never-want-to-remove.jpg"]
-thumbnail: "images/i-finally-found-a-magnetic-phone-grip-i-never-want-to-remove.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-finally-found-a-magnetic-phone-grip-i-never-want-to-remove.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-finally-found-a-magnetic-phone-grip-i-never-want-to-remove.webp"
 description: "Discover why the Oh Snap Snap Grip Stand is the ultimate magnetic phone grip and stand, blending design, durability, and convenience for everyday use."
 categories: ["Hardware"]
 tags: ["Phone Accessories", "Magnetic Grip", "Oh Snap"]

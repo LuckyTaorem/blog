@@ -2,8 +2,8 @@
 title: "Laptop Price Hike Solution"
 date: 2026-07-04T22:04:23.335647+05:30
 draft: false
-images: ["images/laptop-prices-suck-these-days-so-here-are-some-prime-day-deals-that-help-a-little.jpg"]
-thumbnail: "images/laptop-prices-suck-these-days-so-here-are-some-prime-day-deals-that-help-a-little.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/laptop-prices-suck-these-days-so-here-are-some-prime-day-deals-that-help-a-little.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/laptop-prices-suck-these-days-so-here-are-some-prime-day-deals-that-help-a-little.webp"
 description: "Laptop prices are rising, but Prime Day deals can help, with discounts on MacBooks, Windows laptops, and accessories."
 categories: ["Hardware"]
 tags: ["Laptops", "Prime Day", "Deals", "MacBooks", "Windows Laptops"]

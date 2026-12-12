@@ -2,8 +2,8 @@
 title: "Google Lets Schools Turn Off AI, But Search Goes Dark"
 date: 2026-11-04T23:32:39.726768+05:30
 draft: false
-images: ["images/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search.jpg"]
-thumbnail: "images/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search.webp"
 description: "Google will default‑disable Gemini, Notebook LM and Gemini in Classroom for K‑12, forcing admins to enable AI or lose access to AI‑enhanced Search."
 categories: ["Education"]
 tags: ["Google AI", "K-12", "Search"]

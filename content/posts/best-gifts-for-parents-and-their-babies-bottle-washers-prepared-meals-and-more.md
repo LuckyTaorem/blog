@@ -2,8 +2,8 @@
 title: "Top Tech Gifts for New Parents: Gadgets, Gear & Comfort"
 date: 2026-10-05T16:18:55.721558+05:30
 draft: false
-images: ["images/best-gifts-for-parents-and-their-babies-bottle-washers-prepared-meals-and-more.jpg"]
-thumbnail: "images/best-gifts-for-parents-and-their-babies-bottle-washers-prepared-meals-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gifts-for-parents-and-their-babies-bottle-washers-prepared-meals-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-gifts-for-parents-and-their-babies-bottle-washers-prepared-meals-and-more.webp"
 description: "WIRED’s curated gift guide spotlights tested gadgets, smart home tools, meals and toys that help exhausted new parents thrive during early parenthood."
 categories: ["Hardware"]
 tags: ["parenting tech", "gift guide", "smart home"]

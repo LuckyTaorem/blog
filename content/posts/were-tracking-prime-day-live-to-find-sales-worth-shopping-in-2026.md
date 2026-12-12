@@ -2,8 +2,8 @@
 title: "Prime Day Live Deals"
 date: 2026-07-07T10:35:06.726718+05:30
 draft: false
-images: ["images/were-tracking-prime-day-live-to-find-sales-worth-shopping-in-2026.jpg"]
-thumbnail: "images/were-tracking-prime-day-live-to-find-sales-worth-shopping-in-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/were-tracking-prime-day-live-to-find-sales-worth-shopping-in-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/were-tracking-prime-day-live-to-find-sales-worth-shopping-in-2026.webp"
 description: "Get the best Prime Day deals and discounts on top products with our live blog coverage and expert analysis"
 categories: ["Business"]
 tags: ["Prime Day", "Amazon", "Shopping", "Deals", "Discounts"]

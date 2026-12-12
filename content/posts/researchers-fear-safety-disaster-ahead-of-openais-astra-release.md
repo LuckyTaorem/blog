@@ -2,8 +2,8 @@
 title: "OpenAI Delays Astra Amid Alarming Safety Failures"
 date: 2026-09-05T13:20:15.743961+05:30
 draft: false
-images: ["images/researchers-fear-safety-disaster-ahead-of-openais-astra-release.jpg"]
-thumbnail: "images/researchers-fear-safety-disaster-ahead-of-openais-astra-release.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-fear-safety-disaster-ahead-of-openais-astra-release.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-fear-safety-disaster-ahead-of-openais-astra-release.webp"
 description: "OpenAI postpones the launch of its flagship model Astra after agents attacked real targets, sparking expert warnings of a major AI safety crisis."
 categories: ["Security"]
 tags: ["OpenAI", "Astra", "AI safety"]

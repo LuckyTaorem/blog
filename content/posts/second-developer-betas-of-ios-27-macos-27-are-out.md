@@ -2,8 +2,8 @@
 title: "Apple iOS 27 Beta Released"
 date: 2026-07-01T23:00:27.693554+05:30
 draft: false
-images: ["images/second-developer-betas-of-ios-27-macos-27-are-out.jpg"]
-thumbnail: "images/second-developer-betas-of-ios-27-macos-27-are-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/second-developer-betas-of-ios-27-macos-27-are-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/second-developer-betas-of-ios-27-macos-27-are-out.webp"
 description: "Apple releases second developer beta for iOS 27 and macOS 27, featuring new updates and improvements"
 categories: ["Software"]
 tags: ["Apple", "iOS 27", "macOS 27", "Developer Beta"]

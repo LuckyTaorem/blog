@@ -2,8 +2,8 @@
 title: "AI Everywhere: From Google Overviews to Grok‑Odyssey"
 date: 2026-12-01T11:34:19.072133+05:30
 draft: false
-images: ["images/the-ai-hype-index-ai-is-everywhere.jpg"]
-thumbnail: "images/the-ai-hype-index-ai-is-everywhere.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-ai-hype-index-ai-is-everywhere.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-ai-hype-index-ai-is-everywhere.webp"
 description: "Explore AI’s unstoppable spread—from Google’s costly Overviews and robot cleaners to Elon Musk’s Grok‑Odyssey—impact, tech details, and future risks."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Google", "Elon Musk", "Tech Satire"]

@@ -2,8 +2,8 @@
 title: "iOS 27 Unlocks AI Home Perks for iCloud+ Subscribers"
 date: 2026-08-16T09:40:45.814158+05:30
 draft: false
-images: ["images/iphone-users-who-pay-for-enough-icloud-storage-get-new-ios-27-perks.jpg"]
-thumbnail: "images/iphone-users-who-pay-for-enough-icloud-storage-get-new-ios-27-perks.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-users-who-pay-for-enough-icloud-storage-get-new-ios-27-perks.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-users-who-pay-for-enough-icloud-storage-get-new-ios-27-perks.webp"
 description: "Apple’s iOS 27 introduces AI-driven Home app features for iCloud+ 2TB+ subscribers, including video summaries and smart clip search."
 categories: ["Software"]
 tags: ["iOS 27", "Apple Intelligence", "iCloud+", "HomeKit Secure Video"]

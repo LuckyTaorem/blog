@@ -2,8 +2,8 @@
 title: "North Korean Hackers Steal $6.3B from Binance"
 date: 2026-11-16T17:28:55.826118+05:30
 draft: false
-images: ["images/researchers-warned-of-north-korean-hacking-tactics-years-before-record-63b-binance-heist.jpg"]
-thumbnail: "images/researchers-warned-of-north-korean-hacking-tactics-years-before-record-63b-binance-heist.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-warned-of-north-korean-hacking-tactics-years-before-record-63b-binance-heist.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/researchers-warned-of-north-korean-hacking-tactics-years-before-record-63b-binance-heist.webp"
 description: "A North Korean cyber‑espionage group used months‑long social engineering to infiltrate Binance, stealing $6.3 billion in crypto and exposing gaps in industry security."
 categories: ["Security"]
 tags: ["North Korea", "Crypto Security", "Hacking", "Binance", "Social Engineering"]

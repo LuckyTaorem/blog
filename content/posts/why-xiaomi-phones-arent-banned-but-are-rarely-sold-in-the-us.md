@@ -2,8 +2,8 @@
 title: "Xiaomi Phones Rarely Sold"
 date: 2026-07-13T23:03:03.370966+05:30
 draft: false
-images: ["images/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us.jpg"]
-thumbnail: "images/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-xiaomi-phones-arent-banned-but-are-rarely-sold-in-the-us.webp"
 description: "Xiaomi phones not banned in US, but rare due to various reasons and market strategies"
 categories: ["Hardware"]
 tags: ["Xiaomi", "US Market", "Smartphones"]

@@ -2,8 +2,8 @@
 title: "Recursive’s Flint Model Proves AI Self‑Improvement"
 date: 2026-10-24T13:52:01.795016+05:30
 draft: false
-images: ["images/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good.jpg"]
-thumbnail: "images/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-startup-is-all-in-on-recursive-self-improvement-its-latest-model-is-scary-good.webp"
 description: "Recursive launches Flint, a 40‑billion‑parameter open‑weight coding model built by its self‑improving Eureka Machine, sparking debate over AI control."
 categories: ["Artificial Intelligence"]
 tags: ["Recursive", "Flint", "AI self-improvement"]

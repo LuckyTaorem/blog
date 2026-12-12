@@ -2,8 +2,8 @@
 title: "We Ward App Locks"
 date: 2026-07-09T12:34:53.267387+05:30
 draft: false
-images: ["images/venus-williams-backed-weward-can-now-lock-your-apps-until-you-hit-your-steps.jpg"]
-thumbnail: "images/venus-williams-backed-weward-can-now-lock-your-apps-until-you-hit-your-steps.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/venus-williams-backed-weward-can-now-lock-your-apps-until-you-hit-your-steps.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/venus-williams-backed-weward-can-now-lock-your-apps-until-you-hit-your-steps.webp"
 description: "Venus Williams-backed We Ward app launches Walking Mode feature to promote healthier habits"
 categories: ["Software"]
 tags: ["We Ward", "Venus Williams", "Walking Mode", "Health and Fitness"]

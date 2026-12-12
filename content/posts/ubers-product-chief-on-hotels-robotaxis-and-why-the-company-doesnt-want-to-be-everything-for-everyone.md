@@ -2,8 +2,8 @@
 title: "Uber Expands Services Beyond Ride-Hailing"
 date: 2026-07-15T22:22:18.195452+05:30
 draft: false
-images: ["images/ubers-product-chief-on-hotels-robotaxis-and-why-the-company-doesnt-want-to-be-everything-for-everyone.jpg"]
-thumbnail: "images/ubers-product-chief-on-hotels-robotaxis-and-why-the-company-doesnt-want-to-be-everything-for-everyone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ubers-product-chief-on-hotels-robotaxis-and-why-the-company-doesnt-want-to-be-everything-for-everyone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ubers-product-chief-on-hotels-robotaxis-and-why-the-company-doesnt-want-to-be-everything-for-everyone.webp"
 description: "Uber expands beyond ride-hailing with new features and services, including hotel bookings and boat rentals."
 categories: ["Software"]
 tags: ["Uber", "Ride-Hailing", "Expansion"]

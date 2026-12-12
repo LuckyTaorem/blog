@@ -2,8 +2,8 @@
 title: "Amazon Employees"
 date: 2026-06-19T12:06:51.185825+00:00
 draft: false
-images: ["images/amazon-employees-say-theyre-facing-termination-for-backing-data-center-limits.jpg"]
-thumbnail: "images/amazon-employees-say-theyre-facing-termination-for-backing-data-center-limits.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-employees-say-theyre-facing-termination-for-backing-data-center-limits.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-employees-say-theyre-facing-termination-for-backing-data-center-limits.webp"
 description: "Amazon employees face termination for backing data center limits, citing city law against employment discrimination over political speech."
 categories: ["Cloud Computing"]
 tags: ["Amazon", "Data Centers", "Employment Law"]

@@ -2,8 +2,8 @@
 title: "Google Infiltrates PCP to Halt Supply‑Chain Attacks"
 date: 2026-09-22T01:37:04.155186+05:30
 draft: false
-images: ["images/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang.jpg"]
-thumbnail: "images/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang.webp"
 description: "Google’s intel team placed an undercover analyst inside Team PCP, exposing a supply‑chain malware campaign that hit over a thousand global firms."
 categories: ["Security"]
 tags: ["Team PCP","Supply Chain Attacks","Google Threat Intel"]

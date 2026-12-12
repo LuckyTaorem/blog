@@ -2,8 +2,8 @@
 title: "AI Maps Schizophrenia: 766 Genes Reveal Complex Network"
 date: 2026-08-13T13:44:34.726300+05:30
 draft: false
-images: ["images/ai-is-helping-solve-the-intricate-genetic-puzzle-of-schizophrenia.jpg"]
-thumbnail: "images/ai-is-helping-solve-the-intricate-genetic-puzzle-of-schizophrenia.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-is-helping-solve-the-intricate-genetic-puzzle-of-schizophrenia.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-is-helping-solve-the-intricate-genetic-puzzle-of-schizophrenia.webp"
 description: "A new Nature Genetics study uses AI to pinpoint 766 schizophrenia‑linked genes, exposing a sprawling regulatory network and new therapeutic avenues."
 categories: ["Healthcare Tech"]
 tags: ["schizophrenia", "AI genetics", "gene network"]

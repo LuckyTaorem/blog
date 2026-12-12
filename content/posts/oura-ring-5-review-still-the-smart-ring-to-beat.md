@@ -2,8 +2,8 @@
 title: "Oura Ring 5 Review: Smart Ring"
 date: 2026-07-17T11:31:34.866795+05:30
 draft: false
-images: ["images/oura-ring-5-review-still-the-smart-ring-to-beat.jpg"]
-thumbnail: "images/oura-ring-5-review-still-the-smart-ring-to-beat.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/oura-ring-5-review-still-the-smart-ring-to-beat.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/oura-ring-5-review-still-the-smart-ring-to-beat.webp"
 description: "Oura Ring 5 review, features, and pricing, a smart ring for health tracking"
 categories: ["Hardware"]
 tags: ["Oura Ring 5", "Smart Ring", "Health Tracking"]

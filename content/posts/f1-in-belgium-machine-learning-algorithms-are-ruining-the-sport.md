@@ -2,8 +2,8 @@
 title: "Why 2026 F1 Batteries Struggle at Spa‑Francorchamps"
 date: 2026-07-22T11:41:34.801942+05:30
 draft: false
-images: ["images/f1-in-belgium-machine-learning-algorithms-are-ruining-the-sport.jpg"]
-thumbnail: "images/f1-in-belgium-machine-learning-algorithms-are-ruining-the-sport.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/f1-in-belgium-machine-learning-algorithms-are-ruining-the-sport.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/f1-in-belgium-machine-learning-algorithms-are-ruining-the-sport.webp"
 description: "An in‑depth look at how the 2026 F1 hybrid battery’s limited energy output clashes with Spa‑Francorchamps’ speed, and what it means for the sport."
 categories: ["Hardware"]
 tags: ["F1", "Hybrid Battery", "Spa‑Francorchamps"]

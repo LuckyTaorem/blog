@@ -2,8 +2,8 @@
 title: "Apple Extends Free Satellite Service for iPhone 14‑16"
 date: 2026-09-17T14:21:58.424571+05:30
 draft: false
-images: ["images/apple-extends-free-satellite-access-for-iphone-14-15-and-16-users.jpg"]
-thumbnail: "images/apple-extends-free-satellite-access-for-iphone-14-15-and-16-users.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-extends-free-satellite-access-for-iphone-14-15-and-16-users.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-extends-free-satellite-access-for-iphone-14-15-and-16-users.webp"
 description: "Apple gives iPhone 14‑16 owners a year of free Emergency SOS, satellite messaging, Find My, and roadside assistance for devices activated before Sep 9."
 categories: ["Mobile Development"]
 tags: ["Apple", "Satellite", "iPhone"]

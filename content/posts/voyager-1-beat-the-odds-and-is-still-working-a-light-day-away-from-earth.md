@@ -2,8 +2,8 @@
 title: "Voyager 1 Hits One Light‑Day: 50‑Year Legacy in Space"
 date: 2026-11-23T19:04:49.326389+05:30
 draft: false
-images: ["images/voyager-1-beat-the-odds-and-is-still-working-a-light-day-away-from-earth.jpg"]
-thumbnail: "images/voyager-1-beat-the-odds-and-is-still-working-a-light-day-away-from-earth.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/voyager-1-beat-the-odds-and-is-still-working-a-light-day-away-from-earth.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/voyager-1-beat-the-odds-and-is-still-working-a-light-day-away-from-earth.webp"
 description: "Voyager 1, now a light‑day from Earth, proves 1977 engineering still works, delivering interstellar data as it nears its 50‑year milestone today."
 categories: ["Space"]
 tags: ["Voyager 1","Interstellar Medium","NASA"]

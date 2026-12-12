@@ -2,8 +2,8 @@
 title: "Daisy One Headphones: Design, Sound, Market Review"
 date: 2026-08-02T22:00:59.333152+05:30
 draft: false
-images: ["images/daisy-one-review-comfy-and-tactile-headphones.jpg"]
-thumbnail: "images/daisy-one-review-comfy-and-tactile-headphones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/daisy-one-review-comfy-and-tactile-headphones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/daisy-one-review-comfy-and-tactile-headphones.webp"
 description: "Explore Daisy One headphones—analyzing design, build, sound, ANC, and how they stack against Sony and Bose in a crowded premium market."
 categories: ["Hardware"]
 tags: ["Headphones", "Audio", "Tech Review"]

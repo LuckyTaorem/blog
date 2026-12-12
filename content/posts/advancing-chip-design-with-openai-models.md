@@ -2,8 +2,8 @@
 title: "GPT‑6 Astra Accelerates RISC‑V and Jalapeño Chip Design"
 date: 2026-12-03T22:56:56.220176+05:30
 draft: false
-images: ["images/advancing-chip-design-with-openai-models.jpg"]
-thumbnail: "images/advancing-chip-design-with-openai-models.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/advancing-chip-design-with-openai-models.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/advancing-chip-design-with-openai-models.webp"
 description: "OpenAI’s GPT‑6 Astra model optimizes circuits for Jalapeño silicon and refines RISC‑V cores, marking a major step toward AI‑driven chip design for fab"
 categories: ["Hardware"]
 tags: ["OpenAI", "RISC-V", "AI-Assisted Chip Design"]

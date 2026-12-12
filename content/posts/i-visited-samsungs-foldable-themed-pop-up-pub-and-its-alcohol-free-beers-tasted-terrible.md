@@ -2,8 +2,8 @@
 title: "Samsung’s Fold Inn Pop‑Up Pub: Tech, Beer & Marketing"
 date: 2026-07-28T22:31:10.420398+05:30
 draft: false
-images: ["images/i-visited-samsungs-foldable-themed-pop-up-pub-and-its-alcohol-free-beers-tasted-terrible.jpg"]
-thumbnail: "images/i-visited-samsungs-foldable-themed-pop-up-pub-and-its-alcohol-free-beers-tasted-terrible.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-visited-samsungs-foldable-themed-pop-up-pub-and-its-alcohol-free-beers-tasted-terrible.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-visited-samsungs-foldable-themed-pop-up-pub-and-its-alcohol-free-beers-tasted-terrible.webp"
 description: "Samsung turned a Soho pub into a foldable‑themed showcase, unveiling new phones, wearables, AI‑identified memorabilia and terrible non‑alcoholic beers."
 categories: ["Hardware"]
 tags: ["Samsung", "Foldables", "Pop-up Event"]

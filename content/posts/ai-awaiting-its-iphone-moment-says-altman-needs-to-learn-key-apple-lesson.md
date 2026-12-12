@@ -2,8 +2,8 @@
 title: "OpenAI’s Altman Says AI Awaits Its iPhone Moment"
 date: 2026-08-31T12:42:15.087671+05:30
 draft: false
-images: ["images/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson.jpg"]
-thumbnail: "images/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-awaiting-its-iphone-moment-says-altman-needs-to-learn-key-apple-lesson.webp"
 description: "Sam Altman admits AI’s economic disruption is slower than expected, but insists a breakthrough akin to Apple’s iPhone will finally unlock mass adoption."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "Sam Altman", "AI adoption"]

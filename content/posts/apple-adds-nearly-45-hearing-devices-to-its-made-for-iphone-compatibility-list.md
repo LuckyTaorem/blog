@@ -2,8 +2,8 @@
 title: "Apple Expands MFi List with 45 New Hearing Devices"
 date: 2026-08-11T10:23:35.698047+05:30
 draft: false
-images: ["images/apple-adds-nearly-45-hearing-devices-to-its-made-for-iphone-compatibility-list.jpg"]
-thumbnail: "images/apple-adds-nearly-45-hearing-devices-to-its-made-for-iphone-compatibility-list.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-adds-nearly-45-hearing-devices-to-its-made-for-iphone-compatibility-list.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-adds-nearly-45-hearing-devices-to-its-made-for-iphone-compatibility-list.webp"
 description: "Apple’s MFi update adds nearly 45 hearing aids, boosting iPhone accessibility, widening developer options, and signaling broader industry trends."
 categories: ["Hardware"]
 tags: ["Apple", "MFi", "Hearing Aids"]

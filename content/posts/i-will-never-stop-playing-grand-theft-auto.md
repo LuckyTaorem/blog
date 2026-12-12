@@ -2,8 +2,8 @@
 title: "GTA VI: The Metaverse‑Level Game Redefining Play"
 date: 2026-11-23T19:03:41.280473+05:30
 draft: false
-images: ["images/i-will-never-stop-playing-grand-theft-auto.jpg"]
-thumbnail: "images/i-will-never-stop-playing-grand-theft-auto.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-will-never-stop-playing-grand-theft-auto.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-will-never-stop-playing-grand-theft-auto.webp"
 description: "A deep dive into GTA VI’s empathy tracking, dynamic weather, creator tools, and its role as a living metaverse that could reshape gaming and culture."
 categories: ["Gaming"]
 tags: ["Grand Theft Auto VI", "Rockstar Games", "Gaming Metaverse"]

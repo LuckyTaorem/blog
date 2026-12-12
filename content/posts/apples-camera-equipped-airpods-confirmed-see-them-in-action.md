@@ -2,8 +2,8 @@
 title: "Apple’s Camera‑AirPods B790 Reveal Visual Intelligence"
 date: 2026-08-24T09:54:27.944962+05:30
 draft: false
-images: ["images/apples-camera-equipped-airpods-confirmed-see-them-in-action.jpg"]
-thumbnail: "images/apples-camera-equipped-airpods-confirmed-see-them-in-action.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-camera-equipped-airpods-confirmed-see-them-in-action.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-camera-equipped-airpods-confirmed-see-them-in-action.webp"
 description: "Apple’s B790 AirPods embed a tiny camera, delivering Visual Intelligence that scans objects, saves info via Siri, and could launch September 2026."
 categories: ["Hardware"]
 tags: ["AirPods", "Visual Intelligence", "Apple Leak"]

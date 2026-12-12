@@ -2,8 +2,8 @@
 title: "PNOĒ 2.0 Brings Lab‑Grade Breath Testing to Gyms"
 date: 2026-09-29T02:51:06.705454+05:30
 draft: false
-images: ["images/pnoes-new-face-mask-wants-to-make-lab-grade-breath-testing-a-self-serve-affair.jpg"]
-thumbnail: "images/pnoes-new-face-mask-wants-to-make-lab-grade-breath-testing-a-self-serve-affair.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pnoes-new-face-mask-wants-to-make-lab-grade-breath-testing-a-self-serve-affair.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pnoes-new-face-mask-wants-to-make-lab-grade-breath-testing-a-self-serve-affair.webp"
 description: "PNOĒ launches the self‑serve PNOĒ 2.0, a portable breath‑analysis device that measures VO₂ max, RMR and flexibility for gyms and wellness centers."
 categories: ["Healthcare Tech"]
 tags: ["metabolic testing", "breath analysis", "PNOĒ"]

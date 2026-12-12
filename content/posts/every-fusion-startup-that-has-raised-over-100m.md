@@ -2,8 +2,8 @@
 title: "Fusion Startups Raise $15B: Tech, Funding & Roadmap"
 date: 2026-08-16T09:42:46.143462+05:30
 draft: false
-images: ["images/every-fusion-startup-that-has-raised-over-100m.jpg"]
-thumbnail: "images/every-fusion-startup-that-has-raised-over-100m.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/every-fusion-startup-that-has-raised-over-100m.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/every-fusion-startup-that-has-raised-over-100m.webp"
 description: "An in‑depth look at the surge of private fusion ventures, their massive capital raises, breakthrough technologies, and the path to commercial energy."
 categories: ["Business"]
 tags: ["Fusion Energy", "Startups", "Clean Tech"]

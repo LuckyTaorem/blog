@@ -2,8 +2,8 @@
 title: "DC Studios' Future: Skydance Shake‑Up & New Vision"
 date: 2026-11-21T17:09:15.506887+05:30
 draft: false
-images: ["images/absolute-batman-can-save-dc-studios.jpg"]
-thumbnail: "images/absolute-batman-can-save-dc-studios.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/absolute-batman-can-save-dc-studios.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/absolute-batman-can-save-dc-studios.webp"
 description: "Explore how Skydance’s takeover reshapes DC Studios, the fate of Gunn’s vision, and the future of the DC cinematic universe."
 categories: ["Movie"]
 tags: ["DC Studios", "Skydance", "James Gunn"]

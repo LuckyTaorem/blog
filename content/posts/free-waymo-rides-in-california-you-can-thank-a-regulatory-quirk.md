@@ -2,8 +2,8 @@
 title: "Waymo's Free Rides"
 date: 2026-07-11T21:57:33.941475+05:30
 draft: false
-images: ["images/free-waymo-rides-in-california-you-can-thank-a-regulatory-quirk.jpg"]
-thumbnail: "images/free-waymo-rides-in-california-you-can-thank-a-regulatory-quirk.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/free-waymo-rides-in-california-you-can-thank-a-regulatory-quirk.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/free-waymo-rides-in-california-you-can-thank-a-regulatory-quirk.webp"
 description: "Waymo's free robotaxi rides in California due to regulatory issues"
 categories: ["Robotics"]
 tags: ["Waymo", "Robotaxi", "California"]

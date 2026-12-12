@@ -2,8 +2,8 @@
 title: "OpenAI & Founders Fund Invest in Brain‑Tumor Implant"
 date: 2026-10-25T14:13:10.758956+05:30
 draft: false
-images: ["images/openai-invests-in-startup-that-uses-brain-implants-to-detect-cancer.jpg"]
-thumbnail: "images/openai-invests-in-startup-that-uses-brain-implants-to-detect-cancer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-invests-in-startup-that-uses-brain-implants-to-detect-cancer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-invests-in-startup-that-uses-brain-implants-to-detect-cancer.webp"
 description: "OpenAI’s venture arm and Peter Thiel’s Founders Fund invest $45 M in Coherence Neuro, a startup building a brain‑implant that detects and treats tumors."
 categories: ["Healthcare Tech"]
 tags: ["brain-computer interface", "cancer treatment", "OpenAI investment"]

@@ -2,8 +2,8 @@
 title: "Ikea Design Chief Reveals His Personal Product Favorites"
 date: 2026-06-22T15:52:34.585445+00:00
 draft: false
-images: ["images/these-are-the-12-ikea-products-the-companys-design-chief-personally-owns.jpg"]
-thumbnail: "images/these-are-the-12-ikea-products-the-companys-design-chief-personally-owns.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-the-12-ikea-products-the-companys-design-chief-personally-owns.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/these-are-the-12-ikea-products-the-companys-design-chief-personally-owns.webp"
 description: "Ikea's design chief Johan Ejdemo shares which products he personally owns and why, revealing insights into the brand's aesthetic and functional philosophy."
 categories: ["Creative/Design"]
 tags: ["Ikea", "Design", "Furniture", "Product Design"]

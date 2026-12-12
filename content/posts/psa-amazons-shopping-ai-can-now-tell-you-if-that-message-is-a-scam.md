@@ -2,8 +2,8 @@
 title: "Amazon Alexa for Shopping Launches AI Scam‑Detection"
 date: 2026-09-04T13:41:26.524817+05:30
 draft: false
-images: ["images/psa-amazons-shopping-ai-can-now-tell-you-if-that-message-is-a-scam.jpg"]
-thumbnail: "images/psa-amazons-shopping-ai-can-now-tell-you-if-that-message-is-a-scam.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-amazons-shopping-ai-can-now-tell-you-if-that-message-is-a-scam.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/psa-amazons-shopping-ai-can-now-tell-you-if-that-message-is-a-scam.webp"
 description: "Amazon’s Alexa for Shopping uses AI to verify messages, instantly flagging scams by cross‑checking against billions of Amazon daily communications."
 categories: ["Security"]
 tags: ["Alexa", "AI", "Scam Detection"]

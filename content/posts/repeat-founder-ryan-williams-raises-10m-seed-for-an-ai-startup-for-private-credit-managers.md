@@ -2,8 +2,8 @@
 title: "Ellis AI Raises $10M Seed to Modernize Private Credit Ops"
 date: 2026-08-01T17:08:49.801049+05:30
 draft: false
-images: ["images/repeat-founder-ryan-williams-raises-10m-seed-for-an-ai-startup-for-private-credit-managers.jpg"]
-thumbnail: "images/repeat-founder-ryan-williams-raises-10m-seed-for-an-ai-startup-for-private-credit-managers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/repeat-founder-ryan-williams-raises-10m-seed-for-an-ai-startup-for-private-credit-managers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/repeat-founder-ryan-williams-raises-10m-seed-for-an-ai-startup-for-private-credit-managers.webp"
 description: "Ellis AI, founded by Cadre creator Ryan Williams, lands a $10 M seed round to unify fragmented private‑credit workflows with AI agents and integration."
 categories: ["Finance/FinTech"]
 tags: ["Ellis AI", "Private Credit", "AI Funding"]

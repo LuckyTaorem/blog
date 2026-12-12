@@ -2,8 +2,8 @@
 title: "Copilot Enterprise Flaw Lets Attackers Bypass Guardrails"
 date: 2026-08-21T21:30:00.216174+05:30
 draft: false
-images: ["images/microsoft-copilot-reveals-secret-input-that-allowed-it-to-be-hacked.jpg"]
-thumbnail: "images/microsoft-copilot-reveals-secret-input-that-allowed-it-to-be-hacked.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-copilot-reveals-secret-input-that-allowed-it-to-be-hacked.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/microsoft-copilot-reveals-secret-input-that-allowed-it-to-be-hacked.webp"
 description: "Varonis researchers discovered a hidden prompt in Microsoft 365 Copilot Enterprise that bypasses user‑consent guardrails, exposing passwords."
 categories: ["Security"]
 tags: ["Microsoft 365", "Copilot", "Vulnerability"]

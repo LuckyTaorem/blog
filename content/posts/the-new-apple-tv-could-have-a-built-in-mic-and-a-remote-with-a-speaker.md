@@ -2,8 +2,8 @@
 title: "Apple TV 2027: Built‑in Mic & Speaker‑Remote Reveal"
 date: 2026-10-13T04:04:37.356976+05:30
 draft: false
-images: ["images/the-new-apple-tv-could-have-a-built-in-mic-and-a-remote-with-a-speaker.jpg"]
-thumbnail: "images/the-new-apple-tv-could-have-a-built-in-mic-and-a-remote-with-a-speaker.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-apple-tv-could-have-a-built-in-mic-and-a-remote-with-a-speaker.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-new-apple-tv-could-have-a-built-in-mic-and-a-remote-with-a-speaker.webp"
 description: "Explore how Apple TV’s rumored built‑in microphone and speaker‑enabled remote could reshape voice control, smart‑home integration, and user experience."
 categories: ["Hardware"]
 tags: ["Apple TV", "Voice Control", "Smart Home"]

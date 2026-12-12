@@ -2,8 +2,8 @@
 title: "iPhone Duo Gains Reachability Feature Later This Year"
 date: 2026-10-29T02:00:51.998479+05:30
 draft: false
-images: ["images/iphone-duo-will-add-reachability-feature-later-this-year.jpg"]
-thumbnail: "images/iphone-duo-will-add-reachability-feature-later-this-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-will-add-reachability-feature-later-this-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-will-add-reachability-feature-later-this-year.webp"
 description: "Apple will add Reachability to the iPhone Duo later this year, enhancing one‑handed use and reinforcing its ergonomic design, expanding accessibility."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Reachability", "Apple Accessibility"]

@@ -2,8 +2,8 @@
 title: "Figaro Partners with OpenAI to Power ChatGPT News"
 date: 2026-12-03T22:56:29.630488+05:30
 draft: false
-images: ["images/le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-chatgpt.jpg"]
-thumbnail: "images/le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-chatgpt.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-chatgpt.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-chatgpt.webp"
 description: "Le Groupe Figaro joins OpenAI, delivering curated article summaries and excerpts to ChatGPT, linking readers back to the original full reporting."
 categories: ["Artificial Intelligence"]
 tags: ["Figaro","OpenAI","ChatGPT"]

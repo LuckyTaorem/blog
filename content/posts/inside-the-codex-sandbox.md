@@ -2,8 +2,8 @@
 title: "Codex Sandbox: Secure Command Execution Across OSes"
 date: 2026-12-02T18:45:13.480936+05:30
 draft: false
-images: ["images/inside-the-codex-sandbox.jpg"]
-thumbnail: "images/inside-the-codex-sandbox.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-the-codex-sandbox.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/inside-the-codex-sandbox.webp"
 description: "Explore how Codex runs shell commands while enforcing filesystem and network limits on macOS, Linux, and Windows, boosting security and control."
 categories: ["Security"]
 tags: ["Codex", "Sandbox", "Cross-Platform"]

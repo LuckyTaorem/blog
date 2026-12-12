@@ -2,8 +2,8 @@
 title: "NVIDIA's AI Factories: Maximizing ROI Through Innovation"
 date: 2026-10-12T01:09:58.970240+05:30
 draft: false
-images: ["images/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment.jpg"]
-thumbnail: "images/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/productive-durable-fungible-how-nvidia-ai-factories-maximize-return-on-investment.webp"
 description: "NVIDIA redefines AI infrastructure with 'AI Factories,' focusing on productivity, durability, and fungibility to ensure sustainable ROI."
 categories: ["Artificial Intelligence"]
 tags: ["NVIDIA", "AI Infrastructure", "ROI", "Data Centers"]

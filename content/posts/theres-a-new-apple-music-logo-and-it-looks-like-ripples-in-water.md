@@ -2,8 +2,8 @@
 title: "Apple Music’s Ripple Logo: Design, Tech, and Impact Unveiled"
 date: 2026-10-27T02:12:19.095429+05:30
 draft: false
-images: ["images/theres-a-new-apple-music-logo-and-it-looks-like-ripples-in-water.jpg"]
-thumbnail: "images/theres-a-new-apple-music-logo-and-it-looks-like-ripples-in-water.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/theres-a-new-apple-music-logo-and-it-looks-like-ripples-in-water.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/theres-a-new-apple-music-logo-and-it-looks-like-ripples-in-water.webp"
 description: "Explore how Apple’s new ripple‑shaped Music logo was engineered, its partnership with Fred Again and NEST Acoustics, and what it signals for future audio branding."
 categories: ["Creative/Design"]
 tags: ["Apple Music", "Audio Branding", "Design Innovation"]

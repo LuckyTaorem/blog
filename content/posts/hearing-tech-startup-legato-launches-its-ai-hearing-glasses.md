@@ -2,8 +2,8 @@
 title: "Legato Frames Launch: AI Hearing Glasses at $999"
 date: 2026-10-03T14:53:13.767387+05:30
 draft: false
-images: ["images/hearing-tech-startup-legato-launches-its-ai-hearing-glasses.jpg"]
-thumbnail: "images/hearing-tech-startup-legato-launches-its-ai-hearing-glasses.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hearing-tech-startup-legato-launches-its-ai-hearing-glasses.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hearing-tech-startup-legato-launches-its-ai-hearing-glasses.webp"
 description: "Legato’s AI hearing glasses, Legato Frames, launch at $999 with sound processing, open‑ear design, prescription lenses, and vision‑insurance coverage."
 categories: ["Hardware"]
 tags: ["AI hearing glasses", "Legato Frames", "wearable tech"]

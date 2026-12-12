@@ -2,8 +2,8 @@
 title: "Apple Watch Prime Day Deals"
 date: 2026-07-01T07:09:56.796217+05:30
 draft: false
-images: ["images/every-apple-watch-model-hits-its-lowest-price-ever-for-prime-day.jpg"]
-thumbnail: "images/every-apple-watch-model-hits-its-lowest-price-ever-for-prime-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/every-apple-watch-model-hits-its-lowest-price-ever-for-prime-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/every-apple-watch-model-hits-its-lowest-price-ever-for-prime-day.webp"
 description: "Get the best Apple Watch deals on Prime Day, with discounts on Series 11, SE 3, and Ultra 3 models."
 categories: ["Hardware"]
 tags: ["Apple Watch", "Prime Day", "Smartwatches"]

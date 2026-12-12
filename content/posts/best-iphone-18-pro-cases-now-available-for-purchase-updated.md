@@ -2,8 +2,8 @@
 title: "Top iPhone 18 Pro Cases: Premium, Leather & Budget"
 date: 2026-09-25T14:32:55.647309+05:30
 draft: false
-images: ["images/best-iphone-18-pro-cases-now-available-for-purchase-updated.jpg"]
-thumbnail: "images/best-iphone-18-pro-cases-now-available-for-purchase-updated.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-iphone-18-pro-cases-now-available-for-purchase-updated.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-iphone-18-pro-cases-now-available-for-purchase-updated.webp"
 description: "Explore the roundup of iPhone 18 Pro cases, from Apple's color‑matched silicone and tech‑woven designs to premium leather and budget options."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Phone Cases", "Apple Accessories"]

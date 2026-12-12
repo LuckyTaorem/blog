@@ -2,8 +2,8 @@
 title: "Nubia Redmagic 12 Pro: Gaming Beast with Flaws"
 date: 2026-11-23T19:02:43.842302+05:30
 draft: false
-images: ["images/nubia-redmagic-12-pro-review-furiously-fast-but-flawed.jpg"]
-thumbnail: "images/nubia-redmagic-12-pro-review-furiously-fast-but-flawed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nubia-redmagic-12-pro-review-furiously-fast-but-flawed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nubia-redmagic-12-pro-review-furiously-fast-but-flawed.webp"
 description: "Explore the Nubia Redmagic 12 Pro’s powerhouse specs, gaming perks, design quirks, and software woes—why it’s a top pick for gamers yet a mixed bag."
 categories: ["Hardware"]
 tags: ["Gaming", "Nubia", "Redmagic"]

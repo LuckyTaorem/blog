@@ -2,8 +2,8 @@
 title: "Turning Thin Tech Briefs Into Deep Dives: A Guide"
 date: 2026-08-14T10:47:49.253708+05:30
 draft: false
-images: ["images/apple-tv-unveils-new-crime-thriller-that-kicks-off-big-fall-lineup.jpg"]
-thumbnail: "images/apple-tv-unveils-new-crime-thriller-that-kicks-off-big-fall-lineup.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-unveils-new-crime-thriller-that-kicks-off-big-fall-lineup.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-tv-unveils-new-crime-thriller-that-kicks-off-big-fall-lineup.webp"
 description: "Learn techniques to expand minimal tech news into SEO‑friendly articles that engage readers and boost authority, preserving factual integrity."
 categories: ["Software"]
 tags: ["Tech Writing", "Content Strategy", "SEO"]

@@ -2,8 +2,8 @@
 title: "Apple’s 50 Ways to Make Devices Age Friendly Seniors"
 date: 2026-08-31T00:15:26.011524+05:30
 draft: false
-images: ["images/apple-outlines-50-ways-to-make-devices-easier-to-use-as-we-age.jpg"]
-thumbnail: "images/apple-outlines-50-ways-to-make-devices-easier-to-use-as-we-age.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-outlines-50-ways-to-make-devices-easier-to-use-as-we-age.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-outlines-50-ways-to-make-devices-easier-to-use-as-we-age.webp"
 description: "Apple’s new support page lists 50 built‑in accessibility tweaks—like larger Watch text and iPhone appliance alerts—to keep older users independent."
 categories: ["Software"]
 tags: ["Apple", "Accessibility", "Aging"]

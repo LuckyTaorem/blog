@@ -2,8 +2,8 @@
 title: "Craneware Data Breach: Risks for US Healthcare Tech"
 date: 2026-07-21T11:44:50.128217+05:30
 draft: false
-images: ["images/hackers-stole-significant-amount-of-data-from-tech-firm-relied-on-by-thousands-of-us-hospitals-and-pharmacies.jpg"]
-thumbnail: "images/hackers-stole-significant-amount-of-data-from-tech-firm-relied-on-by-thousands-of-us-hospitals-and-pharmacies.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hackers-stole-significant-amount-of-data-from-tech-firm-relied-on-by-thousands-of-us-hospitals-and-pharmacies.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hackers-stole-significant-amount-of-data-from-tech-firm-relied-on-by-thousands-of-us-hospitals-and-pharmacies.webp"
 description: "Hackers stole a massive volume of patient, employee and partner data from Craneware, exposing security gaps in U.S. healthcare billing software."
 categories: ["Security"]
 tags: ["Craneware", "Data Breach", "Healthcare Security"]

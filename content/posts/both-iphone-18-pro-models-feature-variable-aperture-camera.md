@@ -2,8 +2,8 @@
 title: "Apple Unveils Variable‑Aperture Camera on iPhone 18 Pro"
 date: 2026-09-18T00:42:31.281351+05:30
 draft: false
-images: ["images/both-iphone-18-pro-models-feature-variable-aperture-camera.jpg"]
-thumbnail: "images/both-iphone-18-pro-models-feature-variable-aperture-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/both-iphone-18-pro-models-feature-variable-aperture-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/both-iphone-18-pro-models-feature-variable-aperture-camera.webp"
 description: "Apple’s September 2026 event unveiled a variable‑aperture camera on both iPhone 18 Pro models, featuring a 48‑MP fusion sensor and laser‑cut blades for cinematic control."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Variable Aperture", "Camera Technology"]

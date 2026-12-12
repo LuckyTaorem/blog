@@ -2,8 +2,8 @@
 title: "Apple’s New Mac mini & Studio: M6, M5 Pro, Max, Ultra"
 date: 2026-09-18T14:00:06.353321+05:30
 draft: false
-images: ["images/mac-mini-vs-mac-studio-buyers-guide-20-differences-compared.jpg"]
-thumbnail: "images/mac-mini-vs-mac-studio-buyers-guide-20-differences-compared.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mac-mini-vs-mac-studio-buyers-guide-20-differences-compared.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mac-mini-vs-mac-studio-buyers-guide-20-differences-compared.webp"
 description: "Apple refreshes its Mac lineup with the first 2nm M6 mini, upgraded M5 Pro mini, and M5 Max/Ultra Studio models, redefining performance tiers."
 categories: ["Hardware"]
 tags: ["Mac mini","Mac Studio","M6 chip"]

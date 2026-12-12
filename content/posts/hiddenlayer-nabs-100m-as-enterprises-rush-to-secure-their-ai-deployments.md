@@ -2,8 +2,8 @@
 title: "Hidden Layer Secures AI with $100M Series B Funding"
 date: 2026-09-04T13:41:18.482149+05:30
 draft: false
-images: ["images/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments.jpg"]
-thumbnail: "images/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hiddenlayer-nabs-100m-as-enterprises-rush-to-secure-their-ai-deployments.webp"
 description: "AI security startup Hidden Layer raises $100M Series B to expand protection for models, agents, and workflows amid soaring enterprise demand."
 categories: ["Security"]
 tags: ["AI Security","Series B Funding","Enterprise AI"]

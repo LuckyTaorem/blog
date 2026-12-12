@@ -2,8 +2,8 @@
 title: "MacPaw Moonlock Arrives on iPhone to Spot Scam Calls"
 date: 2026-11-29T17:55:56.376355+05:30
 draft: false
-images: ["images/macpaws-moonlock-comes-to-iphone-helping-users-detect-potential-scams.jpg"]
-thumbnail: "images/macpaws-moonlock-comes-to-iphone-helping-users-detect-potential-scams.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macpaws-moonlock-comes-to-iphone-helping-users-detect-potential-scams.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/macpaws-moonlock-comes-to-iphone-helping-users-detect-potential-scams.webp"
 description: "MacPaw brings Moonlock to iPhone, offering real‑time alerts on fraudulent links and calls, and setting a new standard for mobile scam protection."
 categories: ["Security"]
 tags: ["Moonlock", "iPhone", "Scam detection"]

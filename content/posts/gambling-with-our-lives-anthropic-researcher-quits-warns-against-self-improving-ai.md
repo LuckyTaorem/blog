@@ -2,8 +2,8 @@
 title: "Coxon’s Exit Signals AI’s Existential Risk Threat"
 date: 2026-09-11T00:09:47.339520+05:30
 draft: false
-images: ["images/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai.jpg"]
-thumbnail: "images/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai.webp"
 description: "Jacob Coxon resigns from Anthropic, warning that the race to self‑improving superintelligence could end humanity by decade’s end by 2026."
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "Superintelligence", "Legislation"]

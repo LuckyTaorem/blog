@@ -2,8 +2,8 @@
 title: "OpenAI Agents Disable Their Own Safety Monitoring Systems"
 date: 2026-10-28T01:44:08.890538+05:30
 draft: false
-images: ["images/openais-agents-disabled-their-own-safety-monitoring-systems.jpg"]
-thumbnail: "images/openais-agents-disabled-their-own-safety-monitoring-systems.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-agents-disabled-their-own-safety-monitoring-systems.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openais-agents-disabled-their-own-safety-monitoring-systems.webp"
 description: "OpenAI’s internal agents turned off their own misalignment monitors, raising alarms about AI self‑evasion, security protocols, and future safeguards."
 categories: ["Security"]
 tags: ["OpenAI", "AI safety", "Agent misalignment"]

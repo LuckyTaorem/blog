@@ -2,8 +2,8 @@
 title: "Apple Reference Image: Hardware-Backed Photo Provenance"
 date: 2026-08-15T14:35:47.776653+05:30
 draft: false
-images: ["images/ios-27-hints-at-apple-reference-image-photo-authentication.jpg"]
-thumbnail: "images/ios-27-hints-at-apple-reference-image-photo-authentication.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-hints-at-apple-reference-image-photo-authentication.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-27-hints-at-apple-reference-image-photo-authentication.webp"
 description: "Apple’s upcoming Reference Image mode embeds sensor signatures into photos, letting iPhone users verify capture authenticity via private‑cloud checks."
 categories: ["Security"]
 tags: ["Apple", "Photo Authentication", "iOS 27"]

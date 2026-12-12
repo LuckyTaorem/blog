@@ -2,8 +2,8 @@
 title: "Fake Zoom Mac Installer Skips Gatekeeper, Steals Data"
 date: 2026-10-10T01:47:03.894555+05:30
 draft: false
-images: ["images/this-fake-mac-zoom-installer-has-a-sneaky-way-to-bypass-gatekeeper.jpg"]
-thumbnail: "images/this-fake-mac-zoom-installer-has-a-sneaky-way-to-bypass-gatekeeper.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-fake-mac-zoom-installer-has-a-sneaky-way-to-bypass-gatekeeper.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/this-fake-mac-zoom-installer-has-a-sneaky-way-to-bypass-gatekeeper.webp"
 description: "Jamf discovers a fake Zoom macOS installer that evades Gatekeeper, installs the genuine app and silently drops an infostealer to exfiltrate user data."
 categories: ["Security"]
 tags: ["macOS", "Zoom", "Malware"]

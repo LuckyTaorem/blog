@@ -2,8 +2,8 @@
 title: "iPhone Evolution: From 2007 Revolution to iPad Pro Era"
 date: 2026-06-25T20:53:30.377494+05:30
 draft: false
-images: ["images/new-iphone-18-pro-leak-highlights-big-upgrade-for-most-popular-camera.jpg"]
-thumbnail: "images/new-iphone-18-pro-leak-highlights-big-upgrade-for-most-popular-camera.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-iphone-18-pro-leak-highlights-big-upgrade-for-most-popular-camera.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-iphone-18-pro-leak-highlights-big-upgrade-for-most-popular-camera.webp"
 description: "Explore the iPhone's transformative journey from 2007 to today, its tech milestones, and how the iPad Pro redefined Apple's ecosystem."
 categories: ["Hardware"]
 tags: ["iPhone", "Apple", "iPad Pro", "Mobile Technology", "Tech Evolution"]

@@ -2,8 +2,8 @@
 title: "D&D Crosses Into Warcraft & Star Wars Rebellion"
 date: 2026-08-01T22:00:28.062410+05:30
 draft: false
-images: ["images/dd-is-getting-world-of-warcraft-and-star-wars-crossovers.jpg"]
-thumbnail: "images/dd-is-getting-world-of-warcraft-and-star-wars-crossovers.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dd-is-getting-world-of-warcraft-and-star-wars-crossovers.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dd-is-getting-world-of-warcraft-and-star-wars-crossovers.webp"
 description: "Wizards of the Coast launches its biggest multiverse push: a D&D World of Warcraft sourcebook on Nov 17 and a Star Wars Rebellion book slated for 2027."
 categories: ["Gaming"]
 tags: ["Dungeons & Dragons", "World of Warcraft", "Star Wars"]

@@ -2,8 +2,8 @@
 title: "Uber Adds Live Video to Teen Rides for Parent Safety"
 date: 2026-09-03T13:45:03.845355+05:30
 draft: false
-images: ["images/uber-launches-live-video-streaming-for-teen-accounts.jpg"]
-thumbnail: "images/uber-launches-live-video-streaming-for-teen-accounts.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-launches-live-video-streaming-for-teen-accounts.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-launches-live-video-streaming-for-teen-accounts.webp"
 description: "Uber rolls out a live‑video streaming feature for teen accounts, letting linked parents watch rides in real time via the driver’s selfie camera."
 categories: ["Security"]
 tags: ["Uber", "Teen Safety", "Live Streaming"]

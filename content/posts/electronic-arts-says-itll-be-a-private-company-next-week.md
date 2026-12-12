@@ -2,8 +2,8 @@
 title: "EA's $55B Buyout: Gaming Giant Goes Private in 2026"
 date: 2026-08-04T22:45:30.274878+05:30
 draft: false
-images: ["images/electronic-arts-says-itll-be-a-private-company-next-week.jpg"]
-thumbnail: "images/electronic-arts-says-itll-be-a-private-company-next-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/electronic-arts-says-itll-be-a-private-company-next-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/electronic-arts-says-itll-be-a-private-company-next-week.webp"
 description: "Electronic Arts finalizes a $55 billion buyout, ending its 35‑year public life. Learn why the deal matters, its industry ripple, and EA’s next steps."
 categories: ["Gaming"]
 tags: ["Electronic Arts", "Leveraged Buyout", "Gaming Industry"]

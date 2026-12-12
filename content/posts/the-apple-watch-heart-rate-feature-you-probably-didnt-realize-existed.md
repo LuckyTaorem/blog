@@ -2,8 +2,8 @@
 title: "Apple Watch ECG App: Deep Heart Health Insights"
 date: 2026-08-10T21:56:28.161392+05:30
 draft: false
-images: ["images/the-apple-watch-heart-rate-feature-you-probably-didnt-realize-existed.jpg"]
-thumbnail: "images/the-apple-watch-heart-rate-feature-you-probably-didnt-realize-existed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-apple-watch-heart-rate-feature-you-probably-didnt-realize-existed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-apple-watch-heart-rate-feature-you-probably-didnt-realize-existed.webp"
 description: "Discover how Apple Watch’s ECG app records electrical heart signals, setup steps, version differences, result types, and its role in health monitoring."
 categories: ["Healthcare Tech"]
 tags: ["Apple Watch", "ECG", "Heart Health"]

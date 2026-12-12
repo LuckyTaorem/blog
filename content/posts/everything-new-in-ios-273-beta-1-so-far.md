@@ -2,8 +2,8 @@
 title: "iOS 27.3 Beta 1: Health App Redesign & First Look"
 date: 2026-11-11T16:55:05.450088+05:30
 draft: false
-images: ["images/everything-new-in-ios-273-beta-1-so-far.jpg"]
-thumbnail: "images/everything-new-in-ios-273-beta-1-so-far.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/everything-new-in-ios-273-beta-1-so-far.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/everything-new-in-ios-273-beta-1-so-far.webp"
 description: "Apple’s iOS 27.3 beta 1 lands with a revamped Health app, developer‑only rollout, and hints of upcoming public beta. We break down why it matters."
 categories: ["Software"]
 tags: ["iOS 27.3", "Health app", "Beta testing"]

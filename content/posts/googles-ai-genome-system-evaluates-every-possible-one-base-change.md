@@ -2,8 +2,8 @@
 title: "Google Launches Alpha Genome Atlas to Map Every Variant"
 date: 2026-09-13T23:50:38.117416+05:30
 draft: false
-images: ["images/googles-ai-genome-system-evaluates-every-possible-one-base-change.jpg"]
-thumbnail: "images/googles-ai-genome-system-evaluates-every-possible-one-base-change.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-ai-genome-system-evaluates-every-possible-one-base-change.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/googles-ai-genome-system-evaluates-every-possible-one-base-change.webp"
 description: "Google's Alpha Genome Atlas predicts impact of every possible single‑base change across 3 billion DNA bases, focusing on non‑coding regions."
 categories: ["Data Science"]
 tags: ["Google", "Alpha Genome Atlas", "Genomics", "Non-coding DNA"]

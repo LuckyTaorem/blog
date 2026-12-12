@@ -2,8 +2,8 @@
 title: "Zoox Robotaxis Arrive on Uber App in Las Vegas for Riders"
 date: 2026-11-17T05:18:46.014217+05:30
 draft: false
-images: ["images/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas.jpg"]
-thumbnail: "images/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas.webp"
 description: "Zoox’s custom‑built robotaxis are now bookable through Uber in Las Vegas, creating the first third‑party ride‑hailing partnership for fully driverless cars and giving riders a new autonomous option."
 categories: ["Robotics"]
 tags: ["Zoox", "Uber", "Robotaxi", "Autonomous Vehicles", "Las Vegas"]

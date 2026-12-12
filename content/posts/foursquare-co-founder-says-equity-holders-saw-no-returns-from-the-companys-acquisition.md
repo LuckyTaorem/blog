@@ -2,8 +2,8 @@
 title: "Infillion Acquires Foursquare, Shareholders Get Nothing"
 date: 2026-10-23T00:52:49.712792+05:30
 draft: false
-images: ["images/foursquare-co-founder-says-equity-holders-saw-no-returns-from-the-companys-acquisition.jpg"]
-thumbnail: "images/foursquare-co-founder-says-equity-holders-saw-no-returns-from-the-companys-acquisition.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/foursquare-co-founder-says-equity-holders-saw-no-returns-from-the-companys-acquisition.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/foursquare-co-founder-says-equity-holders-saw-no-returns-from-the-companys-acquisition.webp"
 description: "Infillion’s September 2026 acquisition of Foursquare left equity holders with zero returns, prompting co‑founder Dennis Crowley’s public disappointment."
 categories: ["Business"]
 tags: ["Infillion", "Foursquare", "Acquisition", "Equity"]

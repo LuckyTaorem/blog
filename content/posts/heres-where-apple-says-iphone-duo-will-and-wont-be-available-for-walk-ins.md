@@ -2,8 +2,8 @@
 title: "Where Apple’s iPhone Duo Will and Won’t Accept Walk‑Ins"
 date: 2026-10-29T01:59:53.463671+05:30
 draft: false
-images: ["images/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins.jpg"]
-thumbnail: "images/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-where-apple-says-iphone-duo-will-and-wont-be-available-for-walk-ins.webp"
 description: "An look at Apple’s iPhone Duo walk‑in policy, why store availability matters, technical logistics, and what it signals for the mobile global market."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Apple Store", "walk-in availability"]

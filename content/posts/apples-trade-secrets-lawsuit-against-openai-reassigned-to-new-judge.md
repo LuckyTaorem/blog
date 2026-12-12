@@ -2,8 +2,8 @@
 title: "Apple vs OpenAI: Trade Secrets Suit Moves to New Judge"
 date: 2026-07-30T22:35:54.150291+05:30
 draft: false
-images: ["images/apples-trade-secrets-lawsuit-against-openai-reassigned-to-new-judge.jpg"]
-thumbnail: "images/apples-trade-secrets-lawsuit-against-openai-reassigned-to-new-judge.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-trade-secrets-lawsuit-against-openai-reassigned-to-new-judge.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-trade-secrets-lawsuit-against-openai-reassigned-to-new-judge.webp"
 description: "Apple’s high‑profile trade‑secrets lawsuit against OpenAI has been reassigned to a new federal judge, raising stakes for AI IP protection and industry dynamics."
 categories: ["Legal/Compliance"]
 tags: ["Apple", "OpenAI", "Trade Secrets"]

@@ -2,8 +2,8 @@
 title: "Verge Newsletter Update"
 date: 2026-07-04T22:05:04.012784+05:30
 draft: false
-images: ["images/why-corporate-ai-super-pacs-spent-27-million-on-a-local-election.jpg"]
-thumbnail: "images/why-corporate-ai-super-pacs-spent-27-million-on-a-local-election.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-corporate-ai-super-pacs-spent-27-million-on-a-local-election.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-corporate-ai-super-pacs-spent-27-million-on-a-local-election.webp"
 description: "Get the latest news on Verge subscription updates and Amazon Prime Day deals"
 categories: ["Software"]
 tags: ["The Verge", "Subscription", "Amazon Prime Day"]

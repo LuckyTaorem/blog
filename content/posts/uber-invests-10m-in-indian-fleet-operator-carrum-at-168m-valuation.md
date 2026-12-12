@@ -2,8 +2,8 @@
 title: "Uber Puts $10M Into Carrum, Scaling Indian Fleet Ops"
 date: 2026-09-11T00:11:15.694931+05:30
 draft: false
-images: ["images/uber-invests-10m-in-indian-fleet-operator-carrum-at-168m-valuation.jpg"]
-thumbnail: "images/uber-invests-10m-in-indian-fleet-operator-carrum-at-168m-valuation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-invests-10m-in-indian-fleet-operator-carrum-at-168m-valuation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-invests-10m-in-indian-fleet-operator-carrum-at-168m-valuation.webp"
 description: "Uber invests $10 M in Carrum Mobility, valuing it at $168 M and cementing its role as Uber’s top Black‑tier fleet partner in India regionally."
 categories: ["Business"]
 tags: ["Uber", "Carrum Mobility", "Fleet Management"]

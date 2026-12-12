@@ -2,8 +2,8 @@
 title: "SambaNova Raises $1B"
 date: 2026-07-09T23:00:26.780393+05:30
 draft: false
-images: ["images/ai-chip-maker-sambanova-raises-1b-at-11b-valuation-5-months-after-last-mega-round.jpg"]
-thumbnail: "images/ai-chip-maker-sambanova-raises-1b-at-11b-valuation-5-months-after-last-mega-round.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-chip-maker-sambanova-raises-1b-at-11b-valuation-5-months-after-last-mega-round.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-chip-maker-sambanova-raises-1b-at-11b-valuation-5-months-after-last-mega-round.webp"
 description: "SambaNova raises $1 billion at $11 billion valuation, led by General Atlantic, 5 months after last round"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "SambaNova", "Funding"]

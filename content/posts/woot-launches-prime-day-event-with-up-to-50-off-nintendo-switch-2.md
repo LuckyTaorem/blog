@@ -2,8 +2,8 @@
 title: "Woot Prime Day Event"
 date: 2026-07-01T07:09:36.411477+05:30
 draft: false
-images: ["images/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2.jpg"]
-thumbnail: "images/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/woot-launches-prime-day-event-with-up-to-50-off-nintendo-switch-2.webp"
 description: "Woot launches Prime Day event with discounts on Nintendo Switch 2 and more."
 categories: ["Gaming"]
 tags: ["Prime Day", "Nintendo Switch 2", "Woot"]

@@ -2,8 +2,8 @@
 title: "NVIDIA CEO Admits AI Chip Diversion to China Amid Export Ban"
 date: 2026-12-05T17:59:45.054684+05:30
 draft: false
-images: ["images/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china.jpg"]
-thumbnail: "images/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china.webp"
 description: "NVIDIA’s Jensen Huang testified that AI accelerator chips were diverted to China, sparking a security backlash and prompting new compliance measures."
 categories: ["Security"]
 tags: ["NVIDIA", "AI chips", "Export controls"]

@@ -2,8 +2,8 @@
 title: "Apple Pays Tribute to Warren Buffett on Home Page"
 date: 2026-12-06T03:57:20.063676+05:30
 draft: false
-images: ["images/apple-homepage-honors-key-aapl-investor-warren-buffett.jpg"]
-thumbnail: "images/apple-homepage-honors-key-aapl-investor-warren-buffett.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homepage-honors-key-aapl-investor-warren-buffett.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-homepage-honors-key-aapl-investor-warren-buffett.webp"
 description: "Apple’s homepage now honors the late Warren Buffett, with remarks from Tim Cook and John Ternus, underscoring his influence on Apple’s culture."
 categories: ["Business"]
 tags: ["Apple", "Warren Buffett", "Corporate Culture"]

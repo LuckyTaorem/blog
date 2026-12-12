@@ -2,8 +2,8 @@
 title: "Stranger Than Heaven: A Grounded Spin‑Off of Like A Dragon"
 date: 2026-10-27T14:49:35.377711+05:30
 draft: false
-images: ["images/stranger-than-heaven-builds-its-identity-as-like-a-dragons-more-relentless-spin-off.jpg"]
-thumbnail: "images/stranger-than-heaven-builds-its-identity-as-like-a-dragons-more-relentless-spin-off.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/stranger-than-heaven-builds-its-identity-as-like-a-dragons-more-relentless-spin-off.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/stranger-than-heaven-builds-its-identity-as-like-a-dragons-more-relentless-spin-off.webp"
 description: "Explore Sega’s new Like A Dragon spin‑off, Stranger Than Heaven, with a deep, character‑driven narrative, advanced combat, and a semi‑open world. The game spans five decades of 1960s Shinjuku, featuring a complex arm‑controlled combat system, celebrity cameos, and a raw look at racial prejudice."
 categories: ["Gaming"]
 tags: ["Like A Dragon", "Stranger Than Heaven", "Sega"]

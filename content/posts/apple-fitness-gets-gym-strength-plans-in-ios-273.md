@@ -2,8 +2,8 @@
 title: "Apple Fitness+ Adds Gym Strength Plans in iOS 27.3"
 date: 2026-11-14T16:19:31.824047+05:30
 draft: false
-images: ["images/apple-fitness-gets-gym-strength-plans-in-ios-273.jpg"]
-thumbnail: "images/apple-fitness-gets-gym-strength-plans-in-ios-273.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-fitness-gets-gym-strength-plans-in-ios-273.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-fitness-gets-gym-strength-plans-in-ios-273.webp"
 description: "Apple Fitness+ adds Gym Strength, a plan that tailors reps, sets and load to your goals, equipment and schedule on iPhone, iPad and Watch."
 categories: ["Software"]
 tags: ["Apple Fitness+", "Gym Strength", "iOS 27.3"]

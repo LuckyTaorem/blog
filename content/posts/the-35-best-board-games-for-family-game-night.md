@@ -2,8 +2,8 @@
 title: "Modern Board Gaming: The Tech and Strategy Shift"
 date: 2026-07-21T22:38:01.003213+05:30
 draft: false
-images: ["images/the-35-best-board-games-for-family-game-night.jpg"]
-thumbnail: "images/the-35-best-board-games-for-family-game-night.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-35-best-board-games-for-family-game-night.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-35-best-board-games-for-family-game-night.webp"
 description: "Explore the evolution of family game nights through a deep dive into strategy, cooperative mechanics, and the integration of digital apps."
 categories: ["Gaming"]
 tags: ["Board Games", "Family Gaming", "Game Design"]

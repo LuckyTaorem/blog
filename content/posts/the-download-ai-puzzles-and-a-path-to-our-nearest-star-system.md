@@ -2,8 +2,8 @@
 title: "AI Puzzles, Alpha Centauri, and Namibia’s Hydrogen Leap"
 date: 2026-09-10T13:51:08.896781+05:30
 draft: false
-images: ["images/the-download-ai-puzzles-and-a-path-to-our-nearest-star-system.jpg"]
-thumbnail: "images/the-download-ai-puzzles-and-a-path-to-our-nearest-star-system.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ai-puzzles-and-a-path-to-our-nearest-star-system.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-ai-puzzles-and-a-path-to-our-nearest-star-system.webp"
 description: "From AI mastering NYT puzzles to a nonprofit’s Alpha Centauri launch and Namibia’s green hydrogen push, we dissect tech, risk, and future ahead today."
 categories: ["Space"]
 tags: ["AI", "Space Exploration", "Hydrogen Economy"]

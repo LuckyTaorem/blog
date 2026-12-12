@@ -2,8 +2,8 @@
 title: "Kevin Weil Joins Stoke Space Board"
 date: 2026-07-09T22:59:41.554476+05:30
 draft: false
-images: ["images/former-openai-exec-kevin-weil-is-now-on-the-board-of-stoke-space.jpg"]
-thumbnail: "images/former-openai-exec-kevin-weil-is-now-on-the-board-of-stoke-space.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/former-openai-exec-kevin-weil-is-now-on-the-board-of-stoke-space.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/former-openai-exec-kevin-weil-is-now-on-the-board-of-stoke-space.webp"
 description: "Former OpenAI executive Kevin Weil joins Stoke Space board to boost reusable rocket tech"
 categories: ["Space"]
 tags: ["Stoke Space", "Kevin Weil", "Reusable Rockets"]

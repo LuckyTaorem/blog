@@ -2,8 +2,8 @@
 title: "US Blocks Apple’s Chinese Memory Chip Purchase: Why It Matters"
 date: 2026-08-18T21:32:41.314514+05:30
 draft: false
-images: ["images/commerce-secretary-says-us-opposes-apple-buying-chinese-memory-chips.jpg"]
-thumbnail: "images/commerce-secretary-says-us-opposes-apple-buying-chinese-memory-chips.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/commerce-secretary-says-us-opposes-apple-buying-chinese-memory-chips.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/commerce-secretary-says-us-opposes-apple-buying-chinese-memory-chips.webp"
 description: "US opposes Apple’s plan to buy Chinese memory chips, citing national security risks. Explore the tech, geopolitical, and supply chain implications."
 categories: ["Business"]
 tags: ["Apple", "Semiconductors", "US-China Tech War", "Supply Chain", "National Security"]

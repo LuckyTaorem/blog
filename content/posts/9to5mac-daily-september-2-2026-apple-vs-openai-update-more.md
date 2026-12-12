@@ -2,8 +2,8 @@
 title: "9to5Mac Daily Recap & Stuff App: Apple Ecosystem Review"
 date: 2026-09-09T00:25:54.903379+05:30
 draft: false
-images: ["images/9to5mac-daily-september-2-2026-apple-vs-openai-update-more.jpg"]
-thumbnail: "images/9to5mac-daily-september-2-2026-apple-vs-openai-update-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-september-2-2026-apple-vs-openai-update-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-september-2-2026-apple-vs-openai-update-more.webp"
 description: "A deep dive into the 9to5Mac Daily podcast and Stuff to‑do app, covering technical design, Apple platform integration, and their broader industry impact."
 categories: ["Software"]
 tags: ["9to5Mac", "Podcast", "Productivity"]

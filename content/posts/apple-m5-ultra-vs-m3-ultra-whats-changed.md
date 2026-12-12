@@ -2,8 +2,8 @@
 title: "Apple M5 Ultra vs M3 Ultra: Architecture & Performance"
 date: 2026-08-28T21:09:51.812084+05:30
 draft: false
-images: ["images/apple-m5-ultra-vs-m3-ultra-whats-changed.jpg"]
-thumbnail: "images/apple-m5-ultra-vs-m3-ultra-whats-changed.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-m5-ultra-vs-m3-ultra-whats-changed.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-m5-ultra-vs-m3-ultra-whats-changed.webp"
 description: "A deep dive into Apple’s new M5 Ultra chip for Mac Studio, comparing its quad‑die design, CPU/GPU gains, memory bandwidth, and AI capabilities against the M3 Ultra."
 categories: ["Hardware"]
 tags: ["Apple Silicon", "M5 Ultra", "Mac Studio"]

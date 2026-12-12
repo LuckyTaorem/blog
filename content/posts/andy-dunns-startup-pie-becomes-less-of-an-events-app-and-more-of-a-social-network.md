@@ -2,8 +2,8 @@
 title: "Pie Shifts From Events App to Community‑First Social Network"
 date: 2026-08-26T22:07:49.069525+05:30
 draft: false
-images: ["images/andy-dunns-startup-pie-becomes-less-of-an-events-app-and-more-of-a-social-network.jpg"]
-thumbnail: "images/andy-dunns-startup-pie-becomes-less-of-an-events-app-and-more-of-a-social-network.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/andy-dunns-startup-pie-becomes-less-of-an-events-app-and-more-of-a-social-network.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/andy-dunns-startup-pie-becomes-less-of-an-events-app-and-more-of-a-social-network.webp"
 description: "Pie, the app founded by Andy Dunn, launches Community Homes to turn event‑centric browsing into lasting IRL groups, targeting Gen Z social clubs."
 categories: ["Business"]
 tags: ["Pie", "Community Homes", "Social Networking"]

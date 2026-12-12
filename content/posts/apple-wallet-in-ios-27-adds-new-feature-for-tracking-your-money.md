@@ -2,8 +2,8 @@
 title: "iPad Pro Mastery: Deep Dive into Apple’s Flagship Tablet"
 date: 2026-06-25T10:14:53.020097+05:30
 draft: false
-images: ["images/apple-wallet-in-ios-27-adds-new-feature-for-tracking-your-money.jpg"]
-thumbnail: "images/apple-wallet-in-ios-27-adds-new-feature-for-tracking-your-money.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-in-ios-27-adds-new-feature-for-tracking-your-money.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-in-ios-27-adds-new-feature-for-tracking-your-money.webp"
 description: "Dive deep into the iPad Pro’s hardware, software, and ecosystem—performance benchmarks, UI nuances, app optimization, and future roadmap insights for pros and enthusiasts."
 categories: ["Hardware"]
 tags: ["iPad", "Apple", "Tech Review"]

@@ -2,8 +2,8 @@
 title: "The Sperm-Maxxing Bros Are Actually Onto Something"
 date: 2026-06-18T13:30:42.922390+00:00
 draft: false
-images: ["images/the-sperm-maxxing-bros-are-actually-onto-something.jpg"]
-thumbnail: "images/the-sperm-maxxing-bros-are-actually-onto-something.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-sperm-maxxing-bros-are-actually-onto-something.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-sperm-maxxing-bros-are-actually-onto-something.webp"
 description: "Wellness influencers tackle male fertility, separating science-backed methods from speculative advice affecting male health and wellness."
 categories: ["Healthcare Tech"]
 tags: ["Fertility", "Male Infertility", "Wellness Influencers", "Sperm Health"]

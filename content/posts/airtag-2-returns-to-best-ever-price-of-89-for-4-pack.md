@@ -2,8 +2,8 @@
 title: "Apple AirTag 2 Hits All‑Time Low $89 for 4‑Pack"
 date: 2026-07-24T11:43:49.609359+05:30
 draft: false
-images: ["images/airtag-2-returns-to-best-ever-price-of-89-for-4-pack.jpg"]
-thumbnail: "images/airtag-2-returns-to-best-ever-price-of-89-for-4-pack.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airtag-2-returns-to-best-ever-price-of-89-for-4-pack.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airtag-2-returns-to-best-ever-price-of-89-for-4-pack.webp"
 description: "Apple’s AirTag 2 4‑pack falls to a record $89, featuring UWB precision finding up to 50% farther, reviving interest in Apple’s tracking ecosystem."
 categories: ["Hardware"]
 tags: ["AirTag", "Apple", "UWB"]

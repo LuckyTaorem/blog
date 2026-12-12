@@ -2,8 +2,8 @@
 title: "Joby Aviation's $500M Defense Acquisition Explained"
 date: 2026-08-13T12:04:05.843967+05:30
 draft: false
-images: ["images/joby-flexes-military-muscle-with-500-million-defense-acquisition.jpg"]
-thumbnail: "images/joby-flexes-military-muscle-with-500-million-defense-acquisition.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/joby-flexes-military-muscle-with-500-million-defense-acquisition.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/joby-flexes-military-muscle-with-500-million-defense-acquisition.webp"
 description: "Joby Aviation’s $500 million acquisition of Dayton‑based Resonant Sciences expands its military footprint while keeping air‑taxi plans on track for 2026."
 categories: ["Business"]
 tags: ["Joby Aviation", "Defense", "Acquisition"]

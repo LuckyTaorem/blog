@@ -2,8 +2,8 @@
 title: "Prime Intellect Raises $130M"
 date: 2026-07-09T08:42:16.460671+05:30
 draft: false
-images: ["images/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents.jpg"]
-thumbnail: "images/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents.webp"
 description: "Prime Intellect raises $130M Series A to help enterprises build AI agents"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Prime Intellect", "Series A Funding"]

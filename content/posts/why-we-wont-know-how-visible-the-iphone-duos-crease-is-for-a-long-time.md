@@ -2,8 +2,8 @@
 title: "Apple iPhone Duo Foldable: Crease Visibility Test"
 date: 2026-10-01T15:54:37.613553+05:30
 draft: false
-images: ["images/why-we-wont-know-how-visible-the-iphone-duos-crease-is-for-a-long-time.jpg"]
-thumbnail: "images/why-we-wont-know-how-visible-the-iphone-duos-crease-is-for-a-long-time.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-we-wont-know-how-visible-the-iphone-duos-crease-is-for-a-long-time.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-we-wont-know-how-visible-the-iphone-duos-crease-is-for-a-long-time.webp"
 description: "Apple’s iPhone Duo foldable adds a nano‑textured matte screen to hide the hinge crease, yet early hands‑on tests question durability and visibility."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Foldable Phones", "Display Technology"]

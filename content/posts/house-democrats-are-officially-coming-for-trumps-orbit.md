@@ -2,8 +2,8 @@
 title: "Democrats Probe Trump Family Finances and Crypto Deals"
 date: 2026-11-24T08:01:29.700664+05:30
 draft: false
-images: ["images/house-democrats-are-officially-coming-for-trumps-orbit.jpg"]
-thumbnail: "images/house-democrats-are-officially-coming-for-trumps-orbit.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/house-democrats-are-officially-coming-for-trumps-orbit.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/house-democrats-are-officially-coming-for-trumps-orbit.webp"
 description: "House Democrats, led by Rep. Robert Garcia, launch investigations into Trump family ventures, crypto firm World Liberty, and alleged conflicts."
 categories: ["Legal/Compliance"]
 tags: ["Trump investigations", "crypto regulation", "political oversight"]

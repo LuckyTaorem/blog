@@ -2,8 +2,8 @@
 title: "iOS 27 Introduces Custom Three‑Band EQ for AirPods"
 date: 2026-08-08T10:08:55.993297+05:30
 draft: false
-images: ["images/set-a-custom-eq-for-your-airpods-in-ios-27.jpg"]
-thumbnail: "images/set-a-custom-eq-for-your-airpods-in-ios-27.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/set-a-custom-eq-for-your-airpods-in-ios-27.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/set-a-custom-eq-for-your-airpods-in-ios-27.webp"
 description: "iOS 27 adds a device‑specific three‑band equalizer for AirPods Pro 2/3, AirPods 4 and AirPods Max 2, syncing settings across iPhone, iPad and Mac."
 categories: ["Hardware"]
 tags: ["AirPods","iOS 27","Equalizer"]

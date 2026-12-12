@@ -2,8 +2,8 @@
 title: "Apple Eyes 2027 Glass-Centric iPhone for 20th Year"
 date: 2026-08-15T14:34:44.023395+05:30
 draft: false
-images: ["images/apple-still-planning-glass-centric-iphone-redesign-for-2027.jpg"]
-thumbnail: "images/apple-still-planning-glass-centric-iphone-redesign-for-2027.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-still-planning-glass-centric-iphone-redesign-for-2027.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-still-planning-glass-centric-iphone-redesign-for-2027.webp"
 description: "Apple’s 2027 iPhone 20th‑anniversary model will feature a glass‑centric design with front and rear glass wraps and a metal band, Gurman reports."
 categories: ["Hardware"]
 tags: ["20th‑Anniversary iPhone", "Bloomberg", "Mark Gurman"]

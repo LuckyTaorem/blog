@@ -2,8 +2,8 @@
 title: "Uber Cuts 10% of Workforce, Reshapes Rideshare Ops"
 date: 2026-09-05T00:02:30.246966+05:30
 draft: false
-images: ["images/uber-is-laying-off-10-of-staff-or-3300-people.jpg"]
-thumbnail: "images/uber-is-laying-off-10-of-staff-or-3300-people.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-is-laying-off-10-of-staff-or-3300-people.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/uber-is-laying-off-10-of-staff-or-3300-people.webp"
 description: "Uber announces a 10% staff reduction—3,300 jobs—targeting management layers, remote roles, and consolidating engineering, delivery, and robotaxi units."
 categories: ["Business"]
 tags: ["Uber", "Layoffs", "Ridesharing"]

@@ -2,8 +2,8 @@
 title: "When a Parrot Nibbles Your Keyboard: WFH Pet Dynamics"
 date: 2026-08-20T21:34:12.155753+05:30
 draft: false
-images: ["images/my-parrot-ate-my-keyboard.jpg"]
-thumbnail: "images/my-parrot-ate-my-keyboard.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/my-parrot-ate-my-keyboard.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/my-parrot-ate-my-keyboard.webp"
 description: "A deep dive into the challenges and joys of working from home with a lively Senegal parrot, dogs, and a child, and how smart pet tech can help."
 categories: ["Hardware"]
 tags: ["WFH", "Pet Tech", "Parrot"]

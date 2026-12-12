@@ -2,8 +2,8 @@
 title: "Android Camera App Adds Color Grading, Goes iPhone"
 date: 2026-11-29T03:44:01.948798+05:30
 draft: false
-images: ["images/the-android-camera-app-that-doesnt-overprocess-adds-new-color-grading-sets-expands-to-iphone.jpg"]
-thumbnail: "images/the-android-camera-app-that-doesnt-overprocess-adds-new-color-grading-sets-expands-to-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-android-camera-app-that-doesnt-overprocess-adds-new-color-grading-sets-expands-to-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-android-camera-app-that-doesnt-overprocess-adds-new-color-grading-sets-expands-to-iphone.webp"
 description: "The minimalist Android camera app introduces new color‑grading presets and launches on iPhone, reshaping cross‑platform photo editing for creators."
 categories: ["Software"]
 tags: ["Android", "iOS", "Camera App"]

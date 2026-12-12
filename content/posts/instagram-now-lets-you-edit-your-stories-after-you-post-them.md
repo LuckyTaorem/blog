@@ -2,8 +2,8 @@
 title: "Instagram Now Lets You Edit Stories After Posting"
 date: 2026-11-22T02:30:31.582885+05:30
 draft: false
-images: ["images/instagram-now-lets-you-edit-your-stories-after-you-post-them.jpg"]
-thumbnail: "images/instagram-now-lets-you-edit-your-stories-after-you-post-them.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-now-lets-you-edit-your-stories-after-you-post-them.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/instagram-now-lets-you-edit-your-stories-after-you-post-them.webp"
 description: "Instagram adds a 15‑minute edit window for Stories, letting users adjust text, stickers, music and drawings without losing views, likes or replies."
 categories: ["Mobile Development"]
 tags: ["Instagram", "Stories", "Feature Update"]

@@ -2,8 +2,8 @@
 title: "Ben Lovejoy: Shaping EU Apple Coverage at 9to5Mac"
 date: 2026-08-14T21:55:16.712348+05:30
 draft: false
-images: ["images/china-now-even-less-likely-to-solve-apples-memory-crunch.jpg"]
-thumbnail: "images/china-now-even-less-likely-to-solve-apples-memory-crunch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/china-now-even-less-likely-to-solve-apples-memory-crunch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/china-now-even-less-likely-to-solve-apples-memory-crunch.webp"
 description: "Ben Lovejoy, 9to5Mac’s EU Editor, steers Apple coverage, influences policy dialogue, and shapes consumer expectations across Europe’s tech scene."
 categories: ["Software"]
 tags: ["Ben Lovejoy", "9to5Mac", "Apple EU coverage"]

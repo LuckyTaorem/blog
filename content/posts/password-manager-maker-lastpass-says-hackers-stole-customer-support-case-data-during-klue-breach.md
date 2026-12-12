@@ -2,8 +2,8 @@
 title: "LastPass Data Breach"
 date: 2026-07-04T12:05:51.360329+05:30
 draft: false
-images: ["images/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach.jpg"]
-thumbnail: "images/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/password-manager-maker-lastpass-says-hackers-stole-customer-support-case-data-during-klue-breach.webp"
 description: "LastPass notifies customers of data breach after Klue hack exposes personal info"
 categories: ["Security"]
 tags: ["LastPass", "Klue", "Data Breach", "Cybersecurity"]

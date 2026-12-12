@@ -2,8 +2,8 @@
 title: "Google Tests Gemini‑Powered Flipkart Purchases in India"
 date: 2026-09-29T02:52:14.034771+05:30
 draft: false
-images: ["images/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india.jpg"]
-thumbnail: "images/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india.webp"
 description: "Google’s AI Mode and Gemini let Indian shoppers buy smartphones and electronics from Walmart‑owned Flipkart in a limited test before Oct 2026 rollout."
 categories: ["Artificial Intelligence"]
 tags: ["Google Gemini", "Flipkart", "AI Commerce"]

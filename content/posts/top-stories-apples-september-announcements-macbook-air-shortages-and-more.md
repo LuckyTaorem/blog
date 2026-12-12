@@ -2,8 +2,8 @@
 title: "Apple September iPhone Event: Split Launch, Price Hikes"
 date: 2026-08-11T21:56:48.907834+05:30
 draft: false
-images: ["images/top-stories-apples-september-announcements-macbook-air-shortages-and-more.jpg"]
-thumbnail: "images/top-stories-apples-september-announcements-macbook-air-shortages-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-stories-apples-september-announcements-macbook-air-shortages-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/top-stories-apples-september-announcements-macbook-air-shortages-and-more.webp"
 description: "Apple's September iPhone showcase will debut a split iPhone 18 lineup, price‑jumping Pro models, Siri‑AI devices, camera‑enabled AirPods, and more."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Apple Event", "Tech Industry"]

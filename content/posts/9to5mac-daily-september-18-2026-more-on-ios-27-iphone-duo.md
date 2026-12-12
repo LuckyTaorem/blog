@@ -2,8 +2,8 @@
 title: "9to5Mac Daily Podcast: Reach, Sponsor Stuff & Impact"
 date: 2026-09-25T00:59:14.169181+05:30
 draft: false
-images: ["images/9to5mac-daily-september-18-2026-more-on-ios-27-iphone-duo.jpg"]
-thumbnail: "images/9to5mac-daily-september-18-2026-more-on-ios-27-iphone-duo.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-september-18-2026-more-on-ios-27-iphone-duo.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/9to5mac-daily-september-18-2026-more-on-ios-27-iphone-duo.webp"
 description: "Explore 9to5Mac Daily’s podcast platforms, sponsor Stuff’s to‑do app, why the recap matters for Apple fans, and its ripple effect on tech media."
 categories: ["Software"]
 tags: ["9to5Mac", "Podcast", "Stuff App"]

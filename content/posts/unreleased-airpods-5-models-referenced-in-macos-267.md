@@ -2,8 +2,8 @@
 title: "macOS Tahoe 26.7 Leak Shows Unreleased AirPods 5 Specs"
 date: 2026-08-24T09:52:52.331387+05:30
 draft: false
-images: ["images/unreleased-airpods-5-models-referenced-in-macos-267.jpg"]
-thumbnail: "images/unreleased-airpods-5-models-referenced-in-macos-267.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/unreleased-airpods-5-models-referenced-in-macos-267.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/unreleased-airpods-5-models-referenced-in-macos-267.webp"
 description: "macOS Tahoe 26.7 update references unreleased AirPods 5 models (B868M/E), hinting at new chip, ANC options, and potential Beats Solo Buds tie‑up."
 categories: ["Hardware"]
 tags: ["AirPods", "macOS", "AppleLeaks"]

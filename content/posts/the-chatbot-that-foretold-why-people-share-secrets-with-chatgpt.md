@@ -2,8 +2,8 @@
 title: "ELIZA Chatbot: AI Pioneer"
 date: 2026-07-17T22:11:39.403318+05:30
 draft: false
-images: ["images/the-chatbot-that-foretold-why-people-share-secrets-with-chatgpt.jpg"]
-thumbnail: "images/the-chatbot-that-foretold-why-people-share-secrets-with-chatgpt.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-chatbot-that-foretold-why-people-share-secrets-with-chatgpt.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-chatbot-that-foretold-why-people-share-secrets-with-chatgpt.webp"
 description: "Discover ELIZA, the pioneering chatbot that influenced AI development and human-computer interaction"
 categories: ["Artificial Intelligence"]
 tags: ["ELIZA Chatbot", "AI", "Human-Computer Interaction"]

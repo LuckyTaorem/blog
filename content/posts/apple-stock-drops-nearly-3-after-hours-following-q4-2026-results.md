@@ -2,8 +2,8 @@
 title: "Apple Q4 2026 Earnings: Stock Slip, Services Record"
 date: 2026-11-14T03:01:34.167756+05:30
 draft: false
-images: ["images/apple-stock-drops-nearly-3-after-hours-following-q4-2026-results.jpg"]
-thumbnail: "images/apple-stock-drops-nearly-3-after-hours-following-q4-2026-results.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stock-drops-nearly-3-after-hours-following-q4-2026-results.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stock-drops-nearly-3-after-hours-following-q4-2026-results.webp"
 description: "Apple’s Q4 2026 results show 12% revenue growth, record services, but an 8% wearables dip and a 10% iPad slump trigger a 3% after‑hours stock fall."
 categories: ["Business"]
 tags: ["Apple", "Earnings", "Stock"]

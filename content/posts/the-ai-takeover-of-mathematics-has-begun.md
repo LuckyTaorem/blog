@@ -2,8 +2,8 @@
 title: "OpenAI Cracks Ten Decades‑Old Math Problems with AI Now"
 date: 2026-08-13T12:05:29.308485+05:30
 draft: false
-images: ["images/the-ai-takeover-of-mathematics-has-begun.jpg"]
-thumbnail: "images/the-ai-takeover-of-mathematics-has-begun.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-ai-takeover-of-mathematics-has-begun.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-ai-takeover-of-mathematics-has-begun.webp"
 description: "OpenAI’s AI system solved ten math problems, prompting Fields Medalist James Maynard to reflect on AI’s disruptive role in mathematics and shifts."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "Mathematics", "AI research"]

@@ -2,8 +2,8 @@
 title: "Acer Vero 16: Repairable Laptop Redefines Longevity"
 date: 2026-09-07T14:08:19.080614+05:30
 draft: false
-images: ["images/acers-vero-16-laptop-is-built-to-be-easily-repaired.jpg"]
-thumbnail: "images/acers-vero-16-laptop-is-built-to-be-easily-repaired.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-vero-16-laptop-is-built-to-be-easily-repaired.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/acers-vero-16-laptop-is-built-to-be-easily-repaired.webp"
 description: "Acer’s Vero 16 laptop focuses on repairability with tool‑free access, modular parts and up‑to‑two‑generation CPU upgrades, arriving in EMEA early 2027."
 categories: ["Hardware"]
 tags: ["Acer Vero 16", "Repairability", "Laptop Design"]

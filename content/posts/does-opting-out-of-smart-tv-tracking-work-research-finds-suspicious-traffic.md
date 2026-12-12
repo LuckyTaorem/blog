@@ -2,8 +2,8 @@
 title: "Smart TV Opt‑Out Fails: ACR Tracking Still Active"
 date: 2026-10-26T14:48:08.993595+05:30
 draft: false
-images: ["images/does-opting-out-of-smart-tv-tracking-work-research-finds-suspicious-traffic.jpg"]
-thumbnail: "images/does-opting-out-of-smart-tv-tracking-work-research-finds-suspicious-traffic.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/does-opting-out-of-smart-tv-tracking-work-research-finds-suspicious-traffic.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/does-opting-out-of-smart-tv-tracking-work-research-finds-suspicious-traffic.webp"
 description: "Northeastern University research shows Samsung, Vizio and Roku smart TVs keep sending ACR data after users disable tracking, sparking privacy concerns."
 categories: ["Security"]
 tags: ["Smart TV", "ACR", "Privacy"]

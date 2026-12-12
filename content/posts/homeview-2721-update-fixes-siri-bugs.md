@@ -2,8 +2,8 @@
 title: "Apple Home View 27.2.1 Update Fixes Critical Siri Bugs"
 date: 2026-11-29T17:58:22.231575+05:30
 draft: false
-images: ["images/homeview-2721-update-fixes-siri-bugs.jpg"]
-thumbnail: "images/homeview-2721-update-fixes-siri-bugs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homeview-2721-update-fixes-siri-bugs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/homeview-2721-update-fixes-siri-bugs.webp"
 description: "Apple's Home View 27.2.1 patch resolves Siri request failures, Shared Album download glitches, and hub removal bugs, restoring smart‑home control."
 categories: ["Software"]
 tags: ["Home View", "Siri", "Apple Update"]

@@ -2,8 +2,8 @@
 title: "Bryte vs Tempur‑Active: 2026’s Smart Bed Showdown"
 date: 2026-11-24T08:00:38.089969+05:30
 draft: false
-images: ["images/best-smart-bed-of-2026-bryte-and-tempur-pedic.jpg"]
-thumbnail: "images/best-smart-bed-of-2026-bryte-and-tempur-pedic.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-smart-bed-of-2026-bryte-and-tempur-pedic.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-smart-bed-of-2026-bryte-and-tempur-pedic.webp"
 description: "Explore the 2026 battle between Bryte Balance Pro and Tempur‑Active Breeze, dissecting tech, pricing, and sleep‑tracking nuances for smart bed."
 categories: ["Hardware"]
 tags: ["Smart Beds", "Sleep Tech", "Bryte"]

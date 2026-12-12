@@ -2,8 +2,8 @@
 title: "Microsoft Xbox Cuts 1600 Jobs"
 date: 2026-07-09T23:01:01.435117+05:30
 draft: false
-images: ["images/if-microsoft-sold-off-xbox-who-would-even-buy-it.jpg"]
-thumbnail: "images/if-microsoft-sold-off-xbox-who-would-even-buy-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-microsoft-sold-off-xbox-who-would-even-buy-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/if-microsoft-sold-off-xbox-who-would-even-buy-it.webp"
 description: "Microsoft lays off 1600 Xbox workers, sheds four studios, focusing on big games and AI investments"
 categories: ["Gaming"]
 tags: ["Microsoft", "Xbox", "Gaming Industry"]

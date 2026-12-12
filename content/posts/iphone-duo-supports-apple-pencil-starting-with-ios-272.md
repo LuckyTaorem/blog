@@ -2,8 +2,8 @@
 title: "iPhone Duo Gains Apple Pencil Support in iOS 27.2"
 date: 2026-10-30T15:53:17.147297+05:30
 draft: false
-images: ["images/iphone-duo-supports-apple-pencil-starting-with-ios-272.jpg"]
-thumbnail: "images/iphone-duo-supports-apple-pencil-starting-with-ios-272.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-supports-apple-pencil-starting-with-ios-272.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-supports-apple-pencil-starting-with-ios-272.webp"
 description: "Apple’s iPhone Duo will finally support the USB‑C Apple Pencil with iOS 27.2, unlocking drawing, annotation and scrolling on both screens now."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Apple Pencil", "iOS 27.2"]

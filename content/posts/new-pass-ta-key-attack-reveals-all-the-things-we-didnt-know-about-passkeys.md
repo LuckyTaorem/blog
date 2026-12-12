@@ -2,8 +2,8 @@
 title: "Pass‑ta‑key Attack Exposes Google Passkeys on Windows"
 date: 2026-08-16T09:39:59.415840+05:30
 draft: false
-images: ["images/new-pass-ta-key-attack-reveals-all-the-things-we-didnt-know-about-passkeys.jpg"]
-thumbnail: "images/new-pass-ta-key-attack-reveals-all-the-things-we-didnt-know-about-passkeys.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-pass-ta-key-attack-reveals-all-the-things-we-didnt-know-about-passkeys.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-pass-ta-key-attack-reveals-all-the-things-we-didnt-know-about-passkeys.webp"
 description: "Arie Olshtein’s Pass‑ta‑key attack extracts every Google Password Manager passkey on Windows, proving malware can bypass TPM‑only storage assumptions."
 categories: ["Security"]
 tags: ["Passkeys", "Malware", "TPM"]

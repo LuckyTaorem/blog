@@ -2,8 +2,8 @@
 title: "Why Gaming Laptops Lose Speed During Unplugged Play"
 date: 2026-12-12T01:33:06.295165+05:30
 draft: false
-images: ["images/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance.jpg"]
-thumbnail: "images/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance.webp"
 description: "Gaming laptops throttle CPU and GPU when running on battery to protect battery life, causing noticeable FPS drops versus plugged‑in performance."
 categories: ["Gaming"]
 tags: ["gaming laptops", "battery performance", "GPU throttling"]

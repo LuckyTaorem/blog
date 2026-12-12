@@ -2,8 +2,8 @@
 title: "RTX Spark Compact Desktops: Local AI Powerhouse"
 date: 2026-12-02T18:44:04.297877+05:30
 draft: false
-images: ["images/nvidia-rtx-spark-compact-desktops-out-now.jpg"]
-thumbnail: "images/nvidia-rtx-spark-compact-desktops-out-now.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-rtx-spark-compact-desktops-out-now.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-rtx-spark-compact-desktops-out-now.webp"
 description: "Discover NVIDIA’s RTX Spark compact desktops—ASUS, Dell, MSI—offering Grace CPU, Blackwell GPU, unified memory, and native Windows‑on‑Arm workflows."
 categories: ["Hardware"]
 tags: ["NVIDIA", "RTX Spark", "AI Workstation"]

@@ -2,8 +2,8 @@
 title: "Crypto Inheritance Guide: Custodial vs Non‑Custodial"
 date: 2026-10-20T02:11:12.610633+05:30
 draft: false
-images: ["images/dont-let-a-crypto-inheritance-get-stuck-on-the-blockchain.jpg"]
-thumbnail: "images/dont-let-a-crypto-inheritance-get-stuck-on-the-blockchain.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-let-a-crypto-inheritance-get-stuck-on-the-blockchain.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/dont-let-a-crypto-inheritance-get-stuck-on-the-blockchain.webp"
 description: "Explore technical challenges of passing crypto assets to heirs, compare custodial vs non‑custodial wallets, and learn practical inheritance tactics."
 categories: ["Legal/Compliance"]
 tags: ["crypto inheritance", "custodial wallets", "estate planning"]

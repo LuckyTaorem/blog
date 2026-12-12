@@ -2,8 +2,8 @@
 title: "Hulk Meets Punisher: Spider-Man's Deadliest Alliance"
 date: 2023-01-01T13:33:49.186072+00:00
 draft: false
-images: ["images/hulk-punisher-join-peter-parker-in-spider-man-brand-new-day-trailer.jpg"]
-thumbnail: "images/hulk-punisher-join-peter-parker-in-spider-man-brand-new-day-trailer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hulk-punisher-join-peter-parker-in-spider-man-brand-new-day-trailer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hulk-punisher-join-peter-parker-in-spider-man-brand-new-day-trailer.webp"
 description: "Marvel fans unite as Hulk and Punisher team up with Peter Parker in Spider-Man: Brand New Day, a game-changing trailer reveals a new alliance."
 categories: ["Gaming"]
 tags: ["Marvel", "Spider-Man", "Gaming News", "Trailers"]

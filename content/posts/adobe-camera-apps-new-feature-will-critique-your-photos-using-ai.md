@@ -2,8 +2,8 @@
 title: "Adobe's Project Indigo Brings AI Photo Critique to iOS"
 date: 2026-07-20T22:29:13.665772+05:30
 draft: false
-images: ["images/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai.jpg"]
-thumbnail: "images/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/adobe-camera-apps-new-feature-will-critique-your-photos-using-ai.webp"
 description: "Adobe adds AI‑driven tools to its iOS camera, Project Indigo, delivering photo critique, object removal, depth‑of‑field and style new transfer."
 categories: ["Creative/Design"]
 tags: ["Adobe", "AI", "iOS"]

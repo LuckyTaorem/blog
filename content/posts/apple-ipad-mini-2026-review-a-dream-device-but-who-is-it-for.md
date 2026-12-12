@@ -2,8 +2,8 @@
 title: "Apple iPad Mini 2026 Review: OLED Power in a Pocket Pro"
 date: 2026-11-07T02:30:37.109197+05:30
 draft: false
-images: ["images/apple-ipad-mini-2026-review-a-dream-device-but-who-is-it-for.jpg"]
-thumbnail: "images/apple-ipad-mini-2026-review-a-dream-device-but-who-is-it-for.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ipad-mini-2026-review-a-dream-device-but-who-is-it-for.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-ipad-mini-2026-review-a-dream-device-but-who-is-it-for.webp"
 description: "Apple’s 8th‑gen iPad Mini adds an OLED screen, A20 Pro chip, IP67 water resistance and 12 GB RAM, but its $699‑$1,099 price raises questions about its audience."
 categories: ["Hardware"]
 tags: ["iPad Mini", "OLED", "Apple", "A20 Pro"]

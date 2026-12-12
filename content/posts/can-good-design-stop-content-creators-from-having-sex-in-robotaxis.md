@@ -2,8 +2,8 @@
 title: "Sex in Robotaxis: Privacy, Design, and Legal Fallout"
 date: 2026-10-06T16:12:07.527759+05:30
 draft: false
-images: ["images/can-good-design-stop-content-creators-from-having-sex-in-robotaxis.jpg"]
-thumbnail: "images/can-good-design-stop-content-creators-from-having-sex-in-robotaxis.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-good-design-stop-content-creators-from-having-sex-in-robotaxis.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-good-design-stop-content-creators-from-having-sex-in-robotaxis.webp"
 description: "Exploring sexual activity in driverless robotaxis, privacy risks, human‑factors research, and regulatory hurdles for Tesla, Cruise and Waymo."
 categories: ["Robotics"]
 tags: ["autonomous vehicles", "privacy", "human factors"]

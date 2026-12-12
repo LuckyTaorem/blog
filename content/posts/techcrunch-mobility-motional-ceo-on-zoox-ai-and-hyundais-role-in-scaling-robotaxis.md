@@ -2,8 +2,8 @@
 title: "Motional Robotaxi Goes Driverless in Vegas, Meets Zoox"
 date: 2026-12-07T19:32:30.252293+05:30
 draft: false
-images: ["images/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis.jpg"]
-thumbnail: "images/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis.webp"
 description: "Motional’s fully driverless robotaxi service launches in Las Vegas via Uber, marking the first city where Motional and rival Zoox share the same app."
 categories: ["Robotics"]
 tags: ["autonomous vehicles", "robotaxi", "Motional"]

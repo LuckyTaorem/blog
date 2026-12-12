@@ -2,8 +2,8 @@
 title: "Flash Flood in Lanesville: Lessons, Tech & Future Alerts"
 date: 2026-09-22T01:36:15.495781+05:30
 draft: false
-images: ["images/flash-floods-can-strike-without-warning-this-new-technology-could-change-that.jpg"]
-thumbnail: "images/flash-floods-can-strike-without-warning-this-new-technology-could-change-that.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/flash-floods-can-strike-without-warning-this-new-technology-could-change-that.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/flash-floods-can-strike-without-warning-this-new-technology-could-change-that.webp"
 description: "A sudden June 9 flash flood in Lanesville, Indiana exposed gaps in early‑warning tech. We examine the event, its impact, and emerging solutions."
 categories: ["Hardware"]
 tags: ["Flash Flood", "Early Warning Systems", "IoT"]

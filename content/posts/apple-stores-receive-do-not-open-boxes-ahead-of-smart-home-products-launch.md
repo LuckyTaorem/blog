@@ -2,8 +2,8 @@
 title: "Apple Stores Get Do‑Not‑Open Boxes for Smart Home"
 date: 2026-10-11T00:59:36.388021+05:30
 draft: false
-images: ["images/apple-stores-receive-do-not-open-boxes-ahead-of-smart-home-products-launch.jpg"]
-thumbnail: "images/apple-stores-receive-do-not-open-boxes-ahead-of-smart-home-products-launch.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-receive-do-not-open-boxes-ahead-of-smart-home-products-launch.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-stores-receive-do-not-open-boxes-ahead-of-smart-home-products-launch.webp"
 description: "Apple stores worldwide got sealed 'Do Not Open Until Oct 8' boxes, signaling a coordinated launch of Smart Home Hub and updated devices on Oct 13."
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "Retail"]

@@ -2,8 +2,8 @@
 title: "US Approves Mirror Satellite"
 date: 2026-07-17T22:13:36.787611+05:30
 draft: false
-images: ["images/the-us-approves-launch-of-mirror-satellite-that-can-reflect-sunlight-and-illuminate-the-earth-at-night.jpg"]
-thumbnail: "images/the-us-approves-launch-of-mirror-satellite-that-can-reflect-sunlight-and-illuminate-the-earth-at-night.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-us-approves-launch-of-mirror-satellite-that-can-reflect-sunlight-and-illuminate-the-earth-at-night.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-us-approves-launch-of-mirror-satellite-that-can-reflect-sunlight-and-illuminate-the-earth-at-night.webp"
 description: "US FCC authorizes Reflect Orbital to launch mirror satellite Eärendil-1"
 categories: ["Space"]
 tags: ["Satellite", "Space Technology", "FCC"]

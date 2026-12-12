@@ -2,8 +2,8 @@
 title: "Framework Laptop 12: Linux Wins, Windows Still a Hassle"
 date: 2026-12-08T10:04:07.016320+05:30
 draft: false
-images: ["images/frameworks-laptop-12-is-still-flawed-but-its-more-fun-with-linux.jpg"]
-thumbnail: "images/frameworks-laptop-12-is-still-flawed-but-its-more-fun-with-linux.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/frameworks-laptop-12-is-still-flawed-but-its-more-fun-with-linux.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/frameworks-laptop-12-is-still-flawed-but-its-more-fun-with-linux.webp"
 description: "Framework Laptop 12’s modular design and Intel Wildcat Lake CPU make Linux smoother, while Windows 11 still leans on Microsoft services and ecosystem."
 categories: ["Hardware"]
 tags: ["Framework Laptop", "Linux", "Modular PC"]

@@ -2,8 +2,8 @@
 title: "GM’s Onward Push: AI, EVs, and the Future of Mobility"
 date: 2026-10-23T14:20:47.146212+05:30
 draft: false
-images: ["images/gm-promises-smarter-cars-faster-updates-and-autonomous-dry-cleaning-runs.jpg"]
-thumbnail: "images/gm-promises-smarter-cars-faster-updates-and-autonomous-dry-cleaning-runs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-promises-smarter-cars-faster-updates-and-autonomous-dry-cleaning-runs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/gm-promises-smarter-cars-faster-updates-and-autonomous-dry-cleaning-runs.webp"
 description: "Explore GM’s Onward event unveiling AI, EV, and autonomous strategies, the shift to software‑defined mobility, and its battle against tech‑heavy rivals."
 categories: ["Artificial Intelligence"]
 tags: ["GM", "AI", "EV"]

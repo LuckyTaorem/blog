@@ -2,8 +2,8 @@
 title: "Whoop Fitness Tracker Review"
 date: 2026-06-23T00:07:02.552908+00:00
 draft: false
-images: ["images/whoop-promo-codes-20-off-this-june-2026.jpg"]
-thumbnail: "images/whoop-promo-codes-20-off-this-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whoop-promo-codes-20-off-this-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whoop-promo-codes-20-off-this-june-2026.webp"
 description: "Discover the Whoop fitness tracker and its exhaustive activity tracking and biometric data features"
 categories: ["Hardware"]
 tags: ["Fitness Tracker", "Whoop", "Biohacking", "Health Monitoring"]

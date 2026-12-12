@@ -2,8 +2,8 @@
 title: "Open AI Launches Bug Fix"
 date: 2026-07-02T22:43:26.468747+05:30
 draft: false
-images: ["images/openai-launches-new-initiative-to-help-find-and-patch-open-source-bugs.jpg"]
-thumbnail: "images/openai-launches-new-initiative-to-help-find-and-patch-open-source-bugs.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-launches-new-initiative-to-help-find-and-patch-open-source-bugs.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-launches-new-initiative-to-help-find-and-patch-open-source-bugs.webp"
 description: "Open AI launches initiative to find and patch open source bugs with Trail of Bits"
 categories: ["Software"]
 tags: ["Open AI", "Trail of Bits", "Open Source", "Cybersecurity"]

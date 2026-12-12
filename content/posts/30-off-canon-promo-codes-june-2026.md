@@ -2,8 +2,8 @@
 title: "Canon Promo Codes"
 date: 2026-07-03T12:18:34.664495+05:30
 draft: false
-images: ["images/30-off-canon-promo-codes-june-2026.jpg"]
-thumbnail: "images/30-off-canon-promo-codes-june-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/30-off-canon-promo-codes-june-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/30-off-canon-promo-codes-june-2026.webp"
 description: "Save up to $1,600 on Canon cameras, lenses, and accessories with promo codes and discounts"
 categories: ["Hardware"]
 tags: ["Canon", "Photography", "Promo Codes", "Discounts"]

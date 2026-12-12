@@ -2,8 +2,8 @@
 title: "Suno v6: AI Music Model Replaces Unlicensed Version"
 date: 2026-09-11T13:45:58.907485+05:30
 draft: false
-images: ["images/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up.jpg"]
-thumbnail: "images/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up.webp"
 description: "Suno unveils v6, an AI music suite trained on licensed tracks from Warner, BMG and Believe, aiming to resolve lawsuits and unlock revenue streams."
 categories: ["Artificial Intelligence"]
 tags: ["AI Music", "Suno v6", "Music Licensing"]

@@ -2,8 +2,8 @@
 title: "Indie Game Roundup: New Releases, Sales & Tech Insights"
 date: 2026-08-10T21:57:38.433322+05:30
 draft: false
-images: ["images/big-walk-retro-electronic-repairs-and-other-new-indie-games-worth-checking-out.jpg"]
-thumbnail: "images/big-walk-retro-electronic-repairs-and-other-new-indie-games-worth-checking-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/big-walk-retro-electronic-repairs-and-other-new-indie-games-worth-checking-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/big-walk-retro-electronic-repairs-and-other-new-indie-games-worth-checking-out.webp"
 description: "Explore new indie titles, dive into Steam’s Cyberpunk Fest and Kitfox sales, and see why Turnip Mountain and Overcooked matter for gamers & creators."
 categories: ["Gaming"]
 tags: ["Indie Games", "Steam Sale", "Game Development"]

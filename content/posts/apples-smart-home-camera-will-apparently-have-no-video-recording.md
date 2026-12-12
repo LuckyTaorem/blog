@@ -2,8 +2,8 @@
 title: "Apple’s New Smart‑Home Camera: No Video, All AI Innovation"
 date: 2026-10-10T15:36:45.323993+05:30
 draft: false
-images: ["images/apples-smart-home-camera-will-apparently-have-no-video-recording.jpg"]
-thumbnail: "images/apples-smart-home-camera-will-apparently-have-no-video-recording.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-smart-home-camera-will-apparently-have-no-video-recording.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apples-smart-home-camera-will-apparently-have-no-video-recording.webp"
 description: "Apple is rumored to launch a sensor‑based smart‑home camera that never records video, using AI to analyze the environment. What does this mean?"
 categories: ["Hardware"]
 tags: ["Apple", "Smart Home", "AI"]

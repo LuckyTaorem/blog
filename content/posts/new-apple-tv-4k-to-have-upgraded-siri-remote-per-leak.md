@@ -2,8 +2,8 @@
 title: "Handling Empty Raw Data in News Automation Systems"
 date: 2026-08-22T21:19:10.729063+05:30
 draft: false
-images: ["images/new-apple-tv-4k-to-have-upgraded-siri-remote-per-leak.jpg"]
-thumbnail: "images/new-apple-tv-4k-to-have-upgraded-siri-remote-per-leak.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4k-to-have-upgraded-siri-remote-per-leak.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-apple-tv-4k-to-have-upgraded-siri-remote-per-leak.webp"
 description: "Explore why missing raw text plagues automated news pipelines, the technical fallout, mitigation tactics, and future‑proofing strategies for media."
 categories: ["Software"]
 tags: ["Data Pipelines", "Content Management", "Automation"]

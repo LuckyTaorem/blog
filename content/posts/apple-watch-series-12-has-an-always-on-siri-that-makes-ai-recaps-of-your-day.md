@@ -2,8 +2,8 @@
 title: "Apple Watch Series 12: S11 Chip, AI Siri & Live Rewind"
 date: 2026-09-12T00:13:49.413143+05:30
 draft: false
-images: ["images/apple-watch-series-12-has-an-always-on-siri-that-makes-ai-recaps-of-your-day.jpg"]
-thumbnail: "images/apple-watch-series-12-has-an-always-on-siri-that-makes-ai-recaps-of-your-day.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-has-an-always-on-siri-that-makes-ai-recaps-of-your-day.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-watch-series-12-has-an-always-on-siri-that-makes-ai-recaps-of-your-day.webp"
 description: "Apple unveils the Watch Series 12 with the new S11 processor, AI‑powered Siri features like Live Rewind and ambient listening, starting at $399."
 categories: ["Hardware"]
 tags: ["Apple Watch", "S11 chip", "Siri AI"]

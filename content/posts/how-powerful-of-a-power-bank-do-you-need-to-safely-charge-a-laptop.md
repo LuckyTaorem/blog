@@ -2,8 +2,8 @@
 title: "How to Choose the Right Power Bank for Laptop Charging"
 date: 2026-10-01T15:55:34.728978+05:30
 draft: false
-images: ["images/how-powerful-of-a-power-bank-do-you-need-to-safely-charge-a-laptop.jpg"]
-thumbnail: "images/how-powerful-of-a-power-bank-do-you-need-to-safely-charge-a-laptop.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-powerful-of-a-power-bank-do-you-need-to-safely-charge-a-laptop.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-powerful-of-a-power-bank-do-you-need-to-safely-charge-a-laptop.webp"
 description: "Learn why mAh misleads, calculate Wh and W, and pick a USB‑C PD power bank that safely matches your laptop’s demand while staying airline‑friendly."
 categories: ["Hardware"]
 tags: ["Power Bank", "USB-C PD", "Laptop Charging"]

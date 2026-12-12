@@ -2,8 +2,8 @@
 title: "Sony Brings AI Upscaling to Standard PS5 with QSSR"
 date: 2026-10-04T15:32:49.191511+05:30
 draft: false
-images: ["images/sony-brings-ai-graphics-upscaling-to-the-regular-ps5.jpg"]
-thumbnail: "images/sony-brings-ai-graphics-upscaling-to-the-regular-ps5.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-brings-ai-graphics-upscaling-to-the-regular-ps5.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sony-brings-ai-graphics-upscaling-to-the-regular-ps5.webp"
 description: "Sony's Quick Spectral Super Resolution (QSSR) adds AI upscaling to the base PS5, delivering a 1440p boost despite lacking dedicated ML hardware."
 categories: ["Gaming"]
 tags: ["PlayStation 5", "AI Upscaling", "QSSR"]

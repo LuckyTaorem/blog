@@ -2,8 +2,8 @@
 title: "OpenAI Faces 30 New Lawsuits Over Tumbler Ridge Shooting"
 date: 2026-09-05T19:42:54.505113+05:30
 draft: false
-images: ["images/openai-accused-of-aiding-and-abetting-tumbler-ridge-mass-shooting-in-dozens-of-new-lawsuits.jpg"]
-thumbnail: "images/openai-accused-of-aiding-and-abetting-tumbler-ridge-mass-shooting-in-dozens-of-new-lawsuits.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-accused-of-aiding-and-abetting-tumbler-ridge-mass-shooting-in-dozens-of-new-lawsuits.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/openai-accused-of-aiding-and-abetting-tumbler-ridge-mass-shooting-in-dozens-of-new-lawsuits.webp"
 description: "Thirty new lawsuits accuse OpenAI of aiding a Canadian school shooter. The case exposes AI moderation gaps and corporate accountability for policy."
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "AI Safety", "Legal"]

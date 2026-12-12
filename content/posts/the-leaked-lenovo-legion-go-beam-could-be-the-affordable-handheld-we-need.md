@@ -2,8 +2,8 @@
 title: "Lenovo Legion Go Beam: Affordable Handheld Gaming PC"
 date: 2026-11-22T02:30:42.283563+05:30
 draft: false
-images: ["images/the-leaked-lenovo-legion-go-beam-could-be-the-affordable-handheld-we-need.jpg"]
-thumbnail: "images/the-leaked-lenovo-legion-go-beam-could-be-the-affordable-handheld-we-need.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-leaked-lenovo-legion-go-beam-could-be-the-affordable-handheld-we-need.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-leaked-lenovo-legion-go-beam-could-be-the-affordable-handheld-we-need.webp"
 description: "Lenovo’s leaked Legion Go Beam promises a handheld gaming PC, retaining familiar grips while slashing ports and price to undercut $1k‑$2k rivals."
 categories: ["Gaming"]
 tags: ["Lenovo", "Legion Go Beam", "handheld gaming"]

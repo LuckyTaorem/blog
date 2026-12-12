@@ -2,8 +2,8 @@
 title: "iPhone 18 Pro: 256GB Base, 40% BOM Rise, Price Spike"
 date: 2026-08-16T09:41:57.962644+05:30
 draft: false
-images: ["images/iphone-18-pro-will-reportedly-start-with-256gb-of-storage.jpg"]
-thumbnail: "images/iphone-18-pro-will-reportedly-start-with-256gb-of-storage.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-will-reportedly-start-with-256gb-of-storage.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18-pro-will-reportedly-start-with-256gb-of-storage.webp"
 description: "Apple’s iPhone 18 Pro may retain a 256 GB base while a near‑40% BOM rise pushes the price $200‑$300 higher, reflecting wider component cost pressures."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "BOM cost", "Apple pricing"]

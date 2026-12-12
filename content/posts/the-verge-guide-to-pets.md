@@ -2,8 +2,8 @@
 title: "Smart Pet Gadgets: AI Litter Boxes, Fish Tanks & More"
 date: 2026-08-20T21:34:04.540869+05:30
 draft: false
-images: ["images/the-verge-guide-to-pets.jpg"]
-thumbnail: "images/the-verge-guide-to-pets.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-verge-guide-to-pets.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-verge-guide-to-pets.webp"
 description: "Explore how AI‑driven litter robots, smart fish tanks, pet scales and Google’s Pet Memory reshape pet care, the pitfalls of hype, and future trends."
 categories: ["Hardware"]
 tags: ["Pet Tech", "AI", "Smart Home"]

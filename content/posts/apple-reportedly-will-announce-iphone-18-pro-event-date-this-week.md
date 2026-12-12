@@ -2,8 +2,8 @@
 title: "Apple iPhone 18 Pro Event: Dates, Rumors & Impact"
 date: 2026-09-02T00:18:30.936726+05:30
 draft: false
-images: ["images/apple-reportedly-will-announce-iphone-18-pro-event-date-this-week.jpg"]
-thumbnail: "images/apple-reportedly-will-announce-iphone-18-pro-event-date-this-week.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reportedly-will-announce-iphone-18-pro-event-date-this-week.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-reportedly-will-announce-iphone-18-pro-event-date-this-week.webp"
 description: "Apple will send invites for its September 9 iPhone event, the iPhone 18 Pro, Pro Max, a foldable iPhone Ultra, Watch Series 12, and new AirPods 5."
 categories: ["Hardware"]
 tags: ["iPhone 18", "Apple Event", "Tech Rumors"]

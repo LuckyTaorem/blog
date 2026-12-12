@@ -2,8 +2,8 @@
 title: "U.S. Pulls Chinese Qwen AI Search from Federal Register"
 date: 2026-09-23T14:19:21.340367+05:30
 draft: false
-images: ["images/us-government-website-used-chinese-model-the-fbi-called-malicious.jpg"]
-thumbnail: "images/us-government-website-used-chinese-model-the-fbi-called-malicious.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/us-government-website-used-chinese-model-the-fbi-called-malicious.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/us-government-website-used-chinese-model-the-fbi-called-malicious.webp"
 description: "Federal Register’s AI search, powered by Alibaba’s Qwen model, was removed after FBI claims the tool copies U.S. frontier AI, sparking media outcry."
 categories: ["Security"]
 tags: ["AI", "Government", "Alibaba"]

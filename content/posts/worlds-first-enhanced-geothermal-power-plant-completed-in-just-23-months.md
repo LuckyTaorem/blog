@@ -2,8 +2,8 @@
 title: "Cape Station Powers Grid: First Geothermal Sale"
 date: 2026-10-02T15:30:30.553364+05:30
 draft: false
-images: ["images/worlds-first-enhanced-geothermal-power-plant-completed-in-just-23-months.jpg"]
-thumbnail: "images/worlds-first-enhanced-geothermal-power-plant-completed-in-just-23-months.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/worlds-first-enhanced-geothermal-power-plant-completed-in-just-23-months.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/worlds-first-enhanced-geothermal-power-plant-completed-in-just-23-months.webp"
 description: "Fervo Energy’s Cape Station has begun selling electricity, marking the world’s first commercial enhanced geothermal plant and a 23‑month rollout."
 categories: ["Business"]
 tags: ["Geothermal", "Enhanced Geothermal", "Renewable Energy"]

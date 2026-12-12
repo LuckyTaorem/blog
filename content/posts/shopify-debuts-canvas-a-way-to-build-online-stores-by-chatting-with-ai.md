@@ -2,8 +2,8 @@
 title: "Shopify Canvas: AI Chat Builder Redefines Store Design"
 date: 2026-10-03T01:36:28.699922+05:30
 draft: false
-images: ["images/shopify-debuts-canvas-a-way-to-build-online-stores-by-chatting-with-ai.jpg"]
-thumbnail: "images/shopify-debuts-canvas-a-way-to-build-online-stores-by-chatting-with-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shopify-debuts-canvas-a-way-to-build-online-stores-by-chatting-with-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/shopify-debuts-canvas-a-way-to-build-online-stores-by-chatting-with-ai.webp"
 description: "Shopify’s new Canvas lets merchants build and edit stores via a real‑time AI chat, rendering actual code instantly and reshaping the web‑dev workflow."
 categories: ["Web Development"]
 tags: ["Shopify", "AI", "Site Builder"]

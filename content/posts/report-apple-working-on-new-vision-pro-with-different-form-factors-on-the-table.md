@@ -2,8 +2,8 @@
 title: "Apple's Lighter Vision Pro‑Style Headset Preview"
 date: 2026-10-01T15:56:52.428781+05:30
 draft: false
-images: ["images/report-apple-working-on-new-vision-pro-with-different-form-factors-on-the-table.jpg"]
-thumbnail: "images/report-apple-working-on-new-vision-pro-with-different-form-factors-on-the-table.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-apple-working-on-new-vision-pro-with-different-form-factors-on-the-table.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/report-apple-working-on-new-vision-pro-with-different-form-factors-on-the-table.webp"
 description: "Apple is reportedly engineering a slimmer, Vision Pro‑inspired mixed‑reality headset, reviving the shelved Vision Air concept and reshaping the AR market."
 categories: ["Hardware"]
 tags: ["Apple", "Mixed Reality", "Headset"]

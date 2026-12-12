@@ -2,8 +2,8 @@
 title: "Top iPhone 18 Pro Cases: Premium Picks & Budget Wins"
 date: 2026-10-02T01:56:40.762685+05:30
 draft: false
-images: ["images/best-iphone-18-pro-cases-now-available-for-purchase-update-2.jpg"]
-thumbnail: "images/best-iphone-18-pro-cases-now-available-for-purchase-update-2.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-iphone-18-pro-cases-now-available-for-purchase-update-2.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-iphone-18-pro-cases-now-available-for-purchase-update-2.webp"
 description: "Explore top iPhone 18 Pro cases: Apple’s color‑matched silicone and tech‑woven options, leather from Nomad and Burton, plus a $14 Spigen budget pick."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "Phone Cases", "Apple Accessories"]

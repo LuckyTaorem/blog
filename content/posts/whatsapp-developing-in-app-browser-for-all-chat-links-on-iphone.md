@@ -2,8 +2,8 @@
 title: "WhatsApp iPhone Adds Optional In‑App Browser Feature"
 date: 2026-10-31T15:24:33.459198+05:30
 draft: false
-images: ["images/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone.jpg"]
-thumbnail: "images/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/whatsapp-developing-in-app-browser-for-all-chat-links-on-iphone.webp"
 description: "WhatsApp is testing an optional in‑app browser for iPhone, letting users view shared links without leaving the chat while managing cookies and cache."
 categories: ["Mobile Development"]
 tags: ["WhatsApp", "iOS", "In-app browser"]

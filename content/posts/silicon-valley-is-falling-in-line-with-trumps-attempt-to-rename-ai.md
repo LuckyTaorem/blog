@@ -2,8 +2,8 @@
 title: "Trump Pushes ‘Super Intelligence’ Rebrand, Musk Follows"
 date: 2026-10-13T04:03:51.804545+05:30
 draft: false
-images: ["images/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai.jpg"]
-thumbnail: "images/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/silicon-valley-is-falling-in-line-with-trumps-attempt-to-rename-ai.webp"
 description: "President Trump orders AI be renamed ‘Super Intelligence,’ prompting Elon Musk to rebrand SpaceX’s AI project as SpaceXSI, sparking industry debate."
 categories: ["Artificial Intelligence"]
 tags: ["AI Rebranding", "Trump Policy", "SpaceX"]

@@ -2,8 +2,8 @@
 title: "Anthropic Researcher Quits, Warns AI Could Kill Us"
 date: 2026-09-13T23:48:56.939147+05:30
 draft: false
-images: ["images/anthropic-researcher-quits-with-a-warning-self-improving-ai-could-kill-us-all.jpg"]
-thumbnail: "images/anthropic-researcher-quits-with-a-warning-self-improving-ai-could-kill-us-all.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-researcher-quits-with-a-warning-self-improving-ai-could-kill-us-all.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/anthropic-researcher-quits-with-a-warning-self-improving-ai-could-kill-us-all.webp"
 description: "Former Anthropic researcher Jacob Coxon quits, warning that unchecked self‑improving AI could pose an existential threat ending humanity by 2030."
 categories: ["Artificial Intelligence"]
 tags: ["AI risk", "self-improving AI", "Anthropic"]

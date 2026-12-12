@@ -2,8 +2,8 @@
 title: "Stripe’s $53B PayPal Bid: Fintech’s Next Power Move"
 date: 2026-08-18T21:28:56.420301+05:30
 draft: false
-images: ["images/stripe-is-reportedly-in-talks-to-buy-paypal.jpg"]
-thumbnail: "images/stripe-is-reportedly-in-talks-to-buy-paypal.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/stripe-is-reportedly-in-talks-to-buy-paypal.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/stripe-is-reportedly-in-talks-to-buy-paypal.webp"
 description: "Stripe and Advent International eye a $53B PayPal buyout, reshaping fintech with Venmo, crypto, and $3.7T in annual payments."
 categories: ["Finance/FinTech"]
 tags: ["Stripe", "PayPal", "Fintech Mergers", "Digital Payments", "Advent International"]

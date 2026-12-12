@@ -2,8 +2,8 @@
 title: "Bluesound Adds Native Apple Music Support—What It Means"
 date: 2026-10-31T01:33:10.235001+05:30
 draft: false
-images: ["images/bluesound-adds-native-apple-music-support.jpg"]
-thumbnail: "images/bluesound-adds-native-apple-music-support.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bluesound-adds-native-apple-music-support.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bluesound-adds-native-apple-music-support.webp"
 description: "Bluesound’s free update brings native Apple Music to its Blu OS ecosystem, letting subscribers stream directly to speakers and compatible hi‑fi gear."
 categories: ["Software"]
 tags: ["Bluesound", "Apple Music", "Blu OS"]

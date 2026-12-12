@@ -2,8 +2,8 @@
 title: "Apple’s Foldable iPhone Gets a New Name: iPhone Duo"
 date: 2026-09-16T00:39:35.023194+05:30
 draft: false
-images: ["images/no-iphone-ultra-today-three-possible-explanations.jpg"]
-thumbnail: "images/no-iphone-ultra-today-three-possible-explanations.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/no-iphone-ultra-today-three-possible-explanations.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/no-iphone-ultra-today-three-possible-explanations.webp"
 description: "Apple reportedly drops the expected iPhone Ultra name for its first foldable, opting for iPhone Duo, hinting at future branding strategies today."
 categories: ["Hardware"]
 tags: ["iPhone", "Foldable", "Apple"]

@@ -2,8 +2,8 @@
 title: "iPhone Duo Edge Light Acts as Virtual Ring Light"
 date: 2026-10-30T02:01:26.612113+05:30
 draft: false
-images: ["images/iphone-duo-has-edge-light-feature-that-debuted-on-macs-last-year.jpg"]
-thumbnail: "images/iphone-duo-has-edge-light-feature-that-debuted-on-macs-last-year.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-has-edge-light-feature-that-debuted-on-macs-last-year.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-duo-has-edge-light-feature-that-debuted-on-macs-last-year.webp"
 description: "Apple’s iPhone Duo inherits the Edge Light feature from silicon Macs, creating a virtual ring light that brightens faces during FaceTime calls."
 categories: ["Hardware"]
 tags: ["iPhone Duo", "Edge Light", "FaceTime"]

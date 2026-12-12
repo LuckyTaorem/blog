@@ -2,8 +2,8 @@
 title: "Apple Deals on Prime Day"
 date: 2026-07-07T23:05:38.078941+05:30
 draft: false
-images: ["images/prime-day-means-apple-deals-on-ipad-iphone-cases-magsafe-accessories-and-more.jpg"]
-thumbnail: "images/prime-day-means-apple-deals-on-ipad-iphone-cases-magsafe-accessories-and-more.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-day-means-apple-deals-on-ipad-iphone-cases-magsafe-accessories-and-more.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/prime-day-means-apple-deals-on-ipad-iphone-cases-magsafe-accessories-and-more.webp"
 description: "Prime Day brings discounts on Apple devices, including iPads, iPhones, and accessories"
 categories: ["Hardware"]
 tags: ["Apple", "Prime Day", "Deals", "Discounts", "iPads", "iPhones", "Accessories"]

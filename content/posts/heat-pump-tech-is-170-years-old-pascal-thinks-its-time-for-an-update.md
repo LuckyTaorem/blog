@@ -2,8 +2,8 @@
 title: "Pascal’s Solid‑State Refrigerant: 20% Efficiency Leap"
 date: 2026-10-23T00:55:01.837446+05:30
 draft: false
-images: ["images/heat-pump-tech-is-170-years-old-pascal-thinks-its-time-for-an-update.jpg"]
-thumbnail: "images/heat-pump-tech-is-170-years-old-pascal-thinks-its-time-for-an-update.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heat-pump-tech-is-170-years-old-pascal-thinks-its-time-for-an-update.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heat-pump-tech-is-170-years-old-pascal-thinks-its-time-for-an-update.webp"
 description: "Discover how Pascal’s new solid‑state refrigerant could slash energy use in fridges, ACs and heat pumps by 20%, while eliminating climate risks and compliance."
 categories: ["Hardware"]
 tags: ["Refrigeration", "Solid‑State", "Energy Efficiency"]

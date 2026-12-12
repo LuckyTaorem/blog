@@ -2,8 +2,8 @@
 title: "Apple Deals Hit Record Lows"
 date: 2026-07-02T12:25:51.520664+05:30
 draft: false
-images: ["images/best-early-prime-day-deals-199-apple-watch-799-macbook-air-beats-89-airtag-2-sale.jpg"]
-thumbnail: "images/best-early-prime-day-deals-199-apple-watch-799-macbook-air-beats-89-airtag-2-sale.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-early-prime-day-deals-199-apple-watch-799-macbook-air-beats-89-airtag-2-sale.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-early-prime-day-deals-199-apple-watch-799-macbook-air-beats-89-airtag-2-sale.webp"
 description: "Amazon launches early Prime Day deals with record-low prices on Apple Watches, iPads, Macs, and more"
 categories: ["Hardware"]
 tags: ["Apple", "Prime Day", "Deals", "Discounts"]

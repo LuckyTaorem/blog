@@ -2,8 +2,8 @@
 title: "Amazon Launches Aluminum Kindle with Color Screen"
 date: 2026-10-05T00:18:12.316938+05:30
 draft: false
-images: ["images/amazon-kindle-paperwhite-and-colorsoft-2026-specs-price-release-date.jpg"]
-thumbnail: "images/amazon-kindle-paperwhite-and-colorsoft-2026-specs-price-release-date.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-kindle-paperwhite-and-colorsoft-2026-specs-price-release-date.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/amazon-kindle-paperwhite-and-colorsoft-2026-specs-price-release-date.webp"
 description: "Amazon refreshes its Kindle family with an aluminum‑body base model, a new 7‑inch color‑screen edition, and cost‑saving hardware tweaks for 2027."
 categories: ["Hardware"]
 tags: ["Kindle", "Amazon", "e‑reader"]

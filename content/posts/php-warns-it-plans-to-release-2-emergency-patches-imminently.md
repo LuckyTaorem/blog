@@ -2,8 +2,8 @@
 title: "PHP to Release Two Emergency Patches Within 12 Hours"
 date: 2026-10-27T02:11:28.183295+05:30
 draft: false
-images: ["images/php-warns-it-plans-to-release-2-emergency-patches-imminently.jpg"]
-thumbnail: "images/php-warns-it-plans-to-release-2-emergency-patches-imminently.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/php-warns-it-plans-to-release-2-emergency-patches-imminently.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/php-warns-it-plans-to-release-2-emergency-patches-imminently.webp"
 description: "PHP maintainers warned of two 9.2‑severity vulnerabilities and pledged emergency patches in just over 12 hours, urging admins to prep for upgrades."
 categories: ["Security"]
 tags: ["PHP", "Emergency Patch", "Vulnerability"]

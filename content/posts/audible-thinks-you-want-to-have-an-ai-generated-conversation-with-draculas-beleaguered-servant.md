@@ -2,8 +2,8 @@
 title: "Audible Launches AI‑Driven Interactive Stories"
 date: 2026-10-07T16:04:08.323466+05:30
 draft: false
-images: ["images/audible-thinks-you-want-to-have-an-ai-generated-conversation-with-draculas-beleaguered-servant.jpg"]
-thumbnail: "images/audible-thinks-you-want-to-have-an-ai-generated-conversation-with-draculas-beleaguered-servant.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/audible-thinks-you-want-to-have-an-ai-generated-conversation-with-draculas-beleaguered-servant.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/audible-thinks-you-want-to-have-an-ai-generated-conversation-with-draculas-beleaguered-servant.webp"
 description: "Audible’s Interactive Stories use generative AI to let listeners converse with characters like Renfield, delivering role‑play audio experiences for fans."
 categories: ["Artificial Intelligence"]
 tags: ["Audible", "Generative AI", "Interactive Audio"]

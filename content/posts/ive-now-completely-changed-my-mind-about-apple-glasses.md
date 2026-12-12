@@ -2,8 +2,8 @@
 title: "Why Apple Glasses Must Rethink Video Recording"
 date: 2026-09-25T14:33:34.643516+05:30
 draft: false
-images: ["images/ive-now-completely-changed-my-mind-about-apple-glasses.jpg"]
-thumbnail: "images/ive-now-completely-changed-my-mind-about-apple-glasses.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ive-now-completely-changed-my-mind-about-apple-glasses.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ive-now-completely-changed-my-mind-about-apple-glasses.webp"
 description: "Explore the privacy backlash that sank Google Glass, resurfaces with Meta, and forces Apple to rethink video‑recording in its upcoming glasses."
 categories: ["Hardware"]
 tags: ["Apple Glasses", "Privacy", "Smart Glasses"]

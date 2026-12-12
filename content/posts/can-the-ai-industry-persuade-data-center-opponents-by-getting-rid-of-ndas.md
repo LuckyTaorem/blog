@@ -2,8 +2,8 @@
 title: "Amazon Drops NDAs on Data Center Deals Amid AI Backlash"
 date: 2026-10-12T16:45:38.938023+05:30
 draft: false
-images: ["images/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas.jpg"]
-thumbnail: "images/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-the-ai-industry-persuade-data-center-opponents-by-getting-rid-of-ndas.webp"
 description: "Amazon joins Microsoft in ending NDAs for local government data‑center negotiations, aiming for transparency as AI projects face moratoriums."
 categories: ["Cloud Computing"]
 tags: ["AI", "Data Centers", "Transparency"]

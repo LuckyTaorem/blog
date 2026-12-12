@@ -2,8 +2,8 @@
 title: "NVIDIA cuDSS GA: GPU‑Accelerated Simulations Engineers"
 date: 2026-11-02T01:22:35.128926+05:30
 draft: false
-images: ["images/nvidia-cudss-now-generally-available-to-accelerate-engineering-and-scientific-simulations.jpg"]
-thumbnail: "images/nvidia-cudss-now-generally-available-to-accelerate-engineering-and-scientific-simulations.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-cudss-now-generally-available-to-accelerate-engineering-and-scientific-simulations.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/nvidia-cudss-now-generally-available-to-accelerate-engineering-and-scientific-simulations.webp"
 description: "Explore NVIDIA’s cuDSS GA, its industry‑wide performance gains, integration with top simulation tools, and future impact on engineering workflows."
 categories: ["Software"]
 tags: ["NVIDIA", "Simulation", "GPU"]

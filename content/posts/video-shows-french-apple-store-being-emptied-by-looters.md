@@ -2,8 +2,8 @@
 title: "Apple Stores Looted Amid French Protests and Chaos"
 date: 2026-10-29T15:54:28.156826+05:30
 draft: false
-images: ["images/video-shows-french-apple-store-being-emptied-by-looters.jpg"]
-thumbnail: "images/video-shows-french-apple-store-being-emptied-by-looters.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/video-shows-french-apple-store-being-emptied-by-looters.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/video-shows-french-apple-store-being-emptied-by-looters.webp"
 description: "Video shows Apple stores in Bordeaux and Lille emptied by looters during chaotic protests over school overcrowding. Highlights severe security risks."
 categories: ["Security"]
 tags: ["Apple", "France", "Retail Security"]

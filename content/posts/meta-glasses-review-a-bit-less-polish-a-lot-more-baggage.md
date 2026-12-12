@@ -2,8 +2,8 @@
 title: "Meta Glasses Debut: Affordable Smart Eyewear Redefined"
 date: 2026-07-23T11:46:27.894140+05:30
 draft: false
-images: ["images/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage.jpg"]
-thumbnail: "images/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/meta-glasses-review-a-bit-less-polish-a-lot-more-baggage.webp"
 description: "Meta launches $299 Meta Glasses, offering Ray‑Ban‑style smart frames with a 12 MP camera, prescription lenses, and AI features, shaking the wearable market."
 categories: ["Hardware"]
 tags: ["Meta Glasses", "Smart Wearables", "AR"]

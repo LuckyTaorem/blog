@@ -2,8 +2,8 @@
 title: "John Ternus Shares Video Ahead of iPhone 18 Pro"
 date: 2026-09-15T14:27:19.497317+05:30
 draft: false
-images: ["images/john-ternus-posts-mysterious-video-ahead-of-iphone-18-pro-unveiling.jpg"]
-thumbnail: "images/john-ternus-posts-mysterious-video-ahead-of-iphone-18-pro-unveiling.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/john-ternus-posts-mysterious-video-ahead-of-iphone-18-pro-unveiling.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/john-ternus-posts-mysterious-video-ahead-of-iphone-18-pro-unveiling.webp"
 description: "Apple senior VP John Ternus posted a cryptic teaser video, igniting speculation about the iPhone 18 Pro launch and its global market impact."
 categories: ["Hardware"]
 tags: ["iPhone 18 Pro", "John Ternus", "Apple teaser"]

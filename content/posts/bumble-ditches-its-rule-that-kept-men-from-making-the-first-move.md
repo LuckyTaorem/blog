@@ -2,8 +2,8 @@
 title: "Bumble Drops Women-First Rule, Broadens Messaging"
 date: 2026-08-12T21:58:18.615917+05:30
 draft: false
-images: ["images/bumble-ditches-its-rule-that-kept-men-from-making-the-first-move.jpg"]
-thumbnail: "images/bumble-ditches-its-rule-that-kept-men-from-making-the-first-move.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bumble-ditches-its-rule-that-kept-men-from-making-the-first-move.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bumble-ditches-its-rule-that-kept-men-from-making-the-first-move.webp"
 description: "Bumble lifts its women‑first messaging rule, letting any match send the first message and extending reply time to 72 hours—shifting the dating landscape."
 categories: ["Mobile Development"]
 tags: ["Bumble", "dating app", "messaging"]

@@ -2,8 +2,8 @@
 title: "Apple Vision Pro Evolution: Tech, Impact, and Future"
 date: 2026-10-01T15:57:05.394579+05:30
 draft: false
-images: ["images/apple-hit-with-57-billion-verdict-over-taptic-engine-patent-infringement.jpg"]
-thumbnail: "images/apple-hit-with-57-billion-verdict-over-taptic-engine-patent-infringement.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-hit-with-57-billion-verdict-over-taptic-engine-patent-infringement.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-hit-with-57-billion-verdict-over-taptic-engine-patent-infringement.webp"
 description: "An in‑depth look at Apple’s Vision Pro headset roadmap, its technical breakthroughs, market implications, and what the next generation may hold."
 categories: ["Hardware"]
 tags: ["Apple", "AR/VR", "Vision Pro"]

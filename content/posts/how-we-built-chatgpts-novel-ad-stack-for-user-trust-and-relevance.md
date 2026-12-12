@@ -2,8 +2,8 @@
 title: "ChatGPT Agentic Ads: Architecture, Impact & Outlook"
 date: 2026-11-03T04:41:30.891752+05:30
 draft: false
-images: ["images/how-we-built-chatgpts-novel-ad-stack-for-user-trust-and-relevance.jpg"]
-thumbnail: "images/how-we-built-chatgpts-novel-ad-stack-for-user-trust-and-relevance.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-we-built-chatgpts-novel-ad-stack-for-user-trust-and-relevance.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-we-built-chatgpts-novel-ad-stack-for-user-trust-and-relevance.webp"
 description: "Explore how ChatGPT’s agentic ad stack uses a post‑trained LLM, stateful sessions, and a separate orchestrator to serve relevant ads without bias."
 categories: ["Artificial Intelligence"]
 tags: ["ChatGPT", "Agentic Ads", "LLM Orchestration"]

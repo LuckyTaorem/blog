@@ -2,8 +2,8 @@
 title: "Meta Smart Glasses Launch"
 date: 2026-07-06T23:29:57.266945+05:30
 draft: false
-images: ["images/metas-very-own-smart-glasses-go-on-sale-today-for-299.jpg"]
-thumbnail: "images/metas-very-own-smart-glasses-go-on-sale-today-for-299.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-very-own-smart-glasses-go-on-sale-today-for-299.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/metas-very-own-smart-glasses-go-on-sale-today-for-299.webp"
 description: "Meta launches smart glasses with improved design and affordability"
 categories: ["Hardware"]
 tags: ["Smart Glasses", "Meta", "Wearable Technology"]

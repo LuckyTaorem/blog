@@ -2,8 +2,8 @@
 title: "Tom Selleck Joins Apple TV+ Comedy: What It Means"
 date: 2026-08-31T15:35:43.797211+05:30
 draft: false
-images: ["images/tom-selleck-confirmed-as-guest-star-in-upcoming-apple-tv-comedy-series.jpg"]
-thumbnail: "images/tom-selleck-confirmed-as-guest-star-in-upcoming-apple-tv-comedy-series.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tom-selleck-confirmed-as-guest-star-in-upcoming-apple-tv-comedy-series.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tom-selleck-confirmed-as-guest-star-in-upcoming-apple-tv-comedy-series.webp"
 description: "Tom Selleck is confirmed as a guest star in a new Apple TV+ comedy, underscoring Apple’s push for marquee talent in its original streaming lineup."
 categories: ["Movie"]
 tags: ["Tom Selleck", "Apple TV+", "Streaming"]

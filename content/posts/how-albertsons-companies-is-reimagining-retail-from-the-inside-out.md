@@ -2,8 +2,8 @@
 title: "Albertsons & OpenAI: AI‑Powered Grocery Experience"
 date: 2026-10-12T01:11:02.854196+05:30
 draft: false
-images: ["images/how-albertsons-companies-is-reimagining-retail-from-the-inside-out.jpg"]
-thumbnail: "images/how-albertsons-companies-is-reimagining-retail-from-the-inside-out.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-albertsons-companies-is-reimagining-retail-from-the-inside-out.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-albertsons-companies-is-reimagining-retail-from-the-inside-out.webp"
 description: "Albertsons expands its OpenAI partnership, embedding ChatGPT across 2,200 stores to streamline shopper journeys and boost internal decision‑making."
 categories: ["Artificial Intelligence"]
 tags: ["Albertsons", "OpenAI", "Generative AI"]

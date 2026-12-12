@@ -2,8 +2,8 @@
 title: "Unveiling macOS 27.3’s Blue Menu‑Bar Indicator"
 date: 2026-12-06T03:59:39.028123+05:30
 draft: false
-images: ["images/how-to-hide-the-new-macos-273-menu-bar-indicator-u.jpg"]
-thumbnail: "images/how-to-hide-the-new-macos-273-menu-bar-indicator-u.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-hide-the-new-macos-273-menu-bar-indicator-u.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/how-to-hide-the-new-macos-273-menu-bar-indicator-u.webp"
 description: "Explore the new blue transparency indicator in macOS 27.3 beta, why it matters, how to hide it with Terminal, and its impact on automation workflows."
 categories: ["Software"]
 tags: ["macOS", "Apple", "Terminal"]

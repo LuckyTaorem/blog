@@ -2,8 +2,8 @@
 title: "Skyrim MT Brings Elder Scrolls to Apple Silicon Macs"
 date: 2026-10-31T15:25:46.772348+05:30
 draft: false
-images: ["images/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer.jpg"]
-thumbnail: "images/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/skyrim-comes-to-apple-silicon-macs-with-new-unofficial-installer.webp"
 description: "Discover how Skyrim MT unlocks The Elder Scrolls V on Apple Silicon Macs, simplifying setup, modding, and delivering a native gaming experience."
 categories: ["Gaming"]
 tags: ["Apple Silicon", "Mac Gaming", "Modding"]

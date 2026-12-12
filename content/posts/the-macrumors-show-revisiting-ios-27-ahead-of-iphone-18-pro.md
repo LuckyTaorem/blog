@@ -2,8 +2,8 @@
 title: "iOS 27 Unpacked: Siri AI, Liquid Glass, and More"
 date: 2026-08-07T05:54:09.046208+05:30
 draft: false
-images: ["images/the-macrumors-show-revisiting-ios-27-ahead-of-iphone-18-pro.jpg"]
-thumbnail: "images/the-macrumors-show-revisiting-ios-27-ahead-of-iphone-18-pro.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-macrumors-show-revisiting-ios-27-ahead-of-iphone-18-pro.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-macrumors-show-revisiting-ios-27-ahead-of-iphone-18-pro.webp"
 description: "Explore Apple’s iOS 27 beta unveiled on The MacRumors Show—Siri AI, Liquid Glass, photo tools, and performance boosts set for a September release."
 categories: ["Software"]
 tags: ["iOS", "Apple", "AI"]

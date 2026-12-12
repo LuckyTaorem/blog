@@ -2,8 +2,8 @@
 title: "Reverse Game Theory Meets Super‑Intelligence Rebrand"
 date: 2026-11-16T02:00:32.217270+05:30
 draft: false
-images: ["images/the-download-controlling-ai-agents-and-super-intelligence-loyalty-tests.jpg"]
-thumbnail: "images/the-download-controlling-ai-agents-and-super-intelligence-loyalty-tests.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-controlling-ai-agents-and-super-intelligence-loyalty-tests.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-download-controlling-ai-agents-and-super-intelligence-loyalty-tests.webp"
 description: "Explore reverse game theory for AI alignment and Trump’s “Super Intelligence” rebrand, analyzing feasibility, political stakes, and industry impact."
 categories: ["Artificial Intelligence"]
 tags: ["AI alignment", "reverse game theory", "Super Intelligence", "policy"]

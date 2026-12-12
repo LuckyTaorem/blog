@@ -2,8 +2,8 @@
 title: "Supernatural Returns: VR Fitness Relaunch on Meta"
 date: 2026-10-27T02:16:39.125153+05:30
 draft: false
-images: ["images/supernaturals-vr-exercise-app-has-relaunched-on-meta-vr-headsets.jpg"]
-thumbnail: "images/supernaturals-vr-exercise-app-has-relaunched-on-meta-vr-headsets.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/supernaturals-vr-exercise-app-has-relaunched-on-meta-vr-headsets.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/supernaturals-vr-exercise-app-has-relaunched-on-meta-vr-headsets.webp"
 description: "Supernatural, the once‑paused VR workout app, is back on Meta headsets with early‑access workouts, new glacial lake world, and shared‑household plans."
 categories: ["Gaming"]
 tags: ["VR Fitness", "Supernatural", "Meta"]

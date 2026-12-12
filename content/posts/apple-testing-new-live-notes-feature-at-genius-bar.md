@@ -2,8 +2,8 @@
 title: "Apple Tests AI‑Powered Live Notes at Genius Bar"
 date: 2026-07-20T22:28:10.526501+05:30
 draft: false
-images: ["images/apple-testing-new-live-notes-feature-at-genius-bar.jpg"]
-thumbnail: "images/apple-testing-new-live-notes-feature-at-genius-bar.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-testing-new-live-notes-feature-at-genius-bar.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-testing-new-live-notes-feature-at-genius-bar.webp"
 description: "Apple is testing an AI‑powered Live Notes feature in select stores, automatically transcribing repair sessions to iPads to save time and boost service."
 categories: ["Artificial Intelligence"]
 tags: ["Apple", "Live Notes", "AI"]

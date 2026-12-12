@@ -2,8 +2,8 @@
 title: "Prime Day Vacuum Deals"
 date: 2026-07-07T23:04:12.749721+05:30
 draft: false
-images: ["images/best-prime-day-vacuum-deals-offer-up-to-42-off-2026-shark-dyson-bissell.jpg"]
-thumbnail: "images/best-prime-day-vacuum-deals-offer-up-to-42-off-2026-shark-dyson-bissell.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-vacuum-deals-offer-up-to-42-off-2026-shark-dyson-bissell.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/best-prime-day-vacuum-deals-offer-up-to-42-off-2026-shark-dyson-bissell.webp"
 description: "Prime Day vacuum deals offer up to 42% off Shark, Dyson, Bissell"
 categories: ["Hardware"]
 tags: ["Prime Day", "Vacuum Deals", "Shark", "Dyson", "Bissell"]

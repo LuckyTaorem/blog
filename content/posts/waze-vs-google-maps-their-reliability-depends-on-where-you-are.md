@@ -2,8 +2,8 @@
 title: "Waze vs Google Maps: When Reliability Meets Location"
 date: 2026-12-05T18:01:55.376619+05:30
 draft: false
-images: ["images/waze-vs-google-maps-their-reliability-depends-on-where-you-are.jpg"]
-thumbnail: "images/waze-vs-google-maps-their-reliability-depends-on-where-you-are.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waze-vs-google-maps-their-reliability-depends-on-where-you-are.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/waze-vs-google-maps-their-reliability-depends-on-where-you-are.webp"
 description: "A thorough comparison of Google Maps and Waze, covering features, regional reliability, technical architecture, and future navigation trends."
 categories: ["Software"]
 tags: ["Google Maps","Waze","Navigation Apps"]

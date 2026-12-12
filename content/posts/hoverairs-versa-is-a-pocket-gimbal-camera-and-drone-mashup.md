@@ -2,8 +2,8 @@
 title: "Hover Air Versa: Pocket Gimbal‑Drone for Vloggers"
 date: 2026-08-04T22:46:55.875517+05:30
 draft: false
-images: ["images/hoverairs-versa-is-a-pocket-gimbal-camera-and-drone-mashup.jpg"]
-thumbnail: "images/hoverairs-versa-is-a-pocket-gimbal-camera-and-drone-mashup.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hoverairs-versa-is-a-pocket-gimbal-camera-and-drone-mashup.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/hoverairs-versa-is-a-pocket-gimbal-camera-and-drone-mashup.webp"
 description: "Hover Air unveils Versa, a pocket‑size gimbal camera that snaps onto a mini‑drone, delivering AI‑enhanced aerial and handheld footage for creators."
 categories: ["Hardware"]
 tags: ["Hover Air", "Versa", "gimbal drone"]

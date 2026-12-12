@@ -2,8 +2,8 @@
 title: "PC Won't Read External Hard Drive? Here's How to Fix It"
 date: 2026-11-27T18:29:51.130272+05:30
 draft: false
-images: ["images/heres-what-you-can-do-if-your-pc-wont-read-an-external-hard-drive.jpg"]
-thumbnail: "images/heres-what-you-can-do-if-your-pc-wont-read-an-external-hard-drive.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-what-you-can-do-if-your-pc-wont-read-an-external-hard-drive.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-what-you-can-do-if-your-pc-wont-read-an-external-hard-drive.webp"
 description: "Troubleshoot external hard drive issues on Windows and Mac with our step-by-step guide, covering hardware checks, software fixes, and data recovery tips."
 categories: ["Hardware"]
 tags: ["External Hard Drive", "Troubleshooting", "Data Recovery"]

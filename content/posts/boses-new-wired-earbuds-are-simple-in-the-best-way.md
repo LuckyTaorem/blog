@@ -2,8 +2,8 @@
 title: "Bose Wired Earbuds Ignite Retro Audio Revival"
 date: 2026-10-18T23:48:58.690972+05:30
 draft: false
-images: ["images/boses-new-wired-earbuds-are-simple-in-the-best-way.jpg"]
-thumbnail: "images/boses-new-wired-earbuds-are-simple-in-the-best-way.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/boses-new-wired-earbuds-are-simple-in-the-best-way.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/boses-new-wired-earbuds-are-simple-in-the-best-way.webp"
 description: "Bose’s new wired earbuds spark a youthful comeback for corded audio, highlighting battery‑free reliability and a cultural shift back to analog sound."
 categories: ["Hardware"]
 tags: ["Bose", "wired earbuds", "audio resurgence"]

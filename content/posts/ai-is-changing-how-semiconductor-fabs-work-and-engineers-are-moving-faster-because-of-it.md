@@ -2,8 +2,8 @@
 title: "AI‑Defined Fab: Accelerating Chip Design and Yield"
 date: 2026-11-16T02:02:08.579646+05:30
 draft: false
-images: ["images/ai-is-changing-how-semiconductor-fabs-work-and-engineers-are-moving-faster-because-of-it.jpg"]
-thumbnail: "images/ai-is-changing-how-semiconductor-fabs-work-and-engineers-are-moving-faster-because-of-it.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-is-changing-how-semiconductor-fabs-work-and-engineers-are-moving-faster-because-of-it.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ai-is-changing-how-semiconductor-fabs-work-and-engineers-are-moving-faster-because-of-it.webp"
 description: "AI-driven simulation, physics‑based models, and digital twins reshape semiconductor fabs, cutting cycle times, boosting yield, and slashing costs."
 categories: ["Hardware"]
 tags: ["AI", "Semiconductor Manufacturing", "Digital Twin"]

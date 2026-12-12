@@ -2,8 +2,8 @@
 title: "AI in Gov: DOGE Uses AI"
 date: 2026-07-17T22:12:39.056744+05:30
 draft: false
-images: ["images/doge-used-ai-for-housing-policy-the-government-wont-say-how.jpg"]
-thumbnail: "images/doge-used-ai-for-housing-policy-the-government-wont-say-how.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/doge-used-ai-for-housing-policy-the-government-wont-say-how.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/doge-used-ai-for-housing-policy-the-government-wont-say-how.webp"
 description: "US Gov uses AI for policy, denies info requests on AI tools"
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Government", "Policy"]

@@ -2,8 +2,8 @@
 title: "Inside Stern Pinball’s 2026 Expo Tour: Behind Scenes"
 date: 2026-10-26T14:50:16.859442+05:30
 draft: false
-images: ["images/the-past-present-and-future-share-a-show-floor-at-pinball-expo-2026.jpg"]
-thumbnail: "images/the-past-present-and-future-share-a-show-floor-at-pinball-expo-2026.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-past-present-and-future-share-a-show-floor-at-pinball-expo-2026.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-past-present-and-future-share-a-show-floor-at-pinball-expo-2026.webp"
 description: "Explore the 2026 Pinball Expo tour of Stern Pinball’s Elk Grove HQ, factory, and flagship games Jaws and Fallout, plus industry insights and future trends."
 categories: ["Gaming"]
 tags: ["Pinball", "Stern", "Gaming"]

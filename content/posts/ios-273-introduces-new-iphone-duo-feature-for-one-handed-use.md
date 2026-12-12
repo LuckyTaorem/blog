@@ -2,8 +2,8 @@
 title: "iOS 27.3 Brings Horizontal Reachability to iPhone Duo"
 date: 2026-11-11T16:54:06.664982+05:30
 draft: false
-images: ["images/ios-273-introduces-new-iphone-duo-feature-for-one-handed-use.jpg"]
-thumbnail: "images/ios-273-introduces-new-iphone-duo-feature-for-one-handed-use.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-introduces-new-iphone-duo-feature-for-one-handed-use.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/ios-273-introduces-new-iphone-duo-feature-for-one-handed-use.webp"
 description: "Apple's iOS 27.3 beta adds horizontal Reachability for the wide‑screen iPhone Duo, easing one‑handed use and marking a fresh ergonomics focus."
 categories: ["Mobile Development"]
 tags: ["iOS 27.3", "iPhone Duo", "Reachability"]

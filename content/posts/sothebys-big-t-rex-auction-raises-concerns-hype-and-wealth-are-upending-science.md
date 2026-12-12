@@ -2,8 +2,8 @@
 title: "T-Rex Auction Raises Concerns"
 date: 2026-07-17T22:11:42.734699+05:30
 draft: false
-images: ["images/sothebys-big-t-rex-auction-raises-concerns-hype-and-wealth-are-upending-science.jpg"]
-thumbnail: "images/sothebys-big-t-rex-auction-raises-concerns-hype-and-wealth-are-upending-science.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sothebys-big-t-rex-auction-raises-concerns-hype-and-wealth-are-upending-science.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/sothebys-big-t-rex-auction-raises-concerns-hype-and-wealth-are-upending-science.webp"
 description: "Sotheby's auctioning rare T-Rex skeleton, concerns about science and wealth"
 categories: ["Other"]
 tags: ["T-Rex", "Auction", "Sotheby's", "Science"]

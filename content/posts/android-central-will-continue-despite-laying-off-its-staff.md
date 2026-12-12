@@ -2,8 +2,8 @@
 title: "Android Central Layoffs: Site Persists Amid Staff Cuts"
 date: 2026-10-04T00:18:49.425522+05:30
 draft: false
-images: ["images/android-central-will-continue-despite-laying-off-its-staff.jpg"]
-thumbnail: "images/android-central-will-continue-despite-laying-off-its-staff.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/android-central-will-continue-despite-laying-off-its-staff.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/android-central-will-continue-despite-laying-off-its-staff.webp"
 description: "Android Central’s editorial staff was fully laid off, but Future says the site will keep publishing, sparking debate over its operational model."
 categories: ["Business"]
 tags: ["Android", "Layoffs", "Future Media"]

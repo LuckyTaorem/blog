@@ -2,8 +2,8 @@
 title: "TechCrunch Founder Summit BOGO: Why It Matters"
 date: 2026-11-05T02:59:33.135426+05:30
 draft: false
-images: ["images/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase.jpg"]
-thumbnail: "images/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/tomorrow-techcrunch-founder-summit-takes-over-boston-and-when-pass-rates-increase.webp"
 description: "Grab a free second ticket to the TechCrunch Founder Summit in Boston, explore Build & Impact stages, and see how the BOGO deal boosts startup growth."
 categories: ["Business"]
 tags: ["TechCrunch", "Founder Summit", "BOGO"]

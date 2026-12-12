@@ -2,8 +2,8 @@
 title: "Fujifilm X‑T6 Launch: Faster AF, 8K Video, New Film Sim"
 date: 2026-12-05T17:59:32.441123+05:30
 draft: false
-images: ["images/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video.jpg"]
-thumbnail: "images/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video.webp"
 description: "Fujifilm’s X‑T6 brings a 40.2MP sensor with white‑phase AF pixels, 8K video, 8‑stop IBIS, AI subject recognition and a new Forte Chrome simulation."
 categories: ["Hardware"]
 tags: ["Fujifilm", "X‑T6", "Mirrorless Camera"]

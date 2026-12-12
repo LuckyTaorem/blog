@@ -2,8 +2,8 @@
 title: "NYC Mayor Mamdani vs MSG: Surveillance & Biometric Ban"
 date: 2026-11-05T02:57:10.768424+05:30
 draft: false
-images: ["images/new-york-citys-mamdani-criticizes-madison-square-garden-owner-over-surveillance-tech.jpg"]
-thumbnail: "images/new-york-citys-mamdani-criticizes-madison-square-garden-owner-over-surveillance-tech.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-citys-mamdani-criticizes-madison-square-garden-owner-over-surveillance-tech.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/new-york-citys-mamdani-criticizes-madison-square-garden-owner-over-surveillance-tech.webp"
 description: "Mayor Zohran Mamdani condemns MSG’s facial‑recognition cameras, pushes NYC biometric bans, and faces a lawsuit from owner James Dolan over the article."
 categories: ["Security"]
 tags: ["Surveillance", "Biometrics", "NYC Legislation"]

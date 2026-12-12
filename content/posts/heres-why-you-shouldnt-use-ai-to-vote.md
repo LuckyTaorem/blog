@@ -2,8 +2,8 @@
 title: "AI Chatbots Mislead Voters: Election Facts at Risk"
 date: 2026-11-07T02:30:21.245845+05:30
 draft: false
-images: ["images/heres-why-you-shouldnt-use-ai-to-vote.jpg"]
-thumbnail: "images/heres-why-you-shouldnt-use-ai-to-vote.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-you-shouldnt-use-ai-to-vote.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/heres-why-you-shouldnt-use-ai-to-vote.webp"
 description: "A WIRED investigation reveals AI chatbots give voters inaccurate, outdated or fabricated election info, with up to 70% citing dubious sources."
 categories: ["Artificial Intelligence"]
 tags: ["AI misinformation", "election integrity", "chatbot reliability"]

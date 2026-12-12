@@ -2,8 +2,8 @@
 title: "Visible-Light Image Reveals Century-Old Plasma Vortices"
 date: 2026-08-09T10:18:48.614550+05:30
 draft: false
-images: ["images/the-sharpest-image-ever-taken-of-the-sun-reveals-a-hidden-phenomenon.jpg"]
-thumbnail: "images/the-sharpest-image-ever-taken-of-the-sun-reveals-a-hidden-phenomenon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-sharpest-image-ever-taken-of-the-sun-reveals-a-hidden-phenomenon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-sharpest-image-ever-taken-of-the-sun-reveals-a-hidden-phenomenon.webp"
 description: "A breakthrough visible‑light photograph finally visualizes tiny plasma vortices, confirming a century‑old prediction and reshaping solar physics."
 categories: ["Space"]
 tags: ["plasma vortices", "solar imaging", "visible light photography"]

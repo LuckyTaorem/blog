@@ -2,8 +2,8 @@
 title: "Amazon Cuts AirPods Max 2 to $429 – All Colors On Sale"
 date: 2026-10-17T23:24:52.828595+05:30
 draft: false
-images: ["images/airpods-max-2-available-for-429-in-all-colors-on-amazon.jpg"]
-thumbnail: "images/airpods-max-2-available-for-429-in-all-colors-on-amazon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-max-2-available-for-429-in-all-colors-on-amazon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/airpods-max-2-available-for-429-in-all-colors-on-amazon.webp"
 description: "Amazon cuts Apple AirPods Max 2 to $429, all five colors, H2 chip, improved ANC and live translation, available now with limited stock—act fast."
 categories: ["Hardware"]
 tags: ["AirPods Max 2", "Amazon Deal", "Apple Audio"]

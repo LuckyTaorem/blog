@@ -2,8 +2,8 @@
 title: "Apple Launches M5 Ultra & M6 Chips for Pro Macs"
 date: 2026-08-26T09:44:49.053910+05:30
 draft: false
-images: ["images/apple-debuts-its-most-powerful-chip-ever-in-m5-ultra-and-m6.jpg"]
-thumbnail: "images/apple-debuts-its-most-powerful-chip-ever-in-m5-ultra-and-m6.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-debuts-its-most-powerful-chip-ever-in-m5-ultra-and-m6.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-debuts-its-most-powerful-chip-ever-in-m5-ultra-and-m6.webp"
 description: "Apple's new M5 Ultra and M6 silicon, built on 2 nm, bring unprecedented AI performance to Mac Mini and Mac Studio, reshaping on‑device computing."
 categories: ["Hardware"]
 tags: ["Apple Silicon", "AI Chips", "Mac Mini"]

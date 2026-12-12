@@ -2,8 +2,8 @@
 title: "iOS 27 Unveiled"
 date: 2026-06-20T15:48:04.799961+00:00
 draft: false
-images: ["images/every-new-ios-27-feature-thats-worth-knowing-about.jpg"]
-thumbnail: "images/every-new-ios-27-feature-thats-worth-knowing-about.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/every-new-ios-27-feature-thats-worth-knowing-about.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/every-new-ios-27-feature-thats-worth-knowing-about.webp"
 description: "Discover the latest iOS 27 features, from smarter bill splitting to improved Apple Maps, and learn how they'll enhance your iPhone experience"
 categories: ["Software"]
 tags: ["iOS 27", "Apple", "iPhone"]

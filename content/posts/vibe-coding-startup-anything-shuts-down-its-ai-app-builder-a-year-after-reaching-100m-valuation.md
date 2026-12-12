@@ -2,8 +2,8 @@
 title: "Anything AI Builder Shuts Down – Impact on Vibe‑Coding"
 date: 2026-12-07T03:58:51.701042+05:30
 draft: false
-images: ["images/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation.jpg"]
-thumbnail: "images/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation.webp"
 description: "Anything, the vibe‑coding startup, is shutting down its AI app builder and Skydive platform, outlining migration steps and shaking the market."
 categories: ["Software"]
 tags: ["Anything", "vibe-coding", "AI app builder"]

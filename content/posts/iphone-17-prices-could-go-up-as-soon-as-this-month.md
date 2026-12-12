@@ -2,8 +2,8 @@
 title: "iPhone 17 Price Hike Imminent: AI Demand & Chip Costs"
 date: 2026-06-23T13:30:29.115573+00:00
 draft: false
-images: ["images/iphone-17-prices-could-go-up-as-soon-as-this-month.jpg"]
-thumbnail: "images/iphone-17-prices-could-go-up-as-soon-as-this-month.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-17-prices-could-go-up-as-soon-as-this-month.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-17-prices-could-go-up-as-soon-as-this-month.webp"
 description: "Apple may raise iPhone 17 prices this month due to AI-driven chip shortages and rising memory costs. Tim Cook calls it a 'hundred-year flood."
 categories: ["Hardware"]
 tags: ["Apple", "iPhone 17", "Semiconductors", "AI Infrastructure", "Tech Pricing"]

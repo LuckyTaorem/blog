@@ -2,8 +2,8 @@
 title: "A24 Google AI Tools"
 date: 2026-06-25T05:12:07.476183+05:30
 draft: false
-images: ["images/a24-takes-on-google-money-to-build-ai-tools.jpg"]
-thumbnail: "images/a24-takes-on-google-money-to-build-ai-tools.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a24-takes-on-google-money-to-build-ai-tools.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/a24-takes-on-google-money-to-build-ai-tools.webp"
 description: "A24 partners with Google to build AI tools for filmmaking, expanding entertainment possibilities"
 categories: ["Artificial Intelligence"]
 tags: ["A24", "Google", "AI Tools", "Filmmaking", "Entertainment"]

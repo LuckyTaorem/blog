@@ -2,8 +2,8 @@
 title: "Wonderful AI OS Raises $550M, Valued at $5B in 2026"
 date: 2026-09-04T00:22:55.014951+05:30
 draft: false
-images: ["images/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months.jpg"]
-thumbnail: "images/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months.webp"
 description: "Israeli‑Dutch startup Wonderful secures $550 million Series C, doubling its valuation to $5 billion. Explore the tech, strategy, and market impact."
 categories: ["Artificial Intelligence"]
 tags: ["AI", "Funding", "Startup"]

@@ -2,8 +2,8 @@
 title: "AI Slop Floods TikTok: 60% of Content is Machine-Generated Junk"
 date: 2026-06-23T05:58:09.529597+00:00
 draft: false
-images: ["images/60-of-tiktok-videos-are-ai-slop-21-of-youtube-ones.jpg"]
-thumbnail: "images/60-of-tiktok-videos-are-ai-slop-21-of-youtube-ones.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/60-of-tiktok-videos-are-ai-slop-21-of-youtube-ones.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/60-of-tiktok-videos-are-ai-slop-21-of-youtube-ones.webp"
 description: "New study reveals alarming percentage of AI-generated content on TikTok and YouTube, particularly targeting children. Discover implications for creators and platforms."
 categories: ["Artificial Intelligence"]
 tags: ["AI-generated content", "TikTok trends", "YouTube algorithms", "Content moderation", "Digital ethics"]

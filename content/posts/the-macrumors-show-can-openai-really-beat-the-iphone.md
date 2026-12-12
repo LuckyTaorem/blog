@@ -2,8 +2,8 @@
 title: "Apple vs OpenAI: Lawsuit, Hardware, and Market Shakeup"
 date: 2026-07-30T22:36:18.341352+05:30
 draft: false
-images: ["images/the-macrumors-show-can-openai-really-beat-the-iphone.jpg"]
-thumbnail: "images/the-macrumors-show-can-openai-really-beat-the-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-macrumors-show-can-openai-really-beat-the-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/the-macrumors-show-can-openai-really-beat-the-iphone.webp"
 description: "Explore Apple’s trade‑secret lawsuit against OpenAI, the company’s bold hardware plans, and the ripple effects across the tech ecosystem."
 categories: ["Hardware"]
 tags: ["Apple", "OpenAI", "Trade Secrets"]

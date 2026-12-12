@@ -2,8 +2,8 @@
 title: "iPhone 18e Rumor: 9 GB RAM Marks New Low‑End Boost"
 date: 2026-08-07T10:45:58.495796+05:30
 draft: false
-images: ["images/iphone-18e-rumored-to-feature-increased-ram.jpg"]
-thumbnail: "images/iphone-18e-rumored-to-feature-increased-ram.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18e-rumored-to-feature-increased-ram.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/iphone-18e-rumored-to-feature-increased-ram.webp"
 description: "Analyst Jeff Pu says Apple’s upcoming iPhone 18e, slated for March 2027, will boost low‑end memory to 9 GB, up from the 8 GB in the iPhone 17e."
 categories: ["Hardware"]
 tags: ["iPhone 18e", "RAM", "Apple rumors"]

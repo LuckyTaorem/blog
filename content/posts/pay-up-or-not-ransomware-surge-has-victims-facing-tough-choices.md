@@ -2,8 +2,8 @@
 title: "Ransomware Surge: Why Half Pay, Median Demands Rise"
 date: 2026-07-22T11:43:36.833926+05:30
 draft: false
-images: ["images/pay-up-or-not-ransomware-surge-has-victims-facing-tough-choices.jpg"]
-thumbnail: "images/pay-up-or-not-ransomware-surge-has-victims-facing-tough-choices.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pay-up-or-not-ransomware-surge-has-victims-facing-tough-choices.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/pay-up-or-not-ransomware-surge-has-victims-facing-tough-choices.webp"
 description: "New Sophos research shows nearly 50% of ransomware victims pay, while median ransom amounts climb, prompting UK policy bans on public‑sector payouts."
 categories: ["Security"]
 tags: ["Ransomware","UK Policy","Cybersecurity"]

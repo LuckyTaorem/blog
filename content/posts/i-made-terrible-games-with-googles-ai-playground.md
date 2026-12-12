@@ -2,8 +2,8 @@
 title: "Google Playground: AI Game Maker Tested Live Today"
 date: 2026-10-14T02:17:44.114772+05:30
 draft: false
-images: ["images/i-made-terrible-games-with-googles-ai-playground.jpg"]
-thumbnail: "images/i-made-terrible-games-with-googles-ai-playground.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-made-terrible-games-with-googles-ai-playground.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/i-made-terrible-games-with-googles-ai-playground.webp"
 description: "Explore Google Labs’ Playground, an AI‑driven game generator. Boone Ashworth tests its vibe‑coding, reveals strengths, flaws, and industry implications for developers."
 categories: ["Artificial Intelligence"]
 tags: ["AI Game Development", "Google Labs", "Vibe Coding"]

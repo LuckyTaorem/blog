@@ -2,8 +2,8 @@
 title: "BMS Unleashes AI Super POD: Transforming Drug Discovery"
 date: 2026-07-24T22:41:19.295259+05:30
 draft: false
-images: ["images/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin.jpg"]
-thumbnail: "images/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/bristol-myers-squibb-building-life-science-industrys-most-advanced-ai-factory-on-nvidia-vera-rubin.webp"
 description: "Bristol Myers Squibb deploys an NVIDIA DGX Super POD, a Vera Rubin AI factory that gives every scientist limitless compute to accelerate drug discovery."
 categories: ["Healthcare Tech"]
 tags: ["AI", "Drug Discovery", "NVIDIA"]

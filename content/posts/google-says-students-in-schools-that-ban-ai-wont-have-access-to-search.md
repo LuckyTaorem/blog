@@ -2,8 +2,8 @@
 title: "Google Blocks Search for Schools That Ban AI Tools"
 date: 2026-11-10T05:20:18.976087+05:30
 draft: false
-images: ["images/google-says-students-in-schools-that-ban-ai-wont-have-access-to-search.jpg"]
-thumbnail: "images/google-says-students-in-schools-that-ban-ai-wont-have-access-to-search.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-says-students-in-schools-that-ban-ai-wont-have-access-to-search.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/google-says-students-in-schools-that-ban-ai-wont-have-access-to-search.webp"
 description: "Google now forces admins to enable Gemini AI tools in Classroom and will block Search for districts that ban AI, reshaping education tech policy."
 categories: ["Education"]
 tags: ["Google AI", "Education Technology", "Search Restrictions"]

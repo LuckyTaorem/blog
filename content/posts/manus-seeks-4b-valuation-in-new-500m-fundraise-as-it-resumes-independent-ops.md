@@ -2,8 +2,8 @@
 title: "Manus AI Seeks $500M at $4B Valuation After Meta Split"
 date: 2026-09-19T23:41:15.016838+05:30
 draft: false
-images: ["images/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops.jpg"]
-thumbnail: "images/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops.webp"
 description: "Manus, the Chinese AI startup, is raising $500 million at a $4 billion valuation after untangling from Meta, resuming independent ops, and courting top investors."
 categories: ["Artificial Intelligence"]
 tags: ["Manus", "AI funding", "Regulatory compliance"]

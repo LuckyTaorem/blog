@@ -2,8 +2,8 @@
 title: "Apple Wallet Adds Digital Driver’s License in Oklahoma"
 date: 2026-09-08T13:49:28.282529+05:30
 draft: false
-images: ["images/apple-wallet-drivers-license-support-launches-in-oklahoma.jpg"]
-thumbnail: "images/apple-wallet-drivers-license-support-launches-in-oklahoma.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-drivers-license-support-launches-in-oklahoma.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-wallet-drivers-license-support-launches-in-oklahoma.webp"
 description: "Apple Wallet now lets Oklahoma residents store a state‑issued driver’s license in the app, marking a major step toward nationwide digital ID adoption."
 categories: ["Security"]
 tags: ["Apple Wallet", "Digital ID", "Oklahoma"]

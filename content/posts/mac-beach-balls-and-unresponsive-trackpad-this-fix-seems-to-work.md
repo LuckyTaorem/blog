@@ -2,8 +2,8 @@
 title: "Mac Beach Balls & Trackpad Freeze: Diagnosis and Fix"
 date: 2026-07-23T22:32:43.238229+05:30
 draft: false
-images: ["images/mac-beach-balls-and-unresponsive-trackpad-this-fix-seems-to-work.jpg"]
-thumbnail: "images/mac-beach-balls-and-unresponsive-trackpad-this-fix-seems-to-work.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mac-beach-balls-and-unresponsive-trackpad-this-fix-seems-to-work.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/mac-beach-balls-and-unresponsive-trackpad-this-fix-seems-to-work.webp"
 description: "Ben Lovejoy uncovers why Macs show beach‑ball cursors and unresponsive trackpads, offering a step‑by‑step fix and exploring the broader impact on users today."
 categories: ["Hardware"]
 tags: ["Mac", "Trackpad", "Beach Ball"]

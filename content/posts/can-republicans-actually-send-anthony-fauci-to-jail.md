@@ -2,8 +2,8 @@
 title: "Can Republicans Really Send Fauci to Jail Now?"
 date: 2026-08-02T11:48:51.953011+05:30
 draft: false
-images: ["images/can-republicans-actually-send-anthony-fauci-to-jail.jpg"]
-thumbnail: "images/can-republicans-actually-send-anthony-fauci-to-jail.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-republicans-actually-send-anthony-fauci-to-jail.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/can-republicans-actually-send-anthony-fauci-to-jail.webp"
 description: "Explore the legal battle over Fauci’s Fifth Amendment rights, presidential pardons, and the Senate’s contempt powers amid a high‑stakes Covid‑19 inquiry."
 categories: ["Legal/Compliance"]
 tags: ["Fauci", "Presidential Pardon", "Congress Contempt"]

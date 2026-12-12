@@ -2,8 +2,8 @@
 title: "Apple M6: 2nm Leap, Everyday Power, Real‑World Gains"
 date: 2026-08-29T15:56:28.640580+05:30
 draft: false
-images: ["images/apple-m6-vs-m5-how-much-faster-is-apples-new-everyday-silicon.jpg"]
-thumbnail: "images/apple-m6-vs-m5-how-much-faster-is-apples-new-everyday-silicon.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-m6-vs-m5-how-much-faster-is-apples-new-everyday-silicon.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-m6-vs-m5-how-much-faster-is-apples-new-everyday-silicon.webp"
 description: "Apple’s new M6 chip lands in the Mac Mini, offering a 2nm node, 12‑core CPU, 12‑core GPU, and AI boosts. Explore performance, pricing, and upgrade tips."
 categories: ["Hardware"]
 tags: ["Apple", "M6", "Mac Mini"]

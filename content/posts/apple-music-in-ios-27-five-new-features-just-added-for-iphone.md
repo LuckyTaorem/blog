@@ -2,8 +2,8 @@
 title: "iOS 27: Major App Updates & Apple Music Boost"
 date: 2026-09-26T00:57:51.108998+05:30
 draft: false
-images: ["images/apple-music-in-ios-27-five-new-features-just-added-for-iphone.jpg"]
-thumbnail: "images/apple-music-in-ios-27-five-new-features-just-added-for-iphone.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-music-in-ios-27-five-new-features-just-added-for-iphone.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/apple-music-in-ios-27-five-new-features-just-added-for-iphone.webp"
 description: "Explore iOS 27’s new features for Apple Wallet, Calendar, Notes, Maps, and Apple Music’s five fresh upgrades—why they matter and what’s next for devs."
 categories: ["Software"]
 tags: ["iOS 27", "Apple Wallet", "Apple Music"]

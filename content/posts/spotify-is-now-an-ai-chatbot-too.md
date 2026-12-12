@@ -2,8 +2,8 @@
 title: "Spotify AI Chatbot Launched"
 date: 2026-07-15T22:25:04.633321+05:30
 draft: false
-images: ["images/spotify-is-now-an-ai-chatbot-too.jpg"]
-thumbnail: "images/spotify-is-now-an-ai-chatbot-too.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-is-now-an-ai-chatbot-too.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/spotify-is-now-an-ai-chatbot-too.webp"
 description: "Spotify launches AI chatbot for Premium subscribers to interact with music, audiobooks, and podcasts"
 categories: ["Software"]
 tags: ["Spotify", "AI", "Chatbot"]

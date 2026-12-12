@@ -2,8 +2,8 @@
 title: "Family Offices Chase AI Returns, Bypass Traditional VC"
 date: 2026-09-19T23:42:34.012646+05:30
 draft: false
-images: ["images/family-offices-are-clamoring-for-ai-investments.jpg"]
-thumbnail: "images/family-offices-are-clamoring-for-ai-investments.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/family-offices-are-clamoring-for-ai-investments.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/family-offices-are-clamoring-for-ai-investments.webp"
 description: "Family offices are moving billions into AI, preferring direct and secondary market deals over blind VC funds to chase rapid, high‑multiple returns."
 categories: ["Finance/FinTech"]
 tags: ["Family Offices","AI Investments","Direct Deals"]

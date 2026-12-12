@@ -2,8 +2,8 @@
 title: "Mercedes‑Benz Unveils Holographic HUD: Beyond Traditional Car Screens"
 date: 2026-11-09T01:23:38.413673+05:30
 draft: false
-images: ["images/beyond-screens-mercedes-benzs-new-holographic-heads-up-display.jpg"]
-thumbnail: "images/beyond-screens-mercedes-benzs-new-holographic-heads-up-display.jpg"
+images: ["https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/beyond-screens-mercedes-benzs-new-holographic-heads-up-display.webp"]
+thumbnail: "https://pub-22d6125ed05d43f7a54350bee1bae4b3.r2.dev/posts/beyond-screens-mercedes-benzs-new-holographic-heads-up-display.webp"
 description: "Mercedes‑Benz’s holographic HUD aims to replace flat dashboards, redefining luxury interiors and setting a benchmark for automotive user interfaces."
 categories: ["Hardware"]
 tags: ["Mercedes-Benz", "HUD", "Automotive UI"]
