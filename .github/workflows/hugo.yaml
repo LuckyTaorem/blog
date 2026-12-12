@@ -93,7 +93,7 @@ jobs:
         env:
           HUGO_ENVIRONMENT: production
           NODE_ENV: production
-        run: hugo -F --gc --minify --logLevel error
+        run: hugo -F --gc --minify --templateMetrics --logLevel error
 
       # 🩺 CONDITIONAL HEALER PATH: Only runs if the fast build failed due to a syntax/link error
       - name: Setup Python (Only on Error)

@@ -1,741 +1,763 @@
 {{ define "main" -}}
-    {{- $blocks := $.Scratch.Get "blocks" -}}
-    {{- $breakpoint := $.Scratch.Get "breakpoint" -}}
+{{- $blocks := $.Scratch.Get "blocks" -}}
+{{- $breakpoint := $.Scratch.Get "breakpoint" -}}
 
-    {{ $blocks | safeHTML }}
+{{ $blocks | safeHTML }}
 
-    {{ $related := slice }}
-    {{ if .Params.categories }}
-        {{ $currentCategory := index .Params.categories 0 }}
-        {{ $related = where (where site.RegularPages "Section" "posts") "Params.categories" "intersect" (slice $currentCategory) }}
-        
-        {{ $related = where $related "Permalink" "!=" .Permalink | first 4 }}
-    {{ end }}
+{{ $related := slice }}
+{{ if .Params.categories }}
+{{ $catKey := index .Params.categories 0 | urlize }}
+{{ with index site.Taxonomies.categories $catKey }}
+{{ $related = where (.Pages | first 6) "RelPermalink" "!=" $.RelPermalink | first 4 }}
+{{ end }}
+{{ end }}
 
-    {{ $recent := where site.RegularPages "Section" "posts" }}
-    
-    {{ $recent = where $recent "Permalink" "!=" .Permalink | first 4 }}
+{{ $recent := slice }}
+{{ with site.GetPage "/posts" }}
+{{ $recent = where (.RegularPages | first 6) "RelPermalink" "!=" $.RelPermalink | first 4 }}
+{{ end }}
 
-    <div class="container-fluid flex-fill p-4 px-xl-5">
-        <div class="row">
-            
-            <div class="col-12 col-lg-3 d-none d-lg-block sticky-top pt-5" style="z-index: 10;">
-                {{ partial "page/sidebar" . }}
-                
-                <div class="d-flex flex-column gap-4 mt-2 pe-3">
-                    
-                    {{ if gt (len $related) 0 }}
-                    <div class="card border-0 shadow-sm bg-body-tertiary rounded-4">
-                        <div class="card-header fw-bold text-uppercase border-0 pt-4 pb-2 bg-transparent" style="font-size: 0.8rem; letter-spacing: 0.5px; color: var(--bs-primary);">
-                            Related Articles
-                        </div>
-                        <div class="card-body pt-2 pb-4">
-                            <div class="d-flex flex-column gap-4">
-                                {{ range $related }}
-                                <div>
-                                    {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
-                                    {{ if $imgStr }}
-                                        {{ $res := resources.Get $imgStr }}
-                                        <a href="{{ .RelPermalink }}" class="d-block mb-3">
-                                            <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}" alt="{{ .Title }}" class="rounded-3 w-100 object-fit-cover shadow-sm" style="height: 200px;">
-                                        </a>
-                                    {{ end }}
-                                    <a href="{{ .RelPermalink }}" class="text-decoration-none text-body fw-bold lh-sm d-block mb-2" style="font-size: 0.95rem;">
-                                        {{ .Title }}
-                                    </a>
-                                    <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.4;">
-                                        {{ .Summary | plainify | truncate 220 }}
-                                    </p>
-                                </div>
+<div class="container-fluid flex-fill p-4 px-xl-5">
+    <div class="row">
+
+        <div class="col-12 col-lg-3 d-none d-lg-block sticky-top pt-5" style="z-index: 10;">
+            {{ partial "page/sidebar" . }}
+
+            <div class="d-flex flex-column gap-4 mt-2 pe-3">
+
+                {{ if gt (len $related) 0 }}
+                <div class="card border-0 shadow-sm bg-body-tertiary rounded-4">
+                    <div class="card-header fw-bold text-uppercase border-0 pt-4 pb-2 bg-transparent"
+                        style="font-size: 0.8rem; letter-spacing: 0.5px; color: var(--bs-primary);">
+                        Related Articles
+                    </div>
+                    <div class="card-body pt-2 pb-4">
+                        <div class="d-flex flex-column gap-4">
+                            {{ range $related }}
+                            <div>
+                                {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
+                                {{ if $imgStr }}
+                                {{ $res := resources.Get $imgStr }}
+                                <a href="{{ .RelPermalink }}" class="d-block mb-3">
+                                    <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}"
+                                        alt="{{ .Title }}" class="rounded-3 w-100 object-fit-cover shadow-sm"
+                                        style="height: 200px;">
+                                </a>
                                 {{ end }}
+                                <a href="{{ .RelPermalink }}"
+                                    class="text-decoration-none text-body fw-bold lh-sm d-block mb-2"
+                                    style="font-size: 0.95rem;">
+                                    {{ .Title }}
+                                </a>
+                                <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.4;">
+                                    {{ .Summary | plainify | truncate 220 }}
+                                </p>
                             </div>
+                            {{ end }}
                         </div>
                     </div>
-                    {{ end }}
-
-                    {{ if gt (len $recent) 0 }}
-                    <div class="card border-0 shadow-sm bg-body-tertiary rounded-4">
-                        <div class="card-header fw-bold text-uppercase border-0 pt-4 pb-2 bg-transparent" style="font-size: 0.8rem; letter-spacing: 0.5px; color: var(--bs-primary);">
-                            Recent Content
-                        </div>
-                        <div class="card-body pt-2 pb-4">
-                            <div class="d-flex flex-column gap-4">
-                                {{ range $recent }}
-                                <div>
-                                    {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
-                                    {{ if $imgStr }}
-                                        {{ $res := resources.Get $imgStr }}
-                                        <a href="{{ .RelPermalink }}" class="d-block mb-2">
-                                            <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}" alt="{{ .Title }}" class="rounded-3 w-100 object-fit-cover shadow-sm" style="height: 200px;">
-                                        </a>
-                                    {{ end }}
-                                    <a href="{{ .RelPermalink }}" class="text-decoration-none text-body fw-bold lh-sm d-block mb-1" style="font-size: 0.85rem;">
-                                        {{ .Title }}
-                                    </a>
-                                    <p class="text-muted mb-0" style="font-size: 0.75rem; line-height: 1.4;">
-                                        {{ .Summary | plainify | truncate 220 }}
-                                    </p>
-                                </div>
-                                {{ end }}
-                            </div>
-                        </div>
-                    </div>
-                    {{ end }}
-
                 </div>
+                {{ end }}
+
+                {{ if gt (len $recent) 0 }}
+                <div class="card border-0 shadow-sm bg-body-tertiary rounded-4">
+                    <div class="card-header fw-bold text-uppercase border-0 pt-4 pb-2 bg-transparent"
+                        style="font-size: 0.8rem; letter-spacing: 0.5px; color: var(--bs-primary);">
+                        Recent Content
+                    </div>
+                    <div class="card-body pt-2 pb-4">
+                        <div class="d-flex flex-column gap-4">
+                            {{ range $recent }}
+                            <div>
+                                {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
+                                {{ if $imgStr }}
+                                {{ $res := resources.Get $imgStr }}
+                                <a href="{{ .RelPermalink }}" class="d-block mb-2">
+                                    <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}"
+                                        alt="{{ .Title }}" class="rounded-3 w-100 object-fit-cover shadow-sm"
+                                        style="height: 200px;">
+                                </a>
+                                {{ end }}
+                                <a href="{{ .RelPermalink }}"
+                                    class="text-decoration-none text-body fw-bold lh-sm d-block mb-1"
+                                    style="font-size: 0.85rem;">
+                                    {{ .Title }}
+                                </a>
+                                <p class="text-muted mb-0" style="font-size: 0.75rem; line-height: 1.4;">
+                                    {{ .Summary | plainify | truncate 220 }}
+                                </p>
+                            </div>
+                            {{ end }}
+                        </div>
+                    </div>
+                </div>
+                {{ end }}
+
             </div>
-            <div class="col-12 col-md-9 col-lg-7 mb-5 p-4" style="min-width: 0;">
-                
-                <style>
-                    .article-content-wrapper table {
-                        display: block !important;
-                        width: 100% !important;
-                        overflow-x: auto !important;
-                        -webkit-overflow-scrolling: touch;
-                    }
-                    /* Optional: Make the scrollbar look a bit nicer */
-                    .article-content-wrapper table::-webkit-scrollbar {
-                        height: 6px;
-                    }
-                    .article-content-wrapper table::-webkit-scrollbar-thumb {
-                        background-color: rgba(100, 100, 100, 0.3);
-                        border-radius: 10px;
-                    }
+        </div>
+        <div class="col-12 col-md-9 col-lg-7 mb-5 p-4" style="min-width: 0;">
+
+            <style>
+                .article-content-wrapper table {
+                    display: block !important;
+                    width: 100% !important;
+                    overflow-x: auto !important;
+                    -webkit-overflow-scrolling: touch;
+                }
+
+                /* Optional: Make the scrollbar look a bit nicer */
+                .article-content-wrapper table::-webkit-scrollbar {
+                    height: 6px;
+                }
+
+                .article-content-wrapper table::-webkit-scrollbar-thumb {
+                    background-color: rgba(100, 100, 100, 0.3);
+                    border-radius: 10px;
+                }
+
                 /* 🚨 NEW: Hide the theme's old folder-based breadcrumb */
-                    .default-header-wrapper nav[aria-label="breadcrumb"],
-                    .default-header-wrapper .breadcrumb,
-                    header nav[aria-label="breadcrumb"] {
-                        display: none !important;
-                    }
-                    /* 🚨 NEW: Prevents missing images (404) from blowing up the mobile layout */
-                    img {
-                        word-wrap: break-word !important;
-                        overflow: hidden !important;
-                        color: transparent !important; /* This hides the ugly broken text entirely */
-                    }
-                    /* ================================
+                .default-header-wrapper nav[aria-label="breadcrumb"],
+                .default-header-wrapper .breadcrumb,
+                header nav[aria-label="breadcrumb"] {
+                    display: none !important;
+                }
+
+                /* 🚨 NEW: Prevents missing images (404) from blowing up the mobile layout */
+                img {
+                    word-wrap: break-word !important;
+                    overflow: hidden !important;
+                    color: transparent !important;
+                    /* This hides the ugly broken text entirely */
+                }
+
+                /* ================================
    Premium AI Summary Widget
    (Same Classes & IDs)
 ================================ */
 
-/* ---------- Theme Variables ---------- */
-:root {
-  --ai-btn-bg: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-  --ai-btn-border: rgba(99,102,241,.18);
-  --ai-btn-text: #1e293b;
-  --ai-btn-hover: #eef2ff;
+                /* ---------- Theme Variables ---------- */
+                :root {
+                    --ai-btn-bg: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+                    --ai-btn-border: rgba(99, 102, 241, .18);
+                    --ai-btn-text: #1e293b;
+                    --ai-btn-hover: #eef2ff;
 
-  --ai-accent: #6366f1;
-  --ai-accent-2: #3b82f6;
-  --ai-accent-3: #06b6d4;
+                    --ai-accent: #6366f1;
+                    --ai-accent-2: #3b82f6;
+                    --ai-accent-3: #06b6d4;
 
-  --ai-box-bg: rgba(255,255,255,.88);
-  --ai-box-border: rgba(99,102,241,.16);
+                    --ai-box-bg: rgba(255, 255, 255, .88);
+                    --ai-box-border: rgba(99, 102, 241, .16);
 
-  --ai-text: #1f2937;
-  --ai-muted: #64748b;
+                    --ai-text: #1f2937;
+                    --ai-muted: #64748b;
 
-  --ai-shadow:
-      0 12px 35px rgba(15,23,42,.08),
-      0 3px 8px rgba(15,23,42,.05);
+                    --ai-shadow:
+                        0 12px 35px rgba(15, 23, 42, .08),
+                        0 3px 8px rgba(15, 23, 42, .05);
 
-  --ai-radius:18px;
-}
+                    --ai-radius: 18px;
+                }
 
-@media (prefers-color-scheme:dark){
+                @media (prefers-color-scheme:dark) {
 
-:root{
-  --ai-btn-bg:linear-gradient(135deg,#162033,#101827);
-  --ai-btn-border:rgba(129,140,248,.2);
-  --ai-btn-text:#f8fafc;
-  --ai-btn-hover:#111827;
+                    :root {
+                        --ai-btn-bg: linear-gradient(135deg, #162033, #101827);
+                        --ai-btn-border: rgba(129, 140, 248, .2);
+                        --ai-btn-text: #f8fafc;
+                        --ai-btn-hover: #111827;
 
-  --ai-accent:#818cf8;
-  --ai-accent-2:#60a5fa;
-  --ai-accent-3:#22d3ee;
+                        --ai-accent: #818cf8;
+                        --ai-accent-2: #60a5fa;
+                        --ai-accent-3: #22d3ee;
 
-  --ai-box-bg:rgba(15,23,42,.82);
-  --ai-box-border:rgba(129,140,248,.14);
+                        --ai-box-bg: rgba(15, 23, 42, .82);
+                        --ai-box-border: rgba(129, 140, 248, .14);
 
-  --ai-text:#f8fafc;
-  --ai-muted:#94a3b8;
+                        --ai-text: #f8fafc;
+                        --ai-muted: #94a3b8;
 
-  --ai-shadow:
-      0 18px 45px rgba(0,0,0,.45),
-      0 2px 6px rgba(0,0,0,.25);
-}
+                        --ai-shadow:
+                            0 18px 45px rgba(0, 0, 0, .45),
+                            0 2px 6px rgba(0, 0, 0, .25);
+                    }
 
-}
+                }
 
-.dark,
-[data-theme="dark"]{
+                .dark,
+                [data-theme="dark"] {
 
-  --ai-btn-bg:linear-gradient(135deg,#162033,#101827);
-  --ai-btn-border:rgba(129,140,248,.2);
-  --ai-btn-text:#f8fafc;
-  --ai-btn-hover:#111827;
+                    --ai-btn-bg: linear-gradient(135deg, #162033, #101827);
+                    --ai-btn-border: rgba(129, 140, 248, .2);
+                    --ai-btn-text: #f8fafc;
+                    --ai-btn-hover: #111827;
 
-  --ai-accent:#818cf8;
-  --ai-accent-2:#60a5fa;
-  --ai-accent-3:#22d3ee;
+                    --ai-accent: #818cf8;
+                    --ai-accent-2: #60a5fa;
+                    --ai-accent-3: #22d3ee;
 
-  --ai-box-bg:rgba(15,23,42,.82);
-  --ai-box-border:rgba(129,140,248,.14);
+                    --ai-box-bg: rgba(15, 23, 42, .82);
+                    --ai-box-border: rgba(129, 140, 248, .14);
 
-  --ai-text:#f8fafc;
-  --ai-muted:#94a3b8;
+                    --ai-text: #f8fafc;
+                    --ai-muted: #94a3b8;
 
-  --ai-shadow:
-      0 18px 45px rgba(0,0,0,.45),
-      0 2px 6px rgba(0,0,0,.25);
+                    --ai-shadow:
+                        0 18px 45px rgba(0, 0, 0, .45),
+                        0 2px 6px rgba(0, 0, 0, .25);
 
-}
-@media screen and (min-width: 1024px) {
-  .d--none.pb-5, .d-block.d--none.mt-5.pt-5.border-top{
-    display:none!important;
-  }
-}
+                }
 
-/* ---------- Widget ---------- */
+                @media screen and (min-width: 1024px) {
 
-.ai-live-widget{
-    margin:32px 0;
-    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-}
+                    .d--none.pb-5,
+                    .d-block.d--none.mt-5.pt-5.border-top {
+                        display: none !important;
+                    }
+                }
 
-/* ---------- Button ---------- */
+                /* ---------- Widget ---------- */
 
-.ai-trigger-btn{
+                .ai-live-widget {
+                    margin: 32px 0;
+                    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+                }
 
-    position:relative;
-    overflow:hidden;
+                /* ---------- Button ---------- */
 
-    display:inline-flex;
-    align-items:center;
-    gap:10px;
+                .ai-trigger-btn {
 
-    padding:13px 22px;
+                    position: relative;
+                    overflow: hidden;
 
-    border:none;
-    border-radius:999px;
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 10px;
 
-    background:var(--ai-btn-bg);
-    color:var(--ai-btn-text);
+                    padding: 13px 22px;
 
-    cursor:pointer;
+                    border: none;
+                    border-radius: 999px;
 
-    font-size:.95rem;
-    font-weight:700;
+                    background: var(--ai-btn-bg);
+                    color: var(--ai-btn-text);
 
-    box-shadow:var(--ai-shadow);
+                    cursor: pointer;
 
-    transition:
-    transform .25s,
-    box-shadow .25s,
-    color .25s;
+                    font-size: .95rem;
+                    font-weight: 700;
 
-    isolation:isolate;
-}
+                    box-shadow: var(--ai-shadow);
 
-.ai-trigger-btn::before{
+                    transition:
+                        transform .25s,
+                        box-shadow .25s,
+                        color .25s;
 
-    content:"";
-    position:absolute;
-    inset:0;
+                    isolation: isolate;
+                }
 
-    background:
-    linear-gradient(
-    135deg,
-    var(--ai-accent),
-    var(--ai-accent-2),
-    var(--ai-accent-3));
+                .ai-trigger-btn::before {
 
-    opacity:0;
-    transition:.35s;
-    z-index:-2;
+                    content: "";
+                    position: absolute;
+                    inset: 0;
 
-}
+                    background:
+                        linear-gradient(135deg,
+                            var(--ai-accent),
+                            var(--ai-accent-2),
+                            var(--ai-accent-3));
 
-.ai-trigger-btn::after{
+                    opacity: 0;
+                    transition: .35s;
+                    z-index: -2;
 
-    content:"";
-    position:absolute;
-    inset:1px;
+                }
 
-    border-radius:999px;
+                .ai-trigger-btn::after {
 
-    background:var(--ai-btn-bg);
+                    content: "";
+                    position: absolute;
+                    inset: 1px;
 
-    z-index:-1;
+                    border-radius: 999px;
 
-}
+                    background: var(--ai-btn-bg);
 
-.ai-trigger-btn:hover:not(:disabled){
+                    z-index: -1;
 
-    transform:translateY(-2px);
+                }
 
-    box-shadow:
-    0 18px 35px rgba(99,102,241,.18);
+                .ai-trigger-btn:hover:not(:disabled) {
 
-    color:var(--ai-accent);
+                    transform: translateY(-2px);
 
-}
+                    box-shadow:
+                        0 18px 35px rgba(99, 102, 241, .18);
 
-.ai-trigger-btn:hover::before{
-    opacity:1;
-}
+                    color: var(--ai-accent);
 
-.ai-trigger-btn.active{
+                }
 
-    color:#fff;
+                .ai-trigger-btn:hover::before {
+                    opacity: 1;
+                }
 
-    box-shadow:
-    0 0 0 4px rgba(99,102,241,.15),
-    0 18px 35px rgba(99,102,241,.22);
+                .ai-trigger-btn.active {
 
-}
+                    color: #fff;
 
-.ai-trigger-btn.active::after{
-    background:transparent;
-}
+                    box-shadow:
+                        0 0 0 4px rgba(99, 102, 241, .15),
+                        0 18px 35px rgba(99, 102, 241, .22);
 
-.ai-trigger-btn:disabled{
-    cursor:default;
-}
+                }
 
-/* ---------- Sparkle ---------- */
+                .ai-trigger-btn.active::after {
+                    background: transparent;
+                }
 
-.ai-sparkle{
+                .ai-trigger-btn:disabled {
+                    cursor: default;
+                }
 
-    width:20px;
-    height:20px;
+                /* ---------- Sparkle ---------- */
 
-    animation:aiSparkle 3s linear infinite;
+                .ai-sparkle {
 
-}
+                    width: 20px;
+                    height: 20px;
 
-@keyframes aiSparkle{
+                    animation: aiSparkle 3s linear infinite;
 
-0%,100%{
-transform:rotate(0deg) scale(1);
-}
+                }
 
-50%{
-transform:rotate(180deg) scale(1.12);
-}
+                @keyframes aiSparkle {
 
-}
+                    0%,
+                    100% {
+                        transform: rotate(0deg) scale(1);
+                    }
 
-/* ---------- Expand ---------- */
+                    50% {
+                        transform: rotate(180deg) scale(1.12);
+                    }
 
-.ai-result-wrapper{
+                }
 
-    display:grid;
-    grid-template-rows:0fr;
-    transition:grid-template-rows .45s ease;
+                /* ---------- Expand ---------- */
 
-}
+                .ai-result-wrapper {
 
-.ai-result-wrapper.expanded{
+                    display: grid;
+                    grid-template-rows: 0fr;
+                    transition: grid-template-rows .45s ease;
 
-    grid-template-rows:1fr;
+                }
 
-}
+                .ai-result-wrapper.expanded {
 
-.ai-result-inner{
+                    grid-template-rows: 1fr;
 
-    overflow:hidden;
+                }
 
-}
+                .ai-result-inner {
 
-/* ---------- Card ---------- */
+                    overflow: hidden;
 
-.ai-result-wrapper.expanded .ai-result-inner{
+                }
 
-    position:relative;
+                /* ---------- Card ---------- */
 
-    margin-top:18px;
+                .ai-result-wrapper.expanded .ai-result-inner {
 
-    overflow:hidden;
+                    position: relative;
 
-    border-radius:var(--ai-radius);
+                    margin-top: 18px;
 
-    background:var(--ai-box-bg);
+                    overflow: hidden;
 
-    backdrop-filter:blur(18px);
+                    border-radius: var(--ai-radius);
 
-    border:1px solid var(--ai-box-border);
+                    background: var(--ai-box-bg);
 
-    box-shadow:var(--ai-shadow);
+                    backdrop-filter: blur(18px);
 
-    animation:aiCard .45s ease;
+                    border: 1px solid var(--ai-box-border);
 
-}
+                    box-shadow: var(--ai-shadow);
 
-.ai-result-wrapper.expanded .ai-result-inner::before{
+                    animation: aiCard .45s ease;
 
-    content:"";
+                }
 
-    position:absolute;
-    inset:0;
+                .ai-result-wrapper.expanded .ai-result-inner::before {
 
-    padding:1px;
+                    content: "";
 
-    border-radius:inherit;
+                    position: absolute;
+                    inset: 0;
 
-    background:
-    linear-gradient(
-    135deg,
-    rgba(99,102,241,.9),
-    rgba(59,130,246,.75),
-    rgba(6,182,212,.7));
+                    padding: 1px;
 
-    -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
+                    border-radius: inherit;
 
-    -webkit-mask-composite:xor;
+                    background:
+                        linear-gradient(135deg,
+                            rgba(99, 102, 241, .9),
+                            rgba(59, 130, 246, .75),
+                            rgba(6, 182, 212, .7));
 
-    mask-composite:exclude;
+                    -webkit-mask:
+                        linear-gradient(#fff 0 0) content-box,
+                        linear-gradient(#fff 0 0);
 
-    opacity:.8;
+                    -webkit-mask-composite: xor;
 
-    pointer-events:none;
+                    mask-composite: exclude;
 
-}
+                    opacity: .8;
 
-.ai-result-wrapper.expanded .ai-result-inner::after{
+                    pointer-events: none;
 
-    content:"✨ AI Summary";
+                }
 
-    display:flex;
-    align-items:center;
+                .ai-result-wrapper.expanded .ai-result-inner::after {
 
-    position:absolute;
+                    content: "✨ AI Summary";
 
-    top:18px;
-    left:18px;
+                    display: flex;
+                    align-items: center;
 
-    padding:6px 12px;
+                    position: absolute;
 
-    border-radius:999px;
+                    top: 18px;
+                    left: 18px;
 
-    background:
-    linear-gradient(
-    135deg,
-    var(--ai-accent),
-    var(--ai-accent-2));
+                    padding: 6px 12px;
 
-    color:#fff;
+                    border-radius: 999px;
 
-    font-size:.75rem;
-    font-weight:700;
+                    background:
+                        linear-gradient(135deg,
+                            var(--ai-accent),
+                            var(--ai-accent-2));
 
-    letter-spacing:.04em;
+                    color: #fff;
 
-    box-shadow:
-    0 8px 22px rgba(99,102,241,.28);
+                    font-size: .75rem;
+                    font-weight: 700;
 
-}
+                    letter-spacing: .04em;
 
-/* ---------- Summary ---------- */
+                    box-shadow:
+                        0 8px 22px rgba(99, 102, 241, .28);
 
-.ai-summary-text{
+                }
 
-    padding:
-    66px
-    24px
-    24px;
+                /* ---------- Summary ---------- */
 
-    color:var(--ai-text);
+                .ai-summary-text {
 
-    font-size:16px;
+                    padding:
+                        66px 24px 24px;
 
-    line-height:1.95;
+                    color: var(--ai-text);
 
-    letter-spacing:.01em;
+                    font-size: 16px;
 
-    animation:fadeSummary .35s ease;
+                    line-height: 1.95;
 
-}
+                    letter-spacing: .01em;
 
-.ai-summary-text::selection{
+                    animation: fadeSummary .35s ease;
 
-    background:rgba(99,102,241,.25);
+                }
 
-}
+                .ai-summary-text::selection {
 
-.ai-summary-text strong{
+                    background: rgba(99, 102, 241, .25);
 
-    color:var(--ai-accent);
+                }
 
-}
+                .ai-summary-text strong {
 
-/* ---------- Loading ---------- */
+                    color: var(--ai-accent);
 
-.ai-loading{
+                }
 
-    display:flex;
-    align-items:center;
+                /* ---------- Loading ---------- */
 
-    gap:8px;
+                .ai-loading {
 
-    padding:
-    66px
-    24px
-    24px;
+                    display: flex;
+                    align-items: center;
 
-    color:var(--ai-muted);
+                    gap: 8px;
 
-    font-weight:600;
+                    padding:
+                        66px 24px 24px;
 
-    font-size:.95rem;
+                    color: var(--ai-muted);
 
-}
+                    font-weight: 600;
 
-.ai-dot{
+                    font-size: .95rem;
 
-    width:8px;
-    height:8px;
+                }
 
-    border-radius:50%;
+                .ai-dot {
 
-    background:
-    linear-gradient(
-    135deg,
-    var(--ai-accent),
-    var(--ai-accent-2));
+                    width: 8px;
+                    height: 8px;
 
-    animation:aiPulse 1.4s infinite;
+                    border-radius: 50%;
 
-}
+                    background:
+                        linear-gradient(135deg,
+                            var(--ai-accent),
+                            var(--ai-accent-2));
 
-.ai-dot:nth-child(2){
-animation-delay:.2s;
-}
+                    animation: aiPulse 1.4s infinite;
 
-.ai-dot:nth-child(3){
-animation-delay:.4s;
-}
+                }
 
-@keyframes aiPulse{
+                .ai-dot:nth-child(2) {
+                    animation-delay: .2s;
+                }
 
-0%,80%,100%{
-transform:scale(.45);
-opacity:.35;
-}
+                .ai-dot:nth-child(3) {
+                    animation-delay: .4s;
+                }
 
-40%{
-transform:scale(1.2);
-opacity:1;
-}
+                @keyframes aiPulse {
 
-}
+                    0%,
+                    80%,
+                    100% {
+                        transform: scale(.45);
+                        opacity: .35;
+                    }
 
-.hidden{
-display:none!important;
-}
+                    40% {
+                        transform: scale(1.2);
+                        opacity: 1;
+                    }
 
-@keyframes aiCard{
+                }
 
-from{
-opacity:0;
-transform:translateY(10px);
-}
+                .hidden {
+                    display: none !important;
+                }
 
-to{
-opacity:1;
-transform:none;
-}
+                @keyframes aiCard {
 
-}
+                    from {
+                        opacity: 0;
+                        transform: translateY(10px);
+                    }
 
-@keyframes fadeSummary{
+                    to {
+                        opacity: 1;
+                        transform: none;
+                    }
 
-from{
-opacity:0;
-transform:translateY(6px);
-}
+                }
 
-to{
-opacity:1;
-transform:none;
-}
+                @keyframes fadeSummary {
 
-}
+                    from {
+                        opacity: 0;
+                        transform: translateY(6px);
+                    }
 
-/* ---------- Mobile ---------- */
+                    to {
+                        opacity: 1;
+                        transform: none;
+                    }
 
-@media(max-width:768px){
-.ai-trigger-btn{
+                }
 
-width:100%;
-justify-content:center;
+                /* ---------- Mobile ---------- */
 
-}
+                @media(max-width:768px) {
+                    .ai-trigger-btn {
 
-.ai-summary-text{
+                        width: 100%;
+                        justify-content: center;
 
-font-size:15px;
-padding:64px 18px 18px;
+                    }
 
-}
+                    .ai-summary-text {
 
-.ai-loading{
+                        font-size: 15px;
+                        padding: 64px 18px 18px;
 
-padding:64px 18px 18px;
+                    }
 
-}
+                    .ai-loading {
 
-}
-                </style>
+                        padding: 64px 18px 18px;
 
-                <nav aria-label="breadcrumb" class="mb-4" style="padding-top: calc(.3 * var(--navbar-offset));">
-                    <ol class="breadcrumb m-0 p-0 bg-transparent" style="font-size: 0.9rem; font-weight: 500;">
-                        <li class="breadcrumb-item">
-                            <a href="{{ site.Home.RelPermalink }}" class="text-decoration-none" style="color: var(--bs-primary);">Home</a>
-                        </li>
-                        
-                        {{ if .Params.categories }}
-                            {{ $cat := index .Params.categories 0 }}
-                            {{ $catURL := printf "/categories/%s/" ($cat | urlize) }}
-                            <li class="breadcrumb-item">
-                                <a href="{{ $catURL | absURL }}" class="text-decoration-none text-capitalize" style="color: var(--bs-primary);">{{ $cat }}</a>
-                            </li>
-                        {{ end }}
-                        
-                        <li class="breadcrumb-item active text-muted" aria-current="page">
-                            {{ .Title }}
-                        </li>
-                    </ol>
-                </nav>
+                    }
 
-                <div class="default-header-wrapper">
-                    {{ .Render "header" }}
-                </div>
-                <div class="ai-live-widget">
-  <button id="ai-trigger-btn" class="ai-trigger-btn" onclick="generateLiveSummary()">
-    <svg class="ai-sparkle" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M11.5 2.5L13.1 8.9L19.5 10.5L13.1 12.1L11.5 18.5L9.9 12.1L3.5 10.5L9.9 8.9L11.5 2.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-    </svg>
-    <span id="ai-btn-text">Summarize with AI</span>
-  </button>
+                }
+            </style>
 
-  <div id="ai-result-wrapper" class="ai-result-wrapper">
-    <div id="ai-result-inner" class="ai-result-inner">
-      <div id="ai-loading" class="ai-loading">
-        <span class="ai-dot"></span><span class="ai-dot"></span><span class="ai-dot"></span>
-        Generating summary...
-      </div>
-      <div id="ai-summary-text" class="ai-summary-text hidden"></div>
-    </div>
-  </div>
-</div>
+            <nav aria-label="breadcrumb" class="mb-4" style="padding-top: calc(.3 * var(--navbar-offset));">
+                <ol class="breadcrumb m-0 p-0 bg-transparent" style="font-size: 0.9rem; font-weight: 500;">
+                    <li class="breadcrumb-item">
+                        <a href="{{ site.Home.RelPermalink }}" class="text-decoration-none"
+                            style="color: var(--bs-primary);">Home</a>
+                    </li>
 
-<script>
-async function generateLiveSummary() {
-  const btn = document.getElementById('ai-trigger-btn');
-  const btnText = document.getElementById('ai-btn-text');
-  const wrapper = document.getElementById('ai-result-wrapper');
-  const loading = document.getElementById('ai-loading');
-  const textOutput = document.getElementById('ai-summary-text');
+                    {{ if .Params.categories }}
+                    {{ $cat := index .Params.categories 0 }}
+                    {{ $catURL := printf "/categories/%s/" ($cat | urlize) }}
+                    <li class="breadcrumb-item">
+                        <a href="{{ $catURL | absURL }}" class="text-decoration-none text-capitalize"
+                            style="color: var(--bs-primary);">{{ $cat }}</a>
+                    </li>
+                    {{ end }}
 
-  // 1. Update UI to loading state
-  btn.disabled = true;
-  btnText.innerText = "Summarizing...";
-  btn.classList.add('active');
-  wrapper.classList.add('expanded');
-  
-  // 2. Target the specific article wrapper
-  const articleElement = document.querySelector('.article-content-wrapper');
-  if (!articleElement) {
-      textOutput.innerText = "Error: Could not locate article text.";
-      loading.classList.add('hidden');
-      textOutput.classList.remove('hidden');
-      return;
-  }
-  
-  // 3. Extract pure text. 
-  // innerText automatically ignores <img> tags and HTML structure, 
-  // capturing only the visible headings and paragraph text.
-  const articleText = articleElement.innerText.slice(0, 4000);
+                    <li class="breadcrumb-item active text-muted" aria-current="page">
+                        {{ .Title }}
+                    </li>
+                </ol>
+            </nav>
 
-  try {
-    // 4. Send request securely to your Vercel Serverless Function
-    const response = await fetch('https://ai-summary-api-mauve.vercel.app/api/summarize', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ articleText: articleText })
-    });
+            <div class="default-header-wrapper">
+                {{ .Render "header" }}
+            </div>
+            <div class="ai-live-widget">
+                <button id="ai-trigger-btn" class="ai-trigger-btn" onclick="generateLiveSummary()">
+                    <svg class="ai-sparkle" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.5 2.5L13.1 8.9L19.5 10.5L13.1 12.1L11.5 18.5L9.9 12.1L3.5 10.5L9.9 8.9L11.5 2.5Z"
+                            stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    </svg>
+                    <span id="ai-btn-text">Summarize with AI</span>
+                </button>
 
-    const data = await response.json();
-    
-    // 5. Reveal the result
-    loading.classList.add('hidden');
-    textOutput.classList.remove('hidden');
-    
-    if (response.ok && data.summary) {
-        // Convert Markdown **bold** to HTML <strong> tags
-        const formattedSummary = data.summary.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
-        
-        // Use innerHTML instead of innerText to render the tags properly
-        textOutput.innerHTML = formattedSummary; 
-        
-        btnText.innerText = "AI Summary Generated";
-    } else {
-        textOutput.innerText = data.error || "An error occurred.";
-        btnText.innerText = "Summarize with AI";
-        btn.disabled = false;
-        btn.classList.remove('active');
-    }
-
-  } catch (error) {
-    loading.classList.add('hidden');
-    textOutput.classList.remove('hidden');
-    textOutput.innerText = "Connection failed. Please try again.";
-    btnText.innerText = "Summarize with AI";
-    btn.disabled = false;
-    btn.classList.remove('active');
-  }
-}
-</script>
-
-                <div class="article-content-wrapper">
-                    {{ .Render "body" }}
-                </div>
-                
-                {{ .Render "footer" }}
-                
-                <div class="d-block d-{{ $breakpoint.next }}-none mt-5 pt-5 border-top">
-                    <h4 class="fw-bold mb-4">Keep Reading</h4>
-                    <div class="d-flex flex-column gap-4">
-                        {{ range $related }}
-                        <div class="d-flex gap-3 align-items-center">
-                            {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
-                            {{ if $imgStr }}
-                                {{ $res := resources.Get $imgStr }}
-                                <a href="{{ .RelPermalink }}">
-                                    <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}" alt="{{ .Title }}" class="rounded-3 object-fit-cover shadow-sm" style="width: 90px; height: 90px;">
-                                </a>
-                            {{ end }}
-                            <div>
-                                <span class="badge bg-primary mb-1" style="font-size: 0.65rem;">Related</span>
-                                <a href="{{ .RelPermalink }}" class="text-decoration-none text-body fw-bold lh-sm d-block mb-1" style="font-size: 0.95rem;">
-                                    {{ .Title }}
-                                </a>
-                                <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.4;">
-                                    {{ .Summary | plainify | truncate 60 }}
-                                </p>
-                            </div>
+                <div id="ai-result-wrapper" class="ai-result-wrapper">
+                    <div id="ai-result-inner" class="ai-result-inner">
+                        <div id="ai-loading" class="ai-loading">
+                            <span class="ai-dot"></span><span class="ai-dot"></span><span class="ai-dot"></span>
+                            Generating summary...
                         </div>
-                        {{ end }}
+                        <div id="ai-summary-text" class="ai-summary-text hidden"></div>
                     </div>
                 </div>
+            </div>
+
+            <script>
+                async function generateLiveSummary() {
+                    const btn = document.getElementById('ai-trigger-btn');
+                    const btnText = document.getElementById('ai-btn-text');
+                    const wrapper = document.getElementById('ai-result-wrapper');
+                    const loading = document.getElementById('ai-loading');
+                    const textOutput = document.getElementById('ai-summary-text');
+
+                    // 1. Update UI to loading state
+                    btn.disabled = true;
+                    btnText.innerText = "Summarizing...";
+                    btn.classList.add('active');
+                    wrapper.classList.add('expanded');
+
+                    // 2. Target the specific article wrapper
+                    const articleElement = document.querySelector('.article-content-wrapper');
+                    if (!articleElement) {
+                        textOutput.innerText = "Error: Could not locate article text.";
+                        loading.classList.add('hidden');
+                        textOutput.classList.remove('hidden');
+                        return;
+                    }
+
+                    // 3. Extract pure text. 
+                    // innerText automatically ignores <img> tags and HTML structure, 
+                    // capturing only the visible headings and paragraph text.
+                    const articleText = articleElement.innerText.slice(0, 4000);
+
+                    try {
+                        // 4. Send request securely to your Vercel Serverless Function
+                        const response = await fetch('https://ai-summary-api-mauve.vercel.app/api/summarize', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ articleText: articleText })
+                        });
+
+                        const data = await response.json();
+
+                        // 5. Reveal the result
+                        loading.classList.add('hidden');
+                        textOutput.classList.remove('hidden');
+
+                        if (response.ok && data.summary) {
+                            // Convert Markdown **bold** to HTML <strong> tags
+                            const formattedSummary = data.summary.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+
+                            // Use innerHTML instead of innerText to render the tags properly
+                            textOutput.innerHTML = formattedSummary;
+
+                            btnText.innerText = "AI Summary Generated";
+                        } else {
+                            textOutput.innerText = data.error || "An error occurred.";
+                            btnText.innerText = "Summarize with AI";
+                            btn.disabled = false;
+                            btn.classList.remove('active');
+                        }
+
+                    } catch (error) {
+                        loading.classList.add('hidden');
+                        textOutput.classList.remove('hidden');
+                        textOutput.innerText = "Connection failed. Please try again.";
+                        btnText.innerText = "Summarize with AI";
+                        btn.disabled = false;
+                        btn.classList.remove('active');
+                    }
+                }
+            </script>
+
+            <div class="article-content-wrapper">
+                {{ .Render "body" }}
+            </div>
+
+            {{ .Render "footer" }}
+
+            <div class="d-block d-{{ $breakpoint.next }}-none mt-5 pt-5 border-top">
+                <h4 class="fw-bold mb-4">Keep Reading</h4>
+                <div class="d-flex flex-column gap-4">
+                    {{ range $related }}
+                    <div class="d-flex gap-3 align-items-center">
+                        {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
+                        {{ if $imgStr }}
+                        {{ $res := resources.Get $imgStr }}
+                        <a href="{{ .RelPermalink }}">
+                            <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}"
+                                alt="{{ .Title }}" class="rounded-3 object-fit-cover shadow-sm"
+                                style="width: 90px; height: 90px;">
+                        </a>
+                        {{ end }}
+                        <div>
+                            <span class="badge bg-primary mb-1" style="font-size: 0.65rem;">Related</span>
+                            <a href="{{ .RelPermalink }}"
+                                class="text-decoration-none text-body fw-bold lh-sm d-block mb-1"
+                                style="font-size: 0.95rem;">
+                                {{ .Title }}
+                            </a>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem; line-height: 1.4;">
+                                {{ .Summary | plainify | truncate 60 }}
+                            </p>
+                        </div>
+                    </div>
+                    {{ end }}
                 </div>
-            
-            <div class="col-12 col-md-3 col-lg-2 d-none d-md-block pt-5">
-                {{ .Render "toc" }}
             </div>
         </div>
+
+        <div class="col-12 col-md-3 col-lg-2 d-none d-md-block pt-5">
+            {{ .Render "toc" }}
+        </div>
     </div>
+</div>
 {{ end -}}

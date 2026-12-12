@@ -76,7 +76,7 @@ locale = "en-us"
   modal = true
 
 [params.style]
-  purge = true
+  purge = false
 
 # --- TOP NAVIGATION MENU ---
 [[menus.main]]
