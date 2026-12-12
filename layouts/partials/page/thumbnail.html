@@ -1,0 +1,11 @@
+{{- $page := . -}}
+{{- if reflect.IsMap . -}}
+{{- $page = .page | default . -}}
+{{- end -}}
+{{- $img := $page.Params.thumbnail | default (index ($page.Params.images | default slice) 0) -}}
+{{- if $img -}}
+<div class="img-wrap mb-4">
+    <img src="{{ $img | absURL }}" alt="{{ $page.Title }}" class="img-fluid rounded w-100 object-fit-cover shadow-sm"
+        style="max-height: 480px;" loading="eager" fetchpriority="high">
+</div>
+{{- end -}}

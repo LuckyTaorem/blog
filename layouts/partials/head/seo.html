@@ -1,0 +1,30 @@
+{{- $title := .Title | default .Site.Title -}}
+{{- $desc := .Params.description | default .Summary | default .Site.Params.description | plainify | strings.TrimSpace |
+truncate 160 -}}
+{{- $img := .Params.thumbnail | default (index (.Params.images | default slice) 0) | default .Site.Params.seo.image -}}
+{{- $imgURL := "" -}}
+{{- if $img }}{{ $imgURL = $img | absURL }}{{ end -}}
+{{- $ogType := cond .IsPage "article" "website" -}}
+
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}" />
+<link rel="canonical" href="{{ .Permalink }}" />
+
+<meta property="og:title" content="{{ $title }}" />
+<meta property="og:description" content="{{ $desc }}" />
+<meta property="og:type" content="{{ $ogType }}" />
+<meta property="og:url" content="{{ .Permalink }}" />
+<meta property="og:site_name" content="{{ .Site.Title }}" />
+{{- if $imgURL }}
+<meta property="og:image" content="{{ $imgURL }}" />
+{{- end }}
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ $title }}" />
+<meta name="twitter:description" content="{{ $desc }}" />
+{{- with .Site.Params.seo.twitter }}
+<meta name="twitter:site" content="@{{ strings.TrimPrefix " @" . }}" />
+{{- end }}
+{{- if $imgURL }}
+<meta name="twitter:image" content="{{ $imgURL }}" />
+{{- end }}
