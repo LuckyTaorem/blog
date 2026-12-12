@@ -8,12 +8,4 @@
     <loc>{{ "page-sitemap.xml" | absURL }}</loc>
     <lastmod>{{ now.Format "2006-01-02" }}</lastmod>
   </sitemap>
-  <sitemap>
-    <loc>{{ "category-sitemap.xml" | absURL }}</loc>
-    <lastmod>{{ now.Format "2006-01-02" }}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>{{ "tag-sitemap.xml" | absURL }}</loc>
-    <lastmod>{{ now.Format "2006-01-02" }}</lastmod>
-  </sitemap>
 </sitemapindex>

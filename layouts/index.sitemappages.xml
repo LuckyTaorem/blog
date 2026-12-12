@@ -7,19 +7,19 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ltdeveloperblogs.github.io/posts</loc>
+    <loc>https://ltdeveloperblogs.github.io/posts/</loc>
     <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ltdeveloperblogs.github.io/about</loc>
+    <loc>https://ltdeveloperblogs.github.io/about/</loc>
     <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ltdeveloperblogs.github.io/contact</loc>
+    <loc>https://ltdeveloperblogs.github.io/contact/</loc>
     <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
