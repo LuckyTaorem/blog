@@ -37,7 +37,8 @@
                             <div>
                                 {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
                                 {{ if $imgStr }}
-                                {{ $res := resources.Get $imgStr }}
+                                {{ $res := false }}{{ if not (hasPrefix $imgStr "http") }}{{ $res = resources.Get
+                                $imgStr }}{{ end }}
                                 <a href="{{ .RelPermalink }}" class="d-block mb-3">
                                     <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}"
                                         alt="{{ .Title }}" class="rounded-3 w-100 object-fit-cover shadow-sm"
@@ -71,7 +72,8 @@
                             <div>
                                 {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
                                 {{ if $imgStr }}
-                                {{ $res := resources.Get $imgStr }}
+                                {{ $res := false }}{{ if not (hasPrefix $imgStr "http") }}{{ $res = resources.Get
+                                $imgStr }}{{ end }}
                                 <a href="{{ .RelPermalink }}" class="d-block mb-2">
                                     <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}"
                                         alt="{{ .Title }}" class="rounded-3 w-100 object-fit-cover shadow-sm"
@@ -731,7 +733,8 @@
                     <div class="d-flex gap-3 align-items-center">
                         {{ $imgStr := .Params.thumbnail | default (index .Params.images 0) }}
                         {{ if $imgStr }}
-                        {{ $res := resources.Get $imgStr }}
+                        {{ $res := false }}{{ if not (hasPrefix $imgStr "http") }}{{ $res = resources.Get $imgStr }}{{
+                        end }}
                         <a href="{{ .RelPermalink }}">
                             <img src="{{ if $res }}{{ $res.RelPermalink }}{{ else }}{{ $imgStr | absURL }}{{ end }}"
                                 alt="{{ .Title }}" class="rounded-3 object-fit-cover shadow-sm"

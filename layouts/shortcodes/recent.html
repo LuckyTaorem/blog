@@ -36,13 +36,11 @@
     --badge-text: #c2410c;
 
     /* Seamless multi-stop bottom flush so smoke blends into Pure White (#ffffff) at the very bottom */
-    --bottom-flush-gradient: linear-gradient(
-      180deg,
-      rgba(255, 255, 255, 0) 0%,
-      rgba(255, 255, 255, 0.45) 42%,
-      rgba(255, 255, 255, 0.88) 76%,
-      #ffffff 100%
-    );
+    --bottom-flush-gradient: linear-gradient(180deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.45) 42%,
+        rgba(255, 255, 255, 0.88) 76%,
+        #ffffff 100%);
   }
 
   html[data-bs-theme="dark"] {
@@ -74,13 +72,11 @@
     --badge-text: #fdba74;
 
     /* Seamless multi-stop bottom flush into Dark Mode body background */
-    --bottom-flush-gradient: linear-gradient(
-      180deg,
-      rgba(22, 25, 29, 0) 0%,
-      rgba(22, 25, 29, 0.45) 42%,
-      rgba(22, 25, 29, 0.88) 76%,
-      var(--bs-body-bg, #212529) 100%
-    );
+    --bottom-flush-gradient: linear-gradient(180deg,
+        rgba(22, 25, 29, 0) 0%,
+        rgba(22, 25, 29, 0.45) 42%,
+        rgba(22, 25, 29, 0.88) 76%,
+        var(--bs-body-bg, #212529) 100%);
   }
 
   /* Full-Bleed 3D Atmospheric Viewport Stage */
@@ -93,13 +89,11 @@
     margin-right: -50vw;
     margin-top: -1.5rem;
     padding: clamp(3.25rem, 6vw, 5.5rem) 1rem clamp(7.5rem, 13vw, 11.5rem);
-    background: linear-gradient(
-      180deg,
-      var(--sky-top) 0%,
-      var(--sky-mid) 44%,
-      var(--sky-horizon) 76%,
-      var(--sky-bottom) 100%
-    );
+    background: linear-gradient(180deg,
+        var(--sky-top) 0%,
+        var(--sky-mid) 44%,
+        var(--sky-horizon) 76%,
+        var(--sky-bottom) 100%);
     overflow: hidden;
     isolation: isolate;
   }
@@ -129,23 +123,33 @@
   /* ==========================================================================
      🎯 3-COLUMN INTERACTIVE COCKPIT (WITH CONTRAST HALO SHIELD)
      ========================================================================== */
+  .nx-hero-stage {
+    overflow-x: clip;
+  }
+
   .nx-hero-grid {
     position: relative;
     z-index: 5;
-    max-width: 1420px;
+    max-width: 1440px;
     margin: 0 auto;
-    padding-inline: 0.75rem;
+    padding-inline: clamp(0.5rem, 1.5vw, 1rem);
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
     align-items: center;
   }
 
-  @media (min-width: 1200px) {
+  .nx-cockpit-core,
+  .nx-bento-wing,
+  .nx-bento-card {
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  @media (min-width: 1280px) {
     .nx-hero-grid {
-      /* Fluid side wings so cards never crowd the viewport edges on 1200px–1399px screens */
-      grid-template-columns: clamp(230px, 20vw, 290px) minmax(0, 1fr) clamp(230px, 20vw, 290px);
-      gap: clamp(1rem, 1.5vw, 1.75rem);
+      grid-template-columns: clamp(220px, 19vw, 285px) minmax(0, 1fr) clamp(220px, 19vw, 285px);
+      gap: clamp(0.9rem, 1.4vw, 1.65rem);
     }
   }
 
@@ -155,108 +159,133 @@
     padding: 1.5rem 1rem;
     border-radius: 36px;
     background: var(--hero-text-shield);
-    transform: translate3d(
-      calc(var(--mouse-x) * -6px),
-      calc(var(--scroll-p) * 80px + var(--mouse-y) * -6px),
-      0
-    ) scale(calc(1 - var(--scroll-p) * 0.1));
-    opacity: calc(1 - var(--scroll-p) * 1.15);
+    transform: translate3d(calc(var(--mouse-x) * -5px),
+        calc(var(--scroll-p) * 55px + var(--mouse-y) * -5px),
+        0) scale(calc(1 - var(--scroll-p) * 0.06));
+    opacity: calc(1 - var(--scroll-p) * 1.1);
     will-change: transform, opacity;
   }
 
-  /* Side Bento Wings Part Outward Like Cloud Portals on Scroll */
   .nx-bento-wing {
     display: flex;
     flex-direction: column;
-    gap: 1.4rem;
+    gap: 1.25rem;
     will-change: transform, opacity;
   }
 
-  @media (min-width: 1200px) {
+  @media (min-width: 1280px) {
     .nx-wing-left {
-      transform: translate3d(
-        calc(var(--scroll-p) * -55px + var(--mouse-x) * 4px),
-        calc(var(--scroll-p) * -25px + var(--mouse-y) * 5px),
-        0
-      ) scale(calc(1 + var(--scroll-p) * 0.04));
-      opacity: calc(1 - var(--scroll-p) * 1.2);
+      transform: translate3d(calc(var(--scroll-p) * -36px + var(--mouse-x) * 4px),
+          calc(var(--scroll-p) * -18px + var(--mouse-y) * 4px),
+          0);
+      opacity: calc(1 - var(--scroll-p) * 1.15);
     }
+
     .nx-wing-right {
-      transform: translate3d(
-        calc(var(--scroll-p) * 55px + var(--mouse-x) * 4px),
-        calc(var(--scroll-p) * -25px + var(--mouse-y) * 5px),
-        0
-      ) scale(calc(1 + var(--scroll-p) * 0.04));
-      opacity: calc(1 - var(--scroll-p) * 1.2);
+      transform: translate3d(calc(var(--scroll-p) * 36px + var(--mouse-x) * 4px),
+          calc(var(--scroll-p) * -18px + var(--mouse-y) * 4px),
+          0);
+      opacity: calc(1 - var(--scroll-p) * 1.15);
     }
   }
 
-  /* Restore wider fly-out motion only on large desktop monitors */
-  @media (min-width: 1500px) {
+  @media (min-width: 1520px) {
     .nx-wing-left {
-      transform: translate3d(
-        calc(var(--scroll-p) * -140px + var(--mouse-x) * 8px),
-        calc(var(--scroll-p) * -30px + var(--mouse-y) * 6px),
-        0
-      ) scale(calc(1 + var(--scroll-p) * 0.12));
+      transform: translate3d(calc(var(--scroll-p) * -90px + var(--mouse-x) * 6px),
+          calc(var(--scroll-p) * -24px + var(--mouse-y) * 5px),
+          0);
     }
+
     .nx-wing-right {
-      transform: translate3d(
-        calc(var(--scroll-p) * 140px + var(--mouse-x) * 8px),
-        calc(var(--scroll-p) * -30px + var(--mouse-y) * 6px),
-        0
-      ) scale(calc(1 + var(--scroll-p) * 0.12));
+      transform: translate3d(calc(var(--scroll-p) * 90px + var(--mouse-x) * 6px),
+          calc(var(--scroll-p) * -24px + var(--mouse-y) * 5px),
+          0);
     }
   }
 
-  @media (max-width: 1199.98px) {
-    .nx-cockpit-core { order: 1; }
+  /* Clean 2x2 grid on smaller laptops/tablets, 1-column on phones — zero overflow or hidden cards */
+  @media (max-width: 1279.98px) {
+    .nx-cockpit-core {
+      order: 1;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+
     .nx-wing-left {
       order: 2;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.15rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
     }
+
     .nx-wing-right {
       order: 3;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.15rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+
+  @media (max-width: 575.98px) {
+
+    .nx-wing-left,
+    .nx-wing-right {
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 
   /* ==========================================================================
-     ✨ INTERACTIVE FLOATING BENTO CARDS (LIGHT-ENGINE OPTIMIZED)
+     ✨ INTERACTIVE DYNAMIC BENTO CARDS (GPU-LIGHT & SMOOTH)
      ========================================================================== */
   .nx-bento-card {
     position: relative;
     background: var(--bento-bg);
     border: 1px solid var(--bento-border);
     box-shadow: var(--bento-shadow);
-    border-radius: 22px;
-    padding: 1.25rem 1.3rem;
+    border-radius: 20px;
+    padding: 1.15rem 1.2rem;
     text-align: left;
+    text-decoration: none !important;
+    color: inherit;
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.3s ease,
-                border-color 0.25s ease,
-                background-color 0.25s ease;
+    gap: 0.45rem;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.28s ease,
+      border-color 0.25s ease,
+      background-color 0.25s ease;
     cursor: pointer;
     overflow: hidden;
-    animation: nxFloatBob 6s ease-in-out infinite alternate;
+    animation: nxFloatBob 7s ease-in-out infinite alternate;
   }
 
-  .nx-card-delay-1 { animation-delay: -1.5s; }
-  .nx-card-delay-2 { animation-delay: -3.0s; }
-  .nx-card-delay-3 { animation-delay: -4.5s; }
+  @media (min-width: 1280px) {
+    .nx-bento-card {
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+  }
+
+  .nx-card-delay-1 {
+    animation-delay: -1.7s;
+  }
+
+  .nx-card-delay-2 {
+    animation-delay: -3.4s;
+  }
+
+  .nx-card-delay-3 {
+    animation-delay: -5.1s;
+  }
 
   @keyframes nxFloatBob {
-    0% { transform: translate3d(0, -4px, 0); }
-    100% { transform: translate3d(0, 4px, 0); }
+    0% {
+      transform: translate3d(0, -3px, 0);
+    }
+
+    100% {
+      transform: translate3d(0, 3px, 0);
+    }
   }
 
   .nx-bento-card::before {
@@ -273,17 +302,31 @@
   }
 
   .nx-bento-card:hover,
-  .nx-bento-card:focus-within {
-    transform: translate3d(0, -6px, 0) scale(1.01) !important;
+  .nx-bento-card:focus-visible {
+    transform: translate3d(0, -5px, 0) scale(1.01) !important;
     background: var(--bento-hover-bg);
     border-color: var(--bento-hover-border);
     box-shadow: var(--bento-hover-shadow);
   }
 
   .nx-bento-card:hover::before,
-  .nx-bento-card:focus-within::before {
+  .nx-bento-card:focus-visible::before {
     opacity: 1;
     transform: scaleX(1);
+  }
+
+  .nx-bento-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .nx-bento-sub {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .nx-card-header {
@@ -376,8 +419,17 @@
   }
 
   @keyframes nxPulseDot {
-    0%, 100% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.2); opacity: 0.55; }
+
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    50% {
+      transform: scale(1.2);
+      opacity: 0.55;
+    }
   }
 
   /* ==========================================================================
@@ -561,12 +613,29 @@
   }
 
   /* Existing Card & Dropdown Hover Animations */
-  .article-group { cursor: pointer; }
-  .article-group .img-wrapper { overflow: hidden; }
-  .article-group img { transition: transform 0.4s ease-in-out; }
-  .article-group:hover img { transform: scale(1.08); }
-  .article-group .title-link { transition: color 0.2s ease-in-out; }
-  .article-group:hover .title-link { color: var(--accent-primary) !important; }
+  .article-group {
+    cursor: pointer;
+  }
+
+  .article-group .img-wrapper {
+    overflow: hidden;
+  }
+
+  .article-group img {
+    transition: transform 0.4s ease-in-out;
+  }
+
+  .article-group:hover img {
+    transform: scale(1.08);
+  }
+
+  .article-group .title-link {
+    transition: color 0.2s ease-in-out;
+  }
+
+  .article-group:hover .title-link {
+    color: var(--accent-primary) !important;
+  }
 
   .premium-dropdown {
     animation: slideFadeIn 0.25s ease forwards;
@@ -574,25 +643,36 @@
   }
 
   @keyframes slideFadeIn {
-    0% { opacity: 0; transform: translateY(-8px) scale(0.98); }
-    100% { opacity: 1; transform: translateY(0) scale(1); }
+    0% {
+      opacity: 0;
+      transform: translateY(-8px) scale(0.98);
+    }
+
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
   }
 
   @media (max-width: 767.98px) {
     .nx-hero-stage {
       padding: 2.25rem 0.75rem 6rem;
     }
+
     .nx-hero-headline {
       font-size: clamp(2rem, 8vw, 2.6rem) !important;
     }
+
     .nx-hero-subtext {
       font-size: 1rem !important;
     }
+
     .nx-telemetry-bar {
       border-radius: 18px;
       padding: 0.65rem 1rem;
       width: 100%;
     }
+
     /* Disable backdrop blur on mobile GPUs for butter-smooth 60fps scrolling */
     .nx-bento-card {
       backdrop-filter: none;
@@ -601,7 +681,9 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .nx-bento-card, .nx-live-dot {
+
+    .nx-bento-card,
+    .nx-live-dot {
       animation: none !important;
     }
   }
@@ -689,18 +771,22 @@
       padding: 0.75rem;
       border-radius: 18px;
     }
+
     .nx-lead-img-wrap {
       aspect-ratio: 16 / 9;
       border-radius: 12px;
     }
+
     .nx-mini-card {
       padding: 0.6rem;
       gap: 0.75rem;
       border-radius: 14px;
     }
+
     .nx-mini-card:hover {
       transform: none;
     }
+
     .nx-mini-thumb {
       width: 72px;
       height: 72px;
@@ -710,77 +796,90 @@
   }
 </style>
 
-{{/* Fetch all posts */}}
+{{/* Fetch all posts & compute live stats at build time */}}
 {{ $posts := (where .Site.RegularPages "Section" "posts") }}
+{{ $totalPosts := len $posts }}
+{{ $latestPost := index $posts 0 }}
+{{ $cats := slice }}{{ range $posts }}{{ range .Params.categories }}{{ $cats = $cats | append . }}{{ end }}{{ end }}
+{{ $catCount := len ($cats | uniq) }}
+{{ $weekCutoff := now.AddDate 0 0 -7 }}
+{{ $weeklyPosts := where $posts "Date" "ge" $weekCutoff }}
 
 {{/* Split posts for Landing Page layout */}}
 {{ $heroFeatures := first 5 $posts }}
 {{ $gridPosts := first 6 (after 5 $posts) }}
 
 <!-- ========================================================================= -->
-<!-- 🌫️ REAL VOLUMETRIC CLOUD & BILLOWING SMOKE FLY-THROUGH HERO               -->
+<!-- 🌫️ ADAPTIVE CLOUD HERO + LIVE DYNAMIC CARDS                               -->
 <!-- ========================================================================= -->
 <section class="nx-hero-stage mb-4" id="cloud-hero-stage">
 
-  <!-- 1. Single Hardware-Accelerated Cloud & Smoke Canvas -->
+  <!-- 1. Adaptive Lightweight Cloud Canvas -->
   <canvas id="nx-atmosphere-canvas" aria-hidden="true"></canvas>
 
-  <!-- 2. Main Interactive 3-Column Cockpit Layout -->
+  <!-- 2. Main Interactive 3-Column Layout -->
   <div class="container-xxl position-relative">
     <div class="nx-hero-grid">
 
-      <!-- LEFT CLOUD WING: 2 Interactive Telemetry Cards -->
+      <!-- LEFT WING: 2 Live Dynamic Cards -->
       <div class="nx-bento-wing nx-wing-left">
-        <div class="nx-bento-card" tabindex="0">
+
+        <!-- CARD 1: Live Animated Post Counter -->
+        <a href="{{" posts/" | absURL }}" class="nx-bento-card">
           <div class="nx-card-header">
             <div class="nx-card-icon bg-success-subtle text-success">
-              <i class="bi bi-rss-fill"></i>
+              <i class="bi bi-journal-text"></i>
             </div>
             <span class="nx-card-tag">
-              <span class="nx-live-dot"></span> Active Stream
+              <span class="nx-live-dot"></span> +{{ len $weeklyPosts }} This Week
             </span>
           </div>
-          <h2 class="nx-bento-title">Autonomous RSS Engine</h2>
-          <p class="nx-bento-sub">11 Live Tech Feeds • AI Fact Extraction</p>
+          <h2 class="nx-bento-title">
+            <span id="nx-live-post-count" data-target="{{ $totalPosts }}">{{ $totalPosts }}</span> Published Guides
+          </h2>
+          <p class="nx-bento-sub">Tech News, AI &amp; Tutorials • Browse All &rarr;</p>
           <div class="nx-card-meter" aria-hidden="true">
-            <div class="nx-card-meter-fill" style="width: 88%;"></div>
+            <div class="nx-card-meter-fill" id="nx-post-meter" style="width: 100%;"></div>
           </div>
-        </div>
+        </a>
 
-        <div class="nx-bento-card nx-card-delay-2" tabindex="0">
+        <!-- CARD 2: Live Countdown to Next Scheduled Blog Drop (9 AM / 9 PM IST) -->
+        <a href="#latest-innovations-section" class="nx-bento-card nx-card-delay-2">
           <div class="nx-card-header">
             <div class="nx-card-icon bg-warning-subtle text-warning">
-              <i class="bi bi-broadcast-pin"></i>
+              <i class="bi bi-clock-history"></i>
             </div>
-            <span class="nx-card-tag">8 Channels</span>
+            <span class="nx-card-tag" id="nx-next-slot-badge">Twice Daily</span>
           </div>
-          <h2 class="nx-bento-title">8-Platform Omni-Broadcast</h2>
-          <p class="nx-bento-sub">Bluesky • LinkedIn • DEV.to • WordPress</p>
+          <h2 class="nx-bento-title">Next Drop in <span id="nx-countdown-timer">--:--:--</span></h2>
+          <p class="nx-bento-sub" id="nx-schedule-sub">5 Fresh Articles • 9:00 AM &amp; 9:00 PM IST</p>
           <div class="nx-card-meter" aria-hidden="true">
-            <div class="nx-card-meter-fill" style="width: 82%;"></div>
+            <div class="nx-card-meter-fill" id="nx-schedule-meter" style="width: 50%;"></div>
           </div>
-        </div>
+        </a>
+
       </div>
 
-      <!-- CENTER COCKPIT: High-Contrast Headline, Live Metrics, CTAs & Tech Stack -->
+      <!-- CENTER CORE: Reader-Focused Headline, Live Strip & CTAs -->
       <div class="nx-cockpit-core text-center px-2 px-md-4">
 
         <!-- Top Badge -->
         <div class="mb-3">
           <span class="nx-hero-badge">
-            <i class="bi bi-cpu-fill"></i>
-            <span>Automated Content Infrastructure</span>
+            <i class="bi bi-lightning-charge-fill"></i>
+            <span>Daily Tech, AI &amp; Developer Hub</span>
           </span>
         </div>
 
         <!-- Main Headline -->
         <h1 class="display-3 mb-3 nx-hero-headline">
-          Intelligent pipelines for the <span class="nx-gradient-text">modern web.</span>
+          Fresh tech insights for the <span class="nx-gradient-text">modern web.</span>
         </h1>
 
-        <!-- High-Contrast Subheadline -->
+        <!-- Subheadline -->
         <p class="lead mb-4 fs-5 px-lg-3 nx-hero-subtext mx-auto">
-          Deploy AI-driven publishing architectures, autonomous multi-LLM workflows, and full-stack developer utilities engineered to scale in the cloud.
+          Stay ahead with twice-daily technology breakdowns, deep-dive engineering articles, and free browser-based
+          developer tools built for speed.
         </p>
 
         <!-- Live Telemetry Strip -->
@@ -788,114 +887,103 @@
           <div class="nx-telemetry-bar">
             <span class="nx-telemetry-item">
               <span class="nx-live-dot"></span>
-              <span>{{ len $posts }}+ AI-Curated Articles</span>
+              <span>{{ $totalPosts }}+ Tech Articles</span>
             </span>
-            <span class="text-secondary opacity-50 d-none d-sm-inline">•</span>
+            <span class="text-secondary opacity-50 d-none d-sm-inline">&bull;</span>
             <span class="nx-telemetry-item">
               <i class="bi bi-boxes text-primary"></i>
               <span>6 Free Developer Tools</span>
             </span>
-            <span class="text-secondary opacity-50 d-none d-md-inline">•</span>
+            <span class="text-secondary opacity-50 d-none d-md-inline">&bull;</span>
             <span class="nx-telemetry-item d-none d-md-inline-flex">
-              <i class="bi bi-infinity text-primary"></i>
-              <span>24/7 GitHub Actions CI/CD</span>
+              <i class="bi bi-calendar2-check text-primary"></i>
+              <span>Updated 9 AM &amp; 9 PM IST</span>
             </span>
           </div>
         </div>
 
         <!-- Call to Actions -->
-        <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center align-items-stretch align-items-sm-center mb-4">
+        <div
+          class="d-flex flex-column flex-sm-row gap-3 justify-content-center align-items-stretch align-items-sm-center mb-4">
           <div class="dropdown">
-            <button class="btn btn-lg px-5 py-3 fw-bold rounded-pill dropdown-toggle w-100 nx-btn-primary d-inline-flex align-items-center justify-content-center gap-2" type="button" id="heroProjectsDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <button
+              class="btn btn-lg px-4 px-md-5 py-3 fw-bold rounded-pill dropdown-toggle w-100 nx-btn-primary d-inline-flex align-items-center justify-content-center gap-2"
+              type="button" id="heroProjectsDropdown" data-bs-toggle="dropdown" aria-expanded="false">
               <i class="bi bi-tools"></i>
               <span>Use Free Tools</span>
             </button>
-            <ul class="dropdown-menu shadow-lg border-subtle mt-2 w-100 text-start premium-dropdown p-2" aria-labelledby="heroProjectsDropdown">
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{ "ats-scanner/" | absURL }}"><i class="bi bi-file-earmark-check text-primary me-2"></i>ATS Resume Scanner</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{ "cover-letter-generator/" | absURL }}"><i class="bi bi-envelope-paper text-primary me-2"></i>AI Cover Letter Generator</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{ "schema-generator/" | absURL }}"><i class="bi bi-braces text-primary me-2"></i>JSON-LD Schema Generator</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{ "web-scraper/" | absURL }}"><i class="bi bi-globe2 text-primary me-2"></i>Live Web Scraper</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{ "csv-to-json/" | absURL }}"><i class="bi bi-arrow-left-right text-primary me-2"></i>CSV to JSON Converter</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{ "sitemap-validator/" | absURL }}"><i class="bi bi-diagram-3 text-primary me-2"></i>XML Sitemap Validator</a></li>
+            <ul class="dropdown-menu shadow-lg border-subtle mt-2 w-100 text-start premium-dropdown p-2"
+              aria-labelledby="heroProjectsDropdown">
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" ats-scanner/" | absURL }}"><i
+                    class="bi bi-file-earmark-check text-primary me-2"></i>ATS Resume Scanner</a></li>
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" cover-letter-generator/" | absURL }}"><i
+                    class="bi bi-envelope-paper text-primary me-2"></i>AI Cover Letter Generator</a></li>
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" schema-generator/" | absURL }}"><i
+                    class="bi bi-braces text-primary me-2"></i>JSON-LD Schema Generator</a></li>
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" web-scraper/" | absURL }}"><i
+                    class="bi bi-globe2 text-primary me-2"></i>Live Web Scraper</a></li>
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" csv-to-json/" | absURL }}"><i
+                    class="bi bi-arrow-left-right text-primary me-2"></i>CSV to JSON Converter</a></li>
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" sitemap-validator/" | absURL }}"><i
+                    class="bi bi-diagram-3 text-primary me-2"></i>XML Sitemap Validator</a></li>
             </ul>
           </div>
 
-          <a href="{{ "posts/" | absURL }}" class="btn btn-lg px-5 py-3 fw-bold rounded-pill nx-btn-secondary d-inline-flex align-items-center justify-content-center gap-2">
+          <a href="{{" posts/" | absURL }}"
+            class="btn btn-lg px-4 px-md-5 py-3 fw-bold rounded-pill nx-btn-secondary d-inline-flex align-items-center justify-content-center gap-2">
             <i class="bi bi-journal-richtext"></i>
             <span>Explore Blogs</span>
           </a>
         </div>
 
-        <!-- Tech Stack Trust Signals -->
-        <div class="mt-4 pt-3 border-top border-secondary border-opacity-25">
-          <p class="text-uppercase nx-stack-heading mb-3">
-            <i class="bi bi-cloud-check-fill text-primary me-1"></i>Powered By Cloud & AI Architecture
-          </p>
-
-          <div class="d-flex flex-wrap justify-content-center gap-2">
-            <div class="tech-pill">
-              <i class="bi bi-cpu-fill text-primary"></i> AI Automation
-            </div>
-            <div class="tech-pill">
-              <i class="bi bi-hdd-network-fill text-danger"></i> Redis Cloud
-            </div>
-            <div class="tech-pill">
-              <i class="fas fa-spider text-success"></i> Web Scraping
-            </div>
-            <div class="tech-pill">
-              <i class="fab fa-python" style="color: #3776ab;"></i> Python
-            </div>
-            <div class="tech-pill">
-              <i class="fab fa-js" style="color: #eab308;"></i> JavaScript
-            </div>
-            <div class="tech-pill">
-              <i class="bi bi-triangle-fill" style="font-size: 0.75rem;"></i> Vercel
-            </div>
-            <div class="tech-pill">
-              <i class="bi bi-github"></i> GitHub Actions
-            </div>
-          </div>
-        </div>
-
         <!-- Scroll Dive Cue -->
-        <div class="mt-4 pt-2">
-          <a href="#latest-innovations-section" class="scroll-dive-cue" aria-label="Scroll through the clouds to articles">
-            <i class="bi bi-cloud-arrow-down-fill fs-5 text-primary"></i>
-            <span>Scroll Through The Clouds</span>
+        <div class="mt-3 pt-2">
+          <a href="#latest-innovations-section" class="scroll-dive-cue" aria-label="Scroll to latest articles">
+            <i class="bi bi-arrow-down-circle-fill fs-5 text-primary"></i>
+            <span>Jump to Latest Articles</span>
           </a>
         </div>
 
       </div>
 
-      <!-- RIGHT CLOUD WING: 2 Interactive Telemetry Cards -->
+      <!-- RIGHT WING: 2 Live Dynamic Cards -->
       <div class="nx-bento-wing nx-wing-right">
-        <div class="nx-bento-card nx-card-delay-1" tabindex="0">
+
+        <!-- CARD 3: Latest Published Article (Live Relative Time) -->
+        {{ with $latestPost }}
+        <a href="{{ .RelPermalink }}" class="nx-bento-card nx-card-delay-1">
           <div class="nx-card-header">
             <div class="nx-card-icon bg-primary-subtle text-primary">
-              <i class="bi bi-diagram-3-fill"></i>
+              <i class="bi bi-fire"></i>
             </div>
-            <span class="nx-card-tag">Failover Ready</span>
+            <span class="nx-card-tag" id="nx-latest-age" data-published="{{ .Date.Format " 2006-01-02T15:04:05Z07:00"
+              }}">
+              Just Published
+            </span>
           </div>
-          <h2 class="nx-bento-title">Multi-LLM Waterfall</h2>
-          <p class="nx-bento-sub">Groq • Gemini 2.5 • Mistral • GPT-4o</p>
+          <h2 class="nx-bento-title">{{ .Title }}</h2>
+          <p class="nx-bento-sub">{{ index .Params.categories 0 | default "Tech" }} • Read Latest &rarr;</p>
           <div class="nx-card-meter" aria-hidden="true">
-            <div class="nx-card-meter-fill" style="width: 94%;"></div>
+            <div class="nx-card-meter-fill" style="width: 95%;"></div>
           </div>
-        </div>
+        </a>
+        {{ end }}
 
-        <div class="nx-bento-card nx-card-delay-3" tabindex="0">
+        <!-- CARD 4: Live Topic & Free Tools Hub -->
+        <a href="{{" ats-scanner/" | absURL }}" class="nx-bento-card nx-card-delay-3">
           <div class="nx-card-header">
             <div class="nx-card-icon bg-info-subtle text-info">
-              <i class="bi bi-shield-fill-check"></i>
+              <i class="bi bi-grid-1x2-fill"></i>
             </div>
-            <span class="nx-card-tag">Auto-Indexed</span>
+            <span class="nx-card-tag">100% Free</span>
           </div>
-          <h2 class="nx-bento-title">Self-Healing SEO Engine</h2>
-          <p class="nx-bento-sub">IndexNow & Google Indexing API</p>
+          <h2 class="nx-bento-title">{{ $catCount }} Topics &amp; 6 Web Tools</h2>
+          <p class="nx-bento-sub">ATS Scanner • Schema • Scraper • No Sign-Up</p>
           <div class="nx-card-meter" aria-hidden="true">
-            <div class="nx-card-meter-fill" style="width: 90%;"></div>
+            <div class="nx-card-meter-fill" style="width: 88%;"></div>
           </div>
-        </div>
+        </a>
+
       </div>
 
     </div>
@@ -913,7 +1001,7 @@
      - Bottom horizon bed still flushes 100% into pure white in Light Mode
      - Low-end device friendly: 0.6x internal canvas resolution + auto-pause offscreen
      ========================================================================== */
-  (function() {
+  (function () {
     const stage = document.getElementById("cloud-hero-stage");
     const canvas = document.getElementById("nx-atmosphere-canvas");
     if (!stage || !canvas) return;
@@ -990,16 +1078,16 @@
       if (darkTheme) {
         if (mode === "flush") {
           rTop = 115; gTop = 132; bTop = 158;
-          rBot = 33;  gBot = 37;  bBot = 41;
+          rBot = 33; gBot = 37; bBot = 41;
           maxAlpha = 225;
         } else if (mode === "vortex") {
           // Brighter luminous silver-blue smoke behind hero in Dark Mode
           rTop = 165; gTop = 182; bTop = 208;
-          rBot = 51;  gBot = 65;  bBot = 85;
+          rBot = 51; gBot = 65; bBot = 85;
           maxAlpha = 235;
         } else {
           rTop = 135; gTop = 152; bTop = 180;
-          rBot = 30;  gBot = 41;  bBot = 59;
+          rBot = 30; gBot = 41; bBot = 59;
           maxAlpha = 215;
         }
       } else {
@@ -1051,7 +1139,7 @@
 
           if (alpha > 1) {
             const idx = (py * size + px) * 4;
-            data[idx]     = rCol;
+            data[idx] = rCol;
             data[idx + 1] = gCol;
             data[idx + 2] = bCol;
             data[idx + 3] = alpha;
@@ -1082,44 +1170,50 @@
     // - "surge": Massive fly-through smoke plumes that engulf the screen as you scroll down
     const plumes = [
       // 10 Continuous Swirling Vortex Smoke Plumes Behind the Hero Elements (Always active & visible!)
-      { s: 0, x: 0.50, y: 0.34, side: -1, z: 0.38, size: 580, orbitR: 48, spd: 0.42, rotSpd:  0.18, ph: 0.0, role: "vortex" },
-      { s: 1, x: 0.50, y: 0.48, side:  1, z: 0.42, size: 620, orbitR: 54, spd: 0.38, rotSpd: -0.16, ph: 2.1, role: "vortex" },
-      { s: 0, x: 0.34, y: 0.38, side: -1, z: 0.45, size: 520, orbitR: 44, spd: 0.45, rotSpd:  0.22, ph: 1.1, role: "vortex" },
-      { s: 1, x: 0.66, y: 0.38, side:  1, z: 0.45, size: 520, orbitR: 44, spd: 0.45, rotSpd: -0.22, ph: 3.4, role: "vortex" },
-      { s: 1, x: 0.20, y: 0.32, side: -1, z: 0.50, size: 490, orbitR: 38, spd: 0.50, rotSpd:  0.20, ph: 4.5, role: "vortex" },
-      { s: 0, x: 0.80, y: 0.32, side:  1, z: 0.50, size: 490, orbitR: 38, spd: 0.50, rotSpd: -0.20, ph: 5.6, role: "vortex" },
+      { s: 0, x: 0.50, y: 0.34, side: -1, z: 0.38, size: 580, orbitR: 48, spd: 0.42, rotSpd: 0.18, ph: 0.0, role: "vortex" },
+      { s: 1, x: 0.50, y: 0.48, side: 1, z: 0.42, size: 620, orbitR: 54, spd: 0.38, rotSpd: -0.16, ph: 2.1, role: "vortex" },
+      { s: 0, x: 0.34, y: 0.38, side: -1, z: 0.45, size: 520, orbitR: 44, spd: 0.45, rotSpd: 0.22, ph: 1.1, role: "vortex" },
+      { s: 1, x: 0.66, y: 0.38, side: 1, z: 0.45, size: 520, orbitR: 44, spd: 0.45, rotSpd: -0.22, ph: 3.4, role: "vortex" },
+      { s: 1, x: 0.20, y: 0.32, side: -1, z: 0.50, size: 490, orbitR: 38, spd: 0.50, rotSpd: 0.20, ph: 4.5, role: "vortex" },
+      { s: 0, x: 0.80, y: 0.32, side: 1, z: 0.50, size: 490, orbitR: 38, spd: 0.50, rotSpd: -0.20, ph: 5.6, role: "vortex" },
       { s: 0, x: 0.22, y: 0.62, side: -1, z: 0.55, size: 530, orbitR: 42, spd: 0.44, rotSpd: -0.19, ph: 0.8, role: "vortex" },
-      { s: 1, x: 0.78, y: 0.62, side:  1, z: 0.55, size: 530, orbitR: 42, spd: 0.44, rotSpd:  0.19, ph: 2.7, role: "vortex" },
-      { s: 1, x: 0.42, y: 0.64, side: -1, z: 0.58, size: 560, orbitR: 46, spd: 0.40, rotSpd:  0.17, ph: 3.9, role: "vortex" },
-      { s: 0, x: 0.58, y: 0.64, side:  1, z: 0.58, size: 560, orbitR: 46, spd: 0.40, rotSpd: -0.17, ph: 5.1, role: "vortex" },
+      { s: 1, x: 0.78, y: 0.62, side: 1, z: 0.55, size: 530, orbitR: 42, spd: 0.44, rotSpd: 0.19, ph: 2.7, role: "vortex" },
+      { s: 1, x: 0.42, y: 0.64, side: -1, z: 0.58, size: 560, orbitR: 46, spd: 0.40, rotSpd: 0.17, ph: 3.9, role: "vortex" },
+      { s: 0, x: 0.58, y: 0.64, side: 1, z: 0.58, size: 560, orbitR: 46, spd: 0.40, rotSpd: -0.17, ph: 5.1, role: "vortex" },
 
       // 6 Upper & Outer Sky Billowing Cloud Banks
-      { s: 2, x: 0.08, y: 0.16, side: -1, z: 0.30, size: 480, orbitR: 52, spd: 0.32, rotSpd:  0.10, ph: 0.3, role: "sky" },
-      { s: 3, x: 0.92, y: 0.16, side:  1, z: 0.30, size: 480, orbitR: 52, spd: 0.32, rotSpd: -0.10, ph: 1.8, role: "sky" },
-      { s: 3, x: 0.30, y: 0.14, side: -1, z: 0.28, size: 450, orbitR: 45, spd: 0.30, rotSpd:  0.12, ph: 3.1, role: "sky" },
-      { s: 2, x: 0.70, y: 0.14, side:  1, z: 0.28, size: 450, orbitR: 45, spd: 0.30, rotSpd: -0.12, ph: 4.7, role: "sky" },
-      { s: 2, x: 0.04, y: 0.48, side: -1, z: 0.48, size: 540, orbitR: 58, spd: 0.36, rotSpd:  0.14, ph: 2.4, role: "sky" },
-      { s: 3, x: 0.96, y: 0.48, side:  1, z: 0.48, size: 540, orbitR: 58, spd: 0.36, rotSpd: -0.14, ph: 5.9, role: "sky" },
+      { s: 2, x: 0.08, y: 0.16, side: -1, z: 0.30, size: 480, orbitR: 52, spd: 0.32, rotSpd: 0.10, ph: 0.3, role: "sky" },
+      { s: 3, x: 0.92, y: 0.16, side: 1, z: 0.30, size: 480, orbitR: 52, spd: 0.32, rotSpd: -0.10, ph: 1.8, role: "sky" },
+      { s: 3, x: 0.30, y: 0.14, side: -1, z: 0.28, size: 450, orbitR: 45, spd: 0.30, rotSpd: 0.12, ph: 3.1, role: "sky" },
+      { s: 2, x: 0.70, y: 0.14, side: 1, z: 0.28, size: 450, orbitR: 45, spd: 0.30, rotSpd: -0.12, ph: 4.7, role: "sky" },
+      { s: 2, x: 0.04, y: 0.48, side: -1, z: 0.48, size: 540, orbitR: 58, spd: 0.36, rotSpd: 0.14, ph: 2.4, role: "sky" },
+      { s: 3, x: 0.96, y: 0.48, side: 1, z: 0.48, size: 540, orbitR: 58, spd: 0.36, rotSpd: -0.14, ph: 5.9, role: "sky" },
 
       // 6 Bottom Horizon Rolling Smoke Plumes (Flushes cleanly into white/dark page bottom)
-      { s: 4, x: 0.08, y: 0.92, side: -1, z: 0.82, size: 550, orbitR: 48, spd: 0.35, rotSpd:  0.12, ph: 0.5, role: "bed" },
+      { s: 4, x: 0.08, y: 0.92, side: -1, z: 0.82, size: 550, orbitR: 48, spd: 0.35, rotSpd: 0.12, ph: 0.5, role: "bed" },
       { s: 5, x: 0.25, y: 0.94, side: -1, z: 0.88, size: 590, orbitR: 52, spd: 0.33, rotSpd: -0.11, ph: 1.9, role: "bed" },
-      { s: 4, x: 0.42, y: 0.96, side: -1, z: 0.94, size: 620, orbitR: 55, spd: 0.30, rotSpd:  0.10, ph: 3.2, role: "bed" },
-      { s: 5, x: 0.58, y: 0.96, side:  1, z: 0.94, size: 620, orbitR: 55, spd: 0.30, rotSpd: -0.10, ph: 4.6, role: "bed" },
-      { s: 4, x: 0.75, y: 0.94, side:  1, z: 0.88, size: 590, orbitR: 52, spd: 0.33, rotSpd:  0.11, ph: 5.8, role: "bed" },
-      { s: 5, x: 0.92, y: 0.92, side:  1, z: 0.82, size: 550, orbitR: 48, spd: 0.35, rotSpd: -0.12, ph: 2.3, role: "bed" },
+      { s: 4, x: 0.42, y: 0.96, side: -1, z: 0.94, size: 620, orbitR: 55, spd: 0.30, rotSpd: 0.10, ph: 3.2, role: "bed" },
+      { s: 5, x: 0.58, y: 0.96, side: 1, z: 0.94, size: 620, orbitR: 55, spd: 0.30, rotSpd: -0.10, ph: 4.6, role: "bed" },
+      { s: 4, x: 0.75, y: 0.94, side: 1, z: 0.88, size: 590, orbitR: 52, spd: 0.33, rotSpd: 0.11, ph: 5.8, role: "bed" },
+      { s: 5, x: 0.92, y: 0.92, side: 1, z: 0.82, size: 550, orbitR: 48, spd: 0.35, rotSpd: -0.12, ph: 2.3, role: "bed" },
 
       // 4 Scroll Fly-Through Smoke Surge Plumes
-      { s: 0, x: 0.22, y: 0.74, side: -1, z: 1.15, size: 600, orbitR: 50, spd: 0.45, rotSpd:  0.22, ph: 1.2, role: "surge" },
+      { s: 0, x: 0.22, y: 0.74, side: -1, z: 1.15, size: 600, orbitR: 50, spd: 0.45, rotSpd: 0.22, ph: 1.2, role: "surge" },
       { s: 1, x: 0.42, y: 0.68, side: -1, z: 1.30, size: 660, orbitR: 56, spd: 0.42, rotSpd: -0.24, ph: 3.7, role: "surge" },
-      { s: 0, x: 0.58, y: 0.68, side:  1, z: 1.30, size: 660, orbitR: 56, spd: 0.42, rotSpd:  0.24, ph: 5.2, role: "surge" },
-      { s: 1, x: 0.78, y: 0.74, side:  1, z: 1.15, size: 600, orbitR: 50, spd: 0.45, rotSpd: -0.22, ph: 0.8, role: "surge" }
+      { s: 0, x: 0.58, y: 0.68, side: 1, z: 1.30, size: 660, orbitR: 56, spd: 0.42, rotSpd: 0.24, ph: 5.2, role: "surge" },
+      { s: 1, x: 0.78, y: 0.74, side: 1, z: 1.15, size: 600, orbitR: 50, spd: 0.45, rotSpd: -0.22, ph: 0.8, role: "surge" }
     ];
+
+    // Detect low-end devices / mobile screens to keep animations silky-smooth
+    const isLowEnd = (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4)
+      || (navigator.deviceMemory && navigator.deviceMemory <= 4)
+      || window.innerWidth < 992;
+    const activePlumes = isLowEnd ? plumes.filter((_, idx) => idx % 2 === 0) : plumes;
+    const targetFrameMs = isLowEnd ? 33 : 16; // 30fps on low-end, 60fps on desktop
 
     function resizeCanvas() {
       const rect = stage.getBoundingClientRect();
-      // 0.6x internal resolution keeps GPU fill-rate super light so rotations run at locked 60fps on any device
-      const renderScale = window.innerWidth < 768 ? 0.5 : 0.62;
+      const renderScale = isLowEnd ? 0.35 : 0.55;
       width = rect.width;
       height = rect.height;
       canvas.width = Math.max(1, Math.floor(width * renderScale));
@@ -1134,25 +1228,25 @@
     }
 
     if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(function(entries) {
+      const io = new IntersectionObserver(function (entries) {
         isHeroVisible = entries[0].isIntersecting;
       }, { threshold: 0.01 });
       io.observe(stage);
     }
 
-    stage.addEventListener("pointermove", function(e) {
-      if (isMobile || isMotionPaused()) return;
+    stage.addEventListener("pointermove", function (e) {
+      if (isLowEnd || isMotionPaused()) return;
       const rect = stage.getBoundingClientRect();
       targetMouseX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
       targetMouseY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
     }, { passive: true });
 
-    stage.addEventListener("pointerleave", function() {
+    stage.addEventListener("pointerleave", function () {
       targetMouseX = 0;
       targetMouseY = 0;
     }, { passive: true });
 
-    new MutationObserver(function() {
+    new MutationObserver(function () {
       const nowDark = isDarkMode();
       if (nowDark !== darkState) {
         darkState = nowDark;
@@ -1168,11 +1262,17 @@
     }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-bs-theme", "data-theme", "class"] });
 
     let lastTime = performance.now();
+    let lastDraw = 0;
     let elapsed = 0;
+    let prevScrollStr = "";
+    let prevMouseXStr = "";
+    let prevMouseYStr = "";
 
     function renderLoop(now) {
       requestAnimationFrame(renderLoop);
-      if (!isHeroVisible) return;
+      if (!isHeroVisible || document.hidden) return;
+      if (now - lastDraw < targetFrameMs) return;
+      lastDraw = now;
 
       const dt = Math.min(0.05, (now - lastTime) * 0.001);
       lastTime = now;
@@ -1182,46 +1282,45 @@
       }
 
       smoothScrollP += (targetScrollP - smoothScrollP) * 0.12;
-      smoothMouseX  += (targetMouseX  - smoothMouseX)  * 0.07;
-      smoothMouseY  += (targetMouseY  - smoothMouseY)  * 0.07;
+      smoothMouseX += (targetMouseX - smoothMouseX) * 0.07;
+      smoothMouseY += (targetMouseY - smoothMouseY) * 0.07;
 
-      stage.style.setProperty("--scroll-p", smoothScrollP.toFixed(3));
-      stage.style.setProperty("--mouse-x", smoothMouseX.toFixed(3));
-      stage.style.setProperty("--mouse-y", smoothMouseY.toFixed(3));
+      // Only mutate CSS vars when values change to avoid unnecessary style recalcs
+      const sStr = smoothScrollP.toFixed(3);
+      const xStr = smoothMouseX.toFixed(3);
+      const yStr = smoothMouseY.toFixed(3);
+      if (sStr !== prevScrollStr) { stage.style.setProperty("--scroll-p", sStr); prevScrollStr = sStr; }
+      if (xStr !== prevMouseXStr) { stage.style.setProperty("--mouse-x", xStr); prevMouseXStr = xStr; }
+      if (yStr !== prevMouseYStr) { stage.style.setProperty("--mouse-y", yStr); prevMouseYStr = yStr; }
 
       ctx.clearRect(0, 0, width, height);
-
       const smokeSurge = Math.sin(smoothScrollP * Math.PI);
 
-      for (let i = 0; i < plumes.length; i++) {
-        const p = plumes[i];
-
-        // Figure-8 orbital swirling + breathing scale so smoke actively churns & moves when static!
+      for (let i = 0; i < activePlumes.length; i++) {
+        const p = activePlumes[i];
         const orbitX = Math.sin(elapsed * p.spd + p.ph) * p.orbitR + Math.cos(elapsed * (p.spd * 0.6) + p.ph) * (p.orbitR * 0.45);
         const orbitY = Math.cos(elapsed * (p.spd * 0.85) + p.ph) * (p.orbitR * 0.55);
-        const breatheScale = 1 + Math.sin(elapsed * 0.55 + p.ph) * 0.12;
+        const breatheScale = 1 + Math.sin(elapsed * 0.55 + p.ph) * 0.10;
 
-        let posX = p.x * width + orbitX + (smoothMouseX * 26 * p.z);
-        let posY = p.y * height + orbitY + (smoothMouseY * 16 * p.z);
+        let posX = p.x * width + orbitX + (smoothMouseX * 22 * p.z);
+        let posY = p.y * height + orbitY + (smoothMouseY * 14 * p.z);
 
-        // Expand and part outward as user scrolls through the smoke into the next section
-        const scrollZoom = 1 + smoothScrollP * (1.4 * p.z);
-        posX += p.side * (smoothScrollP * smoothScrollP) * width * 0.28;
-        posY -= smoothScrollP * height * (0.34 * p.z);
+        const scrollZoom = 1 + smoothScrollP * (1.25 * p.z);
+        posX += p.side * (smoothScrollP * smoothScrollP) * width * 0.24;
+        posY -= smoothScrollP * height * (0.30 * p.z);
 
         const drawSize = p.size * breatheScale * scrollZoom;
-        const angle = elapsed * p.rotSpd + (smoothScrollP * p.side * 0.7);
+        const angle = elapsed * p.rotSpd + (smoothScrollP * p.side * 0.6);
 
-        let alpha = 0.85;
+        let alpha = 0.82;
         if (p.role === "vortex") {
-          // Clearly visible behind the hero when static; surges as you scroll through
-          alpha = (darkState ? 0.78 : 0.82) + smokeSurge * 0.18 - smoothScrollP * 0.35;
+          alpha = (darkState ? 0.72 : 0.78) + smokeSurge * 0.15 - smoothScrollP * 0.35;
         } else if (p.role === "surge") {
-          alpha = 0.32 + smokeSurge * 0.68;
+          alpha = 0.28 + smokeSurge * 0.62;
         } else if (p.role === "bed") {
-          alpha = 0.94 - smoothScrollP * 0.2;
+          alpha = 0.90 - smoothScrollP * 0.2;
         } else {
-          alpha = 0.88 - smoothScrollP * 0.4;
+          alpha = 0.84 - smoothScrollP * 0.4;
         }
 
         if (alpha > 0.02) {
@@ -1233,19 +1332,77 @@
           ctx.restore();
         }
       }
-
       ctx.globalAlpha = 1;
     }
 
+    let resizeTimer;
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", function() {
-      resizeCanvas();
-      onScroll();
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () { resizeCanvas(); onScroll(); }, 150);
     }, { passive: true });
 
     resizeCanvas();
     onScroll();
     requestAnimationFrame(renderLoop);
+
+    // =========================================================================
+    // ⏱️ LIVE DYNAMIC HERO CARDS (Counter, Next 9 AM/9 PM IST Drop, Relative Age)
+    // =========================================================================
+    // 1. Smooth count-up for Published Guides
+    const countEl = document.getElementById("nx-live-post-count");
+    if (countEl) {
+      const target = parseInt(countEl.getAttribute("data-target") || "0", 10);
+      const start = Math.max(0, target - 40);
+      const duration = 900;
+      const t0 = performance.now();
+      function stepCount(now) {
+        const p = Math.min(1, (now - t0) / duration);
+        const eased = 1 - Math.pow(1 - p, 3);
+        countEl.textContent = Math.round(start + (target - start) * eased).toLocaleString();
+        if (p < 1) requestAnimationFrame(stepCount);
+      }
+      requestAnimationFrame(stepCount);
+    }
+
+    // 2. Live Countdown to next batch.yaml schedule (03:30 UTC & 15:30 UTC = 9:00 AM & 9:00 PM IST)
+    const timerEl = document.getElementById("nx-countdown-timer");
+    const slotBadgeEl = document.getElementById("nx-next-slot-badge");
+    const scheduleMeterEl = document.getElementById("nx-schedule-meter");
+
+    function updateScheduleCountdown() {
+      if (!timerEl) return;
+      const now = new Date();
+      const y = now.getUTCFullYear(), m = now.getUTCMonth(), d = now.getUTCDate();
+      const slots = [
+        { time: new Date(Date.UTC(y, m, d, 3, 30, 0)), label: "9:00 AM IST" },
+        { time: new Date(Date.UTC(y, m, d, 15, 30, 0)), label: "9:00 PM IST" },
+        { time: new Date(Date.UTC(y, m, d + 1, 3, 30, 0)), label: "9:00 AM IST" }
+      ];
+      const next = slots.find(s => s.time > now) || slots[2];
+      const diffMs = Math.max(0, next.time - now);
+      const hrs = String(Math.floor(diffMs / 3600000)).padStart(2, "0");
+      const mins = String(Math.floor((diffMs % 3600000) / 60000)).padStart(2, "0");
+      const secs = String(Math.floor((diffMs % 60000) / 1000)).padStart(2, "0");
+      timerEl.textContent = `${hrs}:${mins}:${secs}`;
+      if (slotBadgeEl) slotBadgeEl.textContent = next.label;
+      if (scheduleMeterEl) {
+        const pct = Math.min(100, Math.max(6, Math.round((1 - diffMs / (12 * 3600000)) * 100)));
+        scheduleMeterEl.style.width = `${pct}%`;
+      }
+    }
+    updateScheduleCountdown();
+    setInterval(updateScheduleCountdown, 1000);
+
+    // 3. Live relative timestamp on Latest Story card
+    const ageEl = document.getElementById("nx-latest-age");
+    if (ageEl && ageEl.dataset.published) {
+      const pub = new Date(ageEl.dataset.published);
+      const minsAgo = Math.max(1, Math.floor((Date.now() - pub.getTime()) / 60000));
+      if (minsAgo < 60) ageEl.textContent = `${minsAgo}m ago`;
+      else if (minsAgo < 1440) ageEl.textContent = `${Math.floor(minsAgo / 60)}h ago`;
+      else ageEl.textContent = `${Math.floor(minsAgo / 1440)}d ago`;
+    }
   })();
 </script>
 
@@ -1260,7 +1417,8 @@
       </span>
       <h2 class="fw-bolder h3 mb-0 mt-1">Latest Innovations & Architectures</h2>
     </div>
-    <a href="{{ "posts/" | absURL }}" class="text-decoration-none fw-bold text-primary d-inline-flex align-items-center gap-1 small">
+    <a href="{{" posts/" | absURL }}"
+      class="text-decoration-none fw-bold text-primary d-inline-flex align-items-center gap-1 small">
       View All Articles <i class="bi bi-arrow-right"></i>
     </a>
   </div>
@@ -1269,7 +1427,7 @@
   {{ $sidePosts := after 1 $heroFeatures }}
 
   <div class="row g-3 g-lg-4 align-items-stretch">
-    
+
     {{/* LEFT: Compact Editorial Lead Card */}}
     {{ with $leadPost }}
     <div class="col-lg-6">
@@ -1280,13 +1438,16 @@
           </span>
           {{ $thumbStr := .Params.thumbnail | default (index .Params.images 0) }}
           {{ if $thumbStr }}
-            {{ $thumbRes := resources.Get $thumbStr }}
-            {{ if $thumbRes }}
-              {{ $thumbOpt := $thumbRes.Resize "750x webp q82" }}
-              <img src="{{ $thumbOpt.RelPermalink }}" loading="eager" fetchpriority="high" class="w-100 h-100 object-fit-cover" alt="{{ .Title }}">
-            {{ else }}
-              <img src="{{ $thumbStr | absURL }}" loading="eager" fetchpriority="high" class="w-100 h-100 object-fit-cover" alt="{{ .Title }}">
-            {{ end }}
+          {{ $thumbRes := false }}{{ if not (hasPrefix $thumbStr "http") }}{{ $thumbRes = resources.Get $thumbStr }}{{
+          end }}
+          {{ if $thumbRes }}
+          {{ $thumbOpt := $thumbRes.Resize "750x webp q82" }}
+          <img src="{{ $thumbOpt.RelPermalink }}" loading="eager" fetchpriority="high"
+            class="w-100 h-100 object-fit-cover" alt="{{ .Title }}">
+          {{ else }}
+          <img src="{{ $thumbStr | absURL }}" loading="eager" fetchpriority="high" class="w-100 h-100 object-fit-cover"
+            alt="{{ .Title }}">
+          {{ end }}
           {{ end }}
         </div>
 
@@ -1323,19 +1484,22 @@
         <div class="img-wrapper nx-mini-thumb flex-shrink-0">
           {{ $thumbStr := .Params.thumbnail | default (index .Params.images 0) }}
           {{ if $thumbStr }}
-            {{ $thumbRes := resources.Get $thumbStr }}
-            {{ if $thumbRes }}
-              {{ $thumbOpt := $thumbRes.Resize "240x webp q80" }}
-              <img src="{{ $thumbOpt.RelPermalink }}" loading="eager" class="w-100 h-100 object-fit-cover" alt="{{ .Title }}">
-            {{ else }}
-              <img src="{{ $thumbStr | absURL }}" loading="eager" class="w-100 h-100 object-fit-cover" alt="{{ .Title }}">
-            {{ end }}
+          {{ $thumbRes := false }}{{ if not (hasPrefix $thumbStr "http") }}{{ $thumbRes = resources.Get $thumbStr }}{{
+          end }}
+          {{ if $thumbRes }}
+          {{ $thumbOpt := $thumbRes.Resize "240x webp q80" }}
+          <img src="{{ $thumbOpt.RelPermalink }}" loading="eager" class="w-100 h-100 object-fit-cover"
+            alt="{{ .Title }}">
+          {{ else }}
+          <img src="{{ $thumbStr | absURL }}" loading="eager" class="w-100 h-100 object-fit-cover" alt="{{ .Title }}">
+          {{ end }}
           {{ end }}
         </div>
 
         <div class="d-flex flex-column justify-content-center min-w-0">
           <div class="d-flex align-items-center gap-2 mb-1">
-            <span class="text-uppercase fw-bold text-primary text-truncate" style="font-size: 0.66rem; letter-spacing: 0.08em;">
+            <span class="text-uppercase fw-bold text-primary text-truncate"
+              style="font-size: 0.66rem; letter-spacing: 0.08em;">
               {{ index .Params.categories 0 | default "Highlight" }}
             </span>
             <span class="text-secondary opacity-50">&middot;</span>
@@ -1360,32 +1524,37 @@
 <!-- ========================================== -->
 {{ if $gridPosts }}
 <div class="mt-5 pt-5 border-top border-secondary border-opacity-25">
-  
+
   <div class="text-center mb-5 pb-4">
     <h2 class="fw-bolder display-5" style="letter-spacing: -0.02em;">Deep Dives & Analysis</h2>
     <p class="text-secondary fs-5 mt-2">Comprehensive breakdowns of the technology shaping our world.</p>
   </div>
-  
+
   <div class="d-flex flex-column gap-5 pb-5">
     {{ range $index, $page := $gridPosts }}
-    
+
     {{/* Alternates the layout: Even items have image on left, odd have image on right */}}
     {{ $isReversed := eq (mod $index 2) 1 }}
-    
-    <article class="row align-items-center gx-4 gx-lg-5 {{ if $isReversed }}flex-row-reverse{{ end }} article-group mb-2 mb-md-4">
-      
+
+    <article
+      class="row align-items-center gx-4 gx-lg-5 {{ if $isReversed }}flex-row-reverse{{ end }} article-group mb-2 mb-md-4">
+
       {{/* Image Column */}}
       <div class="col-lg-6 mb-4 mb-lg-0">
         <div class="img-wrapper rounded-4 shadow-sm w-100 skeleton-loader" style="aspect-ratio: 16/10;">
           {{ $gridImg := .Params.thumbnail | default (index .Params.images 0) }}
           {{ if $gridImg }}
-            {{ $gRes := resources.Get $gridImg }}
-            {{ if $gRes }}
-                {{ $gOpt := $gRes.Resize "800x webp q80" }}
-                <img src="{{ $gOpt.RelPermalink }}" loading="lazy" onload="this.parentElement.classList.remove('skeleton-loader')" class="w-100 h-100 object-fit-cover rounded-4" alt="{{ .Title }}">
-            {{ else }}
-                <img src="{{ $gridImg | absURL }}" loading="lazy" onload="this.parentElement.classList.remove('skeleton-loader')" class="w-100 h-100 object-fit-cover rounded-4" alt="{{ .Title }}">
-            {{ end }}
+          {{ $gRes := false }}{{ if not (hasPrefix $gridImg "http") }}{{ $gRes = resources.Get $gridImg }}{{ end }}
+          {{ if $gRes }}
+          {{ $gOpt := $gRes.Resize "800x webp q80" }}
+          <img src="{{ $gOpt.RelPermalink }}" loading="lazy"
+            onload="this.parentElement.classList.remove('skeleton-loader')"
+            class="w-100 h-100 object-fit-cover rounded-4" alt="{{ .Title }}">
+          {{ else }}
+          <img src="{{ $gridImg | absURL }}" loading="lazy"
+            onload="this.parentElement.classList.remove('skeleton-loader')"
+            class="w-100 h-100 object-fit-cover rounded-4" alt="{{ .Title }}">
+          {{ end }}
           {{ end }}
         </div>
       </div>
@@ -1394,27 +1563,29 @@
       <div class="col-lg-6">
         <div class="pe-lg-4 {{ if $isReversed }}ps-lg-5 pe-lg-0{{ else }}pe-lg-5{{ end }}">
           <div class="d-flex align-items-center mb-3">
-            <span class="badge bg-primary-subtle text-primary text-uppercase px-3 py-2 rounded-pill fw-bold" style="letter-spacing: 0.05em;">
+            <span class="badge bg-primary-subtle text-primary text-uppercase px-3 py-2 rounded-pill fw-bold"
+              style="letter-spacing: 0.05em;">
               {{ index .Params.categories 0 | default "In-Depth" }}
             </span>
           </div>
-          
+
           <h3 class="fw-bold mb-3 display-6" style="line-height: 1.2; letter-spacing: -0.01em;">
             <a href="{{ .RelPermalink }}" class="text-decoration-none text-body title-link">
               {{ .Title }}
             </a>
           </h3>
-          
+
           <p class="text-secondary mb-4 fs-5" style="opacity: 0.85; line-height: 1.6;">
             {{ .Summary | plainify | truncate 180 }}
           </p>
-          
-          <a href="{{ .RelPermalink }}" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center modern-btn">
+
+          <a href="{{ .RelPermalink }}"
+            class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center modern-btn">
             Read Analysis <i class="fas fa-arrow-right ms-2 transition-transform"></i>
           </a>
         </div>
       </div>
-      
+
     </article>
     {{ end }}
   </div>
@@ -1430,7 +1601,7 @@
 {{ if $listPosts }}
 <div class="mt-5 pt-5 border-top border-secondary border-opacity-25 mb-5">
   <div class="row g-5">
-    
+
     <!-- Left Column: Sticky Heading -->
     <div class="col-lg-4">
       <div class="position-sticky" style="top: 3rem;">
@@ -1446,12 +1617,14 @@
     <!-- Right Column: Numbered Minimalist List -->
     <div class="col-lg-8">
       <div class="d-flex flex-column border-top border-secondary border-opacity-25">
-        
+
         {{ range $index, $page := $listPosts }}
-        <article class="article-list-item position-relative border-bottom border-secondary border-opacity-25 py-4 d-flex align-items-center gap-4">
-          
+        <article
+          class="article-list-item position-relative border-bottom border-secondary border-opacity-25 py-4 d-flex align-items-center gap-4">
+
           {{/* Massive Monospace Number */}}
-          <div class="text-secondary opacity-25 fw-bold flex-shrink-0 index-number" style="font-size: 4.5rem; line-height: 0.8; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;">
+          <div class="text-secondary opacity-25 fw-bold flex-shrink-0 index-number"
+            style="font-size: 4.5rem; line-height: 0.8; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;">
             {{ printf "%02d" (add $index 1) }}
           </div>
 
@@ -1472,9 +1645,12 @@
           </div>
 
           {{/* Hover Arrow Icon */}}
-          <div class="flex-shrink-0 d-none d-sm-flex align-items-center text-primary opacity-0 arrow-icon" style="transition: all 0.3s ease;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-              <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+          <div class="flex-shrink-0 d-none d-sm-flex align-items-center text-primary opacity-0 arrow-icon"
+            style="transition: all 0.3s ease;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-arrow-right"
+              viewBox="0 0 16 16">
+              <path fill-rule="evenodd"
+                d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z" />
             </svg>
           </div>
 
@@ -1492,20 +1668,22 @@
   .article-list-item {
     transition: padding-left 0.3s ease;
   }
-  
+
   /* When hovering over the article block */
   .article-list-item:hover {
-    padding-left: 1rem; /* Slides the whole block slightly right */
+    padding-left: 1rem;
+    /* Slides the whole block slightly right */
   }
 
   .article-list-item:hover .list-title-link {
-    color: #f97316 !important; /* Match this to your primary theme color */
+    color: #f97316 !important;
+    /* Match this to your primary theme color */
   }
 
   /* Make the number darker/pop on hover */
   .article-list-item:hover .index-number {
     opacity: 0.6 !important;
-    color: #f97316 !important; 
+    color: #f97316 !important;
   }
 
   /* Slide the arrow in from the right */
