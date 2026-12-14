@@ -825,7 +825,7 @@
       <div class="nx-bento-wing nx-wing-left">
 
         <!-- CARD 1: Live Animated Post Counter -->
-        <a href="{{" posts/" | absURL }}" class="nx-bento-card">
+        <a href='{{ "posts/" | absURL }}' class="nx-bento-card">
           <div class="nx-card-header">
             <div class="nx-card-icon bg-success-subtle text-success">
               <i class="bi bi-journal-text"></i>
@@ -914,22 +914,22 @@
             </button>
             <ul class="dropdown-menu shadow-lg border-subtle mt-2 w-100 text-start premium-dropdown p-2"
               aria-labelledby="heroProjectsDropdown">
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" ats-scanner/" | absURL }}"><i
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href='{{ "ats-scanner/" | absURL }}'><i
                     class="bi bi-file-earmark-check text-primary me-2"></i>ATS Resume Scanner</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" cover-letter-generator/" | absURL }}"><i
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href='{{ "cover-letter-generator/" | absURL }}'><i
                     class="bi bi-envelope-paper text-primary me-2"></i>AI Cover Letter Generator</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" schema-generator/" | absURL }}"><i
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href='{{ "schema-generator/" | absURL }}'><i
                     class="bi bi-braces text-primary me-2"></i>JSON-LD Schema Generator</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" web-scraper/" | absURL }}"><i
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href='{{ "web-scraper/" | absURL }}'><i
                     class="bi bi-globe2 text-primary me-2"></i>Live Web Scraper</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" csv-to-json/" | absURL }}"><i
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href='{{ "csv-to-json/" | absURL }}'><i
                     class="bi bi-arrow-left-right text-primary me-2"></i>CSV to JSON Converter</a></li>
-              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href="{{" sitemap-validator/" | absURL }}"><i
+              <li><a class="dropdown-item rounded-3 py-2 fw-medium" href='{{ "sitemap-validator/" | absURL }}'><i
                     class="bi bi-diagram-3 text-primary me-2"></i>XML Sitemap Validator</a></li>
             </ul>
           </div>
 
-          <a href="{{" posts/" | absURL }}"
+          <a href='{{ "posts/" | absURL }}'
             class="btn btn-lg px-4 px-md-5 py-3 fw-bold rounded-pill nx-btn-secondary d-inline-flex align-items-center justify-content-center gap-2">
             <i class="bi bi-journal-richtext"></i>
             <span>Explore Blogs</span>
@@ -956,8 +956,7 @@
             <div class="nx-card-icon bg-primary-subtle text-primary">
               <i class="bi bi-fire"></i>
             </div>
-            <span class="nx-card-tag" id="nx-latest-age" data-published="{{ .Date.Format " 2006-01-02T15:04:05Z07:00"
-              }}">
+            <span class="nx-card-tag" id="nx-latest-age" data-published='{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}'>
               Just Published
             </span>
           </div>
@@ -970,7 +969,7 @@
         {{ end }}
 
         <!-- CARD 4: Live Topic & Free Tools Hub -->
-        <a href="{{" ats-scanner/" | absURL }}" class="nx-bento-card nx-card-delay-3">
+        <a href='{{ "ats-scanner/" | absURL }}' class="nx-bento-card nx-card-delay-3">
           <div class="nx-card-header">
             <div class="nx-card-icon bg-info-subtle text-info">
               <i class="bi bi-grid-1x2-fill"></i>
@@ -1417,7 +1416,7 @@
       </span>
       <h2 class="fw-bolder h3 mb-0 mt-1">Latest Innovations & Architectures</h2>
     </div>
-    <a href="{{" posts/" | absURL }}"
+    <a href='{{ "posts/" | absURL }}'
       class="text-decoration-none fw-bold text-primary d-inline-flex align-items-center gap-1 small">
       View All Articles <i class="bi bi-arrow-right"></i>
     </a>
