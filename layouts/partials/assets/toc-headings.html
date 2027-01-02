@@ -49,29 +49,17 @@
       {{- $id := "" }}
       {{- if findRE `\s+id=` . }}
         {{- $id = replaceRE `(?is).+?\s+id=(?:\x22|\x27)?(.*?)(?:\x22|\x27)?[\s>].+` "$1" . }}
-        {{- $ids = $ids | append $id }}
         {{- if not $id }}
           {{- warnf "The %q partial detected that the %q heading has an empty ID attribute. See %s" $partialName $text $contentPath }}
         {{- end }}
       {{- else }}
-        {{- errorf "The %q partial detected that the %q heading does not have an ID attribute. See %s" $partialName $text $contentPath }}
+        {{- warnf "The %q partial detected that the %q heading does not have an ID attribute. See %s" $partialName $text $contentPath }}
       {{- end }}
-      {{- $headings = $headings | append (dict "id" $id "level" $level "text" $text) }}
+      {{- if and $id (not (in $ids $id)) }}
+        {{- $ids = $ids | append $id }}
+        {{- $headings = $headings | append (dict "id" $id "level" $level "text" $text) }}
+      {{- end }}
     {{- end }}
-  {{- end }}
-  
-  {{- /* Check for duplicate heading IDs. */}}
-  {{- $unique := slice }}
-  {{- $duplicates := slice }}
-  {{- range $ids }}
-    {{- if in $unique . }}
-      {{- $duplicates = $duplicates | append . }}
-    {{- else }}
-      {{- $unique = $unique | append . }}
-    {{- end }}
-  {{- end }}
-  {{- with $duplicates }}
-    {{- errorf "The %q partial detected duplicate heading IDs (%s) in %s" $partialName (delimit . ", ") $contentPath }}
   {{- end }}
   
   {{ return $headings }}

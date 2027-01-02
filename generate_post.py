@@ -2656,16 +2656,21 @@ if __name__ == "__main__":
     elif args.fix_links:
         run_link_fixer()
     elif args.heal_hugo:
-        print("\n--- 🩺 RUNNING HUGO BUILD SELF-HEALER ---")
+        print("\n--- 🩺 RUNNING HUGO BUILD SELF-HEALER ---", flush=True)
         hugo_cmd = ["hugo", "-F", "--gc", "--minify", "--logLevel", "error"]
-        for attempt in range(1, 6):
-            res = subprocess.run(hugo_cmd, capture_output=True, text=True)
+        for attempt in range(1, 4):
+            print(f"🔄 Starting Hugo heal attempt {attempt}/3...", flush=True)
+            try:
+                res = subprocess.run(hugo_cmd, capture_output=True, text=True, timeout=300)
+            except subprocess.TimeoutExpired:
+                print(f"❌ Hugo build timed out after 300s on attempt {attempt}.", flush=True)
+                exit(1)
             if res.returncode == 0:
-                print(f"✅ Hugo build succeeded cleanly on attempt {attempt}!")
+                print(f"✅ Hugo build succeeded cleanly on attempt {attempt}!", flush=True)
                 exit(0)
             
             err_log = res.stderr + "\n" + res.stdout
-            print(f"⚠️ Hugo build failed (Attempt {attempt}):\n{err_log[:1000]}")
+            print(f"⚠️ Hugo build failed (Attempt {attempt}):\n{err_log[:1000]}", flush=True)
 
             dead_assets = re.findall(r"Cannot find page or asset:\s*'([^']+)'", err_log)
             crashing_files = re.findall(r"([a-zA-Z0-9_\-\u00C0-\u017F]+\.md)", err_log)
